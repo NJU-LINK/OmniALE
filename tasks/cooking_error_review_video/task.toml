@@ -1,0 +1,22 @@
+task_id = "cooking_error_review_video"
+author = "OmniALE Contributors"
+revision = "step260-audio-window-additive-v2"
+domain = "education_training_and_learning"
+source_license = "Apache-2.0 + MIT"
+sensory_tag = "non_speech_omni_native"
+wall_time_limit_sec = 18000
+requires_gui = false
+docker_image = "omniale:v1.0"
+title = "Egocentric Cooking Error Detection and Training Review Video"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "Audible events, including off-camera sounds, in C seconds 329 to 389 require the original sound. Sustained rubbing in the bowl during B step 260 is a separate audio cue."
+visual_necessity = "Visible whisk movement in the bowl links the rubbing sound to the bowl bottom and the correct step. Audio alone does not reliably identify which utensil or surface produced it. The camera also establishes whether the tofu was flipped before the pan was moved off the heat, whether it broke into fragments, and what ingredients entered the sauce between the preparation checkpoints. Audio alone cannot establish these action orders or identities."
+
+[input_delivery]
+mode = "preloaded_local_materials"
+organizer_only_directory = "environment/support"
+preflight = "python3 environment/support/verify_materials.py --probe"
+model_source_downloads = false
+preparation_outside_time_budget = true

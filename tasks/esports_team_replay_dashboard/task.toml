@@ -1,0 +1,13 @@
+task_id = "esports_team_replay_dashboard"
+title = "Five-Player Synchronized Esports Tactical Replay Analysis Dashboard"
+domain = "education_training_and_learning"
+source_license = "Third-Party Copyright (Link & Fetch)"
+sensory_tag = "asr_signal_solvable"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Recover commentary facts, referents and utterance boundaries for captions and highlights."
+visual_necessity = "Estimate Xuanran and Changsheng’s incoming hero damage from the first-person footage, align all five views, and locate visible player actions."

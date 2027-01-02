@@ -1,0 +1,26 @@
+{
+  "task_id": "uptown_funk_music_video_qc",
+  "noncommercial": false,
+  "files": [
+    {
+      "path": "media/mv_uptown.m4a",
+      "bytes": 6569082,
+      "sha256": "6e21691f29d247081139115edc35d2834b90b1c5c8ef6d307b525fa7266a2e19",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "media/mv_uptown.mp4",
+      "bytes": 168329671,
+      "sha256": "715b5c1098b7d1cfd92d300392f5071218f55747779610993e645f7f4997c642",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "CHECKLIST.md",
+      "bytes": 4692,
+      "sha256": "bc120f235f17545e8b83958ddbdf664b47d40f82b6df364a8573c9839d3c116b",
+      "source": "authorized-cache"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

@@ -1,0 +1,797 @@
+[
+  {
+    "id": "R001-count",
+    "group": "rounds",
+    "question": "第1圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R002-count",
+    "group": "rounds",
+    "question": "第2圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R003-count",
+    "group": "rounds",
+    "question": "第3圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R003-loop",
+    "group": "anchors",
+    "question": "第3圈需要单独穿入哪条半针？用 US 针法缩写回答；如有多种，列全，用逗号分隔，顺序不限。"
+  },
+  {
+    "id": "R004-count",
+    "group": "rounds",
+    "question": "第4圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R005-count",
+    "group": "rounds",
+    "question": "第5圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R006-count",
+    "group": "rounds",
+    "question": "第6圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R007-count",
+    "group": "rounds",
+    "question": "第7圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R007-loop",
+    "group": "anchors",
+    "question": "第7圈需要单独穿入哪条半针？用 US 针法缩写回答；如有多种，列全，用逗号分隔，顺序不限。"
+  },
+  {
+    "id": "R008-count",
+    "group": "rounds",
+    "question": "第8圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R008-loop",
+    "group": "anchors",
+    "question": "第8圈需要单独穿入哪条半针？用 US 针法缩写回答；如有多种，列全，用逗号分隔，顺序不限。"
+  },
+  {
+    "id": "R009-count",
+    "group": "rounds",
+    "question": "第9圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R010-count",
+    "group": "rounds",
+    "question": "第10圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R011-count",
+    "group": "rounds",
+    "question": "第11圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R011-loop",
+    "group": "anchors",
+    "question": "第11圈需要单独穿入哪条半针？用 US 针法缩写回答；如有多种，列全，用逗号分隔，顺序不限。"
+  },
+  {
+    "id": "R012-count",
+    "group": "rounds",
+    "question": "第12圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R013-count",
+    "group": "rounds",
+    "question": "第13圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R014-count",
+    "group": "rounds",
+    "question": "第14圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R014-loop",
+    "group": "anchors",
+    "question": "第14圈需要单独穿入哪条半针？用 US 针法缩写回答；如有多种，列全，用逗号分隔，顺序不限。"
+  },
+  {
+    "id": "R015-count",
+    "group": "rounds",
+    "question": "第15圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R016-count",
+    "group": "rounds",
+    "question": "第16圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R017-count",
+    "group": "rounds",
+    "question": "第17圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R018-count",
+    "group": "rounds",
+    "question": "第18圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R019-count",
+    "group": "rounds",
+    "question": "第19圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R020-count",
+    "group": "rounds",
+    "question": "第20圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R021-count",
+    "group": "rounds",
+    "question": "第21圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R022-count",
+    "group": "rounds",
+    "question": "第22圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R023-count",
+    "group": "rounds",
+    "question": "第23圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R024-count",
+    "group": "rounds",
+    "question": "第24圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R025-count",
+    "group": "rounds",
+    "question": "第25圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R026-count",
+    "group": "rounds",
+    "question": "第26圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R027-count",
+    "group": "rounds",
+    "question": "第27圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R028-count",
+    "group": "rounds",
+    "question": "第28圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R029-count",
+    "group": "rounds",
+    "question": "第29圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R030-count",
+    "group": "rounds",
+    "question": "第30圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R031-count",
+    "group": "rounds",
+    "question": "第31圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R032-count",
+    "group": "rounds",
+    "question": "第32圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R033-count",
+    "group": "rounds",
+    "question": "第33圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R034-count",
+    "group": "rounds",
+    "question": "第34圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R035-count",
+    "group": "rounds",
+    "question": "第35圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R036-count",
+    "group": "rounds",
+    "question": "第36圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R037-count",
+    "group": "rounds",
+    "question": "第37圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R038-count",
+    "group": "rounds",
+    "question": "第38圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R039-count",
+    "group": "rounds",
+    "question": "第39圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R040-count",
+    "group": "rounds",
+    "question": "第40圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R042-count",
+    "group": "rounds",
+    "question": "第42圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R042-loop",
+    "group": "anchors",
+    "question": "第42圈需要单独穿入哪条半针？用 US 针法缩写回答；如有多种，列全，用逗号分隔，顺序不限。"
+  },
+  {
+    "id": "R043-count",
+    "group": "rounds",
+    "question": "第43圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R044-count",
+    "group": "rounds",
+    "question": "第44圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R045-count",
+    "group": "rounds",
+    "question": "第45圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R046-count",
+    "group": "rounds",
+    "question": "第46圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R047-count",
+    "group": "rounds",
+    "question": "第47圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R048-count",
+    "group": "rounds",
+    "question": "第48圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R048-loop",
+    "group": "anchors",
+    "question": "第48圈需要单独穿入哪条半针？用 US 针法缩写回答；如有多种，列全，用逗号分隔，顺序不限。"
+  },
+  {
+    "id": "R049-count",
+    "group": "rounds",
+    "question": "第49圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R049-loop",
+    "group": "anchors",
+    "question": "第49圈需要单独穿入哪条半针？用 US 针法缩写回答；如有多种，列全，用逗号分隔，顺序不限。"
+  },
+  {
+    "id": "R050-count",
+    "group": "rounds",
+    "question": "第50圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R051-count",
+    "group": "rounds",
+    "question": "第51圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R052-count",
+    "group": "rounds",
+    "question": "第52圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R053-count",
+    "group": "rounds",
+    "question": "第53圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R054-count",
+    "group": "rounds",
+    "question": "第54圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R055-count",
+    "group": "rounds",
+    "question": "第55圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R056-count",
+    "group": "rounds",
+    "question": "第56圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R057-count",
+    "group": "rounds",
+    "question": "第57圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R058-count",
+    "group": "rounds",
+    "question": "第58圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R058-loop",
+    "group": "anchors",
+    "question": "第58圈需要单独穿入哪条半针？用 US 针法缩写回答；如有多种，列全，用逗号分隔，顺序不限。"
+  },
+  {
+    "id": "R060-count",
+    "group": "rounds",
+    "question": "第60圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R061-count",
+    "group": "rounds",
+    "question": "第61圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R062-count",
+    "group": "rounds",
+    "question": "第62圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R063-count",
+    "group": "rounds",
+    "question": "第63圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R064-count",
+    "group": "rounds",
+    "question": "第64圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R065-count",
+    "group": "rounds",
+    "question": "第65圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R066-count",
+    "group": "rounds",
+    "question": "第66圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R067-count",
+    "group": "rounds",
+    "question": "第67圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R068-count",
+    "group": "rounds",
+    "question": "第68圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R069-count",
+    "group": "rounds",
+    "question": "第69圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R070-count",
+    "group": "rounds",
+    "question": "第70圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R071-count",
+    "group": "rounds",
+    "question": "第71圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R072-count",
+    "group": "rounds",
+    "question": "第72圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R073-count",
+    "group": "rounds",
+    "question": "第73圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R074-count",
+    "group": "rounds",
+    "question": "第74圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R075-count",
+    "group": "rounds",
+    "question": "第75圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R076-count",
+    "group": "rounds",
+    "question": "第76圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R077-count",
+    "group": "rounds",
+    "question": "第77圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R078-count",
+    "group": "rounds",
+    "question": "第78圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R079-count",
+    "group": "rounds",
+    "question": "第79圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R080-count",
+    "group": "rounds",
+    "question": "第80圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R081-count",
+    "group": "rounds",
+    "question": "第81圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R082-count",
+    "group": "rounds",
+    "question": "第82圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R083-count",
+    "group": "rounds",
+    "question": "第83圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R084-count",
+    "group": "rounds",
+    "question": "第84圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R085-count",
+    "group": "rounds",
+    "question": "第85圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R086-count",
+    "group": "rounds",
+    "question": "第86圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R087-count",
+    "group": "rounds",
+    "question": "第87圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R088-count",
+    "group": "rounds",
+    "question": "第88圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R089-count",
+    "group": "rounds",
+    "question": "第89圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R090-count",
+    "group": "rounds",
+    "question": "第90圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R091-count",
+    "group": "rounds",
+    "question": "第91圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R092-count",
+    "group": "rounds",
+    "question": "第92圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R093-count",
+    "group": "rounds",
+    "question": "第93圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R094-count",
+    "group": "rounds",
+    "question": "第94圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R095-count",
+    "group": "rounds",
+    "question": "第95圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R096-count",
+    "group": "rounds",
+    "question": "第96圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R097-count",
+    "group": "rounds",
+    "question": "第97圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R098-count",
+    "group": "rounds",
+    "question": "第98圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R099-count",
+    "group": "rounds",
+    "question": "第99圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R100-count",
+    "group": "rounds",
+    "question": "第100圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R101-count",
+    "group": "rounds",
+    "question": "第101圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R102-count",
+    "group": "rounds",
+    "question": "第102圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R103-count",
+    "group": "rounds",
+    "question": "第103圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R104-count",
+    "group": "rounds",
+    "question": "第104圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R105-count",
+    "group": "rounds",
+    "question": "第105圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R106-count",
+    "group": "rounds",
+    "question": "第106圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R106-loop",
+    "group": "anchors",
+    "question": "第106圈需要单独穿入哪条半针？用 US 针法缩写回答；如有多种，列全，用逗号分隔，顺序不限。"
+  },
+  {
+    "id": "R107-count",
+    "group": "rounds",
+    "question": "第107圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R108-count",
+    "group": "rounds",
+    "question": "第108圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R109-count",
+    "group": "rounds",
+    "question": "第109圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R110-count",
+    "group": "rounds",
+    "question": "第110圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R111-count",
+    "group": "rounds",
+    "question": "第111圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R112-count",
+    "group": "rounds",
+    "question": "第112圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R113-count",
+    "group": "rounds",
+    "question": "第113圈完成后原作者针数记录（采用 US 针法缩写）"
+  },
+  {
+    "id": "R041-landing",
+    "group": "rounds",
+    "question": "第41圈哪几片花瓣落在爆米花针之间的长针？"
+  },
+  {
+    "id": "R059-landing",
+    "group": "rounds",
+    "question": "第59圈非转角部分的长边和短边分别入哪里？"
+  },
+  {
+    "id": "C01-round",
+    "group": "cards",
+    "question": "C01确认后依照哪一圈续作？"
+  },
+  {
+    "id": "C01-part",
+    "group": "evidence",
+    "question": "C01的复核视频属于哪一集？"
+  },
+  {
+    "id": "C02-round",
+    "group": "cards",
+    "question": "C02确认后依照哪一圈续作？"
+  },
+  {
+    "id": "C02-part",
+    "group": "evidence",
+    "question": "C02的复核视频属于哪一集？"
+  },
+  {
+    "id": "C03-round",
+    "group": "cards",
+    "question": "C03确认后依照哪一圈续作？"
+  },
+  {
+    "id": "C03-part",
+    "group": "evidence",
+    "question": "C03的复核视频属于哪一集？"
+  },
+  {
+    "id": "C04-round",
+    "group": "cards",
+    "question": "C04确认后依照哪一圈续作？"
+  },
+  {
+    "id": "C04-part",
+    "group": "evidence",
+    "question": "C04的复核视频属于哪一集？"
+  },
+  {
+    "id": "C02-orientation",
+    "group": "cards",
+    "question": "C02。照片相对原片的方向变换是什么？回答 none、mirror_h 或 rotate180。"
+  },
+  {
+    "id": "C02-action",
+    "group": "cards",
+    "question": "C02。第一个续作动作是什么？"
+  },
+  {
+    "id": "C02-verify",
+    "group": "cards",
+    "question": "C02。完成后如何核对？"
+  },
+  {
+    "id": "C03-orientation",
+    "group": "cards",
+    "question": "C03。照片相对原片的方向变换是什么？回答 none、mirror_h 或 rotate180。"
+  },
+  {
+    "id": "C03-action",
+    "group": "cards",
+    "question": "C03。第一个续作动作是什么？"
+  },
+  {
+    "id": "C03-verify",
+    "group": "cards",
+    "question": "C03。完成后如何核对？"
+  },
+  {
+    "id": "C01-orientation",
+    "group": "cards",
+    "question": "C01。照片相对原片的方向变换是什么？回答 none、mirror_h 或 rotate180。"
+  },
+  {
+    "id": "C01-action",
+    "group": "cards",
+    "question": "C01。第一个续作动作是什么？"
+  },
+  {
+    "id": "C01-verify",
+    "group": "cards",
+    "question": "C01。完成后如何核对？"
+  },
+  {
+    "id": "C04-orientation",
+    "group": "cards",
+    "question": "C04。照片相对原片的方向变换是什么？回答 none、mirror_h 或 rotate180。"
+  },
+  {
+    "id": "C04-action",
+    "group": "cards",
+    "question": "C04。第一个续作动作是什么？"
+  },
+  {
+    "id": "C04-verify",
+    "group": "cards",
+    "question": "C04。完成后如何核对？"
+  },
+  {
+    "id": "R015-LOC",
+    "group": "anchors",
+    "question": "第 15 圈。说明本圈起针、落针或接入上一圈的位置。"
+  },
+  {
+    "id": "R020-LOC",
+    "group": "anchors",
+    "question": "第 20 圈。说明本圈起针、落针或接入上一圈的位置。"
+  },
+  {
+    "id": "R023-LOC",
+    "group": "anchors",
+    "question": "第 23 圈。说明本圈起针、落针或接入上一圈的位置。"
+  },
+  {
+    "id": "R028-Q05",
+    "group": "anchors",
+    "question": "第 28 圈 · 收圈与角部后处理。写出该指令的操作或原文关键句。"
+  },
+  {
+    "id": "R033-LOC",
+    "group": "anchors",
+    "question": "第 33 圈。说明本圈起针、落针或接入上一圈的位置。"
+  },
+  {
+    "id": "R038-LOC",
+    "group": "anchors",
+    "question": "第 38 圈。说明本圈起针、落针或接入上一圈的位置。"
+  },
+  {
+    "id": "R041-Q05",
+    "group": "anchors",
+    "question": "第 41 圈 · 重复次数与收圈断线。写出该指令的操作或原文关键句。"
+  },
+  {
+    "id": "R059-LOC",
+    "group": "anchors",
+    "question": "第 59 圈。说明本圈起针、落针或接入上一圈的位置。"
+  },
+  {
+    "id": "R062-Q05",
+    "group": "anchors",
+    "question": "第 62 圈 · 收圈与断线。写出该指令的操作或原文关键句。"
+  },
+  {
+    "id": "R065-LOC",
+    "group": "anchors",
+    "question": "第 65 圈。说明本圈起针、落针或接入上一圈的位置。"
+  },
+  {
+    "id": "R091-Q05",
+    "group": "anchors",
+    "question": "第 91 圈 · 转角与重复。写出该指令的操作或原文关键句。"
+  },
+  {
+    "id": "R092-Q04",
+    "group": "anchors",
+    "question": "第 92 圈 · 转角与重复。写出该指令的操作或原文关键句。"
+  },
+  {
+    "id": "R098-LOC",
+    "group": "anchors",
+    "question": "第 98 圈。说明本圈起针、落针或接入上一圈的位置。"
+  },
+  {
+    "id": "R099-LOC",
+    "group": "anchors",
+    "question": "第 99 圈。说明本圈起针、落针或接入上一圈的位置。"
+  },
+  {
+    "id": "R100-LOC",
+    "group": "anchors",
+    "question": "第 100 圈。说明本圈起针、落针或接入上一圈的位置。"
+  },
+  {
+    "id": "R025-LOC",
+    "group": "anchors",
+    "question": "第 25 圈（可选）。说明本圈起针、落针或接入上一圈的位置。"
+  }
+]

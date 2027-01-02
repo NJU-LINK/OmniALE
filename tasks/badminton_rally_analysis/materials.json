@@ -1,0 +1,40 @@
+{
+  "task_id": "badminton_rally_analysis",
+  "material_root": "/workspace/materials",
+  "files": [
+    {
+      "path": "audio_events.schema.json",
+      "package_path": "environment/materials/audio_events.schema.json",
+      "bytes": 1973,
+      "sha256": "874efc55c24d6d3d1ee6a14c82891f565e439decea8c66ad209cb4075cec0b98",
+      "phase": 1,
+      "source": "repository"
+    },
+    {
+      "path": "format.md",
+      "package_path": "environment/materials/format.md",
+      "bytes": 1948,
+      "sha256": "4f956cae0ccc7292b176f7edf564365b0262374334fbb2aec6336175fcb7e658",
+      "phase": 1,
+      "source": "repository"
+    },
+    {
+      "path": "match.mp4",
+      "package_path": "environment/materials/match.mp4",
+      "bytes": 768156356,
+      "sha256": "5836a3da011f9c402f120b14b8b1887e0c7ee183a03ddfb4d0b87926b035a85b",
+      "phase": 1,
+      "source": "authorized-cache"
+    },
+    {
+      "path": "MATERIALS.md",
+      "package_path": "environment/materials/MATERIALS.md",
+      "bytes": 515,
+      "sha256": "9aead44e836bdb712fb861e526c24e8d215edd6b85fab076ba1e08b8ee263cd2",
+      "phase": 1,
+      "source": "repository"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

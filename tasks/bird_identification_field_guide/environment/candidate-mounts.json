@@ -1,0 +1,74 @@
+{
+  "task_id": "bird_identification_field_guide",
+  "stage_one": {
+    "mounts": [
+      {
+        "source": "instruction.md",
+        "target": "/workspace/instruction.md",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/ENVIRONMENT.md",
+        "target": "/workspace/ENVIRONMENT.md",
+        "mode": "ro"
+      },
+      {
+        "source": "run:models",
+        "target": "/models",
+        "mode": "ro"
+      },
+      {
+        "source": "run:scratch",
+        "target": "/workspace/work",
+        "mode": "rw"
+      },
+      {
+        "source": "run:submission",
+        "target": "/workspace/output",
+        "mode": "rw"
+      },
+      {
+        "source": "environment/materials/RESEARCH.md",
+        "target": "/workspace/materials/RESEARCH.md",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/birds_source.mp4",
+        "target": "/workspace/materials/birds_source.mp4",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/chapters.json",
+        "target": "/workspace/materials/chapters.json",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/MATERIALS.md",
+        "target": "/workspace/materials/MATERIALS.md",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/segments.schema.json",
+        "target": "/workspace/materials/segments.schema.json",
+        "mode": "ro"
+      }
+    ],
+    "material_files": [
+      "RESEARCH.md",
+      "birds_source.mp4",
+      "chapters.json",
+      "MATERIALS.md",
+      "segments.schema.json"
+    ],
+    "preflight_required": true,
+    "setup_command": "python3 environment/support/verify_materials.py --probe"
+  },
+  "private_directories": [
+    "environment/support",
+    "licenses",
+    "public_release",
+    "tests",
+    "solution",
+    "review_web"
+  ]
+}

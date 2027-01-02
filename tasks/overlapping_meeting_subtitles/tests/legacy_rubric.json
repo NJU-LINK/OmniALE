@@ -1,0 +1,172 @@
+{
+  "status": "reviewed",
+  "task_id": "overlapping_meeting_subtitles",
+  "required_outputs": [
+    "interview.ass",
+    "interview.srt",
+    "preview.mp4",
+    "alignment.json",
+    "rebuild.json",
+    "README.md"
+  ],
+  "known_false_penalties": "Test repeated identical utterances, technical SRT splits across speakers and very short replies. Accept equivalent splits, merges and small timing differences allowed by the task.",
+  "score_weights_frozen": true,
+  "calibration": [
+    "reference",
+    "shifted_or_incomplete",
+    "single_modality_or_empty",
+    "human_judge_agreement_if_used"
+  ],
+  "case_number": "12",
+  "admission_state": "reviewed",
+  "version": "round1-final",
+  "pass_criteria": {
+    "summary": "Total ≥80; corpus token recall ≥97%, precision ≥99%, per-role recall ≥95%, overlap-pair retention ≥90%, duration-weighted overlap ≥85%, timing ≥0.75, format ≥95%, ASS/SRT and mapping ≥98%, original audio correlation ≥0.98, original picture retained, verified rebuild.",
+    "rationale": "The caption handoff must retain words, speaker assignment, reading time and original media.",
+    "frozen": true,
+    "scope": "Historical diagnostic only. The released continuous score defines no binary pass threshold.",
+    "authoritative": false
+  },
+  "historical": {
+    "source": "tests/source_contract/rules.json",
+    "rule": "80 overall and published role/text/overlap/timing gates"
+  },
+  "media_contracts": {
+    "preview.mp4": {
+      "audio": true,
+      "duration": 259.48,
+      "tolerance": 0.08,
+      "width": 704,
+      "height": 576,
+      "frames": 6487
+    }
+  },
+  "layers": {
+    "L0": {
+      "required_files": [
+        "interview.ass",
+        "interview.srt",
+        "preview.mp4",
+        "alignment.json",
+        "rebuild.json",
+        "README.md"
+      ],
+      "published_media_contract": {
+        "preview.mp4": {
+          "audio": true,
+          "duration": 259.48,
+          "tolerance": 0.08,
+          "width": 704,
+          "height": 576,
+          "frames": 6487
+        }
+      }
+    },
+    "L1": {
+      "target": "Role and timestamp alignment, overlap, format/mapping, preview audio correlation",
+      "source": "tests/source_contract/rules.json"
+    },
+    "L2": {
+      "judge_protocol": "blind, single review, no voting aggregation, temperature 0",
+      "model_version": "gemini-helium",
+      "answer_type": "yes_no",
+      "checklist_path": "tests/judge_prompts/checklist.json",
+      "item_count": 7,
+      "votes": 1,
+      "thinking_level": "HIGH"
+    }
+  },
+  "remaining_evidence": [
+    "The caption handoff must retain words, speaker assignment, reading time and original media.",
+    "Independent audiovisual review with bound observations",
+    "Reference, degraded and single-modality calibration in the formal runtime",
+    "A/B threshold sign-off"
+  ],
+  "decision_conditions": [
+    {
+      "id": "12-audio",
+      "op": "verified",
+      "meaning": "The burned captions track the person actually speaking."
+    },
+    {
+      "id": "12-visual",
+      "op": "verified",
+      "meaning": "The simultaneous captions remain legible without obscuring speaker identity."
+    },
+    {
+      "id": "task_specific_acceptance",
+      "op": "verified",
+      "meaning": "Total ≥80; corpus token recall ≥97%, precision ≥99%, per-role recall ≥95%, overlap-pair retention ≥90%, duration-weighted overlap ≥85%, timing ≥0.75, format ≥95%, ASS/SRT and mapping ≥98%, original audio correlation ≥0.98, original picture retained, verified rebuild."
+    },
+    {
+      "id": "offline_integrity",
+      "op": "verified",
+      "meaning": "All required isolated rebuild and runtime integrity checks completed according to the task."
+    },
+    {
+      "id": "calibration",
+      "op": "verified",
+      "meaning": "The frozen objective and perceptual thresholds passed the documented reference, negative and independent-review calibration."
+    },
+    {
+      "id": "total_score",
+      "op": "ge",
+      "minimum": 80
+    },
+    {
+      "id": "token_recall",
+      "op": "ge",
+      "minimum": 0.97
+    },
+    {
+      "id": "token_precision",
+      "op": "ge",
+      "minimum": 0.99
+    },
+    {
+      "id": "min_role_recall",
+      "op": "ge",
+      "minimum": 0.95
+    },
+    {
+      "id": "overlap_pair_retention",
+      "op": "ge",
+      "minimum": 0.9
+    },
+    {
+      "id": "duration_weighted_overlap",
+      "op": "ge",
+      "minimum": 0.85
+    },
+    {
+      "id": "timing",
+      "op": "ge",
+      "minimum": 0.75
+    },
+    {
+      "id": "format_compliance",
+      "op": "ge",
+      "minimum": 0.95
+    },
+    {
+      "id": "format_equivalence",
+      "op": "ge",
+      "minimum": 0.98
+    },
+    {
+      "id": "mapping_validity",
+      "op": "ge",
+      "minimum": 0.98
+    },
+    {
+      "id": "audio_correlation",
+      "op": "ge",
+      "minimum": 0.98
+    }
+  ],
+  "implementation_status": "Run original ASS/SRT word, speaker, overlap and equivalence metrics. Check AMI frame count, resolution, duration and audio.",
+  "binary_review_version": "atomic-yes-no-v1",
+  "binary_checklist_path": "tests/judge_prompts/checklist.json",
+  "binary_score_binding": "Host-signed objective measurements where existing scorer has no metric, evaluated from fixed checklists. Checklist digest is mandatory.",
+  "delivery_contract_revision": "v2-portrait-display-contract"
+}

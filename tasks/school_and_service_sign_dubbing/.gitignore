@@ -1,0 +1,18 @@
+# Local organizer cache and excluded review/solution content.
+/solution/
+/review_web/
+__pycache__/
+*.py[cod]
+/environment/materials/input/source.mkv
+
+# Restored external media; keep out of Git.
+/tests/calibration_samples/kokoro/ablations/black.mkv
+/tests/calibration_samples/kokoro/ablations/silent.mkv
+/tests/calibration_samples/kokoro/incomplete/dubbed.mkv
+/tests/calibration_samples/kokoro/incomplete/reply.wav
+/tests/calibration_samples/kokoro/offset/dubbed.mkv
+/tests/calibration_samples/kokoro/offset/reply.wav
+/tests/calibration_samples/kokoro/scene_only/dubbed.mkv
+/tests/calibration_samples/kokoro/scene_only/reply.wav
+/tests/calibration_samples/kokoro/silence/dubbed.mkv
+/tests/calibration_samples/kokoro/silence/reply.wav

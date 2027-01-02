@@ -1,0 +1,344 @@
+{
+  "version": "atomic-yes-no-v1",
+  "mode": "blind",
+  "temperature": 0,
+  "votes": 1,
+  "judge_model": "gemini-helium",
+  "items": [
+    {
+      "id": "06-audio-1",
+      "question": "The multichannel audio cited in the report supports the claimed acoustic event.",
+      "modality": "audio",
+      "answer_type": "yes_no",
+      "critical": true,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "gate": "06-audio"
+    },
+    {
+      "id": "06-visual-1",
+      "question": "The camera orientation visible in the footage supports the camera-relative direction used in the report.",
+      "modality": "visual",
+      "answer_type": "yes_no",
+      "critical": true,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "gate": "06-visual"
+    },
+    {
+      "id": "06-review-1",
+      "question": "The cited experimental result distinguishes the two competing explanations in the report.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object."
+    },
+    {
+      "id": "06-support-F01",
+      "question": "The submitted evidence supports this specified fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F01",
+        "record_id": "C01"
+      }
+    },
+    {
+      "id": "06-support-F02",
+      "question": "The submitted evidence supports this specified fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F02",
+        "record_id": "C02"
+      }
+    },
+    {
+      "id": "06-support-F03",
+      "question": "The submitted evidence supports this specified fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F03",
+        "record_id": "C03"
+      }
+    },
+    {
+      "id": "06-support-F04",
+      "question": "The submitted evidence supports this specified fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F04",
+        "record_id": "C04"
+      }
+    },
+    {
+      "id": "06-support-F05",
+      "question": "The submitted evidence supports this specified fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F05",
+        "record_id": "C05"
+      }
+    },
+    {
+      "id": "06-support-F06",
+      "question": "The submitted evidence supports this specified fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F06",
+        "record_id": "C06"
+      }
+    },
+    {
+      "id": "06-support-F07",
+      "question": "The submitted evidence supports this specified fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F07",
+        "record_id": "C07"
+      }
+    },
+    {
+      "id": "06-support-F08",
+      "question": "The submitted evidence supports this specified fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F08",
+        "record_id": "C08"
+      }
+    },
+    {
+      "id": "06-support-F09",
+      "question": "The submitted evidence supports this specified fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F09",
+        "record_id": "C09"
+      }
+    },
+    {
+      "id": "06-support-F10",
+      "question": "The submitted evidence supports this specified fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F10",
+        "record_id": "C10"
+      }
+    },
+    {
+      "id": "06-support-F11",
+      "question": "The submitted evidence supports this specified fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F11",
+        "record_id": "C11"
+      }
+    },
+    {
+      "id": "06-support-F12",
+      "question": "The submitted evidence supports this specified fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F12",
+        "record_id": "C12"
+      }
+    },
+    {
+      "id": "06-support-F13",
+      "question": "The submitted evidence supports this specified fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F13",
+        "record_id": "C13"
+      }
+    },
+    {
+      "id": "06-support-F14",
+      "question": "The submitted evidence supports this specified fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F14",
+        "record_id": "C13"
+      }
+    },
+    {
+      "id": "06-support-F15",
+      "question": "The submitted evidence supports this specified fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F15",
+        "record_id": "C14"
+      }
+    },
+    {
+      "id": "06-support-F16",
+      "question": "The submitted evidence supports this specified fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F16",
+        "record_id": "C15"
+      }
+    },
+    {
+      "id": "06-support-F17",
+      "question": "The submitted evidence supports this specified fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F17",
+        "record_id": "C16"
+      }
+    },
+    {
+      "id": "06-support-F18",
+      "question": "The submitted evidence supports this specified fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F18",
+        "record_id": "C17"
+      }
+    },
+    {
+      "id": "06-process-reproducible",
+      "question": "The key analysis in the report can be reproduced from the same original file.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "process",
+      "weight": 1
+    },
+    {
+      "id": "06-browser-offline_open",
+      "question": "The report opens offline.",
+      "modality": "technical",
+      "answer_type": "yes_no",
+      "critical": false,
+      "executor": "objective",
+      "score_group": "browser",
+      "weight": 1,
+      "evidence": "Cite the isolated browser log and identify the page, record or media checked."
+    },
+    {
+      "id": "06-browser-all_record_navigation",
+      "question": "The report navigation leads to each required record.",
+      "modality": "technical",
+      "answer_type": "yes_no",
+      "critical": false,
+      "executor": "objective",
+      "score_group": "browser",
+      "weight": 1,
+      "evidence": "Cite the isolated browser log and identify the page, record or media checked."
+    },
+    {
+      "id": "06-browser-video_playback",
+      "question": "The corresponding evidence video plays after navigating to it from the report.",
+      "modality": "technical",
+      "answer_type": "yes_no",
+      "critical": false,
+      "executor": "objective",
+      "score_group": "browser",
+      "weight": 1,
+      "evidence": "Cite the isolated browser log and identify the page, record or media checked."
+    },
+    {
+      "id": "06-browser-visible_json_consistency",
+      "question": "The displayed conclusion agrees with the corresponding field in the submitted JSON.",
+      "modality": "technical",
+      "answer_type": "yes_no",
+      "critical": false,
+      "executor": "objective",
+      "score_group": "browser",
+      "weight": 1,
+      "evidence": "Cite the isolated browser log and identify the page, record or media checked."
+    }
+  ],
+  "decision": "Each individual observation is boolean with an evidence citation. Omitted observations are pending. The evaluator computes fixed-weight subtotals; critical failure and technical checks are recorded separately.",
+  "answer_type": "yes_no",
+  "thinking_level": "HIGH"
+}

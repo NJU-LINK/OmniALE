@@ -1,0 +1,30 @@
+{
+  "task_id": "assembly_action_log",
+  "delivery": {
+    "required": [
+      "actions.json",
+      "policy.json",
+      "report.html",
+      "README.md"
+    ],
+    "mode": "assembly",
+    "json_keys": {
+      "policy.json": [
+        "first",
+        "second",
+        "record_holds",
+        "clock",
+        "bilateral_as_two_tracks"
+      ]
+    }
+  },
+  "evaluation": {
+    "rubric_version": "assembly-v4.2-gated-hungarian-joint",
+    "pass_rate_reported": false,
+    "layer0_hard_gate": "Layer 0 + 全自动合规门控：actions/policy/report.html/README 齐全、Playwright 交互回放无 JS 报错、audio_policy >= 0.70 且 delivery >= 0.50",
+    "objective_share": "100%",
+    "judge_share": "0%",
+    "judge_protocol": "全确定性自动化（Playwright 交付回放验证 + tIoU>=0.50 匈牙利最优一对一匹配 + 联合三元组 F1）",
+    "benchmark_alignment": "EPIC-KITCHENS / IndustReal 联合三元组评估：Compliance_Gate * (45% Joint(action,object,hand) micro-F1 + 30% action + 15% object + 10% hand macro-F1)"
+  }
+}

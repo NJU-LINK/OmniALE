@@ -1,0 +1,1329 @@
+{
+  "task_id": "chroma_key_and_dialogue_separation",
+  "stage_one": {
+    "mounts": [
+      {
+        "source": "instruction.md",
+        "target": "/workspace/instruction.md",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/ENVIRONMENT.md",
+        "target": "/workspace/ENVIRONMENT.md",
+        "mode": "ro"
+      },
+      {
+        "source": "run:scratch",
+        "target": "/workspace/work",
+        "mode": "rw"
+      },
+      {
+        "source": "run:submission",
+        "target": "/workspace/output",
+        "mode": "rw"
+      },
+      {
+        "source": "environment/materials/MATERIALS.md",
+        "target": "/workspace/materials/MATERIALS.md",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/OUTPUT_CONTRACT.md",
+        "target": "/workspace/materials/OUTPUT_CONTRACT.md",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0000.png",
+        "target": "/workspace/materials/input/clip_1/0000.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0001.png",
+        "target": "/workspace/materials/input/clip_1/0001.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0002.png",
+        "target": "/workspace/materials/input/clip_1/0002.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0003.png",
+        "target": "/workspace/materials/input/clip_1/0003.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0004.png",
+        "target": "/workspace/materials/input/clip_1/0004.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0005.png",
+        "target": "/workspace/materials/input/clip_1/0005.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0006.png",
+        "target": "/workspace/materials/input/clip_1/0006.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0007.png",
+        "target": "/workspace/materials/input/clip_1/0007.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0008.png",
+        "target": "/workspace/materials/input/clip_1/0008.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0009.png",
+        "target": "/workspace/materials/input/clip_1/0009.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0010.png",
+        "target": "/workspace/materials/input/clip_1/0010.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0011.png",
+        "target": "/workspace/materials/input/clip_1/0011.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0012.png",
+        "target": "/workspace/materials/input/clip_1/0012.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0013.png",
+        "target": "/workspace/materials/input/clip_1/0013.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0014.png",
+        "target": "/workspace/materials/input/clip_1/0014.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0015.png",
+        "target": "/workspace/materials/input/clip_1/0015.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0016.png",
+        "target": "/workspace/materials/input/clip_1/0016.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0017.png",
+        "target": "/workspace/materials/input/clip_1/0017.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0018.png",
+        "target": "/workspace/materials/input/clip_1/0018.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0019.png",
+        "target": "/workspace/materials/input/clip_1/0019.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0020.png",
+        "target": "/workspace/materials/input/clip_1/0020.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0021.png",
+        "target": "/workspace/materials/input/clip_1/0021.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0022.png",
+        "target": "/workspace/materials/input/clip_1/0022.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0023.png",
+        "target": "/workspace/materials/input/clip_1/0023.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0024.png",
+        "target": "/workspace/materials/input/clip_1/0024.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0025.png",
+        "target": "/workspace/materials/input/clip_1/0025.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0026.png",
+        "target": "/workspace/materials/input/clip_1/0026.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0027.png",
+        "target": "/workspace/materials/input/clip_1/0027.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0028.png",
+        "target": "/workspace/materials/input/clip_1/0028.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0029.png",
+        "target": "/workspace/materials/input/clip_1/0029.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0030.png",
+        "target": "/workspace/materials/input/clip_1/0030.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0031.png",
+        "target": "/workspace/materials/input/clip_1/0031.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0032.png",
+        "target": "/workspace/materials/input/clip_1/0032.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0033.png",
+        "target": "/workspace/materials/input/clip_1/0033.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0034.png",
+        "target": "/workspace/materials/input/clip_1/0034.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0035.png",
+        "target": "/workspace/materials/input/clip_1/0035.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0036.png",
+        "target": "/workspace/materials/input/clip_1/0036.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0037.png",
+        "target": "/workspace/materials/input/clip_1/0037.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0038.png",
+        "target": "/workspace/materials/input/clip_1/0038.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0039.png",
+        "target": "/workspace/materials/input/clip_1/0039.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0040.png",
+        "target": "/workspace/materials/input/clip_1/0040.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0041.png",
+        "target": "/workspace/materials/input/clip_1/0041.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0042.png",
+        "target": "/workspace/materials/input/clip_1/0042.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0043.png",
+        "target": "/workspace/materials/input/clip_1/0043.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0044.png",
+        "target": "/workspace/materials/input/clip_1/0044.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0045.png",
+        "target": "/workspace/materials/input/clip_1/0045.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0046.png",
+        "target": "/workspace/materials/input/clip_1/0046.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0047.png",
+        "target": "/workspace/materials/input/clip_1/0047.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0048.png",
+        "target": "/workspace/materials/input/clip_1/0048.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0049.png",
+        "target": "/workspace/materials/input/clip_1/0049.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0050.png",
+        "target": "/workspace/materials/input/clip_1/0050.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0051.png",
+        "target": "/workspace/materials/input/clip_1/0051.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0052.png",
+        "target": "/workspace/materials/input/clip_1/0052.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0053.png",
+        "target": "/workspace/materials/input/clip_1/0053.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0054.png",
+        "target": "/workspace/materials/input/clip_1/0054.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0055.png",
+        "target": "/workspace/materials/input/clip_1/0055.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0056.png",
+        "target": "/workspace/materials/input/clip_1/0056.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0057.png",
+        "target": "/workspace/materials/input/clip_1/0057.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0058.png",
+        "target": "/workspace/materials/input/clip_1/0058.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0059.png",
+        "target": "/workspace/materials/input/clip_1/0059.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0060.png",
+        "target": "/workspace/materials/input/clip_1/0060.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0061.png",
+        "target": "/workspace/materials/input/clip_1/0061.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0062.png",
+        "target": "/workspace/materials/input/clip_1/0062.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0063.png",
+        "target": "/workspace/materials/input/clip_1/0063.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0064.png",
+        "target": "/workspace/materials/input/clip_1/0064.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0065.png",
+        "target": "/workspace/materials/input/clip_1/0065.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0066.png",
+        "target": "/workspace/materials/input/clip_1/0066.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0067.png",
+        "target": "/workspace/materials/input/clip_1/0067.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0068.png",
+        "target": "/workspace/materials/input/clip_1/0068.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0069.png",
+        "target": "/workspace/materials/input/clip_1/0069.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0070.png",
+        "target": "/workspace/materials/input/clip_1/0070.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0071.png",
+        "target": "/workspace/materials/input/clip_1/0071.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0072.png",
+        "target": "/workspace/materials/input/clip_1/0072.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0073.png",
+        "target": "/workspace/materials/input/clip_1/0073.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0074.png",
+        "target": "/workspace/materials/input/clip_1/0074.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0075.png",
+        "target": "/workspace/materials/input/clip_1/0075.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0076.png",
+        "target": "/workspace/materials/input/clip_1/0076.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0077.png",
+        "target": "/workspace/materials/input/clip_1/0077.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0078.png",
+        "target": "/workspace/materials/input/clip_1/0078.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0079.png",
+        "target": "/workspace/materials/input/clip_1/0079.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0080.png",
+        "target": "/workspace/materials/input/clip_1/0080.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0081.png",
+        "target": "/workspace/materials/input/clip_1/0081.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0082.png",
+        "target": "/workspace/materials/input/clip_1/0082.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0083.png",
+        "target": "/workspace/materials/input/clip_1/0083.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0084.png",
+        "target": "/workspace/materials/input/clip_1/0084.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0085.png",
+        "target": "/workspace/materials/input/clip_1/0085.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0086.png",
+        "target": "/workspace/materials/input/clip_1/0086.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0087.png",
+        "target": "/workspace/materials/input/clip_1/0087.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0088.png",
+        "target": "/workspace/materials/input/clip_1/0088.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0089.png",
+        "target": "/workspace/materials/input/clip_1/0089.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0090.png",
+        "target": "/workspace/materials/input/clip_1/0090.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0091.png",
+        "target": "/workspace/materials/input/clip_1/0091.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0092.png",
+        "target": "/workspace/materials/input/clip_1/0092.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0093.png",
+        "target": "/workspace/materials/input/clip_1/0093.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0094.png",
+        "target": "/workspace/materials/input/clip_1/0094.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0095.png",
+        "target": "/workspace/materials/input/clip_1/0095.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0096.png",
+        "target": "/workspace/materials/input/clip_1/0096.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0097.png",
+        "target": "/workspace/materials/input/clip_1/0097.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0098.png",
+        "target": "/workspace/materials/input/clip_1/0098.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1/0099.png",
+        "target": "/workspace/materials/input/clip_1/0099.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_1.mp4",
+        "target": "/workspace/materials/input/clip_1.mp4",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0000.png",
+        "target": "/workspace/materials/input/clip_2/0000.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0001.png",
+        "target": "/workspace/materials/input/clip_2/0001.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0002.png",
+        "target": "/workspace/materials/input/clip_2/0002.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0003.png",
+        "target": "/workspace/materials/input/clip_2/0003.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0004.png",
+        "target": "/workspace/materials/input/clip_2/0004.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0005.png",
+        "target": "/workspace/materials/input/clip_2/0005.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0006.png",
+        "target": "/workspace/materials/input/clip_2/0006.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0007.png",
+        "target": "/workspace/materials/input/clip_2/0007.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0008.png",
+        "target": "/workspace/materials/input/clip_2/0008.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0009.png",
+        "target": "/workspace/materials/input/clip_2/0009.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0010.png",
+        "target": "/workspace/materials/input/clip_2/0010.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0011.png",
+        "target": "/workspace/materials/input/clip_2/0011.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0012.png",
+        "target": "/workspace/materials/input/clip_2/0012.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0013.png",
+        "target": "/workspace/materials/input/clip_2/0013.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0014.png",
+        "target": "/workspace/materials/input/clip_2/0014.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0015.png",
+        "target": "/workspace/materials/input/clip_2/0015.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0016.png",
+        "target": "/workspace/materials/input/clip_2/0016.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0017.png",
+        "target": "/workspace/materials/input/clip_2/0017.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0018.png",
+        "target": "/workspace/materials/input/clip_2/0018.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0019.png",
+        "target": "/workspace/materials/input/clip_2/0019.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0020.png",
+        "target": "/workspace/materials/input/clip_2/0020.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0021.png",
+        "target": "/workspace/materials/input/clip_2/0021.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0022.png",
+        "target": "/workspace/materials/input/clip_2/0022.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0023.png",
+        "target": "/workspace/materials/input/clip_2/0023.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0024.png",
+        "target": "/workspace/materials/input/clip_2/0024.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0025.png",
+        "target": "/workspace/materials/input/clip_2/0025.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0026.png",
+        "target": "/workspace/materials/input/clip_2/0026.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0027.png",
+        "target": "/workspace/materials/input/clip_2/0027.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0028.png",
+        "target": "/workspace/materials/input/clip_2/0028.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0029.png",
+        "target": "/workspace/materials/input/clip_2/0029.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0030.png",
+        "target": "/workspace/materials/input/clip_2/0030.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0031.png",
+        "target": "/workspace/materials/input/clip_2/0031.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0032.png",
+        "target": "/workspace/materials/input/clip_2/0032.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0033.png",
+        "target": "/workspace/materials/input/clip_2/0033.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0034.png",
+        "target": "/workspace/materials/input/clip_2/0034.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0035.png",
+        "target": "/workspace/materials/input/clip_2/0035.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0036.png",
+        "target": "/workspace/materials/input/clip_2/0036.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0037.png",
+        "target": "/workspace/materials/input/clip_2/0037.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0038.png",
+        "target": "/workspace/materials/input/clip_2/0038.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0039.png",
+        "target": "/workspace/materials/input/clip_2/0039.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0040.png",
+        "target": "/workspace/materials/input/clip_2/0040.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0041.png",
+        "target": "/workspace/materials/input/clip_2/0041.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0042.png",
+        "target": "/workspace/materials/input/clip_2/0042.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0043.png",
+        "target": "/workspace/materials/input/clip_2/0043.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0044.png",
+        "target": "/workspace/materials/input/clip_2/0044.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0045.png",
+        "target": "/workspace/materials/input/clip_2/0045.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0046.png",
+        "target": "/workspace/materials/input/clip_2/0046.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0047.png",
+        "target": "/workspace/materials/input/clip_2/0047.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0048.png",
+        "target": "/workspace/materials/input/clip_2/0048.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0049.png",
+        "target": "/workspace/materials/input/clip_2/0049.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0050.png",
+        "target": "/workspace/materials/input/clip_2/0050.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0051.png",
+        "target": "/workspace/materials/input/clip_2/0051.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0052.png",
+        "target": "/workspace/materials/input/clip_2/0052.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0053.png",
+        "target": "/workspace/materials/input/clip_2/0053.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0054.png",
+        "target": "/workspace/materials/input/clip_2/0054.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0055.png",
+        "target": "/workspace/materials/input/clip_2/0055.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0056.png",
+        "target": "/workspace/materials/input/clip_2/0056.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0057.png",
+        "target": "/workspace/materials/input/clip_2/0057.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0058.png",
+        "target": "/workspace/materials/input/clip_2/0058.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0059.png",
+        "target": "/workspace/materials/input/clip_2/0059.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0060.png",
+        "target": "/workspace/materials/input/clip_2/0060.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0061.png",
+        "target": "/workspace/materials/input/clip_2/0061.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0062.png",
+        "target": "/workspace/materials/input/clip_2/0062.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0063.png",
+        "target": "/workspace/materials/input/clip_2/0063.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0064.png",
+        "target": "/workspace/materials/input/clip_2/0064.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0065.png",
+        "target": "/workspace/materials/input/clip_2/0065.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0066.png",
+        "target": "/workspace/materials/input/clip_2/0066.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0067.png",
+        "target": "/workspace/materials/input/clip_2/0067.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0068.png",
+        "target": "/workspace/materials/input/clip_2/0068.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0069.png",
+        "target": "/workspace/materials/input/clip_2/0069.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0070.png",
+        "target": "/workspace/materials/input/clip_2/0070.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0071.png",
+        "target": "/workspace/materials/input/clip_2/0071.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0072.png",
+        "target": "/workspace/materials/input/clip_2/0072.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0073.png",
+        "target": "/workspace/materials/input/clip_2/0073.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0074.png",
+        "target": "/workspace/materials/input/clip_2/0074.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0075.png",
+        "target": "/workspace/materials/input/clip_2/0075.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0076.png",
+        "target": "/workspace/materials/input/clip_2/0076.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0077.png",
+        "target": "/workspace/materials/input/clip_2/0077.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0078.png",
+        "target": "/workspace/materials/input/clip_2/0078.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0079.png",
+        "target": "/workspace/materials/input/clip_2/0079.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0080.png",
+        "target": "/workspace/materials/input/clip_2/0080.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0081.png",
+        "target": "/workspace/materials/input/clip_2/0081.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0082.png",
+        "target": "/workspace/materials/input/clip_2/0082.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0083.png",
+        "target": "/workspace/materials/input/clip_2/0083.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0084.png",
+        "target": "/workspace/materials/input/clip_2/0084.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0085.png",
+        "target": "/workspace/materials/input/clip_2/0085.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0086.png",
+        "target": "/workspace/materials/input/clip_2/0086.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0087.png",
+        "target": "/workspace/materials/input/clip_2/0087.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0088.png",
+        "target": "/workspace/materials/input/clip_2/0088.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0089.png",
+        "target": "/workspace/materials/input/clip_2/0089.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0090.png",
+        "target": "/workspace/materials/input/clip_2/0090.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0091.png",
+        "target": "/workspace/materials/input/clip_2/0091.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0092.png",
+        "target": "/workspace/materials/input/clip_2/0092.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0093.png",
+        "target": "/workspace/materials/input/clip_2/0093.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0094.png",
+        "target": "/workspace/materials/input/clip_2/0094.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0095.png",
+        "target": "/workspace/materials/input/clip_2/0095.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0096.png",
+        "target": "/workspace/materials/input/clip_2/0096.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0097.png",
+        "target": "/workspace/materials/input/clip_2/0097.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0098.png",
+        "target": "/workspace/materials/input/clip_2/0098.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2/0099.png",
+        "target": "/workspace/materials/input/clip_2/0099.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/clip_2.mp4",
+        "target": "/workspace/materials/input/clip_2.mp4",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/dialogue_mix.wav",
+        "target": "/workspace/materials/input/dialogue_mix.wav",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/green.png",
+        "target": "/workspace/materials/input/green.png",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/identity_1.jpg",
+        "target": "/workspace/materials/input/identity_1.jpg",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/identity_2.jpg",
+        "target": "/workspace/materials/input/identity_2.jpg",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/route_guide.mp4",
+        "target": "/workspace/materials/input/route_guide.mp4",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/speaker_A.wav",
+        "target": "/workspace/materials/input/speaker_A.wav",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/speaker_B.wav",
+        "target": "/workspace/materials/input/speaker_B.wav",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/speaker_C.wav",
+        "target": "/workspace/materials/input/speaker_C.wav",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input_manifest.json",
+        "target": "/workspace/materials/input_manifest.json",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/rebuild.py",
+        "target": "/workspace/materials/rebuild.py",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/version.json",
+        "target": "/workspace/materials/version.json",
+        "mode": "ro"
+      }
+    ],
+    "material_files": [
+      "MATERIALS.md",
+      "OUTPUT_CONTRACT.md",
+      "input/clip_1/0000.png",
+      "input/clip_1/0001.png",
+      "input/clip_1/0002.png",
+      "input/clip_1/0003.png",
+      "input/clip_1/0004.png",
+      "input/clip_1/0005.png",
+      "input/clip_1/0006.png",
+      "input/clip_1/0007.png",
+      "input/clip_1/0008.png",
+      "input/clip_1/0009.png",
+      "input/clip_1/0010.png",
+      "input/clip_1/0011.png",
+      "input/clip_1/0012.png",
+      "input/clip_1/0013.png",
+      "input/clip_1/0014.png",
+      "input/clip_1/0015.png",
+      "input/clip_1/0016.png",
+      "input/clip_1/0017.png",
+      "input/clip_1/0018.png",
+      "input/clip_1/0019.png",
+      "input/clip_1/0020.png",
+      "input/clip_1/0021.png",
+      "input/clip_1/0022.png",
+      "input/clip_1/0023.png",
+      "input/clip_1/0024.png",
+      "input/clip_1/0025.png",
+      "input/clip_1/0026.png",
+      "input/clip_1/0027.png",
+      "input/clip_1/0028.png",
+      "input/clip_1/0029.png",
+      "input/clip_1/0030.png",
+      "input/clip_1/0031.png",
+      "input/clip_1/0032.png",
+      "input/clip_1/0033.png",
+      "input/clip_1/0034.png",
+      "input/clip_1/0035.png",
+      "input/clip_1/0036.png",
+      "input/clip_1/0037.png",
+      "input/clip_1/0038.png",
+      "input/clip_1/0039.png",
+      "input/clip_1/0040.png",
+      "input/clip_1/0041.png",
+      "input/clip_1/0042.png",
+      "input/clip_1/0043.png",
+      "input/clip_1/0044.png",
+      "input/clip_1/0045.png",
+      "input/clip_1/0046.png",
+      "input/clip_1/0047.png",
+      "input/clip_1/0048.png",
+      "input/clip_1/0049.png",
+      "input/clip_1/0050.png",
+      "input/clip_1/0051.png",
+      "input/clip_1/0052.png",
+      "input/clip_1/0053.png",
+      "input/clip_1/0054.png",
+      "input/clip_1/0055.png",
+      "input/clip_1/0056.png",
+      "input/clip_1/0057.png",
+      "input/clip_1/0058.png",
+      "input/clip_1/0059.png",
+      "input/clip_1/0060.png",
+      "input/clip_1/0061.png",
+      "input/clip_1/0062.png",
+      "input/clip_1/0063.png",
+      "input/clip_1/0064.png",
+      "input/clip_1/0065.png",
+      "input/clip_1/0066.png",
+      "input/clip_1/0067.png",
+      "input/clip_1/0068.png",
+      "input/clip_1/0069.png",
+      "input/clip_1/0070.png",
+      "input/clip_1/0071.png",
+      "input/clip_1/0072.png",
+      "input/clip_1/0073.png",
+      "input/clip_1/0074.png",
+      "input/clip_1/0075.png",
+      "input/clip_1/0076.png",
+      "input/clip_1/0077.png",
+      "input/clip_1/0078.png",
+      "input/clip_1/0079.png",
+      "input/clip_1/0080.png",
+      "input/clip_1/0081.png",
+      "input/clip_1/0082.png",
+      "input/clip_1/0083.png",
+      "input/clip_1/0084.png",
+      "input/clip_1/0085.png",
+      "input/clip_1/0086.png",
+      "input/clip_1/0087.png",
+      "input/clip_1/0088.png",
+      "input/clip_1/0089.png",
+      "input/clip_1/0090.png",
+      "input/clip_1/0091.png",
+      "input/clip_1/0092.png",
+      "input/clip_1/0093.png",
+      "input/clip_1/0094.png",
+      "input/clip_1/0095.png",
+      "input/clip_1/0096.png",
+      "input/clip_1/0097.png",
+      "input/clip_1/0098.png",
+      "input/clip_1/0099.png",
+      "input/clip_1.mp4",
+      "input/clip_2/0000.png",
+      "input/clip_2/0001.png",
+      "input/clip_2/0002.png",
+      "input/clip_2/0003.png",
+      "input/clip_2/0004.png",
+      "input/clip_2/0005.png",
+      "input/clip_2/0006.png",
+      "input/clip_2/0007.png",
+      "input/clip_2/0008.png",
+      "input/clip_2/0009.png",
+      "input/clip_2/0010.png",
+      "input/clip_2/0011.png",
+      "input/clip_2/0012.png",
+      "input/clip_2/0013.png",
+      "input/clip_2/0014.png",
+      "input/clip_2/0015.png",
+      "input/clip_2/0016.png",
+      "input/clip_2/0017.png",
+      "input/clip_2/0018.png",
+      "input/clip_2/0019.png",
+      "input/clip_2/0020.png",
+      "input/clip_2/0021.png",
+      "input/clip_2/0022.png",
+      "input/clip_2/0023.png",
+      "input/clip_2/0024.png",
+      "input/clip_2/0025.png",
+      "input/clip_2/0026.png",
+      "input/clip_2/0027.png",
+      "input/clip_2/0028.png",
+      "input/clip_2/0029.png",
+      "input/clip_2/0030.png",
+      "input/clip_2/0031.png",
+      "input/clip_2/0032.png",
+      "input/clip_2/0033.png",
+      "input/clip_2/0034.png",
+      "input/clip_2/0035.png",
+      "input/clip_2/0036.png",
+      "input/clip_2/0037.png",
+      "input/clip_2/0038.png",
+      "input/clip_2/0039.png",
+      "input/clip_2/0040.png",
+      "input/clip_2/0041.png",
+      "input/clip_2/0042.png",
+      "input/clip_2/0043.png",
+      "input/clip_2/0044.png",
+      "input/clip_2/0045.png",
+      "input/clip_2/0046.png",
+      "input/clip_2/0047.png",
+      "input/clip_2/0048.png",
+      "input/clip_2/0049.png",
+      "input/clip_2/0050.png",
+      "input/clip_2/0051.png",
+      "input/clip_2/0052.png",
+      "input/clip_2/0053.png",
+      "input/clip_2/0054.png",
+      "input/clip_2/0055.png",
+      "input/clip_2/0056.png",
+      "input/clip_2/0057.png",
+      "input/clip_2/0058.png",
+      "input/clip_2/0059.png",
+      "input/clip_2/0060.png",
+      "input/clip_2/0061.png",
+      "input/clip_2/0062.png",
+      "input/clip_2/0063.png",
+      "input/clip_2/0064.png",
+      "input/clip_2/0065.png",
+      "input/clip_2/0066.png",
+      "input/clip_2/0067.png",
+      "input/clip_2/0068.png",
+      "input/clip_2/0069.png",
+      "input/clip_2/0070.png",
+      "input/clip_2/0071.png",
+      "input/clip_2/0072.png",
+      "input/clip_2/0073.png",
+      "input/clip_2/0074.png",
+      "input/clip_2/0075.png",
+      "input/clip_2/0076.png",
+      "input/clip_2/0077.png",
+      "input/clip_2/0078.png",
+      "input/clip_2/0079.png",
+      "input/clip_2/0080.png",
+      "input/clip_2/0081.png",
+      "input/clip_2/0082.png",
+      "input/clip_2/0083.png",
+      "input/clip_2/0084.png",
+      "input/clip_2/0085.png",
+      "input/clip_2/0086.png",
+      "input/clip_2/0087.png",
+      "input/clip_2/0088.png",
+      "input/clip_2/0089.png",
+      "input/clip_2/0090.png",
+      "input/clip_2/0091.png",
+      "input/clip_2/0092.png",
+      "input/clip_2/0093.png",
+      "input/clip_2/0094.png",
+      "input/clip_2/0095.png",
+      "input/clip_2/0096.png",
+      "input/clip_2/0097.png",
+      "input/clip_2/0098.png",
+      "input/clip_2/0099.png",
+      "input/clip_2.mp4",
+      "input/dialogue_mix.wav",
+      "input/green.png",
+      "input/identity_1.jpg",
+      "input/identity_2.jpg",
+      "input/route_guide.mp4",
+      "input/speaker_A.wav",
+      "input/speaker_B.wav",
+      "input/speaker_C.wav",
+      "input_manifest.json",
+      "rebuild.py",
+      "version.json"
+    ],
+    "preflight_required": true,
+    "setup_command": "python3 environment/support/verify_materials.py --probe"
+  },
+  "private_directories": [
+    "environment/support",
+    "licenses",
+    "public_release",
+    "tests",
+    "solution",
+    "review_web"
+  ]
+}

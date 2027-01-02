@@ -1,0 +1,21 @@
+task_id = "card_trick_audio_description"
+author = "OmniALE Contributors"
+revision = "v1"
+domain = "localization_accessibility_and_distribution"
+source_license = "Third-Party Copyright (Link & Fetch)"
+sensory_tag = "cross_software_production"
+wall_time_limit_sec = 18000
+requires_gui = false
+docker_image = "omniale:v1.0"
+title = "Magic Card Trick Accessible Chinese Audio Description Production"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "Original dialogue and critical effects determine available narration windows."
+visual_necessity = "Card transfer, possession and reveal order are primarily visual facts."
+[input_delivery]
+mode = "preloaded_local_materials"
+organizer_only_directory = "environment/support"
+preflight = "python3 environment/support/verify_materials.py --probe"
+model_source_downloads = false
+preparation_outside_time_budget = true

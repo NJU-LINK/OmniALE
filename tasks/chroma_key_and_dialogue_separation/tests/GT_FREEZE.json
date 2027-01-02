@@ -1,0 +1,2129 @@
+{
+  "schema_version": 1,
+  "freeze_id": "chroma_key_and_dialogue_separation-v1.0",
+  "task_id": "chroma_key_and_dialogue_separation",
+  "revision": "v2-linux",
+  "status": "reviewed",
+  "files": [
+    {
+      "path": "tests/ground_truth/audio_recipe.json",
+      "bytes": 1991,
+      "sha256": "784b25e5bec684d089c8b3b5922099e62895647660f75650205741ca7eb77180"
+    },
+    {
+      "path": "tests/ground_truth/encoded_reference/clip_1.mp4",
+      "bytes": 179372,
+      "sha256": "214f7c5688a34074ce5871fc1832852faaa9cd6ed6aabe165f6b942b0824a5f8"
+    },
+    {
+      "path": "tests/ground_truth/encoded_reference/clip_1_0005.png",
+      "bytes": 72239,
+      "sha256": "4b3c18c444695c2ed6cda9031b532b57d995e6d123702560bec7047ded534414"
+    },
+    {
+      "path": "tests/ground_truth/encoded_reference/clip_1_0030.png",
+      "bytes": 70327,
+      "sha256": "710a17c1dc7d9aa3df178814a38cc4529edf34864c2cbb83261bc2cc4599b103"
+    },
+    {
+      "path": "tests/ground_truth/encoded_reference/clip_1_0052.png",
+      "bytes": 73783,
+      "sha256": "6ed61b23dde41375a51287be155ae6fabe455b05b652ae0183f21986532f6341"
+    },
+    {
+      "path": "tests/ground_truth/encoded_reference/clip_1_0072.png",
+      "bytes": 62241,
+      "sha256": "5c587b65cf0ce8535b9e04c842ea663422b2b0d704ac65bb5f580c5b45740cb5"
+    },
+    {
+      "path": "tests/ground_truth/encoded_reference/clip_1_0095.png",
+      "bytes": 69676,
+      "sha256": "13559cb406907008a9aa612bec88250f3b6dee4f6525df17dbb5f4fd01149e04"
+    },
+    {
+      "path": "tests/ground_truth/encoded_reference/clip_2.mp4",
+      "bytes": 240575,
+      "sha256": "0b7c73e268b3109f688194c6f82fbabfd4f979535a12b62b05bd272209080983"
+    },
+    {
+      "path": "tests/ground_truth/encoded_reference/clip_2_0005.png",
+      "bytes": 57107,
+      "sha256": "34934fcf5976d58a219e822bcdc89903a90e2e864d6614d42abcb829b85376be"
+    },
+    {
+      "path": "tests/ground_truth/encoded_reference/clip_2_0030.png",
+      "bytes": 54321,
+      "sha256": "4f5bcfe7bde13128ec8b446a860560c0d8c5b9e3c03f64ae4fcaff8c283bbb83"
+    },
+    {
+      "path": "tests/ground_truth/encoded_reference/clip_2_0052.png",
+      "bytes": 37244,
+      "sha256": "fd1d69d41b5d5ceb2bd1c2e27c2d5045ef9ef9cd3a0f5d201bc443c53f7c19eb"
+    },
+    {
+      "path": "tests/ground_truth/encoded_reference/clip_2_0072.png",
+      "bytes": 47491,
+      "sha256": "0212e4dee743113726acab947dbf24918a6470b7870ac2a8144327a926544756"
+    },
+    {
+      "path": "tests/ground_truth/encoded_reference/clip_2_0095.png",
+      "bytes": 42214,
+      "sha256": "56dc8103942d6b4ca1baf627e738025824562f357fe1c28e674d87b05ffcd864"
+    },
+    {
+      "path": "tests/ground_truth/overlap_summary.json",
+      "bytes": 171,
+      "sha256": "af5c65234838a31c0e420868eddabe90239f7160fcab4b9d24c5bc7a5ef0121f"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0000.png",
+      "bytes": 70864,
+      "sha256": "108f0e9eb0e0c457a52afcd43f4038f670d56b3dab52bf318f6aab1a9e79df47"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0001.png",
+      "bytes": 70597,
+      "sha256": "b9490b6b886c8927857f42c8bf173931ef1a872320fd51f76c40a838db4bf3a7"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0002.png",
+      "bytes": 69870,
+      "sha256": "370baab845b7c5a035e13fe3d98257ea9df85a7d02d7d941b2078697889a9828"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0003.png",
+      "bytes": 68427,
+      "sha256": "265926a7daa50c8a56d3e18a0c5ab402e401b68f37e38e1f2ed689db0fc39bba"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0004.png",
+      "bytes": 68045,
+      "sha256": "0f801c7a7ffc5bf0bf667f4564e044a1999284242f1c42c3834184b06ae4040d"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0005.png",
+      "bytes": 68009,
+      "sha256": "69726413079262ba0675ff0a92026400ab637ce6ff7cd44f298101a92bb092af"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0006.png",
+      "bytes": 69769,
+      "sha256": "d69be1682d369499f50f0e1470d464eebe2ba4fbcf3927833d675676dbe02640"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0007.png",
+      "bytes": 70298,
+      "sha256": "aa2da04c642141e2cd12d231973816050f35b6462ab98973cf06bcfb89890a36"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0008.png",
+      "bytes": 68148,
+      "sha256": "f978bed6b30426e0d4aa6606a506b834678c2da4d93e08f084695850d14a3266"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0009.png",
+      "bytes": 68361,
+      "sha256": "7d10127f16864a055a5129a2995c6f8463fa9072766df9be4c27150aadb256f1"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0010.png",
+      "bytes": 69889,
+      "sha256": "233c5f23512e229e73cce4b3a53edc5d0d3b275eb640bf920b71ab4e9da64bdc"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0011.png",
+      "bytes": 68583,
+      "sha256": "2532a598ef267e2f63d21528ad9810c6d38d90ae9d8ee09d1399959fcb844025"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0012.png",
+      "bytes": 69518,
+      "sha256": "8eb33bde1388fdb876087eacfdd8c6b177c89c233b033222c052b8df718e1162"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0013.png",
+      "bytes": 69329,
+      "sha256": "15186f590cac3574d52bb7f2f8d38a1f3d114f19a49ed6dd1364d0081dac5799"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0014.png",
+      "bytes": 67932,
+      "sha256": "d8b6a26a896eb3411dc954aad00ba64b2ed2fad93636551f0318137dc20bbd47"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0015.png",
+      "bytes": 68270,
+      "sha256": "0dffc1b484dc8fc29e467a10fc34c5729168feb0132ebd9902dd43bb5265827d"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0016.png",
+      "bytes": 69439,
+      "sha256": "73c281109dfa312911cdaa4d1317591f2de5f71a24c5c7ab57023bd78d6147d4"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0017.png",
+      "bytes": 69440,
+      "sha256": "14e726137edc98a85e227ae77ca440eb5b4f6b3e7bf59bbd060ff6306da70f24"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0018.png",
+      "bytes": 68381,
+      "sha256": "1b811588d808438bf7b1900cab7922acc5cb68626cb5304976c86d6a15875c60"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0019.png",
+      "bytes": 68351,
+      "sha256": "a8798f6d7796266c00bb805f88ba35c09b601ffdec91638d3f38d1e10fb660f2"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0020.png",
+      "bytes": 69155,
+      "sha256": "dd77d93c8abdb5e6aaeb67892a8714f4eb973c71dd2ca183731bfdb5818d53d2"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0021.png",
+      "bytes": 69239,
+      "sha256": "db5dc7e490c7bfc715c77ea9891817b3d14e90375c2553549c19bf5e13bfd2fa"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0022.png",
+      "bytes": 68655,
+      "sha256": "77d6b6d6c14e6db8b3eb17b1ec54d7c5c5df3918b9a180b237cbaf07612d3058"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0023.png",
+      "bytes": 68091,
+      "sha256": "1b562c7124c23e95fbb72d52b4bfcf52b82dfffd203e2a7428f00f1cfa12822d"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0024.png",
+      "bytes": 70178,
+      "sha256": "eccc9b603ae1796ce3e6c23403c85bd3a08cd16feb30f9e49d814868df17b870"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0025.png",
+      "bytes": 70673,
+      "sha256": "290d1cec655d798fa133eaa3b07a66c5dd65c1deb151032833567a89425c8951"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0026.png",
+      "bytes": 70225,
+      "sha256": "365d86eb06cef1422c3f4cc1f4a928b99ad7d81a984059d5c1b3d9d38a495d07"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0027.png",
+      "bytes": 70719,
+      "sha256": "aca645daac709b779d443cc0f523747ab73690a9d53fa49c3072188ba6591bcb"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0028.png",
+      "bytes": 69770,
+      "sha256": "521a7f2ba32a0e655286da357ae8b8f9ddce36a65438168f8b34652b9717d371"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0029.png",
+      "bytes": 67203,
+      "sha256": "4462d125b541eb8ce86952929f92ede26c0a3d34a9332fabb01a6d532775a873"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0030.png",
+      "bytes": 67269,
+      "sha256": "a84bbe2795db27e867fb610ad85cf60921e74e40ec1d71bed7cf6c50c628e046"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0031.png",
+      "bytes": 63420,
+      "sha256": "4ad574de9710318ab9b66ce45d2a7f8d3253aad6a77ede728afc41305075295d"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0032.png",
+      "bytes": 64808,
+      "sha256": "bccd00df94738d5dd6aaec79af40b7515752ba596c7bc5764ad676ec6e058cd5"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0033.png",
+      "bytes": 60079,
+      "sha256": "183d173d4191154fbce3eb65f4628df06297c3beccc0e9d62f9a16f832b8ca4f"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0034.png",
+      "bytes": 57016,
+      "sha256": "ea8d5022b2f20f1886e0cdbad9a5e2606f5622ac1728b713490d3074a15a0b1f"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0035.png",
+      "bytes": 55612,
+      "sha256": "87fd69e29bca27b36dfdf9a455e9a756ce51dfce2d79836b54b49915109b1ec1"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0036.png",
+      "bytes": 55879,
+      "sha256": "3e51f3c12836f7b6f77e64f305e86a95b3c5722701237de2bb9d1a24a6b724d8"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0037.png",
+      "bytes": 54687,
+      "sha256": "067c7c8f863ade26542dfca376f5913c3f950b030dbfd2286d8e88941dccf984"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0038.png",
+      "bytes": 53354,
+      "sha256": "7ba3608f2f38119949daf7431e1073d00b678032205c358c253dce434edfa1cb"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0039.png",
+      "bytes": 52467,
+      "sha256": "f8493ba545c55974879b159031def538f6646946d7fd08126a7cf3e2ec174632"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0040.png",
+      "bytes": 51593,
+      "sha256": "636a02fed4cd00235c06869c0c50a51fd8c14274d868c3ab74989a7cffe84ba6"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0041.png",
+      "bytes": 57731,
+      "sha256": "d204a494cefe85c3d308c23764efd2a16be87263b58b35748305dbf96f7520fa"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0042.png",
+      "bytes": 60474,
+      "sha256": "e3696b7f81079c01c85c550af5722c4f7f30df7333961d616b866838f273aaf4"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0043.png",
+      "bytes": 63337,
+      "sha256": "3b5d14b436ac996733ba936d563bacbae29c3fdb69667aeae4a8b9660a927766"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0044.png",
+      "bytes": 68793,
+      "sha256": "bccfe4314b16639403518d531aac5cd62639202eba34a63de51d15d5b799b5d7"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0045.png",
+      "bytes": 68299,
+      "sha256": "da2993b1884963f53bc9e986517569522eb3e98ab181073ab6fa7e8392e53a8b"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0046.png",
+      "bytes": 71154,
+      "sha256": "cb0ca77fd40d5589a348c4111647dd5cbe5f42abaec73060b48d697d9c7524cd"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0047.png",
+      "bytes": 69709,
+      "sha256": "87ea64f6dca754c125b83a3747e986f3a50f91530571256a2bc91bccb32cac18"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0048.png",
+      "bytes": 70155,
+      "sha256": "ce1ba0b6b91d8ce401136e20331d6c5963f4d60f325f6ed45d4f1a73da05fbb6"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0049.png",
+      "bytes": 71170,
+      "sha256": "8dbd8281d515d47253a21bb8d38a3270c0c21cc7ea526461b8a820f34b2e2f75"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0050.png",
+      "bytes": 69662,
+      "sha256": "c96680ff14c72fd333d66563f8eb99a97faee08a7f61009722d3ccac9c2b06db"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0051.png",
+      "bytes": 72709,
+      "sha256": "17540f0a8f975222e14fecf54e04964b757676643a23549c7d42498fe06d2f22"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0052.png",
+      "bytes": 69849,
+      "sha256": "cd3210ce2d7908b8c031764c8786c75337dde982fcd713296125c3e4de4618ac"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0053.png",
+      "bytes": 69569,
+      "sha256": "f800388aab81480eed10e5435db684be711ed1413d5da22f8bcff033b2e4b1e8"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0054.png",
+      "bytes": 71862,
+      "sha256": "dd8278d98713d4d6d868353351737b493f7ea32fca093ee666cc3f5820f42c4b"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0055.png",
+      "bytes": 71377,
+      "sha256": "de1f795da866fff723d955dd165f80920b0481e1086f885bc0fa68f090f35f42"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0056.png",
+      "bytes": 70631,
+      "sha256": "acfb8caf773244782ccd4aa6bff5607ba35df8775fbb84a39709a06c73a24849"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0057.png",
+      "bytes": 69842,
+      "sha256": "0f45e26af84c322d77d479b2897cee40def509455e61a5c909a82ff39a2db085"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0058.png",
+      "bytes": 69605,
+      "sha256": "108416eabf07030b34a5663aec929e639e93b398a212aaa013b84c8aa7eb9c0b"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0059.png",
+      "bytes": 70404,
+      "sha256": "1e9bc9aaf9f0ef6df87e50b753938d3ba67d528a0dbf084c5f34261e96c313c1"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0060.png",
+      "bytes": 71989,
+      "sha256": "e7017b22bdbfc480644285d29d2c2e8aac57eeb74f8d1ba83f7fa806a3d0f086"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0061.png",
+      "bytes": 70395,
+      "sha256": "55a0e98d46c4973fe3e46945dfcfe438f79b17cc928e23b39fa8bcea4a84474a"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0062.png",
+      "bytes": 68893,
+      "sha256": "5338b0fb7eb590111fe5c6dceaf4013fab11254ae476a6f76f1d5eb27c2d1097"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0063.png",
+      "bytes": 70617,
+      "sha256": "55a802872d5256d3a796c2262e6611d9c51d86a36a4430b0094983e24f3414a4"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0064.png",
+      "bytes": 67074,
+      "sha256": "48573735f3150ac303489965d7fd7eacc0850808272414ad6f6c7c294c410a47"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0065.png",
+      "bytes": 65661,
+      "sha256": "a1a5639215ead3b9279088ac042909bb6b6b59e37b79380532920db2d2c544a8"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0066.png",
+      "bytes": 64734,
+      "sha256": "8352600f99d59d0bdab446fe3ec4f20eb2627052a1e5f48f0671254f90b872df"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0067.png",
+      "bytes": 64258,
+      "sha256": "6d6b43b25c1c239580c6a364d269ea0fe272a74aa81c8fecc100610c37842870"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0068.png",
+      "bytes": 63469,
+      "sha256": "f5a95247f9f88064d7ae9a4ddd4133e7202dbc0d7643c9ce66f1d6bca8d6b454"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0069.png",
+      "bytes": 63921,
+      "sha256": "e01603c58fe4c96b9bd6f7f21346aed7ff87e2189a41c7839a2bc6dc1da96d4f"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0070.png",
+      "bytes": 64720,
+      "sha256": "edbc62863a298a0a3a23b42a6681893ede3519beba8a49771eec26880a6a336a"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0071.png",
+      "bytes": 60532,
+      "sha256": "9cf30f3b4430b61d4093796d7ac5ed0ae3fda5ae3a45505f7bba7241dab04d70"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0072.png",
+      "bytes": 58440,
+      "sha256": "4f4b414318af36a77965b2d76e82daf05fafc7487b87a125ed86c15c6831de39"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0073.png",
+      "bytes": 57760,
+      "sha256": "491f4c8c2e2730ea6697ff0dc15eb302370c70897e2bb11745b8ee5b1386f35a"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0074.png",
+      "bytes": 55175,
+      "sha256": "3aa969fa52d8cf73a4d80d1694c5981051c23cec7f232a4785c82710cde28644"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0075.png",
+      "bytes": 53367,
+      "sha256": "0ac6948ce2c8134f4037b50c25233ed56d4c788f230e648d26ac98d878850e43"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0076.png",
+      "bytes": 51806,
+      "sha256": "0bb3c17f34aa469c4ae7a3d61417a46c77b452f1bb5cee84fe177277e5652167"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0077.png",
+      "bytes": 51811,
+      "sha256": "7924869fd9c889aab136c7db03c632fbc104f494c6c5259f78a64fb4c03fc82c"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0078.png",
+      "bytes": 48898,
+      "sha256": "4e854505ad57c71ba1c866bdd5486ab262f2d3c385507402a5a17dd501b9fa7c"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0079.png",
+      "bytes": 47428,
+      "sha256": "8e8aefa34b685a11a35e0aa422f1269a7fc72cdd4ba57bf2d80ba5a3d05f7d45"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0080.png",
+      "bytes": 46939,
+      "sha256": "db4e76a5fae140718117c7e3d9391ac5fae7cbfdb0d9a346b3cc4c19f0dfd4f2"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0081.png",
+      "bytes": 48001,
+      "sha256": "cef57814ed811d0c4e43b6ac6cb87ed8efa863668dcb1faf6ece699e68e6e90e"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0082.png",
+      "bytes": 48638,
+      "sha256": "448f564d287d37238306074e6e51c4117bbe149266a4664ab41830a11988c58c"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0083.png",
+      "bytes": 50617,
+      "sha256": "41aed55c6d82c38d310f0e2ddab538afb23a34623c389ecbc6de6e58545f7dec"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0084.png",
+      "bytes": 50536,
+      "sha256": "5e6902c5868b2d28217c24ad177fe8313850db35b21f68021dbf9207daf7bcef"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0085.png",
+      "bytes": 52212,
+      "sha256": "e8b1e122543febd77b7477618ee7d000a0d1aa68edc624c3f25971f9d9f4657d"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0086.png",
+      "bytes": 53946,
+      "sha256": "eb5f72b733d7837bcc9c917eb70e2f428e5e78066871f8d7e9af99bc546598ea"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0087.png",
+      "bytes": 55440,
+      "sha256": "1b50a5196f5ff4eb5b50ae5bd7006636f2e8cca5bf6a7f6ecdd221cf87c78063"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0088.png",
+      "bytes": 55241,
+      "sha256": "a4b2ef9e9411c61ffdefe8f745bed3b73291527371d91ac68c76dbe5aadeaaf5"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0089.png",
+      "bytes": 55523,
+      "sha256": "d226080232f5ae37b88444ed8f49c3004910b6935d52cdbb127713d02bafced4"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0090.png",
+      "bytes": 55665,
+      "sha256": "76dc7da8ccf0f0562946f870a761e71c048d279440095e9af01189c37d8350f9"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0091.png",
+      "bytes": 58722,
+      "sha256": "3f9c3c723ed56db12c757668405267b2082ea31daf81b7ba9d37be97d07d924e"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0092.png",
+      "bytes": 59576,
+      "sha256": "cd209314003156be86aaad00d4d3760656f37026c8fddb7868b1cebaf52e8c5d"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0093.png",
+      "bytes": 61882,
+      "sha256": "1f24dba8fa37566999a05b8a534a9a29ad830f7b217a4f26f4b2ecc2d4abd22b"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0094.png",
+      "bytes": 64139,
+      "sha256": "6ea27cc5d4e49fd4e0485f4ba0d934d695c3cf8cb82de4323e6779e958a3ccc4"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0095.png",
+      "bytes": 67751,
+      "sha256": "b2840adf724a891d1a11c0b79e04451fa59c71f053214cc763f723cebbc327c1"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0096.png",
+      "bytes": 66884,
+      "sha256": "2c6022c85d5f51cd6ba79dee57271f6feaf048de2cde8e02bc076e288ecbe0ed"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0097.png",
+      "bytes": 68510,
+      "sha256": "53444f1a8445612427ef2206c316f5e8b5e3529150cc67eb6a2ab933417aae71"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0098.png",
+      "bytes": 71700,
+      "sha256": "5543d060ea7c1088290a441d5950543a554f5567a7e4d80eba8e4d4861b15aab"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/0099.png",
+      "bytes": 73147,
+      "sha256": "cdd9b98646affc0a7226c0b377a15471a1f5080130eb3ece276a7dab4be5d3f6"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/breakpoint.json",
+      "bytes": 1853,
+      "sha256": "99ce5215498b1b32c02b9d34ca510baf986c3e8ebc07e00b0af14be3ca3fc99d"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_1/reference.mp4",
+      "bytes": 135086,
+      "sha256": "1d49762a91d00a8e7162f6198eea7ef400e566221c5703c79b23f481d58adc30"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0000.png",
+      "bytes": 50802,
+      "sha256": "abfc7a6879fe1dd292c40016ba7b915241f7df1936c828db2eddd9019ba3c9c0"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0001.png",
+      "bytes": 50948,
+      "sha256": "b337b07e8ee75c734f750d5ff4c1b5df15a53ad743a31de27b2c01f573bc78a0"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0002.png",
+      "bytes": 51047,
+      "sha256": "e2774ee0b2a0cff17b5c29eac2c76483a0020c715333fd148872b9098ba3c9d3"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0003.png",
+      "bytes": 51320,
+      "sha256": "c7a8c8d8702bf1807f6fb071c5b03705ce25dc5dbaab3f322358a3faab355b9a"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0004.png",
+      "bytes": 51564,
+      "sha256": "f3d4f2a383814fbbcc53e51b2b484c2242728a62feab35654223e693d4edbfa5"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0005.png",
+      "bytes": 51725,
+      "sha256": "214132f0aaa1f36fa57fd7e7afc344bfa30cebe5c43123da02584a985ebba52b"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0006.png",
+      "bytes": 51747,
+      "sha256": "aafeb2668f6874b703fc191d41b1442d849e92c2e8108fa40d6fa02a0d0221f0"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0007.png",
+      "bytes": 51769,
+      "sha256": "59978810fea7e544e478519806e17eaa6cc7d575f18fdcacc83097825f18dd7c"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0008.png",
+      "bytes": 51878,
+      "sha256": "eb917fad49a2b3524c8702047f0a9cb29cdb86d4735b4bc5e9a04e15cd909908"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0009.png",
+      "bytes": 51906,
+      "sha256": "dccc22b098db911f021627854df64db406c25c5686ad7dfdedeb679623a13b58"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0010.png",
+      "bytes": 51955,
+      "sha256": "4ebf09cd6462b68321130eb8cb14126b0daac1191f5259ca279ad7dd4418cf30"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0011.png",
+      "bytes": 52093,
+      "sha256": "64d2fb23d091e5cc0359a8f2d1b1090b4cab56da46bda879b8d64d8675d083d7"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0012.png",
+      "bytes": 52229,
+      "sha256": "8d75ec9b1e6a05a01c5683ad09e31e51c6df8ab04351f7191e57da196a4aee75"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0013.png",
+      "bytes": 52152,
+      "sha256": "cafaa5824b4686ba4be7f0fd863852996cb0c5689adbe6b8db6526dec0d0d6fe"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0014.png",
+      "bytes": 51839,
+      "sha256": "b07b0f5593b2135766f18d9c403c9c81f0b4db770a3b6a97c3b188fb84b74f7e"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0015.png",
+      "bytes": 51304,
+      "sha256": "061421be786dfd1e7f18c95e3f70d4ffcef0d842132cea5689a43a33c28abffe"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0016.png",
+      "bytes": 51007,
+      "sha256": "1f8bdc335830a71ad5f8c24402f994dbc71363f2ed656f4a19fde0a9a7c02f1b"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0017.png",
+      "bytes": 51005,
+      "sha256": "4d32bb5aec40d5391aa0f1ae2d603206f0605d7471cd713b9b8d7cc4dad94799"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0018.png",
+      "bytes": 50819,
+      "sha256": "f2007cf6953b205bc42789743ca8f5f91d052e5db5ee7799eee7d57249ce149d"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0019.png",
+      "bytes": 51058,
+      "sha256": "8138e58ea5f3d5aafc83281ee238b01d8841f5bc3215c4d3cb5fb10837522fde"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0020.png",
+      "bytes": 50988,
+      "sha256": "e1e9d8586ef37b58b6702ca7f8ff1d9cfd9eb0af49c986cf431472fa2722ecd9"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0021.png",
+      "bytes": 50849,
+      "sha256": "da6d55dfe430679e77a13c3c2aa8e5942bf1eec728a6d49570e72e7c8c04f961"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0022.png",
+      "bytes": 50469,
+      "sha256": "247bb0d6012d84c3b40a00e62e1522e222011394709d156668327205c6b37bce"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0023.png",
+      "bytes": 50040,
+      "sha256": "3a372e2b4cf48d3b4e3f9f6166d6d9d485d9bff52b0b8c78abd22e537b4f384f"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0024.png",
+      "bytes": 49708,
+      "sha256": "e587f28697570f623e2eb9e75cf8c7c661155f3df7ef8a84fd4d3bad27c2ca7a"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0025.png",
+      "bytes": 49371,
+      "sha256": "ea16aacbc90fb4cf3cad16711a51ceee2bb20685909a237e3c7d9e8dbc8fb509"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0026.png",
+      "bytes": 49096,
+      "sha256": "b82c3495bb35470cb9ee9968174da5afcd55f4cff1ac547310badfa2850143d1"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0027.png",
+      "bytes": 48923,
+      "sha256": "a3ff6ee13058ecbcd9b86895d6026ff350145c946f2962a8bde9ada0d8fb035b"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0028.png",
+      "bytes": 48804,
+      "sha256": "94d3705f585b50f0bc2e0dd86169fad7698352eb8da1217746dc4b52cad92325"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0029.png",
+      "bytes": 48853,
+      "sha256": "cc25b2e540ca39b528d59bb78f746272587ed991944701ca1c4513c9ffd81a8b"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0030.png",
+      "bytes": 48595,
+      "sha256": "0fdca3fee639c6eda62a92303fa5a2c08afde92a8e802edc0598b12861e39ebc"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0031.png",
+      "bytes": 48042,
+      "sha256": "7aece52bacedc0370919af46becfcabc1eb35fe10a3d986f1611c19102782a89"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0032.png",
+      "bytes": 47606,
+      "sha256": "476884fbb43d20afbdfa733a7f8f563e467466d9329cceb1afce20f4e8f0bf43"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0033.png",
+      "bytes": 47410,
+      "sha256": "90a821eb831adb3bbd1a62f93fe64522a7debecaf4974ab669a15326ae350c1e"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0034.png",
+      "bytes": 47093,
+      "sha256": "33317e65c8b55950850d926871c5be0f90cb1ce7414b740dd8b10d9d3cdbddc5"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0035.png",
+      "bytes": 46444,
+      "sha256": "76782b48b95d86cb42048d07ba4d882e9c1bde5122598657ff8bb148f8a41842"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0036.png",
+      "bytes": 45711,
+      "sha256": "99e8ddca265d0ef83df053606a224db23b60241483886fd9282d1ac66edac065"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0037.png",
+      "bytes": 44908,
+      "sha256": "72899b0c9bb8794978739bc3bbf5f58818eceaabd5b8f49273c6e37e67a78300"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0038.png",
+      "bytes": 44191,
+      "sha256": "bf37bd04a9c7c6d7265db019be2755c3ffbd3529bee291ca74dbd1b1c3a8f609"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0039.png",
+      "bytes": 43259,
+      "sha256": "a9aae38e4db76127c07a3ca7863ae18b3f6cc853d42dc321f916d31cd26973c2"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0040.png",
+      "bytes": 41976,
+      "sha256": "57ff0ce85a88100bae0353315f411817db4ad25a1c45e7af11c6bca2f8aee5b9"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0041.png",
+      "bytes": 40119,
+      "sha256": "c04f1c29b8fbf6562e89321388d30fef7e15bb461e8157174f15085112ba260b"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0042.png",
+      "bytes": 37675,
+      "sha256": "0d73cb741c75de8c4d996bac80448ac2a578c0447e6fad586f887771285cd4d6"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0043.png",
+      "bytes": 36690,
+      "sha256": "17221f8904736b88504cf3f0736ef4f05227ebb9e6880d15580d3fec4f2170cb"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0044.png",
+      "bytes": 36594,
+      "sha256": "7d99af8429b2d4d37a394bc2bb20c715b96831b1e936910dd9282ac9f1e223d2"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0045.png",
+      "bytes": 35452,
+      "sha256": "bdb54d040f74da797e5f85c2fa10884d72ef10a808ae52818c2cabca63facf45"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0046.png",
+      "bytes": 33129,
+      "sha256": "dfcf91ff00fa325fa9342050af1a376c2ab526d98ce52a440d5a8e2499ccba0a"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0047.png",
+      "bytes": 31160,
+      "sha256": "62c92e6f80b68c0cfe24a4904774e895ddd1500c890f94c0cc52e084c2280829"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0048.png",
+      "bytes": 27559,
+      "sha256": "136e3e54ab9c18d241a135171730d08bcdb217daeeb23ed0e9b9916252999bf1"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0049.png",
+      "bytes": 24371,
+      "sha256": "0f9a467b7f3ce11cf863757cd7f3f386bbc17adf4be07b782db9897319462de6"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0050.png",
+      "bytes": 26725,
+      "sha256": "2e84c39f633187fa6db4ebb257fe2ea26fc0d66084a1ec9e2f0edabe1ea2f30a"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0051.png",
+      "bytes": 29319,
+      "sha256": "046a2580e3f0fa15ee099f948276aaa8dc83ddb83eb22f6d4009b76ee99fd761"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0052.png",
+      "bytes": 32451,
+      "sha256": "dc6c63e33729c7fdb30543f279dd8de4a3234de3e189503c91066a7ca6eb726a"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0053.png",
+      "bytes": 36306,
+      "sha256": "3bb512f69adfe47008d2efab7afa79325e9a884143eabcc3154a86336166586b"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0054.png",
+      "bytes": 36769,
+      "sha256": "6c836845d1b50e404ed5e1f86192f56eccb262504353ea55257007dad5e382f3"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0055.png",
+      "bytes": 35629,
+      "sha256": "54c65fdcee3eecfa17e460d10c727078f283f71bff26524ae42b9b23b3bccd7e"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0056.png",
+      "bytes": 34801,
+      "sha256": "726f511d08ee250a4c1af59e9fe0fa18e6434303b4bd0389923b5cedfa6fbe22"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0057.png",
+      "bytes": 34612,
+      "sha256": "61e7088ced635eb64e6b9bfa1eff17d0a5e1496fd586764346ecc36dac4d4c83"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0058.png",
+      "bytes": 34935,
+      "sha256": "dab196b5e4669bbac401831a39b35a1e38a1597b70f8f0907914b832b9e2c242"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0059.png",
+      "bytes": 35054,
+      "sha256": "35e7296667b9e0e74e1df65561842dcc0dfbfe06c440a8b2c4f7451a8ec4b21b"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0060.png",
+      "bytes": 35397,
+      "sha256": "d522855ac5b2e906813b9bb01eb23a05dcaa44ab3195c59463668b456f329d63"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0061.png",
+      "bytes": 35844,
+      "sha256": "65988d27868c37ee17a62e913946aca42493add30dfb70dfd05998a2e3f0fa64"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0062.png",
+      "bytes": 36068,
+      "sha256": "00977a220a1a9e12e442f9d2b366f110e18c1eb61e68c5d5dedabe45c9686c7b"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0063.png",
+      "bytes": 36553,
+      "sha256": "25d3b348526152bc682b85a7c952021ca646b69d1de51f490c530c934ec24b65"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0064.png",
+      "bytes": 36586,
+      "sha256": "a6c5e276342d067ef9d2e306d2e9efdc165212521713f7160db9a93c917b313d"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0065.png",
+      "bytes": 36979,
+      "sha256": "2106fcad04e52bd54cdbfdd1222d7d9e9e7297907927400df82600f3e9e53f82"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0066.png",
+      "bytes": 37280,
+      "sha256": "d9fae1a81f9dd7c5b7fceadf933b5bfa2cccde804a6b1101a8b267dbfc88d11a"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0067.png",
+      "bytes": 38257,
+      "sha256": "b4c1032583e5d9df6f0f828df1ec9e3c70718f5c18b23c5dbc2ca4fa56941e41"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0068.png",
+      "bytes": 39261,
+      "sha256": "250237a284650ca7d7fddbbc3a1b3bfc20e41f0f5f4df8bccfe85468554cd73a"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0069.png",
+      "bytes": 41636,
+      "sha256": "8a4380d1b55fa82e43ca2ddf80fa1ad680220538e3cde9975f2b4e9e1556aca7"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0070.png",
+      "bytes": 42005,
+      "sha256": "a36683e51753c2efe71fb984e4c4c06417491f7bbcdfcbd3e5f05f92f097fddb"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0071.png",
+      "bytes": 41512,
+      "sha256": "4e403c748505e20dc58deee53525b3b1933b2ac649d90e04059ca9c06586433b"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0072.png",
+      "bytes": 41588,
+      "sha256": "ef9f2d56ebb8be65e73e36394ccde5671418922623f0bd005a4b4f826331d44b"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0073.png",
+      "bytes": 40397,
+      "sha256": "176075d21cf3843cf3785e04973cb493fdb7410756eb9b7da1f68cc4792e0f12"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0074.png",
+      "bytes": 39295,
+      "sha256": "fccc8a0da34f76dd828e1b48c4af0a19ba118b21255de61cdef95e73264c7e0d"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0075.png",
+      "bytes": 38578,
+      "sha256": "4ca7a780c9878a91426bae8ed833ffd49e38e2dc96209036ac74bc624de6057e"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0076.png",
+      "bytes": 37771,
+      "sha256": "706d3c262abfb5a73a41a689d13378ac3b25a256d40d70ba1e4f1092c95efc27"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0077.png",
+      "bytes": 36586,
+      "sha256": "7ee90074c267fd6100d0a1ed021c04770e9f30de8191d6a1482a47d89d7194ff"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0078.png",
+      "bytes": 35430,
+      "sha256": "b01fdaa75a8e822a57a8875597dfb1f098f61b262659e52ce5f42fa7df7b6cc1"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0079.png",
+      "bytes": 34338,
+      "sha256": "e82b02d886d8dce81b26ccce8c388080b62677be9c3f84a969f1b477350ed5ed"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0080.png",
+      "bytes": 33432,
+      "sha256": "cae9eac995c9f9364fdfd24bde4b7b3fe1dabf4b6d74cfc8c83a0db216ca6945"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0081.png",
+      "bytes": 32408,
+      "sha256": "cd5c9cd33b06fa612c4a0e8769033d920435b55dd9dcfd474ae5d47cebca7b8f"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0082.png",
+      "bytes": 31417,
+      "sha256": "98a2dd69da2fc6b5f01c057976f7a04c3c0ef9f30581d3ef259f199e2aa2cdf4"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0083.png",
+      "bytes": 30941,
+      "sha256": "dafa2362c6835cc9046f5fb11def3c40e8fb883b08f5a1b5397b2076bac2e8a7"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0084.png",
+      "bytes": 30198,
+      "sha256": "0f3bfbd34fff6636a2cafbf53e315a79a026cfb92373d30792934e45fcffbaf9"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0085.png",
+      "bytes": 28976,
+      "sha256": "1b42c4eee65469fec69b93a3bc5692e3d86f42c01de6c1677da685f63ca0d8f5"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0086.png",
+      "bytes": 30744,
+      "sha256": "4ee6cf3e000f97d4c861d61ad36d6e3c973b2361ccee272b2423a8cf2e0c1131"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0087.png",
+      "bytes": 32032,
+      "sha256": "71ee04e21d2e388be1cf3d4e119ea0e65a2b044e382394ccf9edb39c5f75d158"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0088.png",
+      "bytes": 30952,
+      "sha256": "47937cfb585f6e207caf5d1e0644f60328423a43c7a4587129bea1c1ead2a277"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0089.png",
+      "bytes": 31492,
+      "sha256": "6d8fb7f5d1d9c24fa033e277161ecf3a90cb11172020eed89c737faa11a882e6"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0090.png",
+      "bytes": 32794,
+      "sha256": "f8deddbdef69b38598bea16422e64af17c9946337f58eb02c348fb777b9ddfcc"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0091.png",
+      "bytes": 33733,
+      "sha256": "626eeb2709a7b29757ce19ccd3f7a6bde4d6179617a82e6c7785ccf7c3a5a359"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0092.png",
+      "bytes": 34981,
+      "sha256": "5b040545383b3a7299c1896b8304660acec4bd80de810744b930c17fe2951da6"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0093.png",
+      "bytes": 36300,
+      "sha256": "092bfe90573fcca8b1dc7a64a4815eaebbd30292ac20882aef15ed10dae51e1a"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0094.png",
+      "bytes": 37464,
+      "sha256": "f0ab552983cff6c50eab5034ea1b2ce60c7d28582f544e136235c39bc3820e46"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0095.png",
+      "bytes": 37573,
+      "sha256": "5814d12c5939601863eef1c2b739f5ce5335c99bb187afba044f537ced37ffcc"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0096.png",
+      "bytes": 37622,
+      "sha256": "c4499cde9908f580c2a6d3c8cc14944b9296b05a5e93df996c05f3a80f9239f4"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0097.png",
+      "bytes": 37772,
+      "sha256": "4fbd3ed5b4139da00149791c8c8550657dac24fc66284560b58b4a4095352df0"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0098.png",
+      "bytes": 40262,
+      "sha256": "d3f8d87b59db69daf89db21d08e5ea63506deda639fa4bef525e2f86400b832d"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/0099.png",
+      "bytes": 41882,
+      "sha256": "92193a1ad2d9bbb973b6f6ec60a16c7096347007311583e819eb70e6f4977f50"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/breakpoint.json",
+      "bytes": 1861,
+      "sha256": "0ac9e1b16b3c1b84cf6a40678a7b78767b4ef80d9dde26444d329b4add5fe09d"
+    },
+    {
+      "path": "tests/ground_truth/reference/clip_2/reference.mp4",
+      "bytes": 185375,
+      "sha256": "7dfe0815f865996c7fc165cc56754260490368c1e6351342c2ca6665048f443f"
+    },
+    {
+      "path": "tests/ground_truth/review_route.wav",
+      "bytes": 2304044,
+      "sha256": "6859682ca05b8804c1af76c53e091124489e20164cfce03c0baf9a2adca6aa07"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0000.png",
+      "bytes": 86579,
+      "sha256": "3189778d12541d5b034d6c574e1d4b265f1b18bba058667d585e52c0a194aa8d"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0001.png",
+      "bytes": 87793,
+      "sha256": "8260d5675c807d87a2e0dd96bf70ad53b9b0d924030bde74e7ffc5d55e7a2858"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0002.png",
+      "bytes": 87746,
+      "sha256": "7a1d5f269320069acd944ed2817f029b6a9172df6a0245bc6563f3dc87fd957d"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0003.png",
+      "bytes": 86984,
+      "sha256": "2388e331ee2bd75e5e23113ed5a0ec113838215c4817d31d93e5fab575801f95"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0004.png",
+      "bytes": 86491,
+      "sha256": "ff8ec88f2a73bcdca49ab6701ba865ddaaef8bbc20f22734f9db2f43a2e55702"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0005.png",
+      "bytes": 86131,
+      "sha256": "f39196ee5bd6a2da5bab4967e3d029012550b29165d0cfae231e4afd0efd32e5"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0006.png",
+      "bytes": 86770,
+      "sha256": "bc299f22f8ee9cfe65f8b0a06addf2ec782540d96baf2a728c9b53fcc09363f8"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0007.png",
+      "bytes": 87605,
+      "sha256": "c2b0220289ef4ea1e781837f309fbf3bc1ec91fcf1d964e6d05f004005c5217c"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0008.png",
+      "bytes": 86526,
+      "sha256": "58bbb490c62a2f6949e9d9868c1df8e565a63908b9afb2553c098571694aad77"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0009.png",
+      "bytes": 86155,
+      "sha256": "4c9c0efb30eaeb58321c9668e4266d0a58b2efeb93d0dd368a2b5faa8caf6f51"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0010.png",
+      "bytes": 87203,
+      "sha256": "614a70acbf6da4210fcd36bf8cf8b0d30c3609a1d985184b3d66bbe59987849f"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0011.png",
+      "bytes": 86693,
+      "sha256": "e119a935ad9ba7326ba7f8903c5e51b852925ab53364e73b2f3ffe4fd73522b4"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0012.png",
+      "bytes": 87107,
+      "sha256": "09b666a3c1dfffdc731967b9b4b424d4c108bd08cc867155225c8af94fb09965"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0013.png",
+      "bytes": 86344,
+      "sha256": "4c8278e9d79407a37704ea0c37c78f8eb7ddf6c1e32b84cf2ce45fb0217581cf"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0014.png",
+      "bytes": 86039,
+      "sha256": "2674979649803e4aba6bf1ab335e4390c5105db8a0e21814e4350a7ca9463c14"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0015.png",
+      "bytes": 86665,
+      "sha256": "ad23138a03c5c2f728228a8b955edb87c5631b3f43ca51d87693bf4b4766c42d"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0016.png",
+      "bytes": 87020,
+      "sha256": "df0f50176352b5444b55d717c3f31cd2f37af8793df18808948ccd5e5bc2f84a"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0017.png",
+      "bytes": 87191,
+      "sha256": "f4c7b7c87dbda15ca026eb3ab6ea4b19b4d4509b8f3efe27f4218577e4b7f9da"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0018.png",
+      "bytes": 87031,
+      "sha256": "a8c23ffc1809e2726a56fd0a9d5673f49f55d00ae1f322eaa826e98d27dd9b35"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0019.png",
+      "bytes": 87205,
+      "sha256": "508219893640dcbb0a5a49c89aecacfe2ff804ec05b16e7aef22a76a27325ff2"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0020.png",
+      "bytes": 87738,
+      "sha256": "56d4c2e3ab8e81438243b0fe42b70cdf31f1a134dbfac8b66598ea2a1901862d"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0021.png",
+      "bytes": 87985,
+      "sha256": "7b376aa2bc73236a41649b406c0292c5fd405df5a53977eb897e3af892e0ba2d"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0022.png",
+      "bytes": 88379,
+      "sha256": "71fa1ad249fa93d1b5e416b4b2bf92124e9291513934ce5e806385fe8e6c3163"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0023.png",
+      "bytes": 89415,
+      "sha256": "66204053be4996f88bb8631203768a04306c0c0850f0ed8eefc64adfa4bd85b1"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0024.png",
+      "bytes": 90533,
+      "sha256": "08506e27aad4b93926b0d941113eea65885c8ef4c4fbbd530b25162d25718357"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0025.png",
+      "bytes": 90204,
+      "sha256": "9d37385ca2beab2d84a335ddd9d2b3d46fc392bc69dbbfbd87b282817d8bde84"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0026.png",
+      "bytes": 90232,
+      "sha256": "e1d2d295f3433061dee0bd4a7bd506838c62b21a683987cd9b5c6bde37aff6ff"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0027.png",
+      "bytes": 90977,
+      "sha256": "a9bbc99c73462ec75ce5c20f9f3ca1bc922de64e0fcb351a734df2e588daf8d5"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0028.png",
+      "bytes": 90392,
+      "sha256": "709e2186abc414ae7d78f4523b8dd8ba20c0e00c9abe77f07cb44016f216b7f0"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0029.png",
+      "bytes": 90111,
+      "sha256": "fa12098bd7d5569d58bb1c4bc85f742c68aa5d43d6371e3bbd461e795913b279"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0030.png",
+      "bytes": 90373,
+      "sha256": "8d63e63a518c6f52b4203b77994ffb3371c5e15748104464cfeec5f79fbf0006"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0031.png",
+      "bytes": 90239,
+      "sha256": "42168188997a5837f0e1596f877bfee36ed9b9a1f9a2bcda486b73e640d21455"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0032.png",
+      "bytes": 91642,
+      "sha256": "364071b801c46544e0e971c2320ec415228d00e963c93fbc13c3c25158c5a3a8"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0033.png",
+      "bytes": 90289,
+      "sha256": "711ba0ea6e4f923b596ccde40f9e4234b2076075271de9397946d5455d5279d8"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0034.png",
+      "bytes": 90484,
+      "sha256": "b61ff56f5e0bab6bdabf4ef3923523bc47660628d59abf085c2d16c44ee756e6"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0035.png",
+      "bytes": 92158,
+      "sha256": "3dc65a64b5cade967e5cbb55fad6d197a8213efd757fc02b9e83443071e2e29c"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0036.png",
+      "bytes": 92246,
+      "sha256": "28fa82c9c42dd63a08ed17253545207ccb04c547a10c3374a5b9f6c384a6583d"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0037.png",
+      "bytes": 91787,
+      "sha256": "68dcceecb52408320770a8c29ca714897f61c2e544d1302fc64666b07eb9bcab"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0038.png",
+      "bytes": 92364,
+      "sha256": "1e60abb55deb21d0c6e05a16f0d4102892fd5cad6cbf397a679081808d118153"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0039.png",
+      "bytes": 92168,
+      "sha256": "1a20d9bf8f9564415be5c59198042a4ceed23feba53d1d3d02383a2ecfa8d910"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0040.png",
+      "bytes": 90795,
+      "sha256": "5d385dfbec6ac85e8e3f3d3f108a52639f4ace7b2a6f0e3e1683ad6c14e008d3"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0041.png",
+      "bytes": 92546,
+      "sha256": "c075521811c181ebe465bea53247a3ce24b859b62b61419cede78dda75075a58"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0042.png",
+      "bytes": 91824,
+      "sha256": "63b3bf6f82571d19541117ca3ab523e8189234bc9cb2b78bde65c9aaa5552fc9"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0043.png",
+      "bytes": 91727,
+      "sha256": "9b424409324f13f43e34fbfef1a8ade31cba313416473b7192b35c97878fec57"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0044.png",
+      "bytes": 93750,
+      "sha256": "78201f5369ec7de3b2f82bb6bc9f359993d2d9bd47cb489674c78508f519d4b3"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0045.png",
+      "bytes": 92198,
+      "sha256": "bc46eef43d637ea52ac970f5d9e2b30719f5ec27e934a5656deee453d1c9ba7a"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0046.png",
+      "bytes": 93062,
+      "sha256": "4640d85f8ca82aed99f7a9e1ec436bdc2692f7767f453c39a47322577119a83c"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0047.png",
+      "bytes": 93083,
+      "sha256": "f626262b92cff5e5f32685a168da3fcc4426458ac428d8ca128cef705a51377f"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0048.png",
+      "bytes": 93320,
+      "sha256": "f57ee7d8fe6cbb4591509ce2f964941959c7980af82a8e39dc1c9db8eb884a85"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0049.png",
+      "bytes": 92664,
+      "sha256": "f5eff07b8f37fffc053b9a3afbd2a01183c5d6244885f7989ac074e4c5535a2a"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0050.png",
+      "bytes": 92044,
+      "sha256": "2f3e90a9f71ae2358a1fc6b172317905250951ea8207912e81c7396da37ab3f0"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0051.png",
+      "bytes": 94200,
+      "sha256": "b3de2bc7299e2b6185db7db810a963da96941a6bb7928b9a16a2ba9049247722"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0052.png",
+      "bytes": 92383,
+      "sha256": "d901cb4d4def9b6ff3477134f1f04af9cb0b3ddb1b01568820a6208c7f0c0fcb"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0053.png",
+      "bytes": 92221,
+      "sha256": "b3387c0a36f6836ffb821e90d18a4bebaa95d934b9f445c61e24c0d5fa42f72e"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0054.png",
+      "bytes": 93155,
+      "sha256": "82e65b25306b489ebe0e3acede050b951400384a0edd24f782c623e57a4979d9"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0055.png",
+      "bytes": 92933,
+      "sha256": "c1815fb1d75a9c5dd14e6168919329b683e6df71a4d7179ba2836b8e86ac0345"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0056.png",
+      "bytes": 92413,
+      "sha256": "b9522d51664737fb05ab300e02f6ea8d7c872e05ee69ab2920bf3a9e3d558a3c"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0057.png",
+      "bytes": 91862,
+      "sha256": "414fb154fd153fa797789e90caacf908fa661d85b66bf23354c1b85e00f3886c"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0058.png",
+      "bytes": 91537,
+      "sha256": "398438854c2f84466b0b1e9c01ba4505a96cf222ed10f2e08fcf817232a0c216"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0059.png",
+      "bytes": 92295,
+      "sha256": "0d5995ac3e75f63261426ca34a0c465aa8955d17220bf1546c3226d4c1574b81"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0060.png",
+      "bytes": 92650,
+      "sha256": "7220c3b2a142f3c5a466b68e2ecc4631fc43c14ec1c8342a94df0afbd796d83a"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0061.png",
+      "bytes": 91400,
+      "sha256": "c9877e3581c95b1726dbddc0e0a309c9f9c81b3b4068395741179f8005cba102"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0062.png",
+      "bytes": 91012,
+      "sha256": "00c74127d43b31d361e28fdd270f6debfa87f7c0fdc0784f7b31ca2be22203c3"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0063.png",
+      "bytes": 92211,
+      "sha256": "d3882e802028519a38189480eb7ce33767b765c6de50a395e7d0ba15c5315086"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0064.png",
+      "bytes": 90337,
+      "sha256": "d3c4289c248cdc4974d898a611e61ebaf5789bc8285127292f4e302108a2be94"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0065.png",
+      "bytes": 90545,
+      "sha256": "54833bf77afedb19928179c3a4daa9f77991c5aa0e8350886ef3525bd7fd0843"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0066.png",
+      "bytes": 91075,
+      "sha256": "6cfc68c82b220808fc7bbaf32457c9c7d172c0492ba4f71f327039372fcbbb82"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0067.png",
+      "bytes": 91285,
+      "sha256": "5b7b59c3f0165a67c72e84fb45adebf22d46755378a3622b2e54dddebb7f9fee"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0068.png",
+      "bytes": 91114,
+      "sha256": "b1e480f5fb71c86804215b67bd11e7d2c1a02a51c34247783cf987d9009aa88c"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0069.png",
+      "bytes": 91075,
+      "sha256": "cf602426207920e94b6de8589fd1caedee367f234923e9d609eeacb90017be1f"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0070.png",
+      "bytes": 91605,
+      "sha256": "55f2815c2a077af26420ebca148bb2c7a3cd1385966d20f8a8f1b8c956dceeb2"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0071.png",
+      "bytes": 91012,
+      "sha256": "44af6d79b33586207f09c67a1fb7dcdadc74628c45a1ef0c743ce0c5b4a5cd6b"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0072.png",
+      "bytes": 91372,
+      "sha256": "fb92d86033ee468f13befd9cd4befc20626c216d9b9cd9ed7324d07b6d189e43"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0073.png",
+      "bytes": 92097,
+      "sha256": "f22f4e1a0c038f1931f66bdf319369b3bafbde0898980db5e1acb18231c2e835"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0074.png",
+      "bytes": 92713,
+      "sha256": "2c5eb8dac2a8b3903a8bfb31b267d76da1710200395f51080e5915a2f1b2a4b6"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0075.png",
+      "bytes": 93166,
+      "sha256": "3ea60331e1d59bc9ca823a41edec1627033d242db4029156b13d119dcff16424"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0076.png",
+      "bytes": 92120,
+      "sha256": "9498483af3e624f03a9bd4b6e85fb7fd7709b1d5a5c28fef55463af7e8922899"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0077.png",
+      "bytes": 94670,
+      "sha256": "1128a5ecb70ca39ef24728e24a7ab7d6f786452f73a88cc4d1255d246f56a3e4"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0078.png",
+      "bytes": 93518,
+      "sha256": "371fbcd8a9c7f218f1f6d1777bd1fcc4f2cac8f442d6f64c133d965035335a4b"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0079.png",
+      "bytes": 93033,
+      "sha256": "de6d6665deb101211b7567b19c4222a0fd06d7894b94ff58eeda15505632b557"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0080.png",
+      "bytes": 93547,
+      "sha256": "a6696001af17c6bba4e2030161113c7be884cd13296a92f501e53c63f31e7947"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0081.png",
+      "bytes": 93759,
+      "sha256": "70eaaa4bf1ea146a9991ca198668c96355207a08c32aa16c350864dd6c6ae8d0"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0082.png",
+      "bytes": 92366,
+      "sha256": "a89eb416260a39605e565ca6a51fed1c0eec97a9f19f821f16f5070bdb15427f"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0083.png",
+      "bytes": 95322,
+      "sha256": "c468c292614336d97fd1fa7c1066858bff5ae27e253a06c8792829543b278da6"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0084.png",
+      "bytes": 94001,
+      "sha256": "ff19c55a9cf6b3d85437200328eca33176aed4095f31d29678baeea8a081fe51"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0085.png",
+      "bytes": 94416,
+      "sha256": "79966979150ed84915ab86362a9ab17624b6fe3c459e6c67287adf9c9ea6624e"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0086.png",
+      "bytes": 94133,
+      "sha256": "3b692177a1dac0e0af9bff8a7970c8331bbb9a83425873820f6e18863b5bbfd1"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0087.png",
+      "bytes": 93732,
+      "sha256": "8f3bb1dae8823e8286bcd765e620b194f3d29ea3f0dec803004ebbdfd9fce402"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0088.png",
+      "bytes": 93112,
+      "sha256": "ff7f5eea1ccc988f6c7ab5ed3c79f30738aea4becfd75c27fa62cf594ec09fb0"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0089.png",
+      "bytes": 93030,
+      "sha256": "e7c6aca04b1bb7c290f88913be5f397c696f4c8a06edd40d86f2d71600d765f0"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0090.png",
+      "bytes": 93327,
+      "sha256": "0fa2902dc9f8a813e6d9746aeba56151acc84db9938fa07e8dca08610ad27305"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0091.png",
+      "bytes": 94336,
+      "sha256": "a5fabdf80f2f45b5809341ae1a93c7f116ca8f20da9617699cce1481a61509a1"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0092.png",
+      "bytes": 92506,
+      "sha256": "959240b18b84cb9058389a36b0df03c4863a717823e0e32431bbb975f184406e"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0093.png",
+      "bytes": 92808,
+      "sha256": "43f71cdc90b763471ef5f18b644ca444e794d85e2b1ef79d1c975fc35e79f4e1"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0094.png",
+      "bytes": 91934,
+      "sha256": "cb7cc6622382db7f71455050a433422ae2338e1181f207e179b4fd2805d77260"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0095.png",
+      "bytes": 93718,
+      "sha256": "94301a07187e84a98eb01975840c916a346c6db13c3e19c26c8c97c2b6416817"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0096.png",
+      "bytes": 92370,
+      "sha256": "c1b9a167b60b82a43c2ed739360ecc5f90f72a7b44108caed170abb717f3ee9c"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0097.png",
+      "bytes": 92111,
+      "sha256": "b1238fb1abf2c8112912e0436d5a2fe670b355dfdcc8b1bec9f3a8c4b2adb491"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0098.png",
+      "bytes": 93449,
+      "sha256": "25090d97250385105120b9af623fbd77dd4000fcfe3758d0150476625c7423ca"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_1/0099.png",
+      "bytes": 94396,
+      "sha256": "bf175de863e730b854e693781b180ac68f4f96b934df534306ff4a0f334af974"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0000.png",
+      "bytes": 67420,
+      "sha256": "5fc8f9fbddcbe4f63919fe34c597f5a1eebd02024d558410890992b6ae8a7912"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0001.png",
+      "bytes": 67534,
+      "sha256": "231058e7bb8da001e09794912d4bdc92f934c3ad494dd5eeabf126ddf4fbf93c"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0002.png",
+      "bytes": 67932,
+      "sha256": "1b3e7f771e84784e81e576a6bed71ed437346181a65f6921437c13ed29fad723"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0003.png",
+      "bytes": 68240,
+      "sha256": "6b4cfce537fa3551449d619e00aecb1a4fbedc21b5dc70b334bd1dc8f82983c9"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0004.png",
+      "bytes": 68447,
+      "sha256": "877a7534580594d92b09d3c1d6f2419509cf9a5c59b83045e15ea2984506a72b"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0005.png",
+      "bytes": 68780,
+      "sha256": "07e60e63dd5e3b98c8896ed8a7321ef6a02fb67db649250a10125289b6c70eb9"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0006.png",
+      "bytes": 68803,
+      "sha256": "79c1df78570bbb535c247876b905687f2a393a5119880feebddfcdd5582340e0"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0007.png",
+      "bytes": 69043,
+      "sha256": "0c4bdd79da171ea36ae3b59e5b18611e5149220b4db5bb19e14f2f9a04888736"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0008.png",
+      "bytes": 69356,
+      "sha256": "a9f73d3a20d91d372bc3dad092f4b0faf22c45c76c9c87db6dfbf28549445717"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0009.png",
+      "bytes": 69383,
+      "sha256": "1f760d694b774bf566bb3c65f0f29cd53f81ac6ab1d61f540ae84974de78679a"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0010.png",
+      "bytes": 69445,
+      "sha256": "9bbec3bb3eedfaf845b41788afe21226494913daf91cd006b4d668cc01956041"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0011.png",
+      "bytes": 69568,
+      "sha256": "d0d660babf269883f0e1c7b05e6f88ddc396cea1ff565ca0ec3fd72aba7f80d4"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0012.png",
+      "bytes": 69861,
+      "sha256": "0e6f9f2360995d6e73eb05e5634193dadf1849d41efda353ad2e2f603e0225c8"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0013.png",
+      "bytes": 70416,
+      "sha256": "f3efa91be97f44345edf6c047831a7ba7f9d027e021305d1da2f2df94efb05ce"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0014.png",
+      "bytes": 69946,
+      "sha256": "1671f177fc96d9c756caa0c32586e6473d3961b8557b17e2c256c7cc5c10324b"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0015.png",
+      "bytes": 69617,
+      "sha256": "9a5861f1b6b63abf21c76d55f654b36a2906b2ab4522d0e15af60bf02b89385d"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0016.png",
+      "bytes": 69132,
+      "sha256": "dd9f1ff46bae6c5bca135bbee4b517fadc4f9ffb6506eb3fb5503181de7d2bda"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0017.png",
+      "bytes": 69257,
+      "sha256": "c96cb906cae03ed2b5927c5474708b45bf77c11536edd8295a0353e387d7ab5a"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0018.png",
+      "bytes": 69567,
+      "sha256": "5b4425bde9a5abf22ffdb44f7e96ffe3c808cda9080cd3298c017974047473d7"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0019.png",
+      "bytes": 69830,
+      "sha256": "da8360a688f00dfe193eb921d0ea193591f29c66ad042d4b15daa3422e16d432"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0020.png",
+      "bytes": 70065,
+      "sha256": "43a54891dc7a17c07911a41da0495de04ee440296a5900e021c9605a82c0e4ab"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0021.png",
+      "bytes": 69811,
+      "sha256": "7f689184a664c01e3bcfdebaae6bde1dcdf196029f34480fe864dd23cd6e5af2"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0022.png",
+      "bytes": 69160,
+      "sha256": "5b7250746841a56bf691af296579703c7d520b0fd0b21dba976108380d5fffc0"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0023.png",
+      "bytes": 68565,
+      "sha256": "d5eed38b91aa09c1c3cfd9012849273f3f942104be5a87a210a460e855ecbadc"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0024.png",
+      "bytes": 68289,
+      "sha256": "89019a87477a0804dd2b10e342cd7459874168182ddee3123446afde80ee05d0"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0025.png",
+      "bytes": 67822,
+      "sha256": "d8f100735a31ccc21058a8a376f604d933facfa038a8033bf812c7d4adc24eb8"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0026.png",
+      "bytes": 67530,
+      "sha256": "734ce4fd6eac1dfb0aebace14cfaf514bca90791cf4f411a128831e198e707e8"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0027.png",
+      "bytes": 67216,
+      "sha256": "6b4466753f1f17f1c47ded15d1126847fc9a395035989228637536226a7ff029"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0028.png",
+      "bytes": 67225,
+      "sha256": "8627ff35942b99de2f1b1ec1a3d48466a26872d5ffd535d603761ee8344ee7a6"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0029.png",
+      "bytes": 67378,
+      "sha256": "6ae041e0de2fcbb112bc34e5a6f2d7ec809f2265310749aa6d73647316b8450f"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0030.png",
+      "bytes": 67677,
+      "sha256": "26e54f80cfd3a92987deaf782b2cb182403ec323693b1879157d0eb589e16bab"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0031.png",
+      "bytes": 67559,
+      "sha256": "024c065e5484d31087cb816c6fa20356f14d96f8d3d907221e4886dd7799cd3e"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0032.png",
+      "bytes": 66264,
+      "sha256": "adf254978e2166fdd77f5e0d963eedabada29fdb4a06ca0942c1c66b45da1c5f"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0033.png",
+      "bytes": 66447,
+      "sha256": "c98c0a16e040f7476b261c27e60656edec042c48fa5077bd9f1aba0f82559846"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0034.png",
+      "bytes": 66073,
+      "sha256": "4310afc95d310bd377ae5f5c761e30493b510d42a4fa28ceb7e17ad3c5eb2e78"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0035.png",
+      "bytes": 66000,
+      "sha256": "17a7e95970975e1adaa3fa3e7c9e7bb29028ee29eac7d60ac315560b99a10716"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0036.png",
+      "bytes": 65791,
+      "sha256": "b8f43e48ec57cb2ae22491f97b00cd170c6d1ceba4cc83d380f700b9abc59870"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0037.png",
+      "bytes": 66042,
+      "sha256": "594bc3d6340bee41c966ea7d351f78c49b2719954b1122192fe24ec0d208dec5"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0038.png",
+      "bytes": 66277,
+      "sha256": "14bd7db83df3839e3eba4354b7b660b8bd820153e9f1cc9b8608d8a71254e942"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0039.png",
+      "bytes": 65992,
+      "sha256": "44c80936281cdc2c4c68b824118f05725abcb55369cb82fc5576fba2da4a5bec"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0040.png",
+      "bytes": 65252,
+      "sha256": "ad3cd0747e1bedece77cb475d0c1d48c2ddbaf4533453010f1f825a078529395"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0041.png",
+      "bytes": 64210,
+      "sha256": "2f1e225f3fd15303a8b64f89e14165de30fb5d95a64c9ab62dc9a6f3507e63cd"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0042.png",
+      "bytes": 63427,
+      "sha256": "ac1e00ec5694f38ec11cb9ed65717577df24fc13d9f7fbbd5786598f36296307"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0043.png",
+      "bytes": 62822,
+      "sha256": "a52a43d052564ffd5fc0979824d3b7c76ab7eb7cd524e948b079a9e0a0bc8bee"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0044.png",
+      "bytes": 62283,
+      "sha256": "cc168b3f33ef92b19093b14782df983b8aa2c2bb6d5ffe439ed77d6f03dbf761"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0045.png",
+      "bytes": 61793,
+      "sha256": "79e58d60f4b91c42a2c029459586dea6e0e9c6eba5f7a164cd36c34cead52b43"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0046.png",
+      "bytes": 60771,
+      "sha256": "0895b57dbe8592aca30ac1f30f9d342c17f7cfd7231abfda1cc144f6918d2992"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0047.png",
+      "bytes": 59597,
+      "sha256": "992a2225b2e2f65cb867fbf732a533498e318357a6563da1238bd5a979335778"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0048.png",
+      "bytes": 58944,
+      "sha256": "9b21d6d9961307ff4b09791cc86d099825f9d8ac51eccbae69f0b8ad78021db9"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0049.png",
+      "bytes": 58806,
+      "sha256": "36040d28f8325bc2d7a53af36d6398beaea8a3728932a181292892b31d882bbe"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0050.png",
+      "bytes": 59388,
+      "sha256": "c03c1a8af2f3e5c89425e593d793ed55ced7498dad5b561d5f272448b531d063"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0051.png",
+      "bytes": 59300,
+      "sha256": "6e17ff7ef23db9c36056c1510836b915e690f09ebe6cac1029fb04c48fc76f83"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0052.png",
+      "bytes": 59174,
+      "sha256": "1aa132521d37684fcd2af0b3c04cfc7a4f84372be951c10955472a8a96c2e707"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0053.png",
+      "bytes": 59410,
+      "sha256": "8cc32e232a717f1bacf61656ba7a9998d6e7b0f2093af20a7c7bc3538264ca1f"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0054.png",
+      "bytes": 59110,
+      "sha256": "99f5816a1e06975eec6ea417622d81e3fce7b3711186f2fa6334d167d35884f3"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0055.png",
+      "bytes": 59788,
+      "sha256": "b83ed7fa18d696bf80985c967bbb16b606f14f408b6aeba9ca70ec25c40a7fde"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0056.png",
+      "bytes": 59774,
+      "sha256": "b29098180da84157b854215b8ba4b9ccb28e0ead392e926087db2bc723ee2506"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0057.png",
+      "bytes": 60109,
+      "sha256": "9f448d9da0775ee2da69a75241247a4918e132d3c68ebd3fdb53c8045f11acbc"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0058.png",
+      "bytes": 60613,
+      "sha256": "a315fa10bfa62a80171abfe78689e903f71aaa14939414e2cb8942c23b126702"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0059.png",
+      "bytes": 60780,
+      "sha256": "23590e30b53b3944a1d956e55a22ed2206412e52638f6c4324daea9c0b64addb"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0060.png",
+      "bytes": 61042,
+      "sha256": "f4750dd854f966eab481eaca4af6e774621a116cc0463bd0d9118301dcb74749"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0061.png",
+      "bytes": 61189,
+      "sha256": "dd118db6073061439b68b821797acda90f1607efd247ebc4f164891b13784d3e"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0062.png",
+      "bytes": 60394,
+      "sha256": "0c7e3a6f493209bc2363741f78d9c09cb37d32be4db70a4f6f265144a70e43bd"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0063.png",
+      "bytes": 60381,
+      "sha256": "0786155aeee37e028656a5ea3d95a471ddf993999ef04d330552e6212a6bdc47"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0064.png",
+      "bytes": 60946,
+      "sha256": "0c1770ba2675525f12425d804caf89e1f6886f4af082a1354ca27f442f041da0"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0065.png",
+      "bytes": 61052,
+      "sha256": "cbd23b38a62e9859e17d397ffe87c053c8236bb43a87358950a446775f35fa38"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0066.png",
+      "bytes": 61049,
+      "sha256": "4c0c124c084f979a138e8202d393e240552c53a2f34d383aa247310b95295187"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0067.png",
+      "bytes": 60892,
+      "sha256": "8d4fb37d8351874151985ac703e917fd12a5c1acacc7d73835bbbd2832175e1b"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0068.png",
+      "bytes": 61553,
+      "sha256": "4681a848d371829e7af0b5ac12578074399c682e735a58692fd049dc59efa3cd"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0069.png",
+      "bytes": 61778,
+      "sha256": "5e5301a7f299bd280e02589a121b0db70abb0d86afbad8219c0a272fb86d8691"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0070.png",
+      "bytes": 61270,
+      "sha256": "c7df5fd14d42cb614710bb837e1b11fbfa52b218769d364127837ed82424d622"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0071.png",
+      "bytes": 61477,
+      "sha256": "987ef6bb5777ecd4c6d97275cce715fc6aa96c9e3f214a964aa419c94cea1028"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0072.png",
+      "bytes": 61346,
+      "sha256": "15ba468ebb4595a89378baffc116770dcf386838acb7206a6f00fcec0b659751"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0073.png",
+      "bytes": 61339,
+      "sha256": "ad27c72db212f277eb7d8dd76157279d88ae7f6829ec29c6fe36a190bb450768"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0074.png",
+      "bytes": 61290,
+      "sha256": "5fb0b308a67e9f8ead1180aa1efd82c9b038eb9accfb92e0d7ea3ebf39593681"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0075.png",
+      "bytes": 61201,
+      "sha256": "83f28679af04d58d1e9dcf82e28236edea6ebfe637d5198ea0fb335b5d8bb678"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0076.png",
+      "bytes": 60870,
+      "sha256": "88a04bd747659dfaaf9c28d82f6581614ce92bf4d125a94360135e8622cfbc47"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0077.png",
+      "bytes": 60848,
+      "sha256": "061f569cfe76499c5e3b7f111662ab2f6c277c0ca93d9c1caac2a14eb2099fdc"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0078.png",
+      "bytes": 60768,
+      "sha256": "ac67be568b3056bc3836a3adc7b75821b55169381777f7c64e0bb5e8a8030c4e"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0079.png",
+      "bytes": 60585,
+      "sha256": "9737ee0c226e48433b35cb90d6960adf6af3858557a3550dde4079a015c9a21a"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0080.png",
+      "bytes": 60673,
+      "sha256": "34a89f076825803a1b1656c5c9f27a462662f129b08a57b4e9100e4285d7bea0"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0081.png",
+      "bytes": 60666,
+      "sha256": "1a2d3b12bf2496a6d2ebc22d747b1250e93fba9a5e2edeaabc584f38b61a7593"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0082.png",
+      "bytes": 60508,
+      "sha256": "1263cb618edb6f1323ef8f1364ea1d994aca7c35bfb02673bbd5dfe0b03fc7e0"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0083.png",
+      "bytes": 60467,
+      "sha256": "2d673bad3efbe99e53ef05b1fcc7bbfec35b90f5b142f48698600ef9466dc37f"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0084.png",
+      "bytes": 60452,
+      "sha256": "bc578a1c9a4092a2b7dfb252381c8719d8170fc2ce8089548a2d0ad14e7e93a0"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0085.png",
+      "bytes": 59960,
+      "sha256": "d89f71c553eb7ea134e66bc6db124a484b737058b063df257c98f2412f7c1ad0"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0086.png",
+      "bytes": 60585,
+      "sha256": "44113d2a8f3b00e2c44371af2127225b7a75be2f51ba42deef3f87e12cb5fd5d"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0087.png",
+      "bytes": 60881,
+      "sha256": "f0633e770d5200fa0375ff881f78cdcc4746d69ebdc8753e5d5082fc3b463d90"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0088.png",
+      "bytes": 60713,
+      "sha256": "9b9b5ef6bb50cecb26cf34421c72f34d3faa04d7d8e61b35ab0937a356f5324b"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0089.png",
+      "bytes": 60983,
+      "sha256": "ebe5d91010fd4f7d9dee6c37e0713b46a9f66ac66bb0e1ab76f84092ca6e9f10"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0090.png",
+      "bytes": 61360,
+      "sha256": "cd9eb4153fad7911e67882870ab5a08272193b6c9d57121c968b72ff47e65860"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0091.png",
+      "bytes": 61162,
+      "sha256": "ddc2748dd4ef95d19e63bf1a1ce8295f8d75feed8713a7cb0980d1305d1c84a8"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0092.png",
+      "bytes": 61555,
+      "sha256": "ff819a5e9d971d5c22df082d8e33bf387ebb40cdeb90947e7946f427ba094cdb"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0093.png",
+      "bytes": 61989,
+      "sha256": "dc14e3a37c81a3b720ad52d234bcc2342db6c153bbc087487122d81c449a7e1e"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0094.png",
+      "bytes": 62308,
+      "sha256": "b576f57a2b3a286952200075787a3763aa566db6132578e12fef285b48cac99a"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0095.png",
+      "bytes": 62677,
+      "sha256": "e46aeac8b1ba55ccaff13c9151639c127b9e9667b8c7589c100a7a550ccacca4"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0096.png",
+      "bytes": 62806,
+      "sha256": "2740bb15e672ec2616d91f9cd4de428f1107a019328b06a51443c2b077375f8e"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0097.png",
+      "bytes": 62602,
+      "sha256": "40dd1f02814d4741a0e11b40b07d28c1979a3f3c583de06eecbe01b946cab461"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0098.png",
+      "bytes": 63157,
+      "sha256": "ad97240a35235fa93f01e39da4889e397dfb47e8c3c705ea7d5ec4966748783b"
+    },
+    {
+      "path": "tests/ground_truth/truth/clip_2/0099.png",
+      "bytes": 63241,
+      "sha256": "a96c0be423e7f94be0d35f876a1abeed7965073b8922a24444e35670a46578cf"
+    },
+    {
+      "path": "tests/ground_truth/visual_historical_manifest.json",
+      "bytes": 59440,
+      "sha256": "95be29756e320b9b800b7878834d1d263796077b0583991ab67612cb45cfb4ae"
+    },
+    {
+      "path": "tests/ground_truth/visual_samples.json",
+      "bytes": 2591,
+      "sha256": "1c6ed4b9a2f2d7a52fa549f25f6b94a377f072c02eee0ad83c1b6da9f958a6a3"
+    },
+    {
+      "path": "tests/ground_truth/voice_A.wav",
+      "bytes": 2304044,
+      "sha256": "af6765b9ccb1213c531a1e0ffcce345fe448f152742e7b38499e7259725ff706"
+    },
+    {
+      "path": "tests/ground_truth/voice_B.wav",
+      "bytes": 2304044,
+      "sha256": "964039988c011f2ccf598159853015a2e60e585dbe78c04c5af978ce2bbf683a"
+    },
+    {
+      "path": "tests/ground_truth/voice_C.wav",
+      "bytes": 2304044,
+      "sha256": "f3ad5c2a242a9fdf9577f7acb5a286de2f85963bdec8366cc754e46fa9f130e3"
+    }
+  ]
+}

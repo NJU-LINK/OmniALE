@@ -1,0 +1,32 @@
+{
+  "task_id": "mixed_ensemble_concert_qc",
+  "noncommercial": false,
+  "files": [
+    {
+      "path": "concert_cut.mp4",
+      "bytes": 115296068,
+      "sha256": "104c38a7421096e837c050ef0a8288b5ca2bdec1591730a0c5e9914017065f91",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "forensics.schema.json",
+      "bytes": 14223,
+      "sha256": "550450fd9b9a0ae278578d4a2d837e6828c58c8a6ce06fd40bfec86ee40d2e53",
+      "source": "repository"
+    },
+    {
+      "path": "format.md",
+      "bytes": 5187,
+      "sha256": "c89908b4fa243ff68353968b0794fac53d84e92f1ca0bf57817451cc34fb83cf",
+      "source": "repository"
+    },
+    {
+      "path": "players.schema.json",
+      "bytes": 1323,
+      "sha256": "8ad785adff4598263ad4fb1b7706939e36380a060d5c482504efa4333e85a6f0",
+      "source": "repository"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

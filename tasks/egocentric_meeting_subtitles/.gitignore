@@ -1,0 +1,11 @@
+# Local organizer cache and excluded review/solution content.
+/solution/
+/review_web/
+__pycache__/
+*.py[cod]
+/environment/materials/input/original.wav
+/environment/materials/input/source.mp4
+/environment/materials/input/speaker_A.jpg
+/environment/materials/input/speaker_B.jpg
+/environment/materials/input/speaker_C.jpg
+/environment/materials/input/speaker_D.jpg

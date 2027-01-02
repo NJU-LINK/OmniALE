@@ -1,0 +1,22 @@
+{
+  "task_id": "guitar_masked_note_recovery",
+  "read_only": [
+    "/workspace/instruction.md",
+    "/workspace/ENVIRONMENT.md",
+    "/workspace/materials",
+    "/models"
+  ],
+  "writable": [
+    "/workspace/work",
+    "/workspace/output"
+  ],
+  "host_only": [
+    "tests",
+    "solution",
+    "licenses",
+    "review_web",
+    "organizer",
+    "materials.json",
+    "task.toml"
+  ]
+}

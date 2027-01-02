@@ -1,0 +1,50 @@
+{
+  "task_id": "show_jumping_previs_sync",
+  "noncommercial": true,
+  "files": [
+    {
+      "path": "input/categories.json",
+      "bytes": 16075,
+      "sha256": "d3d64b39554555590a8f33a06e10b0b648c4abfb442c772b934eeb8fd42f46ee",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "input/entities.json",
+      "bytes": 762,
+      "sha256": "1cd5585c6ac75641994e3a43b9b89b32563d92afc78606ea87fb0863e5c9e80d",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "input/location_audio.wav",
+      "bytes": 40320078,
+      "sha256": "170b6a79a7dd9b5944f02801f2ac647ecf766c8cb397a8177e4f9b49e0ad30fa",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "input/reference.mp4",
+      "bytes": 15865361,
+      "sha256": "68cb960b682c34e4257673e37502e772014a1baddab842af114c45c378b05925",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "lib/pvtools.py",
+      "bytes": 15747,
+      "sha256": "739c1948743efdce6fad72fe70604bcf4656a5c5180612b068a097e978a6cb74",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "tools/render_previs.py",
+      "bytes": 19208,
+      "sha256": "0a2400b8ede22bfcd91148daa7c36a96fd200cb1d548eb8902762c67b8ab7ca5",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "tools/asr.py",
+      "bytes": 3860,
+      "sha256": "cd747847f22c68aa18044fa2d78fa8d96b30e264eee53b465d16af1763e1ac29",
+      "source": "authorized-cache"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

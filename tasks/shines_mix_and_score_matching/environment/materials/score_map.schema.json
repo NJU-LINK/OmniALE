@@ -1,0 +1,175 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Score fragment map",
+  "description": "Write each issued PNG basename exactly once in ascending order, from fragment-01.png through fragment-08.png.",
+  "type": "object",
+  "required": [
+    "fragment-01.png",
+    "fragment-02.png",
+    "fragment-03.png",
+    "fragment-04.png",
+    "fragment-05.png",
+    "fragment-06.png",
+    "fragment-07.png",
+    "fragment-08.png"
+  ],
+  "properties": {
+    "fragment-01.png": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/matched"
+        },
+        {
+          "$ref": "#/$defs/unmatched"
+        }
+      ]
+    },
+    "fragment-02.png": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/matched"
+        },
+        {
+          "$ref": "#/$defs/unmatched"
+        }
+      ]
+    },
+    "fragment-03.png": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/matched"
+        },
+        {
+          "$ref": "#/$defs/unmatched"
+        }
+      ]
+    },
+    "fragment-04.png": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/matched"
+        },
+        {
+          "$ref": "#/$defs/unmatched"
+        }
+      ]
+    },
+    "fragment-05.png": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/matched"
+        },
+        {
+          "$ref": "#/$defs/unmatched"
+        }
+      ]
+    },
+    "fragment-06.png": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/matched"
+        },
+        {
+          "$ref": "#/$defs/unmatched"
+        }
+      ]
+    },
+    "fragment-07.png": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/matched"
+        },
+        {
+          "$ref": "#/$defs/unmatched"
+        }
+      ]
+    },
+    "fragment-08.png": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/matched"
+        },
+        {
+          "$ref": "#/$defs/unmatched"
+        }
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "matched": {
+      "type": "object",
+      "required": [
+        "track_id",
+        "start_sec"
+      ],
+      "properties": {
+        "track_id": {
+          "enum": [
+            "Track_01",
+            "Track_02",
+            "Track_03",
+            "Track_04",
+            "Track_05",
+            "Track_06",
+            "Track_07",
+            "Track_08",
+            "Track_09",
+            "Track_10",
+            "Track_11",
+            "Track_12",
+            "Track_13",
+            "Track_14",
+            "Track_15",
+            "Track_16",
+            "Track_17",
+            "Track_18",
+            "Track_19",
+            "Track_20",
+            "Track_21",
+            "Track_22",
+            "Track_23",
+            "Track_24",
+            "Track_25",
+            "Track_26",
+            "Track_27",
+            "Track_28",
+            "Track_29",
+            "Track_30",
+            "Track_31",
+            "Track_32",
+            "Track_33",
+            "Track_34",
+            "Track_35",
+            "Track_36",
+            "Track_37",
+            "Track_38",
+            "Track_39",
+            "Track_40",
+            "Track_41",
+            "Track_42"
+          ]
+        },
+        "start_sec": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 286.95426,
+          "description": "Start of the first notated bar in seconds from project time zero."
+        }
+      },
+      "additionalProperties": false
+    },
+    "unmatched": {
+      "type": "object",
+      "required": [
+        "track_id"
+      ],
+      "properties": {
+        "track_id": {
+          "const": "unused"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

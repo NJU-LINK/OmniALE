@@ -1,0 +1,30 @@
+{
+  "task_id": "mid_lane_duel_analysis",
+  "version": "damage-taken-v1",
+  "delivery": {
+    "mode": "dashboard",
+    "required": [
+      "dashboard-base.mp4",
+      "damage_taken.json",
+      "commentary.json"
+    ],
+    "players": [
+      "changsheng",
+      "xiangyu"
+    ],
+    "reference_duration_s": 951.515215,
+    "media": {
+      "dashboard-base.mp4": {
+        "min_width": 1920,
+        "min_height": 1080,
+        "audio_required": true,
+        "duration_s": 951.515215,
+        "duration_tolerance_s": 0.25
+      }
+    },
+    "damage_players": [
+      "changsheng",
+      "xiangyu"
+    ]
+  }
+}

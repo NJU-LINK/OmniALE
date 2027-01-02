@@ -1,0 +1,14 @@
+task_id = "training_kitchen_acoustic_timeline"
+domain = "archive_retrieval_and_evidence_research"
+source_license = "CMU-MMAC Research Terms (Link & Fetch)"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Multi-Station Training Kitchen Off-Screen Activity Timeline Reconstruction"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "Board strokes, bowl work, packet handling and overlapping off-screen processes require the room recording. Door closures connect the local clocks to its time base."
+visual_necessity = "The silent views establish band identities, handovers, door travel and the movements of participants who can leave a refrigerator open. Leg bands and upper-body motion link overlapping sounds to operators across two-person exchanges. The room recording is mono."

@@ -1,0 +1,43 @@
+{
+ "class_rule": {
+  "file": "tools/v51_text_r1/class_map_v51r1.json",
+  "code": "tools/v51_text_r1/classes.py",
+  "replaces": "thresholds.json layout_credit 'fact score x min class credit of its elements (5.0.9 Credit: exact 1, similar 0.75)': the class credit is now classes.credit(GT element labels, model class); the 'fact score x min class credit' product is unchanged"
+ },
+ "matching": {
+  "objective_blocks": [
+   "L1",
+   "R1",
+   "S1",
+   "S2",
+   "S3"
+  ],
+  "cardinality_first": "a correspondence assigns as many unnamed GT elements as the candidate rules allow (maximum cardinality: an element is left out only when every candidate it could take is needed by another element), then maximises the objective; remaining ties by the summed class credit (weight tie_eps), then by index order",
+  "solver": "multi-start local search alternated with iterated exact assignment. Assignment step: gain G[u, c] = the objective of the facts that hold GT element u, with u -> model candidate c and every other element at the current correspondence (a fact whose other member currently holds c counts 0); next correspondence = the exact maximum-weight assignment of G + tie_eps x credit (cardinality first; assign.max_weight), accepted when (cardinality, objective) increases, otherwise each alternating path / cycle of the change (current -> proposed) is tried on its own and the best improving one is accepted; repeated until nothing improves or max_iter. Polish: below. Round = assignment steps then polish ('assign_first') or polish then assignment steps ('polish_first'); rounds repeat until one improves nothing or max_iter rounds. Run from each start in each order (4 runs); keep the best (cardinality, objective), ties -> the first in the order empty/assign_first, empty/polish_first, class_only/assign_first, class_only/polish_first. Every accepted change increases (cardinality, objective), so it terminates.",
+  "starts": {
+   "empty": "no unnamed element assigned, so the first G holds only facts anchored on named bodies and entity apexes",
+   "class_only": "the maximum-weight assignment of the class credit (the r0 initial assignment)",
+   "_doc": "each start is refined by the rounds above"
+  },
+  "keep": "the run (start x order) with the largest (cardinality, objective); ties -> the first in the order given in solver",
+  "max_iter": 50,
+  "tie_eps": 1e-06,
+  "improve_tol": 1e-12,
+  "assignment": "tools/v51_text_r1/assign.py: exact rectangular linear assignment by shortest augmenting paths (Jonker-Volgenant form as in Crouse 2016 / scipy linear_sum_assignment), numpy only, the same code on every host (scipy is not needed; where it is installed U2 checks agreement with scipy.optimize.linear_sum_assignment)",
+  "replaces": "r0 matching: Hungarian init on 1 - credit (pvscore5 geom.hungarian, which silently falls back to a greedy pair sort when scipy is missing), then first-improvement move / swap sweeps (max_passes 6) and 2 random greedy restarts (seeded); objective L1 + L2 + S + R1",
+  "no_seed": "the r1 matcher is deterministic (no random restart); thresholds.json matching.seed / restarts / max_passes are not used. The 3D chance (thresholds.json chance_3d: 200 joint geometry permutations within model spaces, seed 0) is unchanged and re-runs this matcher on every permutation, as design 4 asks",
+  "polish": {
+   "max_passes": 20,
+   "rule": "elements in index order; each takes its best improving single change: move to a free candidate, or swap with the element that holds the candidate (the holder takes u's old candidate when its class credit allows, else it is left out; a change that lowers the cardinality is never taken); (cardinality, objective) compared lexicographically (improve_tol); sweeps until one changes nothing or max_passes"
+  },
+  "_max_iter_doc": "max_iter bounds both the rounds and the assignment steps inside one round",
+  "orders": [
+   "assign_first",
+   "polish_first"
+  ]
+ },
+ "outputs": {
+  "dir": "data/v51_text_r1",
+  "results": "results.json: the r0 results.json layout (scores / reports_5_0_9 / T5_lite / model_order / tests); added keys documented in data/v51_text_r1/README.md"
+ }
+}

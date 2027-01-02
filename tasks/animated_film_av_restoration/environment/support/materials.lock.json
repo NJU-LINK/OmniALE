@@ -1,0 +1,136 @@
+{
+  "task_id": "animated_film_av_restoration",
+  "case_number": "15",
+  "source_acquisition_by": "environment/support",
+  "files": [
+    {
+      "path": "input/damaged.mkv",
+      "package_path": "environment/materials/input/damaged.mkv",
+      "bytes": 292558074,
+      "sha256": "51e92061e5f9342cb66f4fa476245f2722df4bb368b4413ac4940ebcbb2698fe",
+      "phase": 1,
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "ffv1",
+            "codec_type": "video",
+            "width": 640,
+            "height": 338,
+            "avg_frame_rate": "24/1"
+          }
+        ],
+        "format": {
+          "duration": "26.000000",
+          "filename": "environment/materials/input/damaged.mkv"
+        }
+      }
+    },
+    {
+      "path": "input/damaged_av.mkv",
+      "package_path": "environment/materials/input/damaged_av.mkv",
+      "bytes": 297558870,
+      "sha256": "f0217d4410e845854853459f04ab1122d067c525d9ea4f32debfa4903246b1fb",
+      "phase": 1,
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "ffv1",
+            "codec_type": "video",
+            "width": 640,
+            "height": 338,
+            "avg_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "pcm_s16le",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "avg_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "duration": "26.000000",
+          "filename": "environment/materials/input/damaged_av.mkv"
+        }
+      }
+    },
+    {
+      "path": "input/music_damaged.wav",
+      "package_path": "environment/materials/input/music_damaged.wav",
+      "bytes": 4992044,
+      "sha256": "b7faa9c45b06c0b42321ae1c033da0dbe8e1a5ffe85b4b920236263f3fd26a06",
+      "phase": 1,
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "pcm_s16le",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "avg_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "duration": "26.000000",
+          "filename": "environment/materials/input/music_damaged.wav"
+        }
+      }
+    },
+    {
+      "path": "output_schema.json",
+      "package_path": "environment/materials/output_schema.json",
+      "bytes": 1222,
+      "sha256": "2b3cf09c928cc157c5f268c6fdf5f1049f92f28c7b4b13b3f0143d20a6f434c5",
+      "phase": 1
+    },
+    {
+      "path": "project_schema.json",
+      "package_path": "environment/materials/project_schema.json",
+      "bytes": 774,
+      "sha256": "d71898d0b7c5cd22074cd801332d5b04a2ec5c400d511f8e000c88c1495bd98c",
+      "phase": 1
+    },
+    {
+      "path": "replay.py",
+      "package_path": "environment/materials/replay.py",
+      "bytes": 1215,
+      "sha256": "79cafdca5736a1d904d5fe97ac325c4d6e9c6ad131695b366498d6ef48eba289",
+      "phase": 1
+    },
+    {
+      "path": "report_schema.json",
+      "package_path": "environment/materials/report_schema.json",
+      "bytes": 1226,
+      "sha256": "97ea94c67e7041981790226eaff4b91b43b048a46aaa9b48ac9d449e81eaacb8",
+      "phase": 1
+    },
+    {
+      "path": "version.json",
+      "package_path": "environment/materials/version.json",
+      "bytes": 111,
+      "sha256": "dc60de4bf8695fe8749104018432ffd279fd885d97f553472d62a6fe6495ea18",
+      "phase": 1
+    },
+    {
+      "path": "MATERIALS.md",
+      "package_path": "environment/materials/MATERIALS.md",
+      "bytes": 545,
+      "sha256": "78e57727faa31b461f7e20100a8203041a7faacdadcabdbdfc42ba86b936ab5c",
+      "phase": 1
+    },
+    {
+      "path": "audio_report.schema.json",
+      "package_path": "environment/materials/audio_report.schema.json",
+      "bytes": 896,
+      "sha256": "2e04654a862c80fa75b5afbfa0ccabbc352f32dde5797c0425c2ec7c7349cc90",
+      "phase": 1
+    }
+  ]
+}

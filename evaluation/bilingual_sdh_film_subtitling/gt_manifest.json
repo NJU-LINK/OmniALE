@@ -1,0 +1,16 @@
+{
+  "task_id": "bilingual_sdh_film_subtitling",
+  "rubric_version": "sdh-v4",
+  "binary_assets": [],
+  "text_assets": [
+    {
+      "path": "gt/gt_sdh_v4.json",
+      "bytes": 95555,
+      "sha256": "03f89004860ee34f05c52a1b79bc04b4cb4118642247b0fe4224aa9a81be0655"
+    }
+  ],
+  "judge_cache": {
+    "path": "gt/judge_cache",
+    "note": "Populated locally on demand via GEMINI_API_KEY (gemini-helium HIGH); not committed to Git."
+  }
+}

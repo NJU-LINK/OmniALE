@@ -1,0 +1,27 @@
+{
+  "task_id": "panoramic_soundscape_workbench",
+  "delivery": {
+    "required": [
+      "index.html",
+      "events.json",
+      "reviews.json",
+      "evidence.md"
+    ],
+    "mode": "roomsound",
+    "json_keys": {
+      "events.json": [
+        "version",
+        "events"
+      ]
+    }
+  },
+  "evaluation": {
+    "rubric_version": "roomsound-v5-seld-primary-gemini4",
+    "pass_rate_reported": false,
+    "layer0_hard_gate": "Implementation < 24/48 scores zero. Otherwise multiply the subtotal by implementation/48.",
+    "objective_share": "95%",
+    "judge_share": "5%",
+    "judge_protocol": "Four binary evidence and usability checks; ten review bookmarks are scored by code.",
+    "benchmark_alignment": "Transient macro F1 (six classes) 15, location F1 at 25 degrees 25, episodes 15, identity 20, review semantics 20, evidence 5."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "task_id": "ensemble_dialogue_animation",
+  "delivery": {
+    "required": [
+      "scene.blend",
+      "film.mp4"
+    ],
+    "allow_equal_srt_endpoints": true,
+    "mode": "ensemble_dialogue_animation",
+    "media": {
+      "film.mp4": {
+        "video": {
+          "width": 1280,
+          "height": 640
+        }
+      }
+    }
+  }
+}

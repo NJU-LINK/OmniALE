@@ -1,0 +1,240 @@
+{
+  "status": "reviewed",
+  "task_id": "dual_mix_mandarin_dubbing",
+  "required_outputs": [
+    "dub_zh.mp4",
+    "mix.wav",
+    "subtitles_zh.srt",
+    "subtitles_en.srt",
+    "bilingual.ass",
+    "speakers.json",
+    "translation_plan.json",
+    "rebuild.json",
+    "README.md",
+    "effects_track.wav",
+    "mobile_mix.wav",
+    "mix_config.json",
+    "continuity_ledger.json",
+    "transcript_en.txt",
+    "transcript_zh.txt",
+    "source_events.json",
+    "voice_provenance.json"
+  ],
+  "known_false_penalties": "Review 32 ms M&E alignment, lines split across windows and proper name spelling. Allow equivalent translations. Listen to the actual role stems for intelligibility so transcript errors do not penalize comprehension, translation and audio together.",
+  "score_weights_frozen": true,
+  "calibration": [
+    "reference",
+    "shifted_or_incomplete",
+    "single_modality_or_empty",
+    "human_judge_agreement_if_used"
+  ],
+  "case_number": "09",
+  "admission_state": "reviewed",
+  "version": "dub16-window-content-v3",
+  "pass_criteria": {
+    "summary": "Continuous 0-100 scoring; no binary pass decision.",
+    "rationale": "The cinema and mobile releases must preserve dialogue meaning and character continuity."
+  },
+  "media_contracts": {
+    "dub_zh.mp4": {
+      "duration": 525,
+      "audio": true,
+      "tolerance": 0.2
+    }
+  },
+  "layers": {
+    "L0": {
+      "required_files": [
+        "dub_zh.mp4",
+        "mix.wav",
+        "subtitles_zh.srt",
+        "subtitles_en.srt",
+        "bilingual.ass",
+        "speakers.json",
+        "translation_plan.json",
+        "rebuild.json",
+        "README.md",
+        "effects_track.wav",
+        "mobile_mix.wav",
+        "mix_config.json",
+        "continuity_ledger.json",
+        "transcript_en.txt",
+        "transcript_zh.txt",
+        "source_events.json",
+        "voice_provenance.json"
+      ],
+      "published_media_contract": {
+        "dub_zh.mp4": {
+          "duration": 525,
+          "audio": true,
+          "tolerance": 0.2
+        }
+      },
+      "release_streams": [
+        "visible cinema picture",
+        "non-silent cinema soundtrack"
+      ]
+    },
+    "L1": {
+      "target": "CAM++ dubbed voice consistency and distinction, bilingual CAM++ voice fidelity, and ten technical measurement groups.",
+      "source": "tests/judge_prompts/voice_policy.json"
+    },
+    "L2": {
+      "judge_protocol": "One verdict per checklist item with cited audiovisual evidence. The host verifies complete evidence and computes the final score automatically.",
+      "model_version": "gemini-helium",
+      "answer_type": "yes_no",
+      "checklist_path": "tests/judge_prompts/checklist.json",
+      "item_count": 227,
+      "scored_perceptual_count": 217,
+      "technical_receipt_review_count": 10,
+      "listed_item_count": 235,
+      "votes": 1,
+      "thinking_level": "HIGH"
+    }
+  },
+  "remaining_evidence": [
+    "The cinema and mobile releases must preserve dialogue meaning and character continuity.",
+    "Independent audiovisual review with bound observations",
+    "Reference, degraded and single-modality calibration in the formal runtime",
+    "A/B threshold sign-off",
+    "Independently reviewed same-film English voice references for the fixed source-role roster."
+  ],
+  "decision_conditions": [
+    {
+      "id": "task_specific_acceptance",
+      "op": "verified",
+      "meaning": "Total ≥80, intact picture and verified offline rebuild, no critical untranslated line, speaker or polarity reversal, double speech, lost key effect or missing mobile voice."
+    },
+    {
+      "id": "offline_integrity",
+      "op": "verified",
+      "meaning": "All required isolated rebuild and runtime integrity checks completed according to the task."
+    },
+    {
+      "id": "calibration",
+      "op": "verified",
+      "meaning": "The frozen objective and perceptual thresholds passed the documented reference, negative and independent-review calibration."
+    },
+    {
+      "id": "total_score",
+      "op": "ge",
+      "minimum": 80
+    }
+  ],
+  "implementation_status": "Independent review receipts exist for the source windows. The source review does not certify formal calibration or an A/B threshold. Offline rebuild counts toward required_and_decodable.",
+  "binary_review_version": "dub16-window-content-v3",
+  "binary_checklist_path": "tests/judge_prompts/checklist.json",
+  "binary_score_binding": "Evidence per checklist item and host-owned CAM++ and measured technical gates. The evaluator derives the total.",
+  "scoring": {
+    "weights": {
+      "planned": 15,
+      "actual": 15,
+      "voice": 25,
+      "performance": 25,
+      "mix": 10,
+      "technical": 10
+    },
+    "scored_items_by_group": {
+      "planned": 69,
+      "actual": 69,
+      "performance": 16,
+      "mix": 16,
+      "technical": 10
+    },
+    "source_events": 73,
+    "precision_groups": 16,
+    "technical_groups": {
+      "required_and_decodable": [
+        "required_files",
+        "v3_required_files",
+        "decodable_files",
+        "real_av_output",
+        "offline_rebuild"
+      ],
+      "picture": [
+        "video_format",
+        "source_frame_sequence"
+      ],
+      "timeline": [
+        "duration"
+      ],
+      "subtitle_file_consistency": [
+        "cue_bounds_bilingual.ass",
+        "bilingual_format_equivalence",
+        "plan_subtitle_text",
+        "subtitle_layout"
+      ],
+      "effect_track_integrity": [
+        "effects_source"
+      ],
+      "stem_sum_and_output": [
+        "mix_stem_sum",
+        "mix_matches_video",
+        "cinema_stereo_mix_matches_video"
+      ],
+      "mobile_derivation": [
+        "mobile_derivation"
+      ],
+      "mobile_loudness": [
+        "mobile_loudness"
+      ],
+      "cinema_loudness": [
+        "cinema_true_peak",
+        "cinema_integrated_loudness",
+        "mix_true_peak",
+        "mix_integrated_loudness"
+      ],
+      "event_and_role_track_structure": [
+        "source_event_accounting",
+        "speaker_inventory",
+        "role_tracks",
+        "role_voice_inside_plan"
+      ]
+    },
+    "score_formula": "planned + actual + 15*(consistency/6)*(distinction/4) + 10*voice_fidelity + performance + mix + technical",
+    "unresolved_credit": "Every checklist observation requires an explicit Boolean decision. A missing verdict never receives midpoint credit.",
+    "missing_voice_measurement": "Use the lower endpoint of each valid consistency and distinction interval. Missing CAM++ data or a failed judge request does not earn credit.",
+    "certification_inputs": {
+      "judge_prompts/checklist.json": "4446e942c2b69783bcae26fa11baa960d97acf88f5e1594f3be28f481e8c27a0",
+      "judge_prompts/precision_groups.json": "5bf056af7e8509ca45d388eb3693feb8180038f7eb4dcf37ad15475ed3655db7",
+      "judge_prompts/voice_policy.json": "b426fe740cef166c5f089b361ef455b932ca40f33934cbf9c5976a1d43dc1c79",
+      "dub16_scoring.py": "68abab5f34326b15b9b9c9df2de9d220120b2c0179f6e7844416d9a13114c9ab",
+      "measure_voice_fidelity.py": "dc9fa672d2e15409532e203d513faeee1cdd4deca741fbf4f52df1daa9a1cf61"
+    },
+    "voice_fidelity": {
+      "continuity_points": 15,
+      "points": 10,
+      "model": "iic/speech_campplus_sv_zh_en_16k-common_advanced",
+      "model_sha256": "92f29b94e6948786a26778c9e302525d185bb08c8b9f5252ed98776902840199",
+      "source_sha256": "f29f9ca0bb630cbc6e465b0e3202999212dfa03765f666b64f1f62248945c51c",
+      "reference_path": "ground_truth/voice_fidelity_references.json",
+      "reference_state": "verified",
+      "aggregation": "equal source role mean of (1 + median all English–Mandarin window cosine similarities) / 2",
+      "missing_dub_credit": 0,
+      "source_media_path": "environment/materials/input/source.mp4",
+      "audible_midpoint_credit": 0.5,
+      "unresolved_policy": "Only for audible Mandarin plausibly attributable in the release, with a cited host window and fewer than two reliable probes, assign that role the midpoint 0.5. Confirmed omissions get 0; otherwise require measured fidelity. Keep the fixed role denominator. Never impute technical failures."
+    },
+    "reference_mapping": "tests/ground_truth/dialogue_slot_map.json",
+    "gate_effect": "Dialogue meaning, effects and visual speaker attribution are scored per item; delivery gates apply independently.",
+    "historical_source_slots": 73,
+    "translation_scoring_slots": 69,
+    "excluded_translation_slots": [
+      "S025",
+      "S027",
+      "S067",
+      "S068"
+    ],
+    "window_review": {
+      "mix": {
+        "points": 3,
+        "items": 3
+      },
+      "performance": {
+        "points": 5,
+        "items": 44
+      }
+    }
+  },
+  "scoring_revision": "dub16-window-content-v3"
+}

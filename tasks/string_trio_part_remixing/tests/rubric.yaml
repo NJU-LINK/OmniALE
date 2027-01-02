@@ -1,0 +1,46 @@
+{
+  "status": "reviewed",
+  "task_id": "string_trio_part_remixing",
+  "scoring_revision": "urmp-additive-v2",
+  "passed": null,
+  "layers": {
+    "L0": {
+      "require_picture_audio": true,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_sample_rate": 48000,
+      "stream_duration_tolerance_s": 0.08,
+      "audio_video_start_tolerance_s": 0.04,
+      "picture_proxy": {
+        "fps": 3,
+        "size": [
+          128,
+          72
+        ],
+        "rmse_p99_max": 6,
+        "rmse_max": 18
+      }
+    },
+    "L1": {
+      "output_aggregation": "mean, all three outputs",
+      "edit_sdr_points": 60,
+      "edit_sdr_zero_db": 0,
+      "edit_sdr_full_db": 22,
+      "whole_gain_points": 25,
+      "local_gain_points": 15,
+      "gain_full_db": 0.35,
+      "gain_zero_db": 1.5,
+      "removal_full_db": -36,
+      "removal_zero_db": -14,
+      "local_window_s": 2,
+      "local_min_energy": 1,
+      "local_max_gram_condition": 150,
+      "component_aggregation": "Per channel: add edit SDR (60), whole-track gain (25) and local gain (15) before rounding. Nonpositive edit SDR earns zero edit points only. Use the lower channel score for stereo."
+    },
+    "L2": {
+      "score_weight": 0,
+      "human_judge_agreement": "N/A for deterministic score"
+    }
+  },
+  "score_weights_frozen": true
+}

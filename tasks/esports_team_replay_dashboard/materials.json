@@ -1,0 +1,68 @@
+{
+  "task_id": "esports_team_replay_dashboard",
+  "files": [
+    {
+      "path": "xuanran.mp4",
+      "source": "authorized-cache",
+      "bytes": 120435310,
+      "sha256": "a891b1e2fe2f24fbc8a1d3bdacdfb5f88424e7f43736b762bb85fe2c9332073f"
+    },
+    {
+      "path": "zhongyi.mp4",
+      "source": "authorized-cache",
+      "bytes": 120608543,
+      "sha256": "b3b9010364c497082030aa9c74ea8553cd202423061509ca71a7a09bca5a5903"
+    },
+    {
+      "path": "changsheng.mp4",
+      "source": "authorized-cache",
+      "bytes": 121049253,
+      "sha256": "5e28fae30e10c4e227324bce34662c2632ce1ca479deb7a27ebc3d51c81d9466"
+    },
+    {
+      "path": "yinuo.mp4",
+      "source": "authorized-cache",
+      "bytes": 121052014,
+      "sha256": "a629e7817eddbbaca742738dc7a20955e836a2d8728abfa2ef622e80e92759d7"
+    },
+    {
+      "path": "dashuai.mp4",
+      "source": "authorized-cache",
+      "bytes": 121258104,
+      "sha256": "1ba8cbd64df8425f0d639e05986da212d610bc40f14b0ac6e13446b66c6f7e54"
+    },
+    {
+      "path": "commentary.m4a",
+      "source": "authorized-cache",
+      "bytes": 41179446,
+      "sha256": "884d811c757586cc05dfe3c9ae3f33bb107332cabfcd6bb31bcdb02f0725f3a4"
+    },
+    {
+      "path": "av_overlays.py",
+      "source": "repository",
+      "bytes": 16177,
+      "sha256": "8370c893dad4c6f9274ecab0490a3f73c6328d7c4e81bf4b7c061cb1eda8e215"
+    },
+    {
+      "path": "commentary.schema.json",
+      "source": "repository",
+      "bytes": 15441,
+      "sha256": "60068ae2efbd4b4b872a65e681e419c4d32485cfbc16eff2f85da84cd451f140"
+    },
+    {
+      "path": "format.md",
+      "source": "repository",
+      "bytes": 2959,
+      "sha256": "b4d2688d1f1b29830904d072874af9e9282f108d2c90de7e2d26348fbc5cc60d"
+    },
+    {
+      "path": "game-vocabulary.json",
+      "source": "repository",
+      "bytes": 6573,
+      "sha256": "2a7774088fd59012c30c85eba353e17d44ac8bc7f5cc967bf8a3bf7294f50d99"
+    }
+  ],
+  "material_root": "/workspace/materials",
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

@@ -1,0 +1,7 @@
+/environment/materials/media/
+/tests/ground_truth/*.json
+!/tests/ground_truth/events.json
+/review_web/review_decisions*.json
+/review_web/*.local.html
+/solution/reference/*.json
+/results/

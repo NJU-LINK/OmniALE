@@ -1,0 +1,109 @@
+{
+  "version": "1.0",
+  "case_id": "av-target-dialogue-rescue",
+  "clips": [
+    {
+      "id": "A",
+      "duration_seconds": 60,
+      "samples": 2880000,
+      "samplerate": 48000,
+      "array_channels": 6,
+      "video_frames": 1200,
+      "fps": 20,
+      "video_width": 1920,
+      "video_height": 1080,
+      "target_image_time_seconds": 20.0,
+      "files": [
+        {
+          "path": "input/A/array.wav",
+          "bytes": 69120044,
+          "sha256": "7a31a1ad9a972f62520cb0a23a4c83bd1159a8d237f25682559a0dcb56bed221"
+        },
+        {
+          "path": "input/A/monitor.wav",
+          "bytes": 11520080,
+          "sha256": "1222ce292406ac102d6d2ff860b904d3c02710ceeff98d4f872b2f51ce1ec1f3"
+        },
+        {
+          "path": "input/A/scene.mp4",
+          "bytes": 81767110,
+          "sha256": "c713e0432eee51734ffbd99c1cda694feb87238a1f5adcdefb02a20be656cbe7"
+        },
+        {
+          "path": "input/A/target.png",
+          "bytes": 1606105,
+          "sha256": "104c20394b1a76f3fdbcea650a004dc0c1ff1c6cf0f63631ac0260b850372046"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "duration_seconds": 60,
+      "samples": 2880000,
+      "samplerate": 48000,
+      "array_channels": 6,
+      "video_frames": 1200,
+      "fps": 20,
+      "video_width": 1920,
+      "video_height": 1080,
+      "target_image_time_seconds": 5.0,
+      "files": [
+        {
+          "path": "input/B/array.wav",
+          "bytes": 69120044,
+          "sha256": "45e9165253a38eaa90bae56550d192e135f3c21a52ab704462d7618cfb76ce58"
+        },
+        {
+          "path": "input/B/monitor.wav",
+          "bytes": 11520080,
+          "sha256": "7593d2f5fc2e32312d98cdfa707c33fc35673a1a506aaaee019456c7f4dddbf5"
+        },
+        {
+          "path": "input/B/scene.mp4",
+          "bytes": 90497593,
+          "sha256": "2acf2fb85df74cfbbfe5c6af1b2f5a3ed4e5ef272cd526ebfac8ff862f1e85ce"
+        },
+        {
+          "path": "input/B/target.png",
+          "bytes": 1559423,
+          "sha256": "9a4e47c35d5011651f931c4f44d7c5f702cc4c7de059a79e98d1c9ec4cc2afb0"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "duration_seconds": 60,
+      "samples": 2880000,
+      "samplerate": 48000,
+      "array_channels": 6,
+      "video_frames": 1200,
+      "fps": 20,
+      "video_width": 1920,
+      "video_height": 1080,
+      "target_image_time_seconds": 46.0,
+      "files": [
+        {
+          "path": "input/C/array.wav",
+          "bytes": 69120044,
+          "sha256": "015405b534b26047cd7343828b6f54bd152cbd3f8456215c22960e2c8d4db5a2"
+        },
+        {
+          "path": "input/C/monitor.wav",
+          "bytes": 11520080,
+          "sha256": "46e6c53202cca3d175976aad70a3f44fb1cfe6a17bd88c071a3590dd58b55620"
+        },
+        {
+          "path": "input/C/scene.mp4",
+          "bytes": 91837281,
+          "sha256": "faf4d3aba15d3e104a2b068aa3a8ce9cd0a405ba6769db3bb9c9b4f217fa19ad"
+        },
+        {
+          "path": "input/C/target.png",
+          "bytes": 1577327,
+          "sha256": "6473d2f950d9b9a98727c588185648954b7fa11e10088d122d54e925e5775a19"
+        }
+      ]
+    }
+  ],
+  "license": "CC BY-NC 4.0"
+}

@@ -1,0 +1,92 @@
+{
+  "status": "reviewed",
+  "task_id": "overlapping_meeting_subtitles",
+  "required_outputs": [
+    "interview.ass",
+    "interview.srt",
+    "preview.mp4",
+    "alignment.json",
+    "rebuild.json",
+    "README.md"
+  ],
+  "known_false_penalties": "Test repeated identical utterances, technical SRT splits across speakers and very short replies. Accept equivalent splits, merges and small timing differences allowed by the task.",
+  "score_weights_frozen": true,
+  "calibration": [
+    "reference",
+    "shifted_or_incomplete",
+    "single_modality_or_empty",
+    "human_judge_agreement_if_used"
+  ],
+  "case_number": "12",
+  "admission_state": "reviewed",
+  "version": "round1-final",
+  "media_contracts": {
+    "preview.mp4": {
+      "audio": true,
+      "duration": 259.48,
+      "tolerance": 0.08,
+      "width": 704,
+      "height": 576,
+      "frames": 6487
+    }
+  },
+  "layers": {
+    "L0": {
+      "required_files": [
+        "interview.ass",
+        "interview.srt",
+        "preview.mp4",
+        "alignment.json",
+        "rebuild.json",
+        "README.md"
+      ],
+      "published_media_contract": {
+        "preview.mp4": {
+          "audio": true,
+          "duration": 259.48,
+          "tolerance": 0.08,
+          "width": 704,
+          "height": 576,
+          "frames": 6487
+        }
+      }
+    },
+    "L1": {
+      "target": "Role and timestamp alignment, overlap, format/mapping, preview audio correlation",
+      "source": "tests/source_contract/rules.json"
+    },
+    "L2": {
+      "judge_protocol": "blind, single review, no voting aggregation, temperature 0",
+      "model_version": "gemini-helium",
+      "answer_type": "yes_no",
+      "checklist_path": "tests/judge_prompts/checklist.json",
+      "item_count": 7,
+      "votes": 1,
+      "thinking_level": "HIGH"
+    }
+  },
+  "remaining_evidence": [
+    "The caption handoff must retain words, speaker assignment, reading time and original media.",
+    "Independent audiovisual review with bound observations",
+    "Reference, degraded and single-modality calibration in the formal runtime",
+    "A/B threshold sign-off"
+  ],
+  "implementation_status": "Run original ASS/SRT word, speaker, overlap and equivalence metrics. Check AMI frame count, resolution, duration and audio.",
+  "binary_review_version": "atomic-yes-no-v1",
+  "binary_checklist_path": "tests/judge_prompts/checklist.json",
+  "binary_score_binding": "Host-signed objective measurements where existing scorer has no metric, evaluated from fixed checklists. Checklist digest is mandatory.",
+  "pass_policy": "not_defined_per_specification",
+  "legacy_implementation": "tests/evaluator_legacy.py",
+  "legacy_rubric": "tests/legacy_rubric.json",
+  "policy_note": "Continuous scoring and technical gates are retained. Legacy pass diagnostics are non-authoritative. Human and clean-container evidence remain as recorded.",
+  "reviewed_scoring": {
+    "objective": "Score ASS and SRT separately out of 80 and take their mean. Plain text and visible timing consistency across formats are worth 10 points. If only one format has usable cues, score that format alone (at most 40 points), with zero cross-format and preview credit and no readability review. Neither format usable is a hard failure.",
+    "readability": 10,
+    "zero_weight_gates": [
+      "12-audio-1",
+      "12-visual-1",
+      "12-visual-2"
+    ]
+  },
+  "delivery_contract_revision": "v2-portrait-display-contract"
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "camera_trap_event_audit",
+  "delivery": {
+    "required": [
+      "event_audit.json",
+      "query_results.json"
+    ],
+    "mode": "camera_trap_event_audit",
+    "json_roots": {
+      "event_audit.json": "array",
+      "query_results.json": "array"
+    }
+  },
+  "evaluation": {
+    "rubric_version": "camera_trap_event_audit",
+    "layer0_hard_gate": "Both required files must be readable UTF-8 JSON arrays. A leading BOM is accepted. If either file is missing, cannot be parsed, or has the wrong root type, the entire task scores zero.",
+    "objective_share": "100%",
+    "judge_share": "0%",
+    "judge_protocol": "The event ledger is worth 70 points and retrieval is worth 30. Unique, content-correct IDs retain credit according to the longest increasing subsequence of issued IDs. Each unissued extra record deducts one record’s worth of credit in its table.",
+    "benchmark_alignment": "Follows CoMET-Bench checks for retrieval intervals, omissions and false positives. Each query requires all matches and verifiable evidence, accepting equivalent evidence combinations permitted by the task.",
+    "post_score_integrity_review": "If an integrity violation is confirmed, the final score is set to zero and the original content-scoring receipt is retained."
+  }
+}

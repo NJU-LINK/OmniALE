@@ -1,0 +1,13 @@
+task_id = "cart_assembly_manual"
+title = "Industrial Cart Assembly Review and Illustrated Troubleshooting Manual"
+domain = "enterprise_collaboration_and_digital_work"
+source_license = "CDLA-Permissive-2.0"
+sensory_tag = "asr_signal_solvable"
+docker_image = "omniale:v1.0"
+requires_gui = true
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Recover spoken corrections, added requirements and the difference between an instruction and completion."
+visual_necessity = "Identify parts and orientation, distinguish attempts from completion, and follow error/correction responses."

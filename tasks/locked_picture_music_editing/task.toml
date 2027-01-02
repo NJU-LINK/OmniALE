@@ -1,0 +1,18 @@
+task_id = "locked_picture_music_editing"
+domain = "music_production_and_performance"
+source_license = "CC BY 4.0 / CC BY 3.0"
+sensory_tag = "cross_software_production"
+docker_image = "omniale:v1.0"
+requires_gui = true
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Locked-Picture Action Comedy Multitrack Music Re-Editing and Sync"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Hear musical intent, intensity, phrasing, tails and workable edit points"
+visual_necessity = "Identify story turns in the complete locked picture"
+
+[pass_criteria]
+status = "score_only"
+summary = "Check native replay and frame identity on the complete locked film. Code awards all 100 points for plot turns, musical roles, deliberate gaps, and audible changes aligned by IoU."
+rationale = "A complete submission is required to assess task quality. The score is reported without a separate pass threshold."

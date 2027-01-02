@@ -1,0 +1,14 @@
+{
+  "task_id": "regional_folktale_localization",
+  "noncommercial": false,
+  "files": [
+    {
+      "path": "input/rough_cut.mp4",
+      "bytes": 46240924,
+      "sha256": "5bb7589de8c5286e879a53fff3dd31544c108b76c2a7f690bd914d5326bb788f",
+      "source": "authorized-cache"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

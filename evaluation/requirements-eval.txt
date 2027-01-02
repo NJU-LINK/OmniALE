@@ -1,0 +1,36 @@
+# Shared evaluation dependencies for 15 tasks (EXCLUDING vocal_arrangement_and_music_video).
+# IMPORTANT: Do NOT install torch / transformers / audiobox-aesthetics into this venv!
+# transformers==4.57.6 requires huggingface-hub<1.0, which conflicts with the agent lock
+# (huggingface-hub==2.5.0) and faster-whisper==1.2.0 requires av<19 (av==18.0.0).
+# For vocal_arrangement_and_music_video, create a SEPARATE venv using:
+#   pip install -r evaluation/vocal_arrangement_and_music_video/requirements.txt
+# For roomsound, also install the Node.js playwright package (`npm install playwright`).
+# Full conflict & version matrix: environment/ENV_AND_MODELS_SPEC.md
+
+av==18.0.0
+faster-whisper==1.2.0
+numpy>=1.26
+scipy>=1.11
+librosa>=0.10
+soundfile>=0.12
+pyloudnorm>=0.1.1
+mir_eval>=0.7
+scikit-learn>=1.3
+opencv-python-headless>=4.9
+Pillow>=10.0
+openpyxl>=3.1
+beautifulsoup4>=4.12
+playwright>=1.50
+requests>=2.31
+PyMuPDF>=1.24
+zstandard>=0.23.0
+
+# Zhang task package schemas, piano score, image SSIM, and bughouse chess evaluation (host only).
+jsonschema==4.26.0
+mido==1.3.3
+music21==9.9.1
+scikit-image==0.25.2
+chess==1.11.2
+
+# SDK transport for the five automatic Zhang scoring paths.
+openai>=2.8,<3

@@ -1,0 +1,26 @@
+{
+  "task_id": "trapped_commentary_editing",
+  "noncommercial": true,
+  "files": [
+    {
+      "path": "input/script.md",
+      "bytes": 13235,
+      "sha256": "62af02eda6646a08ea5632d653974c2c1816ea339e2f6299167b7ded0a94293e",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "input/script_plan.json",
+      "bytes": 15864,
+      "sha256": "5bb90c8de414201946273c84a9c522ac30fa8322f016bfda7a4ad2e2d08c201d",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "input/source.mp4",
+      "bytes": 458986074,
+      "sha256": "d4df3b41b8c0a3054ef1c8c23f255d7a60b79554519e6fa35da5b94908df86ee",
+      "source": "authorized-cache"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

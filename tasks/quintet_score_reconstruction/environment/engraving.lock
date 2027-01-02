@@ -1,0 +1,11 @@
+defusedxml==0.7.1
+verovio==5.7.0
+cairosvg==2.8.2
+cairocffi==1.7.1
+cssselect2==0.10.1
+tinycss2==1.5.1
+webencodings==0.6.1
+pymupdf==2.1
+pillow==11.3.0
+cffi==2.1.0
+pycparser==3.0

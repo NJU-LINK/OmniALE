@@ -1,0 +1,7 @@
+{
+  "code": "02A",
+  "host_revision": "v1-mandarin-context-variant",
+  "host_checklist_size": 30,
+  "host_checklist_sha256": "145846b77d3c460fa45a8418dd33cbbaaff8f5cf24b629a423862bb7e204ab7b",
+  "evaluator_assets": "organizer-only overlay"
+}

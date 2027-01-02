@@ -1,0 +1,18 @@
+{
+  "task_id": "cart_assembly_manual",
+  "version": "structured-answers-1.0",
+  "delivery": {
+    "mode": "manual",
+    "required": [
+      "answers.json",
+      "manual.docx",
+      "manual.pdf",
+      "screenshots/"
+    ],
+    "optional": [
+      "annotations/"
+    ],
+    "conditional": "Editable annotations/ OR native editable DOCX shapes.",
+    "media": {}
+  }
+}

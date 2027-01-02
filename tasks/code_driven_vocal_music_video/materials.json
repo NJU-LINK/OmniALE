@@ -1,0 +1,32 @@
+{
+  "task_id": "code_driven_vocal_music_video",
+  "noncommercial": true,
+  "files": [
+    {
+      "path": "input/lyrics.txt",
+      "bytes": 622,
+      "sha256": "ab3dc5c3935793d031820e40cd6fd239b63d83d4fdc0ebc856a35b0435902a26",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "input/runtime/audio/FluidR3_GM.sf2",
+      "bytes": 148358590,
+      "sha256": "eebdac4b1f95625bf2902b77838769111cb478fb9d2c66aa8e9a8ae80fe7d0c0",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "input/runtime/audio/UprightPianoKW-20220221.sf2",
+      "bytes": 57377848,
+      "sha256": "d9f5157720963671906727ca2e12b3293fd822c831bb0de477dd1c5f3ad37108",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "input/vocals.wav",
+      "bytes": 25920044,
+      "sha256": "b216dd7a8ee62298fed20321502e343452d3d2a2f0a50f56661a81b44649e5c8",
+      "source": "authorized-cache"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

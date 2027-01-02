@@ -1,0 +1,20 @@
+{
+  "files": [
+    {
+      "path": "reference_scene.blend",
+      "bytes": 59385578,
+      "sha256": "6ddb98cd2c41246d3787ca0e14d15f73e96371aab7f1e95587137ea9cdb416de"
+    },
+    {
+      "path": "gt_anchors.json",
+      "bytes": 154597,
+      "sha256": "fbc99fa2b6ebb8243a0bab7b4f8e9d92b988673ea5a59dcf54cb04a44b4b69be"
+    },
+    {
+      "path": "T1.mp4",
+      "bytes": 1293017,
+      "sha256": "fbd0ee85eac2df0a739d084b383b4d193a1c5b8ca648b512b977e57047669f3f"
+    }
+  ],
+  "task_id": "heavy_mech_animation_and_foley"
+}

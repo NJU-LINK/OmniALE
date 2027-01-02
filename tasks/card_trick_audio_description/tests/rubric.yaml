@@ -1,0 +1,106 @@
+{
+  "status": "reviewed",
+  "task_id": "card_trick_audio_description",
+  "required_outputs": [
+    "accessible.mp4",
+    "base_track.wav",
+    "ducked_base_track.wav",
+    "ad_track.wav",
+    "mix.wav",
+    "ad.vtt",
+    "cues/",
+    "ad_plan.json",
+    "self_check.json",
+    "player_config.json",
+    "player.html",
+    "rebuild.json",
+    "README.md"
+  ],
+  "known_false_penalties": "Several descriptions of the same handoff may be correct. For each fact, check when it first becomes knowable, when it stops being useful and how much can be spoken at normal speed. Remove mandatory descriptions that cannot fit.",
+  "score_weights_frozen": true,
+  "calibration": [
+    "reference",
+    "shifted_or_incomplete",
+    "single_modality_or_empty",
+    "human_judge_agreement_if_used"
+  ],
+  "offline_rebuild_entry": "Equivalent offline reconstruction scripts allowed",
+  "case_number": "10",
+  "admission_state": "reviewed",
+  "version": "round1-final",
+  "media_contracts": {},
+  "layers": {
+    "L0": {
+      "required_files": [
+        "accessible.mp4",
+        "base_track.wav",
+        "ducked_base_track.wav",
+        "ad_track.wav",
+        "mix.wav",
+        "ad.vtt",
+        "cues/",
+        "ad_plan.json",
+        "self_check.json",
+        "player_config.json",
+        "player.html",
+        "rebuild.json",
+        "README.md"
+      ],
+      "published_media_contract": {}
+    },
+    "L1": {
+      "target": "Cue timing and stems, mix attenuation, player states and rebuild; semantic reference",
+      "source": "tests/rubric.yaml"
+    },
+    "L2": {
+      "judge_protocol": "blind, single review, no voting aggregation, temperature 0",
+      "model_version": "gemini-helium",
+      "answer_type": "yes_no",
+      "checklist_path": "tests/judge_prompts/checklist.json",
+      "item_count": 67,
+      "judge_item_count": 64,
+      "objective_items_in_shared_checklist": 3,
+      "votes": 1,
+      "thinking_level": "HIGH"
+    }
+  },
+  "remaining_evidence": [
+    "A listener must be able to follow the reveal while hearing the original story.",
+    "Independent audiovisual review with bound observations",
+    "Reference, degraded and single-modality calibration in the formal runtime",
+    "A/B threshold sign-off"
+  ],
+  "implementation_status": "Check subtitles, synchronized track lengths, nonsilent narration and the rebuild entry point. Assess card facts and dialogue protection in the actual windows.",
+  "binary_review_version": "atomic-yes-no-v1",
+  "binary_checklist_path": "tests/judge_prompts/checklist.json",
+  "binary_score_binding": "Host-signed objective measurements where existing scorer has no metric, evaluated from fixed checklists. Checklist digest is mandatory.",
+  "input_preflight": {
+    "entry": "tests/check_materials.py",
+    "failure_status": "evaluation_error",
+    "passed": null,
+    "score": null
+  },
+  "pass_policy": "not_defined_per_specification",
+  "legacy_implementation": "tests/evaluator_legacy.py",
+  "legacy_rubric": "tests/legacy_rubric.json",
+  "policy_note": "Continuous scoring and technical gates are retained. Legacy pass diagnostics are non-authoritative. Human and clean-container evidence remain as recorded.",
+  "reviewed_reference": {
+    "path": "tests/ground_truth/reference.reviewed.json",
+    "timing": {
+      "F10": "Given the occlusion, it is enough to describe the hand reaching toward or touching the guard's waist pouch from 113.5 s. The face of the card need not be visible.",
+      "F11": "From 121 s the arms spread to reveal the card. The handoff may be described from 122 s. Quiet background English may overlap if foreground dialogue remains intelligible. Finish before the card sliding effect at 127 s.",
+      "F14": "Start speaking at 144.5 s. Waive the overlap penalty for a slight tail overlap during 144.0–144.5 s if the guard's call remains intelligible."
+    },
+    "non_scoring": "Removed and merged items receive no separate credit or deduction. Supporting narration without its own F slot adds no weight."
+  },
+  "delivery_contract_revision": "-v2",
+  "delivery_contract": {
+    "summary": "Accept PCM16/24/32 and IEEE float32/64. Normalize all tracks before comparison. Evaluation infrastructure errors do not count as zero scores for the model.",
+    "published_rule": "For the four full-length WAV tracks, signed integer PCM at 16, 24 or 32 bits and IEEE floating-point PCM at 32 or 64 bits are accepted. Every track must be 48 kHz stereo, finite, unclipped and aligned to the same timeline. Different accepted bit depths may be used across tracks. Gain, waveform retention and mix-sum error are measured after normalization to full scale; a higher PCM bit depth is not a format failure.",
+    "scoring_weights_changed": false,
+    "infrastructure_failure": {
+      "status": "infrastructure_error",
+      "score": null
+    }
+  }
+}

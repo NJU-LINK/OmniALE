@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "file_schemas": {
+    "edit_map.json": {
+      "type": "object",
+      "properties": {
+        "deer_source": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "const": "input/red_deer_live_action.mp4"
+            },
+            "start_s": {
+              "const": 1.0
+            }
+          },
+          "required": [
+            "file",
+            "start_s"
+          ]
+        },
+        "objects": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "id"
+            ]
+          },
+          "minItems": 1
+        },
+        "resources": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "For the resource point list input/brand_B_10s.wav, input/red_deer_live_action.mp4 and all custom assets under project/."
+        },
+        "dependencies": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "For the resource point list third-party Python import names. Use [] if none."
+        }
+      },
+      "required": [
+        "deer_source",
+        "objects"
+      ]
+    }
+  }
+}

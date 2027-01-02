@@ -1,0 +1,50 @@
+{
+  "task_id": "offscreen_multicam_forensics",
+  "noncommercial": false,
+  "files": [
+    {
+      "path": "cam_a.mp4",
+      "bytes": 2910230,
+      "sha256": "c1a7d4b2d4e6163741bb1f275d25121bedd3a2203bcfb29c65558459132094c4",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "cam_b.mp4",
+      "bytes": 2688539,
+      "sha256": "9d4a3e20cff837ad5f7732d5b4ba6e2110cc43ed56e5320175f5d780d604c406",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "cam_c.mp4",
+      "bytes": 2414672,
+      "sha256": "0d03128fd1360148dccc523be386be4c7a95597eb5c9772113236549852e8185",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "floorplan.png",
+      "bytes": 64185,
+      "sha256": "046cac708051e0c1225970bec31c7d8f0db65589a11bd995982902e58c527ad2",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "questions.json",
+      "bytes": 3000,
+      "sha256": "d70500865a1f989833606b95199666509df3780479a2e3f110d5c099a0fa15ed",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "room_audio.wav",
+      "bytes": 15840044,
+      "sha256": "7f18cc6d4f9366387ced7cc2044cde36cf12b4a14ae120861bf1a70ef81bd82d",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "zones.json",
+      "bytes": 4592,
+      "sha256": "5ba2a91c2aed83d0871e3ea41a4cd0b222e234da87e22efff147ae7635b418d2",
+      "source": "authorized-cache"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

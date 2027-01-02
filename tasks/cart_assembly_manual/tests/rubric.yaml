@@ -1,0 +1,61 @@
+{
+  "task_id": "cart_assembly_manual",
+  "version": "structured-answers-1.0",
+  "maximum_points": 100,
+  "reporting_convention": "Only code-computed points count as deterministic. Helium inspects the actual manual.",
+  "deterministic_points": 80,
+  "subjective_points": 20,
+  "components": [
+    {
+      "id": "answer_facts",
+      "points": 50,
+      "classification": "deterministic",
+      "rule": "Each of the 10 questions earns 5 points if all four structured facts match; otherwise it earns 0 points.",
+      "scoring_method": "code"
+    },
+    {
+      "id": "event_time",
+      "points": 30,
+      "classification": "deterministic",
+      "rule": "Match question, role, modality and occurrence, then require tIoU >= 0.5. Each question earns 3 points multiplied by its hit ratio.",
+      "scoring_method": "code"
+    },
+    {
+      "id": "manual",
+      "points": 20,
+      "classification": "subjective",
+      "rule": "Helium checks 20 manual requirements, 1 point each",
+      "scoring_method": "helium"
+    }
+  ],
+  "rules": "rubric-notes.md",
+  "judge_model": "gemini-helium",
+  "judge_reasoning": "high",
+  "evaluator": "evaluator.py",
+  "missing_review": "incomplete; never impute a score",
+  "non_scored_delivery_checks": "delivery-contract.json",
+  "reference_data": "ground_truth/",
+  "judge_instructions": "judge_prompts/",
+  "evaluation_runtime": "Python >= 3.11 and Poppler (pdftoppm) to render the manual PDF for review",
+  "hard_gates": {
+    "rules": "hard-gates.json",
+    "review_schema": "gate-review.schema.json",
+    "failure_multiplier": 0,
+    "unknown_multiplier": null,
+    "quality_components_preserved": true,
+    "task_pass_criteria_defined": false
+  },
+  "result_schema": "eval-result.schema.json",
+  "code_points": 80,
+  "helium_points": 20,
+  "judge_protocol": {
+    "version": "helium-single-round-v1",
+    "thinking_level": "HIGH",
+    "rounds": 1,
+    "aggregation": "single_round",
+    "blind": true,
+    "units": [
+      "manual"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+# Local organizer cache and excluded review/solution content.
+/solution/
+/review_web/
+__pycache__/
+*.py[cod]
+/environment/materials/input/damaged.mkv
+/environment/materials/input/damaged_av.mkv
+/environment/materials/input/music_damaged.wav
+/tests/ground_truth/restoration/clean_audio.wav
+/tests/ground_truth/restoration/display_rgb8.mkv
+/tests/ground_truth/restoration/motion_regenerated.npz
+/tests/ground_truth/restoration/target.mkv
+/tests/source_labels/music_clean.wav
+
+# Restored external media; keep out of Git.
+/tests/calibration_samples/ablation_inputs/black/input/damaged.mkv
+/tests/calibration_samples/ablation_inputs/black/input/damaged_av.mkv
+/tests/calibration_samples/ablation_inputs/black/input/music_damaged.wav
+/tests/calibration_samples/ablation_inputs/silent/input/damaged.mkv
+/tests/calibration_samples/ablation_inputs/silent/input/damaged_av.mkv
+/tests/calibration_samples/ablation_inputs/silent/input/music_damaged.wav
+/tests/ground_truth/source_labels/music_clean.wav

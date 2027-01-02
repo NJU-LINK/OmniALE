@@ -1,0 +1,14 @@
+{
+  "case_id": "charge-foley-v3",
+  "fps": 24,
+  "duration_s": 90,
+  "frames": 2160,
+  "width": 1920,
+  "height": 804,
+  "picture_sha256": "65bf926cdba1b90de4ed08399ecd4ea0eda6fd5add7fcbf43f04f58191ccee4c",
+  "software_roles": [
+    "online_audio_retrieval",
+    "REAPER",
+    "Shotcut"
+  ]
+}

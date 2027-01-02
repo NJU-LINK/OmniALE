@@ -1,0 +1,14 @@
+task_id = "narrative_sdh_sound_captioning"
+domain = "localization_accessibility_and_distribution"
+source_license = "CC BY 4.0 + CC BY 3.0"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Narrative Short-Film SDH Dialogue and Sound Event Captioning"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "The original soundtracks carry the words, overlapping effects, music changes and off-screen or reproduced voices. Their acoustic onsets and the voiced changes in affect require the soundtracks."
+visual_necessity = "The picture establishes which person is speaking across edits, whether a voice is present on screen or routed through a device, and when complete plot-relevant text is readable. Visible reactions help disambiguate changes in vocal affect."

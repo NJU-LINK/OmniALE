@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "files": [
+    "tests/evaluator_impl.py",
+    "tests/evaluator_legacy.py",
+    "tests/audio_events.py",
+    "tests/sport_score.py",
+    "tests/binary_review.py",
+    "tests/legacy_rubric.json",
+    "tests/rubric.yaml",
+    "tests/judge_prompts/checklist.json",
+    "tests/ground_truth/source_labels/upstream_shots.json",
+    "tests/ground_truth/audio_events.reviewed.json",
+    "tests/ground_truth/contact.reviewed.json",
+    "tests/ground_truth/alignment.json",
+    "tests/evaluator.py",
+    "tests/sports_review.py",
+    "tests/sports_batches.py",
+    "tests/sports_report.py",
+    "tests/sports_judge_gateway.py",
+    "tests/judge_prompts/protocol.md",
+    "tests/ground_truth/sampled_visual_review.json"
+  ]
+}

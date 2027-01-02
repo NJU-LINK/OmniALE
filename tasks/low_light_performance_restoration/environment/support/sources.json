@@ -1,0 +1,36 @@
+{
+  "task_id": "low_light_performance_restoration",
+  "audience": "dataset_user_or_evaluation_organizer_only",
+  "model_visible": false,
+  "source_groups": {
+    "picture": {
+      "author": "Blender Foundation, Mango Open Movie project",
+      "url": "https://media.xiph.org/tearsofsteel/tearsofsteel-footage-exr/04_5a/linear_hd/",
+      "license": "CC BY 3.0 per media notice",
+      "transform": "Crop/encode production EXRs and apply controlled degradation.",
+      "distribution": "attribute, retain changes and portrait/trademark exclusions"
+    },
+    "music": {
+      "author": "OmniALE authors, Glass Steps",
+      "url": null,
+      "license": "Original synthesis created by OmniALE authors for benchmark evaluation",
+      "transform": "12 bars at 120 BPM, programmed additive/FM/plucked synthesis, then degradation.",
+      "distribution": "Preserve OmniALE attribution"
+    },
+    "team": {
+      "author": "OmniALE task authors / upstream tool authors where identified in file notices",
+      "url": null,
+      "license": "OmniALE benchmark task layer and tooling",
+      "transform": "Task redaction, packaging, editorial aids, contracts and benchmark-specific reference processing. Preserve file-level upstream notices.",
+      "distribution": "OmniALE license and upstream terms for incorporated work"
+    }
+  },
+  "source_urls": [
+    "https://creativecommons.org/licenses/by/3.0/",
+    "https://mango.blender.org/sharing/",
+    "https://media.xiph.org/tearsofsteel/tearsofsteel-footage-exr/04_5a/linear_hd/"
+  ],
+  "source_documents": [],
+  "preparation_notes": "Prepare the exact task-specific files listed in materials.lock.json. The source attribution and transformations are in THIRD_PARTY_LICENSES.md. Preserve the current audiovisual content and all published timing/format contracts.",
+  "source_version_details": "../../../THIRD_PARTY_LICENSES.md"
+}

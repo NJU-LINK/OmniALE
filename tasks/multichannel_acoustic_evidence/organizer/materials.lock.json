@@ -1,0 +1,95 @@
+{
+  "task_id": "multichannel_acoustic_evidence",
+  "case_number": "06C",
+  "source_acquisition_by": "organizer",
+  "files": [
+    {
+      "path": "INPUT_CONVENTIONS.md",
+      "package_path": "environment/materials/INPUT_CONVENTIONS.md",
+      "bytes": 1370,
+      "sha256": "bab7ed0adab7cb301251c3cb0d5fd9acaff26b33af4c3c598c63fa7c2f543730",
+      "phase": 1
+    },
+    {
+      "path": "coverage_manifest.json",
+      "package_path": "environment/materials/coverage_manifest.json",
+      "bytes": 7991,
+      "sha256": "68ee520e0aeabe9684f09bbf41e091fd784bbdf4e0eaee2354944dd875a13124",
+      "phase": 1
+    },
+    {
+      "path": "evidence_manifest.template.json",
+      "package_path": "environment/materials/evidence_manifest.template.json",
+      "bytes": 20,
+      "sha256": "191d3f479bc0ef2c5b74f920ab18f90f5123527dfcd7373d1902e2ee700877cf",
+      "phase": 1
+    },
+    {
+      "path": "findings.schema.json",
+      "package_path": "environment/materials/findings.schema.json",
+      "bytes": 51553,
+      "sha256": "8225f5fa7933b1ad8bbae80ab55cc0dc53d6676a72be869c91072864df3ca681",
+      "phase": 1
+    },
+    {
+      "path": "findings.template.json",
+      "package_path": "environment/materials/findings.template.json",
+      "bytes": 6483,
+      "sha256": "8e45c326a520b9a3df9dc69ec617ee5d4f5b5d4de2d9d11270c68fef4ae309b5",
+      "phase": 1
+    },
+    {
+      "path": "incident.mp4",
+      "package_path": "environment/materials/incident.mp4",
+      "bytes": 63895015,
+      "sha256": "795e29ca741ed58591aea23d2655505027aaa5cccb013d7ee9c87bab913724c2",
+      "phase": 1,
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "mpeg4",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "avg_frame_rate": "30/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 4,
+            "avg_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "filename": "environment/materials/incident.mp4",
+          "duration": "45.034000"
+        }
+      }
+    },
+    {
+      "path": "render_report.py",
+      "package_path": "environment/materials/render_report.py",
+      "bytes": 2032,
+      "sha256": "306b0e63d01317e390d93ca4fb48e78c5f0016eb8b591e1a7bd98ee04eec768a",
+      "phase": 1
+    },
+    {
+      "path": "MATERIALS.md",
+      "package_path": "environment/materials/MATERIALS.md",
+      "bytes": 533,
+      "sha256": "fe22e484bfe7dd07931127ec958a6263af4527da2214afc3570914fb252115e1",
+      "phase": 1
+    },
+    {
+      "path": "evidence_manifest.schema.json",
+      "package_path": "environment/materials/evidence_manifest.schema.json",
+      "bytes": 1363,
+      "sha256": "f8c943ac390843fe310cd4d080897269e72ab740c30a36f9f5a9f9fe3426fd6e",
+      "phase": 1
+    }
+  ]
+}

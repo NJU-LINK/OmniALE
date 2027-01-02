@@ -1,0 +1,37 @@
+{
+  "image": "omniale:v1.0",
+  "mount": "/models:ro",
+  "shared_profile": [
+    {
+      "name": "htdemucs",
+      "upstream": "facebookresearch/demucs",
+      "container_path": "/models/torch/hub/checkpoints/955717e8-8726e21a.th",
+      "size": 84141911,
+      "hash_type": "sha256",
+      "digest": "8726e21a993978c7ba086d3872e7608d7d5bfca646ca4aca459ffda844faa8b4",
+      "purpose": "4-stem music source separation (vocals/drums/bass/other)"
+    }
+  ],
+  "pilot_only": {
+    "mount": "/models:ro",
+    "checkpoint": "hdemucs_high_trained.pt",
+    "sha256": "a004b2790d73ffeaa535db458a1a79b539dfdbafbccc31f275d07e632ebd7816",
+    "source": "https://download.pytorch.org/torchaudio/models/hdemucs_high_trained.pt",
+    "torchaudio_pipeline": "HDEMUCS_HIGH_MUSDB_PLUS",
+    "packages": {
+      "torch": "2.10.0",
+      "torchaudio": "2.10.0",
+      "numpy": "2.5.1",
+      "scipy": "1.17.1",
+      "requests": "2.34.2"
+    },
+    "python": "3.12.13",
+    "ffmpeg": "ffmpeg version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2000-2021 the FFmpeg developers",
+    "pilot_weights": {
+      "hdemucs_high_trained.pt": "a004b2790d73ffeaa535db458a1a79b539dfdbafbccc31f275d07e632ebd7816",
+      "yamnet.onnx": "1510041dce24a2e9e84ec546807ac408ae496da6d1ed41bc3ccba649623f8e19",
+      "yamnet_class_map.csv": "cdf24d193e196d9e95912a2667051ae203e92a2ba09449218ccb40ef787c6df2"
+    }
+  },
+  "host_evaluator_requires_models": false
+}

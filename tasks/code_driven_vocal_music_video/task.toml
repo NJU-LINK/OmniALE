@@ -1,0 +1,17 @@
+task_id = "code_driven_vocal_music_video"
+domain = "music_production_and_performance"
+source_license = "CC BY-NC-SA 4.0 + MIT + CC0 1.0"
+sensory_tag = "cross_software_production"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Code-Driven Multi-Instrument Accompaniment and Narrative Music Video"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Interpret dry vocal pitch/rhythm/sections of an orchestral Bolero vocal and compose/mix an idiomatic accompaniment."
+visual_necessity = "Render narratively distinct code-driven visual worlds synced cleanly with beats and lyrics."
+
+[pass_criteria]
+summary = "Deliver an un-leaked idiomatic accompaniment, clean mix, multi-scene MV, and reproducible project tree."
+rationale = "A complete pure-code music video requires harmonic/rhythmic vocal support, broadcast mixing, and beat-locked multi-scene storytelling."

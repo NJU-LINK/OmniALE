@@ -1,0 +1,257 @@
+{
+  "task_id": "rubiks_cube_finger_animation",
+  "status": "scoring",
+  "scoring_version": "0.5.3",
+  "source_scoring_version": "0.4.2",
+  "layer0": {
+    "core_required": [
+      "scene.blend",
+      "tutorial.mp4",
+      "post/tutorial.mlt",
+      "post/media/",
+      "delivery.json"
+    ],
+    "required": [
+      "scene.blend",
+      "tutorial.mp4",
+      "post/tutorial.mlt",
+      "post/media/",
+      "soundtrack.wav",
+      "subtitles.srt",
+      "fonts/DejaVuSans.ttf",
+      "fonts/LICENSE.txt",
+      "delivery.json"
+    ],
+    "missing_required_score": 0,
+    "early_zero_gates": [
+      "delivery_files",
+      "media_format_valid",
+      "projects_editable",
+      "real_3d_grounding"
+    ],
+    "compliance_gates": [
+      "audio_non_silent",
+      "video_replay_match",
+      "audio_replay_match",
+      "subtitle_editability"
+    ]
+  },
+  "layer2": {
+    "judge_protocol": "rubik-fingertricks-stage2-draft.2",
+    "models": {
+      "audio": {
+        "provider": "gemini_api",
+        "model": "gemini-helium"
+      },
+      "visual": {
+        "provider": "gemini_api",
+        "model": "gemini-helium"
+      }
+    },
+    "historical_certificates_accepted": false,
+    "visual_channel_mix": {
+      "a": 0.2,
+      "b": 0.8
+    },
+    "audio_timbre_floor": 0.3,
+    "audio_timbre_pass": 1.0,
+    "votes_per_check": 1,
+    "minimum_yes_votes": 1
+  },
+  "pass_criteria": {
+    "status": "score_only",
+    "frozen_before_eval": false
+  },
+  "layer1": {
+    "profile": {
+      "audio": {
+        "tone_bin_max": 0.5,
+        "minimum_envelope_crest_db": 6.0,
+        "reference_provenance": "ground_truth/audio_provenance.json",
+        "timbre_method": "blind"
+      },
+      "font_sha256": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+      "visual": {
+        "channel_b_mode": "blind"
+      }
+    },
+    "mechanics": {
+      "geometry_points": 50,
+      "visual_points": 15
+    },
+    "audio_points": {
+      "layer_turn": {
+        "sync": 0.85,
+        "dynamics": 0.4
+      },
+      "pickup": 1.0,
+      "putdown": 1.5,
+      "reorientation": 1.0,
+      "quiet_holds": 0.75,
+      "active_and_no_clone": 0.75
+    },
+    "desk_points": {
+      "opening": 2,
+      "pickup": 3,
+      "putdown": 3,
+      "continuity": 2
+    },
+    "audio_measurement": {
+      "sample_rate": 48000,
+      "aac_tail_samples": 1024,
+      "minimum_peak_dbfs": -24,
+      "minimum_active_rms_dbfs": -48,
+      "minimum_mix_ncc": 0.99,
+      "maximum_mix_relative_rmse": 0.12,
+      "maximum_clipped_fraction": 0.01,
+      "timing_error_seconds": [
+        0.0,
+        0.035,
+        0.07,
+        0.13
+      ],
+      "timing_fractions": [
+        1.0,
+        1.0,
+        0.6,
+        0.0
+      ],
+      "speed_envelope_correlation_range": [
+        0.18,
+        0.66
+      ],
+      "maximum_quiet_relative_db": -18,
+      "minimum_active_energy_share": 0.78,
+      "minimum_bandwidth_hz": 1500,
+      "minimum_crest_db": 8,
+      "maximum_rolloff_ratio_exclusive": 1,
+      "bandpass_hz": [
+        1000,
+        12000
+      ],
+      "table_search_seconds": 0.095,
+      "collision_energy_ratio": 12.0,
+      "detent_max_width_seconds": 0.06,
+      "turn_clip_padding_seconds": 0.15,
+      "table_clip_padding_seconds": [
+        0.25,
+        0.45
+      ],
+      "quiet_hold_seconds": 0.3
+    },
+    "video_measurement": {
+      "maximum_duration_error_seconds": 0.035,
+      "maximum_replay_mae": 4,
+      "maximum_replay_tile_error": 24,
+      "maximum_muted_peak": 0.0001,
+      "maximum_caption_mae": 1.5,
+      "maximum_caption_tile_error": 12,
+      "minimum_motion_pixel_change": 12,
+      "minimum_visible_motion_fraction": 0.035,
+      "minimum_distinct_view_mae": 5.0,
+      "maximum_distinct_view_ssim_exclusive": 0.96,
+      "maximum_anchor_mae": 6,
+      "minimum_anchor_ssim": 0.91,
+      "minimum_camera_median_anchor_ssim": 0.95,
+      "camera_pose_atol": 0.001
+    },
+    "cube_geometry": {
+      "extract_samples_per_second": 60,
+      "regrip_samples": 36,
+      "solved_hold_samples": 27,
+      "angular_pulse_deg_per_second": 15,
+      "easing_deg_per_second": 1.5,
+      "cluster_chord_degrees": 0.007,
+      "core_rotation_tolerance_degrees": 2.0,
+      "position_tolerance_m": 0.0012,
+      "detent_tolerance_degrees": 4.0,
+      "rest_translation_tolerance_m": 0.00015,
+      "rest_rotation_tolerance_degrees": 0.5,
+      "rigidity_error": 0.001,
+      "max_deformation_m": 0.0001,
+      "minimum_spacing_m": 0.0178,
+      "slot_rotation_tolerance_degrees": 3.0,
+      "cube_body_rotation_tolerance_degrees": 4.0,
+      "maximum_reverse_degrees": 3.0,
+      "maximum_body_yaw_error_degrees": 3.0,
+      "maximum_overlap_samples": 4,
+      "maximum_overlap_degrees": 12.0,
+      "sticker_tolerance_degrees": 4.0,
+      "minimum_partial_turn_degrees": 3.0
+    },
+    "contact_and_desk": {
+      "cube_touch_depth_m": 0.0025,
+      "cube_intersection_threshold_m": 0.003,
+      "table_contact_m": 0.001,
+      "table_penetration_threshold_m": 0.001,
+      "lift_clearance_m": 0.03,
+      "support_hold_samples": 12,
+      "min_driver_visible_fraction": 0.7,
+      "min_grip_fraction": 0.85,
+      "min_wrist_fraction": 0.85,
+      "min_wrist_speed_fraction": 0.8,
+      "min_phase_hits_fraction": 0.8,
+      "min_support_fraction": 0.95,
+      "max_support_gap_samples": 2,
+      "min_reorientation_grip_fraction": 0.9,
+      "min_reorientation_drive_fraction": 0.8,
+      "min_desk_contact_fraction": 0.8,
+      "rest_translation_m": 0.001,
+      "maximum_contact_relative_speed_m_s": 0.2,
+      "minimum_grip_normal_angle_degrees": 75.0,
+      "grip_gap_m": 0.0035,
+      "wrist_gap_m": 0.003,
+      "minimum_tangential_speed_fraction": 0.4,
+      "opposing_normal_dot_max": -0.35,
+      "reorientation_speed_ratio": [
+        0.35,
+        2.5
+      ],
+      "release_distance_m": 0.002,
+      "minimum_lever_arm_m": 0.002
+    },
+    "subtitle_measurement": {
+      "maximum_line_characters": 42,
+      "active_start_degrees": 5,
+      "active_end_quarter_degrees": 85,
+      "active_end_half_degrees": 175,
+      "maximum_early_start_seconds": 0.2,
+      "maximum_late_start_seconds": 0.12,
+      "maximum_early_end_seconds": 0.12,
+      "maximum_late_last_end_seconds": 0.2,
+      "opening_hold_seconds": 0.3,
+      "closing_hold_seconds": 0.3
+    },
+    "presentation_points": {
+      "multiview_key_moves": 2,
+      "native_subtitles": 3
+    },
+    "hand_geometry": {
+      "rest_scale_range": [
+        0.2,
+        5.0
+      ],
+      "anatomy_length_tolerance": 0.12,
+      "anatomy_angle_degrees": 120.0,
+      "anatomy_extension_degrees": 15.0,
+      "shape_edge_ratio_range": [
+        0.45,
+        1.65
+      ],
+      "shape_bad_edge_fraction_range": [
+        0.04,
+        0.16
+      ],
+      "self_neighbor_depth_m": [
+        0.0045,
+        0.008
+      ],
+      "self_other_depth_m": [
+        0.0015,
+        0.0035
+      ],
+      "maximum_hand_speed_m_s": 2.5,
+      "maximum_cube_speed_m_s": 1.0
+    }
+  }
+}

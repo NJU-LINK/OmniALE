@@ -1,0 +1,18 @@
+task_id = "singing_voice_reconstruction"
+domain = "music_production_and_performance"
+source_license = "CC BY 4.0 + Research Only + Third-Party Copyright (Link & Fetch)"
+sensory_tag = "cross_software_production"
+docker_image = "omniale:v1.0"
+requires_gui = true
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Singing Voice Timbre Reconstruction Accompaniment Mixing and Alignment"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "The guide supplies the unchanged performance and three target excerpts supply the singer's timbre"
+visual_necessity = "Visible articulation identifies the matching occurrence and its frame boundaries"
+
+[pass_criteria]
+status = "score_only"
+summary = "All required gates and case-specific evidence checks must pass. Portable native replay and matching reconstructed vocal in the final soundtrack. An unchanged guide or gain-only copy zeros the submission."
+rationale = "A complete submission is required to assess task quality. The score is reported without a separate pass threshold."

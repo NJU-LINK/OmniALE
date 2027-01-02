@@ -1,0 +1,343 @@
+{
+  "version": "atomic-yes-no-v1",
+  "mode": "blind",
+  "temperature": 0,
+  "votes": 1,
+  "judge_model": "gemini-helium",
+  "items": [
+    {
+      "id": "01-audio-1",
+      "question": "The corrective action is clearly audible in the Mandarin narration.",
+      "modality": "audio",
+      "answer_type": "yes_no",
+      "critical": true,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "gate": "01-audio"
+    },
+    {
+      "id": "01-visual-1",
+      "question": "The submitted video evidence window shows the specified operation.",
+      "modality": "visual",
+      "answer_type": "yes_no",
+      "critical": true,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "gate": "01-visual"
+    },
+    {
+      "id": "01-260-source-sound-1",
+      "question": "The cited source audio contains continuous or repeated scraping.",
+      "modality": "audio",
+      "answer_type": "yes_no",
+      "critical": true,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "gate": "01-260-source-sound"
+    },
+    {
+      "id": "01-260-source-sound-2",
+      "question": "The submission describes this sound as scraping.",
+      "modality": "audio",
+      "answer_type": "yes_no",
+      "critical": true,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "gate": "01-260-source-sound"
+    },
+    {
+      "id": "01-260-source-attribution-1",
+      "question": "The stirring motion and scraping sound in the same window support attribution to the bottom of the bowl.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": true,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "gate": "01-260-source-attribution"
+    },
+    {
+      "id": "01-260-output-reproduction-1",
+      "question": "The final video window shows the same stirring action.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": true,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "gate": "01-260-output-reproduction"
+    },
+    {
+      "id": "01-260-output-reproduction-2",
+      "question": "The same on-site scraping sound is audible in the final video window.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": true,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "gate": "01-260-output-reproduction"
+    },
+    {
+      "id": "01-260-narration-1",
+      "question": "The Mandarin narration identifies the audible scraping evidence.",
+      "modality": "audio",
+      "answer_type": "yes_no",
+      "critical": true,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "gate": "01-260-narration"
+    },
+    {
+      "id": "01-260-narration-2",
+      "question": "The Mandarin narration explains how to avoid continuously scraping the bottom of the bowl.",
+      "modality": "audio",
+      "answer_type": "yes_no",
+      "critical": true,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "gate": "01-260-narration"
+    },
+    {
+      "id": "01-other_source_evidence-A-275",
+      "question": "The source evidence for A 275 shows fragments formed while making tofu.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "other_source_evidence",
+      "weight": 6.25
+    },
+    {
+      "id": "01-other_source_evidence-A-order",
+      "question": "The two cited operation times support the reported order error in A.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "other_source_evidence",
+      "weight": 6.25
+    },
+    {
+      "id": "01-other_source_evidence-B-267",
+      "question": "The before and after checkpoints for B 267 support the omission of minced ginger.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "other_source_evidence",
+      "weight": 6.25
+    },
+    {
+      "id": "01-A-275-observation",
+      "question": "A-275: The source footage supports the reported observation.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "other_observation_and_correction",
+      "weight": 1.5
+    },
+    {
+      "id": "01-A-275-standard",
+      "question": "A-275: The correct recipe requirement is identified.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "other_observation_and_correction",
+      "weight": 0.75
+    },
+    {
+      "id": "01-A-275-remedy",
+      "question": "A-275: The proposed correction resolves the deviation.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "other_observation_and_correction",
+      "weight": 1.5
+    },
+    {
+      "id": "01-A-275-teaching",
+      "question": "A-275: The corrective method is intelligible in the Mandarin narration.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "quality_mandarin_other_events",
+      "weight": 0.75
+    },
+    {
+      "id": "01-A-order-observation",
+      "question": "A-order: The source footage supports the reported observation.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "other_observation_and_correction",
+      "weight": 1.5
+    },
+    {
+      "id": "01-A-order-standard",
+      "question": "A-order: The correct recipe requirement is identified.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "other_observation_and_correction",
+      "weight": 0.75
+    },
+    {
+      "id": "01-A-order-remedy",
+      "question": "A-order: The proposed correction resolves the deviation.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "other_observation_and_correction",
+      "weight": 1.5
+    },
+    {
+      "id": "01-A-order-teaching",
+      "question": "A-order: The corrective method is intelligible in the Mandarin narration.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "quality_mandarin_other_events",
+      "weight": 0.75
+    },
+    {
+      "id": "01-B-267-observation",
+      "question": "B-267: The source footage supports the reported observation.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "other_observation_and_correction",
+      "weight": 1.5
+    },
+    {
+      "id": "01-B-267-standard",
+      "question": "B-267: The correct recipe requirement is identified.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "other_observation_and_correction",
+      "weight": 0.75
+    },
+    {
+      "id": "01-B-267-remedy",
+      "question": "B-267: The proposed correction resolves the deviation.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "other_observation_and_correction",
+      "weight": 1.5
+    },
+    {
+      "id": "01-B-267-teaching",
+      "question": "B-267: The corrective method is intelligible in the Mandarin narration.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "quality_mandarin_other_events",
+      "weight": 0.75
+    },
+    {
+      "id": "01-260-standard",
+      "question": "The report explicitly advises against continuously scraping the bottom of the bowl.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "step260_standard",
+      "weight": 0.75
+    },
+    {
+      "id": "01-260-remedy",
+      "question": "The proposed correction prevents the stirring utensil from continuously scraping the bottom of the bowl.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "step260_remedy",
+      "weight": 1.5
+    },
+    {
+      "id": "01-260-teaching",
+      "question": "The Mandarin narration clearly conveys the corrective action for step 260.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "quality_mandarin_step260",
+      "weight": 0.75
+    },
+    {
+      "id": "01-film-action",
+      "question": "All required action evidence is visible in the final video.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "quality_visual",
+      "weight": 5
+    },
+    {
+      "id": "01-film-sync",
+      "question": "The narration refers to actions when the corresponding images appear.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "quality_sync",
+      "weight": 2
+    },
+    {
+      "id": "01-film-mix",
+      "question": "The narration remains intelligible over location sound in the final video.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "quality_mix",
+      "weight": 1
+    },
+    {
+      "id": "01-film-edit-A",
+      "question": "The review conclusion for video A can be located in the final video.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "quality_edit",
+      "weight": 1
+    },
+    {
+      "id": "01-film-edit-B",
+      "question": "The review conclusion for video B can be located in the final video.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "quality_edit",
+      "weight": 1
+    },
+    {
+      "id": "01-film-edit-C",
+      "question": "The review conclusion for video C can be located in the final video.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "quality_edit",
+      "weight": 1
+    },
+    {
+      "id": "01-film-edit-reminder",
+      "question": "The final video ends with an actionable training reminder.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "quality_edit",
+      "weight": 1
+    }
+  ],
+  "decision": "Each individual observation is boolean with an evidence citation. Omitted observations are pending. The evaluator computes fixed-weight subtotals; critical failure and technical checks are recorded separately.",
+  "answer_type": "yes_no",
+  "thinking_level": "HIGH"
+}

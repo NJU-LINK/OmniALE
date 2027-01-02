@@ -1,0 +1,50 @@
+{
+  "task_id": "woodwind_trio_part_remixing",
+  "stage_one": {
+    "mounts": [
+      {
+        "source": "instruction.md",
+        "target": "/workspace/instruction.md",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/ENVIRONMENT.md",
+        "target": "/workspace/ENVIRONMENT.md",
+        "mode": "ro"
+      },
+      {
+        "source": "run:models",
+        "target": "/models",
+        "mode": "ro"
+      },
+      {
+        "source": "run:scratch",
+        "target": "/workspace/work",
+        "mode": "rw"
+      },
+      {
+        "source": "run:submission",
+        "target": "/workspace/output",
+        "mode": "rw"
+      },
+      {
+        "source": "environment/materials/format.md",
+        "target": "/workspace/materials/format.md",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/source.mp4",
+        "target": "/workspace/materials/source.mp4",
+        "mode": "ro"
+      }
+    ]
+  },
+  "forbidden_paths": [
+    "solution",
+    "tests",
+    "organizer",
+    "licenses",
+    "review_web"
+  ],
+  "stage_two": null
+}

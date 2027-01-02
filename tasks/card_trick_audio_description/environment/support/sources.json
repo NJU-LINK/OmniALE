@@ -1,0 +1,27 @@
+{
+  "task_id": "card_trick_audio_description",
+  "audience": "dataset_user_or_evaluation_organizer_only",
+  "model_visible": false,
+  "source_groups": {
+    "recording": {
+      "author": "Now You See Me 2 (2016), Movieclips excerpt; film rights holder to verify",
+      "url": "https://www.youtube.com/watch?v=YmGBAiHnK0U",
+      "license": "commercial excerpt; adaptation and redistribution unverified",
+      "transform": "Cut frames [0,3550) and decode original audio for local analysis and mixing.",
+      "distribution": "obtain authorization or replace excerpt"
+    },
+    "team": {
+      "author": "OmniALE task authors / upstream tool authors where identified in file notices",
+      "url": null,
+      "license": "team-authored task layer or adapted tooling; public grant not recorded",
+      "transform": "Task redaction, packaging, editorial aids, contracts and benchmark-specific reference processing. Preserve file-level upstream notices.",
+      "distribution": "team release decision and upstream terms for incorporated work"
+    }
+  },
+  "source_urls": [
+    "https://www.youtube.com/watch?v=YmGBAiHnK0U"
+  ],
+  "source_documents": [],
+  "preparation_notes": "Use the registered Movieclips source. Preserve decoded frames [0,3550), 1280x720 at 24000/1001 fps, and zero-based streams. The current clip was encoded H.264 CRF18/AAC192k; original.wav is decoded from this cut without loudness normalization or ducking. Preserve the exact benchmark version; merely matching the scene or stream dimensions is insufficient.",
+  "source_version_details": "../../../THIRD_PARTY_LICENSES.md"
+}

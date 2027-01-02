@@ -1,0 +1,288 @@
+{
+  "model": "gemini-helium",
+  "temperature": 0,
+  "items": [
+    {
+      "id": "IF-01",
+      "group": "IF",
+      "scope": "00:57–01:01",
+      "modality": "audio",
+      "question": "Does Whiplash say “Are you a machine?” exactly twice?",
+      "critical": true
+    },
+    {
+      "id": "IF-02",
+      "group": "IF",
+      "scope": "01:01–01:04",
+      "modality": "audio",
+      "question": "Does Whiplash shout “Then stop racing like one!”?",
+      "critical": true
+    },
+    {
+      "id": "IF-03",
+      "group": "IF",
+      "scope": "00:57–01:04",
+      "modality": "audio",
+      "question": "Does Whiplash sound gravelly?",
+      "critical": true
+    },
+    {
+      "id": "IF-04",
+      "group": "IF",
+      "scope": "01:59–02:00",
+      "modality": "video",
+      "question": "Does the stadium display show 150?",
+      "critical": true
+    },
+    {
+      "id": "IF-05",
+      "group": "IF",
+      "scope": "01:59–02:00",
+      "modality": "video",
+      "question": "Is the LAP header on that display white?",
+      "critical": true
+    },
+    {
+      "id": "IF-06",
+      "group": "IF",
+      "scope": "01:59–02:00",
+      "modality": "video",
+      "question": "Are the digits on that display bold red?",
+      "critical": true
+    },
+    {
+      "id": "IF-07",
+      "group": "IF",
+      "scope": "02:11–02:12",
+      "modality": "video",
+      "question": "Do the concourse monitors show 175?",
+      "critical": true
+    },
+    {
+      "id": "IF-08",
+      "group": "IF",
+      "scope": "02:11–02:12",
+      "modality": "video",
+      "question": "Is the LAP header on the concourse monitors white?",
+      "critical": true
+    },
+    {
+      "id": "IF-09",
+      "group": "IF",
+      "scope": "02:11–02:12",
+      "modality": "video",
+      "question": "Are the digits on those monitors bold red?",
+      "critical": true
+    },
+    {
+      "id": "IF-10",
+      "group": "IF",
+      "scope": "03:04–03:11",
+      "modality": "video",
+      "question": "Does the wheel dodge play at a normal physical pace?",
+      "critical": true
+    },
+    {
+      "id": "IF-11",
+      "group": "IF",
+      "scope": "03:04–03:11",
+      "modality": "video",
+      "question": "Does Turbo pass through the wheel hub?",
+      "critical": true
+    },
+    {
+      "id": "IF-12",
+      "group": "IF",
+      "scope": "03:04–03:11",
+      "modality": "audio",
+      "question": "Are rubber tire impacts audible?",
+      "critical": true
+    },
+    {
+      "id": "IF-13",
+      "group": "IF",
+      "scope": "03:04–03:11",
+      "modality": "audio",
+      "question": "Is a short fast whoosh audible on the pass?",
+      "critical": true
+    },
+    {
+      "id": "IF-14",
+      "group": "IF",
+      "scope": "03:04–03:11",
+      "modality": "audio_video",
+      "question": "Do the impact onsets match the visible bounces?",
+      "critical": true
+    },
+    {
+      "id": "IF-15",
+      "group": "IF",
+      "scope": "03:11–03:13",
+      "modality": "video",
+      "question": "Does the following shot continue Turbo’s race until the leaderboard cut?",
+      "critical": true
+    },
+    {
+      "id": "FP-01",
+      "group": "FP",
+      "scope": "00:00–00:08",
+      "modality": "video",
+      "question": "Does the driver drink from a small white cup?",
+      "critical": false
+    },
+    {
+      "id": "FP-02",
+      "group": "FP",
+      "scope": "00:08–00:11",
+      "modality": "video",
+      "question": "Does the car leave a cloud of white tire smoke?",
+      "critical": false
+    },
+    {
+      "id": "FP-03",
+      "group": "FP",
+      "scope": "00:11–00:25",
+      "modality": "video",
+      "question": "Do human crew shirts show TURBO lettering?",
+      "critical": false
+    },
+    {
+      "id": "FP-04",
+      "group": "FP",
+      "scope": "00:18–00:19",
+      "modality": "video",
+      "question": "Are cotton swabs on the pavement near Turbo?",
+      "critical": false
+    },
+    {
+      "id": "FP-05",
+      "group": "FP",
+      "scope": "00:34–00:42",
+      "modality": "video",
+      "question": "Does the snail crew lift Turbo?",
+      "critical": false
+    },
+    {
+      "id": "FP-06",
+      "group": "FP",
+      "scope": "00:34–00:42",
+      "modality": "video",
+      "question": "Does the crew apply lip balm?",
+      "critical": false
+    },
+    {
+      "id": "FP-07",
+      "group": "FP",
+      "scope": "00:34–00:42",
+      "modality": "audio_video",
+      "question": "Is a gurgling sound audible when the crew pours water?",
+      "critical": false
+    },
+    {
+      "id": "FP-08",
+      "group": "FP",
+      "scope": "00:43–00:50",
+      "modality": "video",
+      "question": "Does Turbo sit on the vibrating flip phone?",
+      "critical": false
+    },
+    {
+      "id": "FP-09",
+      "group": "FP",
+      "scope": "00:43–00:50",
+      "modality": "audio",
+      "question": "Is the brief smooth music audible?",
+      "critical": false
+    },
+    {
+      "id": "FP-10",
+      "group": "FP",
+      "scope": "00:57–01:07",
+      "modality": "audio",
+      "question": "Does Turbo reply “No” twice?",
+      "critical": false
+    },
+    {
+      "id": "FP-11",
+      "group": "FP",
+      "scope": "00:57–01:07",
+      "modality": "audio",
+      "question": "Does Whiplash still say “Snail up, baby!”?",
+      "critical": false
+    },
+    {
+      "id": "FP-12",
+      "group": "FP",
+      "scope": "01:11–01:14",
+      "modality": "video",
+      "question": "Does the green lime-slice air freshener trail Turbo?",
+      "critical": false
+    },
+    {
+      "id": "FP-13",
+      "group": "FP",
+      "scope": "00:00–00:10",
+      "modality": "audio",
+      "question": "Is the racing engine roar audible?",
+      "critical": false
+    },
+    {
+      "id": "FP-14",
+      "group": "FP",
+      "scope": "03:13–end",
+      "modality": "video",
+      "question": "Does the source leaderboard shot follow the racing shot?",
+      "critical": false
+    },
+    {
+      "id": "quality-01",
+      "group": "quality",
+      "scope": "entire film",
+      "modality": "video",
+      "question": "Is key displayed text legible during its intended shot?",
+      "critical": false
+    },
+    {
+      "id": "quality-02",
+      "group": "quality",
+      "scope": "entire film",
+      "modality": "video",
+      "question": "Do principal character identities remain visually stable?",
+      "critical": false
+    },
+    {
+      "id": "quality-03",
+      "group": "quality",
+      "scope": "entire film",
+      "modality": "video",
+      "question": "Do the main camera transitions play without unintended abrupt motion?",
+      "critical": false
+    },
+    {
+      "id": "quality-04",
+      "group": "quality",
+      "scope": "entire film",
+      "modality": "audio",
+      "question": "Is the main dialogue intelligible over the background sounds?",
+      "critical": false
+    },
+    {
+      "id": "quality-05",
+      "group": "quality",
+      "scope": "entire film",
+      "modality": "audio",
+      "question": "Is the mix free of clearly audible clipping?",
+      "critical": false
+    },
+    {
+      "id": "quality-06",
+      "group": "quality",
+      "scope": "edited events",
+      "modality": "audio_video",
+      "question": "Does the principal sound cue follow the timing of its corresponding visible action?",
+      "critical": false
+    }
+  ],
+  "method": "single_binary_checklist",
+  "calls_per_submission": 1
+}

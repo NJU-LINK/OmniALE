@@ -1,0 +1,80 @@
+{
+  "task_id": "shines_mix_and_score_matching",
+  "noncommercial": false,
+  "files": [
+    {
+      "path": "format.md",
+      "bytes": 3059,
+      "sha256": "ff94a9938d056d2a0d677070f92ece48eca96328eaf9459a48bd0f9f3970b494",
+      "source": "repository"
+    },
+    {
+      "path": "handoff.rpp",
+      "bytes": 708478,
+      "sha256": "196a3dcb909505888ff16cd726aa9d92c2796418802ff08008fb199422f44865",
+      "source": "repository"
+    },
+    {
+      "path": "reference_mix.flac",
+      "bytes": 54172588,
+      "sha256": "d38e45d39be63f41fca97d0b5711efba75c978cbcbcf23065c4c98e882bacf1f",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "score/fragment-01.png",
+      "bytes": 13182,
+      "sha256": "ecdddc1112ca473f2c532e34ce799a2be8932782d1a0ba2a2960b30607745614",
+      "source": "repository"
+    },
+    {
+      "path": "score/fragment-02.png",
+      "bytes": 13739,
+      "sha256": "40fee13ac33234012c658a3f2de841323439b1cf1814cc40681ffe31a77e65ec",
+      "source": "repository"
+    },
+    {
+      "path": "score/fragment-03.png",
+      "bytes": 25809,
+      "sha256": "a999a2e38d13cd92e2894a2d6b21651e79d249e1da6402c4cf4a1a01a10c0f39",
+      "source": "repository"
+    },
+    {
+      "path": "score/fragment-04.png",
+      "bytes": 17198,
+      "sha256": "24aec5cd78cf1686f385e9e1e50ba004ee7da9fe8e7da50a92f490fabeb9ef8b",
+      "source": "repository"
+    },
+    {
+      "path": "score/fragment-05.png",
+      "bytes": 29749,
+      "sha256": "ecefd621cba99570c8bccb878151bcff3d88ee3f68c04af34202ceaeb0ce81f4",
+      "source": "repository"
+    },
+    {
+      "path": "score/fragment-06.png",
+      "bytes": 18659,
+      "sha256": "298b8613ec176fd4f8a9f738c4059dd9da765793aea0bb3933ba26d0ba30252c",
+      "source": "repository"
+    },
+    {
+      "path": "score/fragment-07.png",
+      "bytes": 16841,
+      "sha256": "2fc346bfad9ab1335f8e12a4fcc4cc62c527ec625ca3305bbf84c7df215c06fc",
+      "source": "repository"
+    },
+    {
+      "path": "score/fragment-08.png",
+      "bytes": 17507,
+      "sha256": "2f8a546c74f7b564b6e9846ee54c9f481aa6be391e4343bf8fa963065f8ec0eb",
+      "source": "repository"
+    },
+    {
+      "path": "score_map.schema.json",
+      "bytes": 3590,
+      "sha256": "cd78d346575c11576cfab2f30bd641020e51537073a836f847b71b05b65f6483",
+      "source": "repository"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

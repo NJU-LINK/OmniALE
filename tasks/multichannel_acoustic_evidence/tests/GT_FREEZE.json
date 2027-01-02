@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "freeze_id": "multichannel_acoustic_evidence-v1.0",
+  "task_id": "multichannel_acoustic_evidence",
+  "revision": "variant-v1",
+  "status": "reviewed",
+  "files": [
+    {
+      "path": "tests/ground_truth/reference_atoms.json",
+      "bytes": 21761,
+      "sha256": "4f7a6ed0bf4f2b576aeffccf4035dbb4d239efcfb9fbf8d5b5c4d56b2745121e"
+    },
+    {
+      "path": "tests/ground_truth/reference_provenance.json",
+      "bytes": 476,
+      "sha256": "c9dbbe01ec7cdeb390d962fd6adc26adef1a8a70321fa92150c64c7d0f351084"
+    },
+    {
+      "path": "tests/ground_truth/source_labels/case1_gold.json",
+      "bytes": 21761,
+      "sha256": "4f7a6ed0bf4f2b576aeffccf4035dbb4d239efcfb9fbf8d5b5c4d56b2745121e"
+    },
+    {
+      "path": "tests/ground_truth/source_labels/label_certification.json",
+      "bytes": 4832,
+      "sha256": "c27a23753b17ed7db5ed4dc738c2db732b5ec0563842edf8415e189af63cae61"
+    }
+  ]
+}

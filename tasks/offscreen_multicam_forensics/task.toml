@@ -1,0 +1,18 @@
+task_id = "offscreen_multicam_forensics"
+domain = "archival_search_and_evidence_research"
+source_license = "CMU-MMAC Research Terms (Link & Fetch)"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Three-Wing Asynchronous Camera Off-Screen Kitchen Acoustic Forensics"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "Counters, sinks, stoves and cabinets of all three wings are outside every camera; event detection, counts, timeline attribution and cross-modal QA require localising off-screen acoustics in room_audio.wav."
+visual_necessity = "The three unsynchronised fridge cameras are the only source for clock offsets, visible fridge timestamps and aisle positions required by sync, timeline and cross-modal QA."
+
+[pass_criteria]
+summary = "Deliver forensic_reconstruction.json: camera offsets, attributed event list (17 closed classes), 1 Hz zone timeline, four acoustic counts and eight cross-modal QA answers."
+rationale = "A forensic reviewer needs a time-aligned, attributable and checkable reconstruction of off-screen activity."

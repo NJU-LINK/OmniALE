@@ -1,0 +1,192 @@
+{
+  "task_id": "woodwind_trio_part_remixing",
+  "score_weights_frozen": true,
+  "files": [
+    {
+      "path": "environment/Dockerfile",
+      "bytes": 37,
+      "sha256": "1b37e3992744c603b75606c8d08c29521f2795a4fc5d22ccc34d67cb7ed28ed4",
+      "storage": "git"
+    },
+    {
+      "path": "environment/ENVIRONMENT.md",
+      "bytes": 1815,
+      "sha256": "bf626188198541beeb1240ba25b48a056babc4533ad3f8355becd384a4184ea6",
+      "storage": "git"
+    },
+    {
+      "path": "environment/candidate-mounts.json",
+      "bytes": 1080,
+      "sha256": "302a9b5425f59bff731f4a8052226d3f02e7d8666e8310e0635c6ee7d76e1c96",
+      "storage": "git"
+    },
+    {
+      "path": "environment/materials/format.md",
+      "bytes": 788,
+      "sha256": "c61daa59c5529c892d9892e5a74029b3c51341441488f88960d6e344499008dc",
+      "storage": "git"
+    },
+    {
+      "path": "environment/materials/source.mp4",
+      "bytes": 167688686,
+      "sha256": "861cb4f2007985a1d16e18174cfa69a4410277c3ceb2c3a71ff9fdd5ceecf9d0",
+      "storage": "host_archive"
+    },
+    {
+      "path": "environment/materials-manifest.json",
+      "bytes": 276,
+      "sha256": "fae8f1d2f4811bf3ea525de63a48862114c435536d4bda3812c93013d7d0e742",
+      "storage": "git"
+    },
+    {
+      "path": "environment/materials.manifest.json",
+      "bytes": 276,
+      "sha256": "fae8f1d2f4811bf3ea525de63a48862114c435536d4bda3812c93013d7d0e742",
+      "storage": "git"
+    },
+    {
+      "path": "environment/toolchain.lock.json",
+      "bytes": 226,
+      "sha256": "82bca0a27913159da392d8b7474c196c4421bc99b18157427abc766568981223",
+      "storage": "git"
+    },
+    {
+      "path": "instruction.md",
+      "bytes": 2504,
+      "sha256": "dcb1ebd2061fdd914c5e65dfc79fde3b5d163ba3f691487893882a36b5aea0bf",
+      "storage": "git"
+    },
+    {
+      "path": "materials.json",
+      "bytes": 608,
+      "sha256": "da012854b611f576cf62189723fefebb815ec7eb6a74b71421a1fc5c8eb1bf7d",
+      "storage": "git"
+    },
+    {
+      "path": "organizer/materials.lock.json",
+      "bytes": 572,
+      "sha256": "d4bcb6121ffc11c567df569352add4e1562d61ed86ab8cd7177f5f47330765d0",
+      "storage": "git"
+    },
+    {
+      "path": "organizer/materials_tool.py",
+      "bytes": 5024,
+      "sha256": "e81d0dd1d0751cb13d99cb7cb7bcf6cbc2d4e2d0b2523f07287472107ab27d48",
+      "storage": "git"
+    },
+    {
+      "path": "organizer/restore.json",
+      "bytes": 806,
+      "sha256": "b6f00a3b937272f8c18c10a5f167ff6cafdfc0006bc7f875f5ccd9168f97b85f",
+      "storage": "git"
+    },
+    {
+      "path": "organizer/restore.py",
+      "bytes": 1113,
+      "sha256": "4251dd4b3ddb2ded516cdda876cff05e0003e9fe95d483550d24a0413e78b813",
+      "storage": "git"
+    },
+    {
+      "path": "organizer/verify_materials.py",
+      "bytes": 132,
+      "sha256": "1bc1b6040d2f4262f8a8ff3a2ffa412cb6a12da471c8e37de688fa976df2aa31",
+      "storage": "git"
+    },
+    {
+      "path": "task.toml",
+      "bytes": 975,
+      "sha256": "acaae7c8c5b6382be998387e60a47e309c2662e76ccd601468e5d7ec5050ff99",
+      "storage": "git"
+    },
+    {
+      "path": "tests/GT_FREEZE.json",
+      "bytes": 1237,
+      "sha256": "2996d0c8e6665aeb4f55ce06a8f5c36c94ed1a102201f12ac0783514c9cc0b52",
+      "storage": "git"
+    },
+    {
+      "path": "tests/evaluator.py",
+      "bytes": 7807,
+      "sha256": "98d17d9f6399ad63548182d300ef21a4d09ef1a2a46c91b50e4d73dbad48daa7",
+      "storage": "git"
+    },
+    {
+      "path": "tests/evaluator_impl.py",
+      "bytes": 6880,
+      "sha256": "038fb9716ba98c0eda865868ee6ad1733f5142deaa8c37cab1b4d146cb353b70",
+      "storage": "git"
+    },
+    {
+      "path": "tests/ground_truth/AuSep_1_fl_14_Waltz.wav",
+      "bytes": 13362194,
+      "sha256": "83b1a65ff89a4a3a355a509553164c4ea7dabcbd317ebe6ff8d2a7a1154ccbdc",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/AuSep_2_fl_14_Waltz.wav",
+      "bytes": 13362194,
+      "sha256": "3cebb5befe4217aca42b3bc00f47925aed8aad607b04ae0329e26f746af8a525",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/AuSep_3_cl_14_Waltz.wav",
+      "bytes": 13362194,
+      "sha256": "a637052d9d1acc7b16b835656afd07463b8f4bcd095179776eca5e448f4edd45",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/candidate_prelabel.json",
+      "bytes": 1921,
+      "sha256": "2edc0b8c866df3a73f7e228acd92ab0e0fdfc9eb47d566692f109299ac0cf363",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/source_media.json",
+      "bytes": 215,
+      "sha256": "3b5f0a6bb7a23beba08ef43ed7ccb6acb2a6d235fb760c6d25a7434acce1ffd3",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/spec.json",
+      "bytes": 466,
+      "sha256": "75673b9872dfcb473579ba1ebb900dcbdda6c679b026008c9bfe7d965ceb98d7",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/host_preflight.py",
+      "bytes": 2246,
+      "sha256": "51b6a264d017657872196971c3c98977aeb7ab7d340e6d330efc3387a5907837",
+      "storage": "git"
+    },
+    {
+      "path": "tests/judge_prompts/checklist.json",
+      "bytes": 47,
+      "sha256": "65e73ee50b2bb1c9b1024bc2e28e2480a2aa87202d8ee696becff3b73d1d17e3",
+      "storage": "git"
+    },
+    {
+      "path": "tests/required_host_assets.json",
+      "bytes": 421,
+      "sha256": "ad94ac399412d594e5222ec42e4e1997e27731b2e9b99f7f2cdd6748c3fe053c",
+      "storage": "git"
+    },
+    {
+      "path": "tests/rubric.yaml",
+      "bytes": 1327,
+      "sha256": "975bb8722c3fd585ab7fe2bf512bc2127057d89af3cfa5dcd6479ce9490eb4f7",
+      "storage": "git"
+    },
+    {
+      "path": "tests/test_wrapper_output_boundary.py",
+      "bytes": 8117,
+      "sha256": "217d7861d5e4e393c17007777ff6bf9bad786c3c0088790f545f89be1b1b65f0",
+      "storage": "git"
+    },
+    {
+      "path": "tests/test_gain_credit.py",
+      "bytes": 2218,
+      "sha256": "dc15cdbb68da23e91f57d3101e84de0be7ccf4d7c03f1a5af04e47fd89fadc77",
+      "storage": "git"
+    }
+  ]
+}

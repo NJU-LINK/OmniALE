@@ -1,0 +1,18 @@
+{
+  "task_id": "character_rigging_and_animation",
+  "delivery": {
+    "required": [
+      "scene.blend",
+      "film.mp4"
+    ],
+    "mode": "character_rigging_and_animation",
+    "media": {
+      "film.mp4": {
+        "video": {
+          "width": 640,
+          "height": 360
+        }
+      }
+    }
+  }
+}

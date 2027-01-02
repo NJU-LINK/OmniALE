@@ -1,0 +1,4 @@
+# Preserve byte-for-byte assessment files covered by the receipts.
+* text=auto eol=lf
+tests/tools/risk.py -text whitespace=-blank-at-eof
+tests/tools/speech.py -text whitespace=-blank-at-eof

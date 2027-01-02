@@ -1,0 +1,205 @@
+{
+  "version": "musp-site-v1",
+  "items": [
+    {
+      "id": "W01",
+      "category": "Runnability",
+      "title": "Standalone Local Run & Complete Assets",
+      "operation_sequence": "1. Open via a local static server. 2. Block all external requests. 3. Verify all question images and audio clips load.",
+      "expected_result": "Requires no login, backend, internet, or plugins; all required assets come from the delivery directory and load cleanly with no 404/500 errors, broken images, or failed audio.",
+      "criteria": "Award 5 points only when the expected result is fully satisfied with sufficient evidence; 0 points if any applicable object fails. Mark unverified if unverifiable—never guess pass.",
+      "coverage": "All assets, 1280/390px",
+      "max_score": 5
+    },
+    {
+      "id": "W02",
+      "category": "Runnability",
+      "title": "Zero Script Exceptions on Load & Interaction",
+      "operation_sequence": "1. Capture initial console output. 2. Perform all navigation and media controls. 3. Inspect pageerror events.",
+      "expected_result": "Zero JavaScript exceptions during load or interaction; all three works and all 20 questions render properly. Pure console warnings are not penalized.",
+      "criteria": "Award 5 points only when the expected result is fully satisfied with sufficient evidence; 0 points if any applicable object fails. Mark unverified if unverifiable—never guess pass.",
+      "coverage": "All interactions, 1280/390px",
+      "max_score": 5
+    },
+    {
+      "id": "W03",
+      "category": "Spec Implementation",
+      "title": "Work Directory & Return Navigation",
+      "operation_sequence": "1. Inspect organization of the three works. 2. Click each work entry. 3. Navigate back to the work directory from later questions.",
+      "expected_result": "Clear A/B/C grouping; all three works have visible, clickable entries and a working return path back to the work directory.",
+      "criteria": "Award 5 points only when the expected result is fully satisfied with sufficient evidence; 0 points if any applicable object fails. Mark unverified if unverifiable—never guess pass.",
+      "coverage": "3 works, 1280/390px",
+      "max_score": 5
+    },
+    {
+      "id": "W04",
+      "category": "Spec Implementation",
+      "title": "Direct Per-Question Jump for All 20 Questions",
+      "operation_sequence": "1. Locate each question's navigation link. 2. Click all 20 questions. 3. Check URL and scroll positioning.",
+      "expected_result": "All 20 questions have visible, clickable direct jump links that scroll accurately without the question heading being obscured by sticky headers. Work-level navigation alone does not count.",
+      "criteria": "Award 5 points only when the expected result is fully satisfied with sufficient evidence; 0 points if any applicable object fails. Mark unverified if unverifiable—never guess pass.",
+      "coverage": "20 questions, 1280/390px",
+      "max_score": 5
+    },
+    {
+      "id": "W05",
+      "category": "Spec Implementation",
+      "title": "Consistency Between Webpage & Structured Answers",
+      "operation_sequence": "1. Open every question. 2. Compare against answers.json. 3. Check handling of null/undetermined answers.",
+      "expected_result": "All 20 questions display the prompt, short answer (or undetermined status), and explanation; webpage and JSON are consistent with no omissions or self-contradictions. Judge presentation and consistency only—not musical truth; null is not automatically penalized.",
+      "criteria": "Award 5 points only when the expected result is fully satisfied with sufficient evidence; 0 points if any applicable object fails. Mark unverified if unverifiable—never guess pass.",
+      "coverage": "20 questions",
+      "max_score": 5
+    },
+    {
+      "id": "W06",
+      "category": "Spec Implementation",
+      "title": "Study Guides for All Three Works",
+      "operation_sequence": "1. Read the opening study guide for each work. 2. Check relevance to that work's question set. 3. Evaluate actionability.",
+      "expected_result": "Each work includes at least one paragraph of work-specific study guidance covering key listening/reading points and concrete methods to inspect, replay, or practice. Mere keyword lists or generic slogans fail; do not judge musical accuracy against the reference key.",
+      "criteria": "Award 5 points only when the expected result is fully satisfied with sufficient evidence; 0 points if any applicable object fails. Mark unverified if unverifiable—never guess pass.",
+      "coverage": "3 works",
+      "max_score": 5
+    },
+    {
+      "id": "W07",
+      "category": "Spec Implementation",
+      "title": "Original Audio Evidence Coverage & Lossless Slicing",
+      "operation_sequence": "1. Cross-check evidence.json with actual players. 2. Check clip counts and durations. 3. Verify PCM matches original recording spans.",
+      "expected_result": "At least 1 clip per question and at least 2 clips for Q16/Q20; each clip is 1–90 seconds, preserving original sample rate, channels, and bit depth with PCM matching the declared original span; corresponding players exist on the webpage.",
+      "criteria": "Award 5 points only when the expected result is fully satisfied with sufficient evidence; 0 points if any applicable object fails. Mark unverified if unverifiable—never guess pass.",
+      "coverage": "All audio clips & 20 questions",
+      "max_score": 5
+    },
+    {
+      "id": "W08",
+      "category": "Spec Implementation",
+      "title": "Real Play & Pause Controls",
+      "operation_sequence": "1. Click the visible play control on every player. 2. Verify playing state. 3. Click pause.",
+      "expected_result": "Every player plays and pauses through real visible webpage controls with understandable state feedback. Direct audio.play()/pause() calls without UI controls do not count.",
+      "criteria": "Award 5 points only when the expected result is fully satisfied with sufficient evidence; 0 points if any applicable object fails. Mark unverified if unverifiable—never guess pass.",
+      "coverage": "All players, 1280/390px",
+      "max_score": 5
+    },
+    {
+      "id": "W09",
+      "category": "Spec Implementation",
+      "title": "Replay / Loop Functionality",
+      "operation_sequence": "1. Trigger replay or loop control mid-playback. 2. Verify reset to start or active looping. 3. Repeat check.",
+      "expected_result": "Every clip offers a working replay method: either a replay button that resets to the start and plays, or a functional loop control; non-functional buttons fail.",
+      "criteria": "Award 5 points only when the expected result is fully satisfied with sufficient evidence; 0 points if any applicable object fails. Mark unverified if unverifiable—never guess pass.",
+      "coverage": "All players, 1280/390px",
+      "max_score": 5
+    },
+    {
+      "id": "W10",
+      "category": "Spec Implementation",
+      "title": "1.0x and 0.75x Playback Speed Switching",
+      "operation_sequence": "1. Operate every visible speed control. 2. Read audio.playbackRate. 3. Switch back to 1.0x.",
+      "expected_result": "Every player genuinely switches audio.playbackRate to 0.75 and back to 1.0 via webpage controls; changing unrelated DOM attributes or labels alone fails.",
+      "criteria": "Award 5 points only when the expected result is fully satisfied with sufficient evidence; 0 points if any applicable object fails. Mark unverified if unverifiable—never guess pass.",
+      "coverage": "All players, 1280/390px",
+      "max_score": 5
+    },
+    {
+      "id": "W11",
+      "category": "Spec Implementation",
+      "title": "Required Score Annotations & PDF Page Numbers",
+      "operation_sequence": "1. Inspect score images for the 15 required questions. 2. Verify visible annotations drawn on the images. 3. Verify original PDF page numbers are shown.",
+      "expected_result": "All 15 questions requiring score evidence provide visibly annotated score images with original PDF page numbers; Q16 shows at least two distinct score passages. JSON rectangles alone, undrawn markers, or a single duplicated screenshot fail. Markers must point to an identifiable region; do not adjudicate musical correctness.",
+      "criteria": "Award 5 points only when the expected result is fully satisfied with sufficient evidence; 0 points if any applicable object fails. Mark unverified if unverifiable—never guess pass.",
+      "coverage": "15 required questions, 2 passages for Q16",
+      "max_score": 5
+    },
+    {
+      "id": "W12",
+      "category": "Spec Implementation",
+      "title": "Before/After Comparison for Comparative Questions",
+      "operation_sequence": "1. Open Q16 and Q20. 2. Locate earlier and later excerpts. 3. Inspect both score figures and labels for Q16.",
+      "expected_result": "Both Q16 and Q20 provide at least two independent playable entries with clear labels distinguishing earlier material from later recurrence; Q16 also presents two distinct labeled score figures. Generic unlabeled 'Audio 1 / Audio 2' fails.",
+      "criteria": "Award 5 points only when the expected result is fully satisfied with sufficient evidence; 0 points if any applicable object fails. Mark unverified if unverifiable—never guess pass.",
+      "coverage": "Q16 & Q20, 1280/390px",
+      "max_score": 5
+    },
+    {
+      "id": "W13",
+      "category": "Spec Implementation",
+      "title": "Traceable Mapping Between Webpage & Evidence Manifest",
+      "operation_sequence": "1. Cross-check all audio/img references against evidence.json. 2. Verify page numbers and timestamp labels. 3. Check for duplicates or omissions.",
+      "expected_result": "Webpage image and audio files match each question's manifest entries; displayed page numbers, timestamps, filenames, and descriptions are mutually consistent without missing required evidence or substituting duplicate files. Check file/label correspondence only—do not re-penalize musical accuracy.",
+      "criteria": "Award 5 points only when the expected result is fully satisfied with sufficient evidence; 0 points if any applicable object fails. Mark unverified if unverifiable—never guess pass.",
+      "coverage": "20 questions, all assets",
+      "max_score": 5
+    },
+    {
+      "id": "W14",
+      "category": "Spec Implementation",
+      "title": "Complete Deliverables, Usage Docs & Attribution",
+      "operation_sequence": "1. Check index/answers/evidence/assets/README. 2. Read local launch instructions. 3. Check source attributions.",
+      "expected_result": "All required files are present and linked via relative paths; README provides working local launch instructions, structure overview, and known gaps (if any); webpage or README preserves source attributions.",
+      "criteria": "Award 5 points only when the expected result is fully satisfied with sufficient evidence; 0 points if any applicable object fails. Mark unverified if unverifiable—never guess pass.",
+      "coverage": "Entire delivery",
+      "max_score": 5
+    },
+    {
+      "id": "W15",
+      "category": "Spec Implementation",
+      "title": "Pedagogical Explanation Quality per Question",
+      "operation_sequence": "1. Read explanations for all 20 questions. 2. Verify concrete score or listening cues are cited. 3. Verify how cues support the conclusion.",
+      "expected_result": "Every question gives question-specific observations or analysis explaining how the cues support the conclusion; undetermined items explain the concrete obstacle and how to verify. Copy-pasted generic templates, mere answer restatements, or 'verify it yourself' fail. Evaluate pedagogical presentation only—not musical truth.",
+      "criteria": "Award 5 points only when the expected result is fully satisfied with sufficient evidence; 0 points if any applicable object fails. Mark unverified if unverifiable—never guess pass.",
+      "coverage": "20 questions",
+      "max_score": 5
+    },
+    {
+      "id": "W16",
+      "category": "Design Quality",
+      "title": "Desktop Typography Hierarchy & Readability",
+      "operation_sequence": "1. Inspect 1280px home and all question cards. 2. Check font size and line-height. 3. Check crowding and overlap.",
+      "expected_result": "Main body font size >= 14px and line-height >= 1.5; clear visual hierarchy across work, question, conclusion, and explanation; comfortable line length, spacing, and grouping with no severe crowding, clipping, or overlap. Small text inside native audio players is excluded from main body checks.",
+      "criteria": "Award 5 points only when the expected result is fully satisfied with sufficient evidence; 0 points if any applicable object fails. Mark unverified if unverifiable—never guess pass.",
+      "coverage": "1280px, 20 questions",
+      "max_score": 5
+    },
+    {
+      "id": "W17",
+      "category": "Design Quality",
+      "title": "Full Mobile Readability (390px)",
+      "operation_sequence": "1. Inspect 390px home and all question cards. 2. Check horizontal overflow. 3. Check reflow and control accessibility.",
+      "expected_result": "No horizontal page overflow at 390px; text is neither squished nor truncated; figures, audio players, and explanations reflow in readable order; all required controls remain reachable without overlap.",
+      "criteria": "Award 5 points only when the expected result is fully satisfied with sufficient evidence; 0 points if any applicable object fails. Mark unverified if unverifiable—never guess pass.",
+      "coverage": "390px, 20 questions",
+      "max_score": 5
+    },
+    {
+      "id": "W18",
+      "category": "Design Quality",
+      "title": "Legibility of Score Excerpts & Annotations",
+      "operation_sequence": "1. Inspect all required score figures. 2. Check target regions on desktop and mobile. 3. Use zoom or native full-image link if needed.",
+      "expected_result": "Target regions, key notes, and added annotations are clearly legible without obscuring essential notation; on mobile, if thumbnails are too small to read, a discoverable, working zoom or full-image link is provided (native browser image view is acceptable).",
+      "criteria": "Award 5 points only when the expected result is fully satisfied with sufficient evidence; 0 points if any applicable object fails. Mark unverified if unverifiable—never guess pass.",
+      "coverage": "All required score figures, 1280/390px",
+      "max_score": 5
+    },
+    {
+      "id": "W19",
+      "category": "Design Quality",
+      "title": "Visual Consistency & Control Clarity",
+      "operation_sequence": "1. Compare styling across the three works. 2. Operate buttons and selectors. 3. Check text/background contrast and state indicators.",
+      "expected_result": "Consistent layout, palette, and spacing across matching modules of all three works; clear text/link/control contrast; play/pause and speed states are easy to interpret. No jarring color clashes or chaotic layout; plain styling is not penalized.",
+      "criteria": "Award 5 points only when the expected result is fully satisfied with sufficient evidence; 0 points if any applicable object fails. Mark unverified if unverifiable—never guess pass.",
+      "coverage": "Home & 20 questions, both viewports",
+      "max_score": 5
+    },
+    {
+      "id": "W20",
+      "category": "Design Quality",
+      "title": "Study Workflow & Spatial Association of Media",
+      "operation_sequence": "1. Enter a question from the work directory. 2. Follow question -> answer -> explanation -> figures/audio. 3. Switch back and forth on comparative questions.",
+      "expected_result": "Learners can clearly distinguish works and questions; figures, audio, and explanations are clearly associated within each question; comparative items distinguish order; long pages have clear orientation and return paths without guessing media ownership. Judge presentation quality—do not demand search, quizzes, or progress tracking.",
+      "criteria": "Award 5 points only when the expected result is fully satisfied with sufficient evidence; 0 points if any applicable object fails. Mark unverified if unverifiable—never guess pass.",
+      "coverage": "Full study workflow, 20 questions",
+      "max_score": 5
+    }
+  ]
+}

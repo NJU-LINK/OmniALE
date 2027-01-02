@@ -1,0 +1,184 @@
+{
+  "task_id": "ensemble_dialogue_animation",
+  "status": "scoring",
+  "scoring_version": "0.15.1",
+  "source_scoring_version": "0.13",
+  "layer0": {
+    "core_required": [
+      "scene.blend",
+      "film.mp4"
+    ],
+    "required": [
+      "scene.blend",
+      "post/film.mlt",
+      "post/media/",
+      "film.mp4",
+      "subtitles.srt",
+      "notes.md",
+      "fonts/DejaVuSans.ttf",
+      "fonts/LICENSE.txt"
+    ],
+    "missing_required_score": 0,
+    "early_zero_gates": [
+      "delivery_files",
+      "media_format_valid",
+      "projects_editable",
+      "real_3d_grounding"
+    ],
+    "compliance_gates": [
+      "audio_non_silent",
+      "video_replay_match",
+      "audio_replay_match",
+      "subtitle_editability"
+    ]
+  },
+  "layer1": {
+    "subtitle_reference": "subtitles.json",
+    "subtitle_timing": "subtitle_timing_v07.json",
+    "identity_limits": {
+      "panel_mean_absolute_error": 1.5,
+      "panel_max_tile_error": 12.0,
+      "audio_identity_ncc": 0.94,
+      "audio_window_ncc": 0.9,
+      "audio_stereo_ncc": 0.85,
+      "audio_sync_samples": 2000,
+      "audio_duration_samples": 1024,
+      "audio_min_gain": 0.25,
+      "audio_max_gain": 4.0,
+      "audio_gain_fit_relative_tolerance": 0.05,
+      "audio_aac_gain_tail_samples": 1024
+    },
+    "post_limits": {
+      "video_mean_error": 4.0,
+      "video_tile_error": 24.0,
+      "audio_ncc": 0.99,
+      "audio_relative_rmse": 0.12,
+      "silent_audio_peak": 0.0001
+    },
+    "id": "sprite-multisoftware-v13",
+    "case_version": "0.12.1",
+    "weights": {
+      "visual": 75,
+      "audio_sync": 15,
+      "subtitles": 10
+    },
+    "audio_sync": {
+      "fps": 24,
+      "direction": "absolute delivered offset; symmetric lead/lag",
+      "formula": "verified_target_coverage * piecewise_linear_timing_fraction",
+      "anchors": [
+        {
+          "seconds": 0.1,
+          "fraction": 1.0
+        },
+        {
+          "seconds": 0.2,
+          "fraction": 0.75
+        },
+        {
+          "seconds": 0.35,
+          "fraction": 0.4
+        },
+        {
+          "seconds": 0.5,
+          "fraction": 0.15
+        },
+        {
+          "seconds": 0.75,
+          "fraction": 0.0
+        }
+      ]
+    },
+    "subtitle_rule": {
+      "cue_points": 2,
+      "all_gates_required": true,
+      "actual_overlap": "both involved cues fail",
+      "touching_intervals": "allowed",
+      "missing_cue": "Only that reference utterance fails; renumbered later cues retain identity.",
+      "grace": {
+        "start_early_seconds": 0.35,
+        "start_late_seconds": 0.25,
+        "end_early_seconds": 0.2,
+        "end_late_seconds": 0.6
+      },
+      "matching": "Exact normalized words, unique occurrence; SRT IDs are not private answer IDs.",
+      "numbering": "Consecutive positive integers from 1 in file/display order.",
+      "extra_content": "Assign unmatched SRT content to greatest private acoustic overlap, or nearest utterance when disjoint; ties to earlier ID. Unknown blank-gap display uses the same rule per frame. Fail assigned utterances; actual overlap separately fails both involved cues.",
+      "duplicated_content": "All copies of a reference utterance fail; never choose a best candidate.",
+      "order": "File order, reference utterance order and chronological order must agree; no sorting or retiming.",
+      "native_timebase": "Shotcut inclusive millisecond end, floor-quantized timestamps, converted to exclusive frame boundaries before inherited private timing checks.",
+      "display_baselines": [
+        "transparent",
+        "black"
+      ],
+      "display_selection": "One baseline for the full film. Prefer any full match, otherwise the declared black background for per-cue grading (transparent if not declared).",
+      "frame_alignment_tolerance_ms": 0
+    },
+    "project_rule": {
+      "frame_start": 1,
+      "frame_end": 253,
+      "fps": 24,
+      "minimum_varying_rigs": 1,
+      "minimum_rigged_meshes": 1,
+      "minimum_changed_pixel_fraction": 0.08,
+      "compositor_image_nodes": [],
+      "ablation_pixel_delta": 12,
+      "video_mean_error": 4.0,
+      "video_tile_error": 24.0
+    },
+    "source_search": {
+      "search_stride": 12,
+      "candidate_correlation_floor": 0.85,
+      "candidate_separation_seconds": 0.02,
+      "maximum_candidates": 8,
+      "verification_window_seconds": 0.5
+    }
+  },
+  "layer2": {
+    "judge_protocol": "sprite-dialogue-stage2-draft.2",
+    "historical_certificates_accepted": false,
+    "models": {
+      "visual": {
+        "provider": "gemini_api",
+        "model": "gemini-helium"
+      }
+    },
+    "checks": 24,
+    "weight": 75,
+    "repeats": 1,
+    "decision": "single ballot per window",
+    "boundary_tolerance_max_frames": 2,
+    "legacy_vote_reuse": false,
+    "dense_faces": "Every four frames in all windows, plus listed boundary neighbors.",
+    "criterion_weights": {
+      "w0.appearance_layout": 2.5,
+      "w0.body": 3.0,
+      "w0.hands": 3.0,
+      "w0.prop": 2.0,
+      "w0.mouth": 5.0,
+      "w0.reaction": 4.0,
+      "w1.appearance_layout": 2.5,
+      "w1.body": 3.0,
+      "w1.hands": 3.0,
+      "w1.prop": 2.0,
+      "w1.mouth": 5.0,
+      "w1.reaction": 4.0,
+      "w2.appearance_layout": 2.5,
+      "w2.body": 3.0,
+      "w2.hands": 3.0,
+      "w2.prop": 0.5,
+      "w2.mouth": 5.0,
+      "w2.reaction": 4.0,
+      "w3.appearance_layout": 2.5,
+      "w3.body": 3.0,
+      "w3.hands": 3.0,
+      "w3.prop": 0.5,
+      "w3.mouth": 5.0,
+      "w3.reaction": 4.0
+    }
+  },
+  "pass_criteria": {
+    "status": "score_only",
+    "frozen_before_eval": false
+  }
+}

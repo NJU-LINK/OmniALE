@@ -1,0 +1,6 @@
+# Coordinate and channel conventions
+The 48 kHz four-channel stream is in ACN index order [W,Y,Z,X]. Positive X points forward, positive Y left and positive Z up. Read by channel index and keep the original values. The upstream recording README describes ACN/SN3D, whereas the feature implementation describes N3D. State the normalization assumed. A common positive directional-channel scale preserves atan2(Y,X) but can affect intensity normalization.
+Camera-body uses the current view as forward; world uses the camera's initial forward direction. Positive azimuth is left. Body azimuth equals world azimuth minus camera yaw. Use left/right and a nonnegative turn_degrees. Mixed-field direction cannot identify an individual source without additional evidence. Give uncertainty where sources overlap or distance lacks a calibrated reference.
+Use the original four-channel AAC data for analysis. Stereo previews are for browser navigation. A preview is not calibrated binaural evidence. Do not infer metres from loudness or an unknown floor-tile size. Work offline.
+
+Numeric factual checks use absolute errors of ≤15 degrees for camera turn magnitude and ≤1 m for all metric distances. Match the requested qualitative direction separately. These limits apply to prediction error. The wording of an individual source event may describe a different amount of motion.

@@ -1,0 +1,29 @@
+{
+  "task_id": "spatial_audio_forensics",
+  "audience": "dataset_user_or_evaluation_organizer_only",
+  "model_visible": false,
+  "source_groups": {
+    "recording": {
+      "author": "PKU-VaLuE-Lab, OmniEchoBench",
+      "url": "https://huggingface.co/datasets/PKU-VaLuE-Lab/OmniEchoBench",
+      "license": "CC BY-NC-SA 4.0 per upstream README as credited",
+      "transform": "Select four-channel event recording and facts; adapt camera coordinates, atomize questions and rebuild report.",
+      "distribution": "noncommercial, attribution and share-alike"
+    },
+    "team": {
+      "author": "OmniALE task authors / upstream tool authors where identified in file notices",
+      "url": null,
+      "license": "team-authored task layer or adapted tooling; public grant not recorded",
+      "transform": "Task redaction, packaging, editorial aids, contracts and benchmark-specific reference processing. Preserve file-level upstream notices.",
+      "distribution": "team release decision and upstream terms for incorporated work"
+    }
+  },
+  "source_urls": [
+    "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "https://creativecommons.org/licenses/by-nc-sa/4.0/.",
+    "https://huggingface.co/datasets/PKU-VaLuE-Lab/OmniEchoBench"
+  ],
+  "source_documents": [],
+  "preparation_notes": "Prepare the exact task-specific files listed in materials.lock.json. The source attribution and transformations are in THIRD_PARTY_LICENSES.md. Preserve the current audiovisual content and all published timing/format contracts.",
+  "source_version_details": "../../../THIRD_PARTY_LICENSES.md"
+}

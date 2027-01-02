@@ -1,0 +1,49 @@
+{
+  "task_id": "guitar_masked_note_recovery",
+  "version": "event-exact-v1",
+  "maximum_points": 100,
+  "deterministic_points": 100,
+  "subjective_points": 0,
+  "code_points": 100,
+  "helium_points": 0,
+  "components": [
+    {
+      "id": "onset",
+      "points": 20,
+      "classification": "deterministic",
+      "scoring_method": "code",
+      "denominator": 63,
+      "tolerance_ms": 50,
+      "rule": "Use the first reference attack, within 50 ms inclusive, by event ID. Ignore pitch."
+    },
+    {
+      "id": "single_pitch",
+      "points": 30,
+      "classification": "deterministic",
+      "scoring_method": "code",
+      "denominator": 47,
+      "rule": "Exactly the reference pitch for a reference singleton, independent of time."
+    },
+    {
+      "id": "multi_pitch",
+      "points": 50,
+      "classification": "deterministic",
+      "scoring_method": "code",
+      "denominator": 16,
+      "rule": "Exact unordered pitch set for a reference multi-pitch event. No partial credit. Ignore time."
+    }
+  ],
+  "grouping": "Group only the reference, per segment, by consecutive gaps strictly less than 100 ms. Use the first onset.",
+  "evaluator": "evaluator.py",
+  "rules": "scoring-standard.md",
+  "non_scored_delivery_checks": "delivery-contract.json",
+  "reference_data": "ground_truth/events.json",
+  "result_schema": "eval-result.schema.json",
+  "evaluation_runtime": "Python >= 3.11, standard library only",
+  "hard_gates": {
+    "rules": "hard-gates.json",
+    "failure_multiplier": 0,
+    "unknown_multiplier": null,
+    "task_pass_criteria_defined": false
+  }
+}

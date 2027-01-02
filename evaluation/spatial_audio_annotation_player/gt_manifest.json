@@ -1,0 +1,10 @@
+{
+  "task_id": "spatial_audio_annotation_player",
+  "binary_assets": [
+    {
+      "path": "gt/decoder-probe.wav",
+      "bytes": 11520044,
+      "sha256": "f75b0aadd11eae8749f32802c4b6480cd9aa382eec20e33ed9bcf216ab761fcd"
+    }
+  ]
+}

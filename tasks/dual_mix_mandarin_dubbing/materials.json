@@ -1,0 +1,72 @@
+{
+  "task_id": "dual_mix_mandarin_dubbing",
+  "material_root": "/workspace/materials",
+  "files": [
+    {
+      "path": "README.md",
+      "package_path": "environment/materials/README.md",
+      "bytes": 218,
+      "sha256": "ed127a9e764ce956c6a5b58b5b56f0c792088a7e9921c79cf6ac278686061a0e",
+      "phase": 1,
+      "source": "repository"
+    },
+    {
+      "path": "input/hard_constraints.json",
+      "package_path": "environment/materials/input/hard_constraints.json",
+      "bytes": 4638,
+      "sha256": "2f3eea86bff7c77b6851e6b3a172f7122f8845fdee9df9cd06fe0ee2eaa72141",
+      "phase": 1,
+      "source": "repository"
+    },
+    {
+      "path": "input/music_effects.wav",
+      "package_path": "environment/materials/input/music_effects.wav",
+      "bytes": 100800078,
+      "sha256": "bd0144d7e9a82153c7cc2824233f1d3af0ef05ffb81ef36e0e02cd982ec54867",
+      "phase": 1,
+      "source": "authorized-cache"
+    },
+    {
+      "path": "input/occurrence_catalog.json",
+      "package_path": "environment/materials/input/occurrence_catalog.json",
+      "bytes": 7305,
+      "sha256": "9be80824bc1b0db13f7930f5bee0c13725ed58ce4b8470fb90d2aeadca7be3f5",
+      "phase": 1,
+      "source": "repository"
+    },
+    {
+      "path": "input/source.mp4",
+      "package_path": "environment/materials/input/source.mp4",
+      "bytes": 165709272,
+      "sha256": "f29f9ca0bb630cbc6e465b0e3202999212dfa03765f666b64f1f62248945c51c",
+      "phase": 1,
+      "source": "authorized-cache"
+    },
+    {
+      "path": "input/terminology.json",
+      "package_path": "environment/materials/input/terminology.json",
+      "bytes": 469,
+      "sha256": "abeae2403c2b9924cfa5083842cb3fb19c27954d3988ee38e3336b00e07bf28a",
+      "phase": 1,
+      "source": "repository"
+    },
+    {
+      "path": "submission_schema.json",
+      "package_path": "environment/materials/submission_schema.json",
+      "bytes": 8794,
+      "sha256": "a345b8ed7dd09d6639d163bfc1022b2af52dbd65500bc4490eb58467868c10c6",
+      "phase": 1,
+      "source": "repository"
+    },
+    {
+      "path": "MATERIALS.md",
+      "package_path": "environment/materials/MATERIALS.md",
+      "bytes": 485,
+      "sha256": "08b85b24463ced4a0e0b2195b3c42ef92e72815016fa5e526f96bef7ac3724d0",
+      "phase": 1,
+      "source": "repository"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

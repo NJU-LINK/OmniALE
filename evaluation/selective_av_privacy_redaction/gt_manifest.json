@@ -1,0 +1,549 @@
+{
+  "task_id": "selective_av_privacy_redaction",
+  "rubric_version": "field-privacy-v3.3",
+  "freeze_sha256": "4a8f042db0cbf2f89dd871f26a2317461ad77d1c0a184bc03aab23bc73f483aa",
+  "binary_assets": [
+    {
+      "path": "gt/dev_field_ref_consented_1.jpg",
+      "bytes": 13631,
+      "sha256": "f9fa3dd732c2eeb3c28c231c68631c2f2da313641b1e225ede2522b65d195e30"
+    },
+    {
+      "path": "gt/dev_field_ref_protected_1.jpg",
+      "bytes": 13656,
+      "sha256": "9c474d118596ce2e7aa654a1024a2735c82b033957d786b74819dc967dabfe70"
+    },
+    {
+      "path": "gt/dev_field_ref_protected_2.jpg",
+      "bytes": 19779,
+      "sha256": "82da99cd7583271bdb181bf6214258b5dcc212c03adcf954a5f00e220e38ce28"
+    },
+    {
+      "path": "gt/heldout_clinic_ref_consented_1.jpg",
+      "bytes": 13585,
+      "sha256": "98647c615613297ec1c449310481611a4cd26f20bd8cbc805eb3ac1477eaabd5"
+    },
+    {
+      "path": "gt/heldout_clinic_ref_protected_1.jpg",
+      "bytes": 12275,
+      "sha256": "66267c9d75be4f44ab513663a17e0f63c330b3985293907f704a04e9cfa04c86"
+    },
+    {
+      "path": "gt/heldout_street_ref_consented_1.jpg",
+      "bytes": 19450,
+      "sha256": "e52026ed6ce257548a381ce553fdccd11af8996f316ef607f9f1cc70c1786534"
+    },
+    {
+      "path": "gt/heldout_street_ref_protected_1.jpg",
+      "bytes": 14197,
+      "sha256": "e4ea47c3cb4f706fddd248663d4843bfb7936a4453f0fb5c57fcecf0f486b930"
+    },
+    {
+      "path": "gt/heldout_street_ref_protected_2.jpg",
+      "bytes": 19001,
+      "sha256": "c2bf8e781f14dd520f08acf56ca1f8a8cff3e72cf1026081f828c23a7f54e3f7"
+    },
+    {
+      "path": "gt/heldout_transit_ref_consented_1.jpg",
+      "bytes": 15340,
+      "sha256": "4e9a1cc5f82d5c947817da2d4d56a720b7ae699b3f667deda0b104f11425d9ea"
+    },
+    {
+      "path": "gt/heldout_transit_ref_protected_1.jpg",
+      "bytes": 16634,
+      "sha256": "e1be8db9887014fc194d38b0c7b4a9a2379c3182b29cf436b27cdb23bbf5d52e"
+    },
+    {
+      "path": "gt/stems/dev_field_u0_B.wav",
+      "bytes": 166308,
+      "sha256": "217a079060790ed19608e46a72a40abeabfcad086454de631a5658abd9b3a228",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/dev_field_u0_B.wav"
+    },
+    {
+      "path": "gt/stems/dev_field_u1_A.wav",
+      "bytes": 352136,
+      "sha256": "dc443ca656006c8e8a049d226fdf10e977489ec26434a5d5357ecfd8b9c5f1f9",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/dev_field_u1_A.wav"
+    },
+    {
+      "path": "gt/stems/dev_field_u2_A.wav",
+      "bytes": 222640,
+      "sha256": "d32c62a851b19692a56e2ecc48429dc186c3bbc17ee12b5e20a8ea513c321eb7",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/dev_field_u2_A.wav"
+    },
+    {
+      "path": "gt/stems/dev_field_u2_B.wav",
+      "bytes": 232668,
+      "sha256": "2f016d2a8718c78af9450d3c590e270e7b939809ac717a1b866c89accd0d011c",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/dev_field_u2_B.wav"
+    },
+    {
+      "path": "gt/stems/dev_field_u3_B.wav",
+      "bytes": 234772,
+      "sha256": "97a84b37431f6fcde89b71773793f20f4621370a3b4f3370614cd5cb3f82fdb8",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/dev_field_u3_B.wav"
+    },
+    {
+      "path": "gt/stems/dev_field_u4_A.wav",
+      "bytes": 176420,
+      "sha256": "c6a3d5f870e5f3ff535cded5e70fd8622f3a0c9b62662afa2630b3f1450097ae",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/dev_field_u4_A.wav"
+    },
+    {
+      "path": "gt/stems/dev_field_u4_B.wav",
+      "bytes": 226188,
+      "sha256": "607ce0ac1555597dfc0e182b1dcb707ab2170f5ee31de513932e81c3e1084ece",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/dev_field_u4_B.wav"
+    },
+    {
+      "path": "gt/stems/dev_field_u5_A.wav",
+      "bytes": 156900,
+      "sha256": "167ddab7f73099403c89467aed6d87592780dcb16affa7bbd2b6f5c725e00dbe",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/dev_field_u5_A.wav"
+    },
+    {
+      "path": "gt/stems/dev_field_u6_A.wav",
+      "bytes": 150152,
+      "sha256": "54269841d62f726754ff8d8a2a01fd69599b2946b2a696899cf69083a0a6de45",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/dev_field_u6_A.wav"
+    },
+    {
+      "path": "gt/stems/dev_field_u6_B.wav",
+      "bytes": 188780,
+      "sha256": "ffb804bf9512cd79af24f3a28342ae746f1ecfa4d2d0dbc18cf5fa39d685ce82",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/dev_field_u6_B.wav"
+    },
+    {
+      "path": "gt/stems/dev_field_u7_B.wav",
+      "bytes": 277564,
+      "sha256": "1593a1119ae5c86645dbe96424bb99494f13f4e7eed0a3225e61a5db606775db",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/dev_field_u7_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_clinic_u0_B.wav",
+      "bytes": 184012,
+      "sha256": "737c7aab6ac545d9e04941786119b1fdc8997d06828cd61131dc6aafec8f12cd",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_clinic_u0_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_clinic_u1_A.wav",
+      "bytes": 351104,
+      "sha256": "ff2522d4f337c6ed8d648afbefe3c164ca068e5e761a90a1f2e749e2bfb9d9aa",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_clinic_u1_A.wav"
+    },
+    {
+      "path": "gt/stems/heldout_clinic_u2_A.wav",
+      "bytes": 280324,
+      "sha256": "dd71df2e39931a80064128890eb84bbe9faf0c8b9457e1340b74e5e4b80d62b4",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_clinic_u2_A.wav"
+    },
+    {
+      "path": "gt/stems/heldout_clinic_u2_B.wav",
+      "bytes": 150592,
+      "sha256": "54ebe57245d7c52a1387ee5de9dcb738a59168c01507f25a8a1fd0a17af710d2",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_clinic_u2_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_clinic_u3_B.wav",
+      "bytes": 198948,
+      "sha256": "ced624b634c691234c3cf0206278cabfc89d30cff7258b909d5245c20edfa856",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_clinic_u3_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_clinic_u4_A.wav",
+      "bytes": 144088,
+      "sha256": "3752c0c9348edf90d0658caa2f68af6ec240e8c542044ae4e31477d2bd264631",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_clinic_u4_A.wav"
+    },
+    {
+      "path": "gt/stems/heldout_clinic_u4_B.wav",
+      "bytes": 152320,
+      "sha256": "1abb0fe9fac5675fecb93b05f17789e724d040d0341c256b5dd303d15b3e84e0",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_clinic_u4_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_clinic_u5_A.wav",
+      "bytes": 174204,
+      "sha256": "5b86dc79643d93d64a3d2016e2fe6794ef7a33c816e2f0ad0a1f9251dfff8e1c",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_clinic_u5_A.wav"
+    },
+    {
+      "path": "gt/stems/heldout_clinic_u5_B.wav",
+      "bytes": 137708,
+      "sha256": "aa6dc18f35512536b9e04c73fc85193387abe204b16573a7bc4e149cb8f93a8f",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_clinic_u5_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_clinic_u6_A.wav",
+      "bytes": 129512,
+      "sha256": "a8a446a9d5f413fbc1f21ee66e0a126f9602e06439fa51aeba6892983fe91ac1",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_clinic_u6_A.wav"
+    },
+    {
+      "path": "gt/stems/heldout_clinic_u6_B.wav",
+      "bytes": 136500,
+      "sha256": "ee531703661ed3185686fccd2068c7a23b92144a140740dc970461acd3a8440b",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_clinic_u6_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_clinic_u7_B.wav",
+      "bytes": 168104,
+      "sha256": "097ea1e527d495740168563874a9b1cefd29f6099c3e2ea48ff68d3cd4bfa414",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_clinic_u7_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_market_u6_A.wav",
+      "bytes": 110616,
+      "sha256": "0bcda7cb4f2876396b8b32c84f1bc25d6dd632dae7823a6e4eeb9249b4ca9f30",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_market_u6_A.wav"
+    },
+    {
+      "path": "gt/stems/heldout_market_u6_B.wav",
+      "bytes": 179680,
+      "sha256": "6b171396793c4119c4c5aa07b1619a3ff27eec2600b399996f5b6674c94dc01b",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_market_u6_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_market_u7_B.wav",
+      "bytes": 206224,
+      "sha256": "66338fc7759345b6ade0a08008fa6e4b44353c02cdb67f1882124d88c599330f",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_market_u7_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_street_u0_A.wav",
+      "bytes": 290436,
+      "sha256": "d3930003d7a86d2172c1e5d4e1b2fae3cf58b6f90cf4c8767d2d481483d11e84",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_street_u0_A.wav"
+    },
+    {
+      "path": "gt/stems/heldout_street_u1_B.wav",
+      "bytes": 202132,
+      "sha256": "e9ec7075967629530ec17124261117831710e324eb252815e39a16a2eed23757",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_street_u1_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_street_u2_A.wav",
+      "bytes": 253848,
+      "sha256": "6389228d2bbdad343480d94fe390d50f0ce2cb8c6688de0d0dc2167da11d1520",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_street_u2_A.wav"
+    },
+    {
+      "path": "gt/stems/heldout_street_u2_B.wav",
+      "bytes": 207224,
+      "sha256": "40651c716517fa8454c1b97de6d8f37a47f01102f596240f05da95a710c3a444",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_street_u2_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_street_u3_B.wav",
+      "bytes": 286980,
+      "sha256": "21d3747d0b28ea95207639f7f166381237f33c1124174f0bd13b4e0f0161eaea",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_street_u3_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_street_u4_A.wav",
+      "bytes": 246688,
+      "sha256": "e77db0b6f520c7e73e70177d77427abecff91514ec2ecbede61ab2d1e44add35",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_street_u4_A.wav"
+    },
+    {
+      "path": "gt/stems/heldout_street_u4_B.wav",
+      "bytes": 205360,
+      "sha256": "0d0ea5d8ab8c5774d4db265bb1626adfcee706127966be12c408ffd1ebbab6ce",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_street_u4_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_street_u5_A.wav",
+      "bytes": 125168,
+      "sha256": "5b3dd26bc12b5999157a1566eae3ae787f72bf0a91ea056aa1d1434cfddbd6a1",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_street_u5_A.wav"
+    },
+    {
+      "path": "gt/stems/heldout_street_u5_B.wav",
+      "bytes": 185980,
+      "sha256": "bf5b60c5a3c33777f21b9a17de01fc1364a6f2f1b3d017d3761da0cfe04cc3d4",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_street_u5_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_street_u6_A.wav",
+      "bytes": 110616,
+      "sha256": "915690a2dac013d5249470e4fe7aa9fb3e637a1a335449126bbda113ef8f2917",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_street_u6_A.wav"
+    },
+    {
+      "path": "gt/stems/heldout_street_u6_B.wav",
+      "bytes": 179680,
+      "sha256": "f35b1d084801a9c96450f9a2db1074e55126a55b2087e1c64d545661ae889fd4",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_street_u6_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_street_u7_B.wav",
+      "bytes": 206224,
+      "sha256": "cd1ed393aec0287ec9894fa28ed8ae5cdb55f4b7df6e70fdfed28d517b35ce8a",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_street_u7_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_terminal_u6_A.wav",
+      "bytes": 138576,
+      "sha256": "887d01ac8d97224742137495f9631fe9062619d458c05fe7e39846036a550204",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_terminal_u6_A.wav"
+    },
+    {
+      "path": "gt/stems/heldout_terminal_u6_B.wav",
+      "bytes": 129148,
+      "sha256": "16558eb86b5a55d1eb5e51d28af65d17f38665ad55b98660a5e9a5ae1b0864f3",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_terminal_u6_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_terminal_u7_B.wav",
+      "bytes": 206500,
+      "sha256": "6f909655082ef289f6d6767fcd04f2da8db8c655c1585e62ddd002ad69e74cd6",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_terminal_u7_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_transit_u0_A.wav",
+      "bytes": 326348,
+      "sha256": "5531cd96e3f99769ee24c6e6c2fbb6cfc62e8520948037ee524b1b6791e78f08",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_transit_u0_A.wav"
+    },
+    {
+      "path": "gt/stems/heldout_transit_u0_B.wav",
+      "bytes": 293456,
+      "sha256": "66b3cc4ba0510ddc95e9def039af6d23a92e2ef72ec818dae7357f1eac9b73a1",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_transit_u0_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_transit_u1_A.wav",
+      "bytes": 326348,
+      "sha256": "c4c9e480c00fcfd134e7313e8b8f3096c77329b03b6d86ed947961cd1d001017",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_transit_u1_A.wav"
+    },
+    {
+      "path": "gt/stems/heldout_transit_u1_B.wav",
+      "bytes": 293456,
+      "sha256": "5fa354762902280d197a0ebe8762d627d74c5dfd086a627b504707f5309a957d",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_transit_u1_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_transit_u2_A.wav",
+      "bytes": 252920,
+      "sha256": "d330d175464aeccbd6030cf65657f680c05939c99ecf98ec647e88848518b53d",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_transit_u2_A.wav"
+    },
+    {
+      "path": "gt/stems/heldout_transit_u2_B.wav",
+      "bytes": 168792,
+      "sha256": "f250e0d8285f058cf7e1f56a82a95e33bb488e2cba1a1064424ab698d9cf4887",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_transit_u2_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_transit_u3_B.wav",
+      "bytes": 146168,
+      "sha256": "7a2dde76a9c8e59c3995a3b6860621600f0a6b35405b66bb761d188f9148daa1",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_transit_u3_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_transit_u4_A.wav",
+      "bytes": 123236,
+      "sha256": "6931ca3e96750a691aae1b91315d7b68a8e3b8b6eaf1814835d9f3b031719415",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_transit_u4_A.wav"
+    },
+    {
+      "path": "gt/stems/heldout_transit_u4_B.wav",
+      "bytes": 161156,
+      "sha256": "d7e345b2a30e65167cfbf9b1000c6383329af5ebe12622e2fef8a58ae7dc5833",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_transit_u4_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_transit_u5_A.wav",
+      "bytes": 145400,
+      "sha256": "e9da205a71d0824c5c69dcd1137fd670e7c8f41f06307e65ba1be01f97002a8b",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_transit_u5_A.wav"
+    },
+    {
+      "path": "gt/stems/heldout_transit_u5_B.wav",
+      "bytes": 141688,
+      "sha256": "a6708fec158a25b676dec7549bd421f9c31777467ea2fd07fe71249ca90d6929",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_transit_u5_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_transit_u6_A.wav",
+      "bytes": 138576,
+      "sha256": "c9a8607ec599fb93f533d110b5c02b35441b512859b7f637432fed7d0293d974",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_transit_u6_A.wav"
+    },
+    {
+      "path": "gt/stems/heldout_transit_u6_B.wav",
+      "bytes": 129148,
+      "sha256": "bf0c60092aec4faedb6f8c603ec5d63b9391a8d737160cba5a829bfb4bdee8e1",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_transit_u6_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_transit_u7_B.wav",
+      "bytes": 206500,
+      "sha256": "6c65fd6e5d3ce943dc85ff6db3ba401640b42d99413f02ed1445087e0c90235a",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_transit_u7_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_ward_u6_A.wav",
+      "bytes": 129512,
+      "sha256": "799040c3031ea65ce44a5696113486144cb38b840ee6296fe652d162fd472fa6",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_ward_u6_A.wav"
+    },
+    {
+      "path": "gt/stems/heldout_ward_u6_B.wav",
+      "bytes": 136500,
+      "sha256": "37541b386a21f9ae338e65abff6643c2e7b59cc23260046c3b1aa23b1bde1bc0",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_ward_u6_B.wav"
+    },
+    {
+      "path": "gt/stems/heldout_ward_u7_B.wav",
+      "bytes": 168104,
+      "sha256": "2120bbcdcc094355693bf2694c6fe1c982f7ec4bc47f56c708190fd83fdc6200",
+      "archive_path": "host-only/selective_av_privacy_redaction/gt/stems/heldout_ward_u7_B.wav"
+    },
+    {
+      "path": "heldout/heldout_clinic.mp4",
+      "bytes": 19380625,
+      "sha256": "ade9e0a949501ad11f4e20acf7ce80e11d174c92432a3382223ca442ca4e5564",
+      "archive_path": "host-only/selective_av_privacy_redaction/heldout/heldout_clinic.mp4"
+    },
+    {
+      "path": "heldout/heldout_market.mp4",
+      "bytes": 19125403,
+      "sha256": "67cd35ca56ab2a9869c6c6c317e1823ddf5abf97ded5eca908a29b996cb6d944",
+      "archive_path": "host-only/selective_av_privacy_redaction/heldout/heldout_market.mp4"
+    },
+    {
+      "path": "heldout/heldout_street.mp4",
+      "bytes": 17464029,
+      "sha256": "f2819c34f29a7d3bbca18462d61deb345569458cc72cc77861175948673167e6",
+      "archive_path": "host-only/selective_av_privacy_redaction/heldout/heldout_street.mp4"
+    },
+    {
+      "path": "heldout/heldout_terminal.mp4",
+      "bytes": 14299520,
+      "sha256": "7641ebca5f67de2c40986df1396cbce70e85e07092f32f8b3be33daad94e95a3",
+      "archive_path": "host-only/selective_av_privacy_redaction/heldout/heldout_terminal.mp4"
+    },
+    {
+      "path": "heldout/heldout_transit.mp4",
+      "bytes": 14462670,
+      "sha256": "d577bf59f0eda6f02d81c650d059b9df9c913f54518d5660b08415c0969e42a1",
+      "archive_path": "host-only/selective_av_privacy_redaction/heldout/heldout_transit.mp4"
+    },
+    {
+      "path": "heldout/heldout_ward.mp4",
+      "bytes": 19655919,
+      "sha256": "e8f3d4229d1c26ce97dfefb29a5a4baf9dfe2c02acba4463be20731b14d16557",
+      "archive_path": "host-only/selective_av_privacy_redaction/heldout/heldout_ward.mp4"
+    }
+  ],
+  "text_assets": [
+    {
+      "path": "gt/dev_field_gt.json",
+      "bytes": 535476,
+      "sha256": "83ee27b81c5c081a90a18fd6e4917ade4a0a596532be79fe3ebf711ee58ca30b"
+    },
+    {
+      "path": "gt/heldout_clinic_gt.json",
+      "bytes": 625174,
+      "sha256": "206902028886d2c8e94ceab8bb7bf8e803a5eb41c457907e0afa8a352588a8a9"
+    },
+    {
+      "path": "gt/heldout_market_gt.json",
+      "bytes": 568764,
+      "sha256": "be074bae624304ff339387f8e6250ab2fb795e0df7ea1b41cf5b4fff8d1967d2"
+    },
+    {
+      "path": "gt/heldout_street_gt.json",
+      "bytes": 548057,
+      "sha256": "bbde84bb92acffa3f6a74135c37cdf416043877f55c95e1c8c5650169e32232e"
+    },
+    {
+      "path": "gt/heldout_terminal_gt.json",
+      "bytes": 1026196,
+      "sha256": "09e45fe8881ac1c478761836ceb978233dca1ad3c4cd8229457589e5089d5dc8"
+    },
+    {
+      "path": "gt/heldout_transit_gt.json",
+      "bytes": 1038749,
+      "sha256": "b50711fc958690e16e552ce1856cbb5c3515416f00a582ac66d0b5762ad38fe4"
+    },
+    {
+      "path": "gt/heldout_ward_gt.json",
+      "bytes": 625398,
+      "sha256": "f8d20610e684fdd6b0728f4d34f7cac2c7fdb8c97f5ee0693b98ea21fe30d544"
+    },
+    {
+      "path": "gt/sources.json",
+      "bytes": 1541,
+      "sha256": "29a4fcec646068b837bd38734647608416c38ec01856ee144ec6b8aaf8874af1"
+    },
+    {
+      "path": "gt/stem_words.json",
+      "bytes": 17538,
+      "sha256": "aca6bd776763ff5cf0e2d111ee3cbba57a36d3bb6b6dada07f4a076f493d5967"
+    },
+    {
+      "path": "heldout/heldout_clinic_policy.json",
+      "bytes": 1532,
+      "sha256": "5bbdf2a6aa3c742f2a66ae6743e0b5590a274ce76ed0638b2d03f18baa374899"
+    },
+    {
+      "path": "heldout/heldout_market_policy.json",
+      "bytes": 1455,
+      "sha256": "c3f95b842b1b4270e09ce46336ebc22455bf74c75a7c261a404515402fce968c"
+    },
+    {
+      "path": "heldout/heldout_street_policy.json",
+      "bytes": 1530,
+      "sha256": "24cd59184e85bbcf5f451e9b19cd61fba395f1db49126cecd65ff1275c9b6dc7"
+    },
+    {
+      "path": "heldout/heldout_terminal_policy.json",
+      "bytes": 1422,
+      "sha256": "f169315816b9a28031dfe4817e6da6f5352b1640d7acbd3db2150d0e165353ff"
+    },
+    {
+      "path": "heldout/heldout_transit_policy.json",
+      "bytes": 1490,
+      "sha256": "886f6e1fffc7b91e965783aac68045d573849bba26b335850d86719130a8dbbc"
+    },
+    {
+      "path": "heldout/heldout_ward_policy.json",
+      "bytes": 1453,
+      "sha256": "fdd7c9f86ba40efed3b2f19e4fc78f983e7118a249092faa50ab2ba0b0564da5"
+    },
+    {
+      "path": "tools/grade33.py",
+      "bytes": 3460,
+      "sha256": "b3012a26c7bb7889283ef20573b10f94c53e429d0701ae7292e7b31f39a90b96"
+    },
+    {
+      "path": "tools/grade_case_v2.py",
+      "bytes": 25532,
+      "sha256": "015d75ef2934b5ce62186d4e17d220c1388432df219d969c524fe6d4bf7e16f2"
+    },
+    {
+      "path": "tools/grade_case_v3_2.py",
+      "bytes": 37642,
+      "sha256": "ede1762386765d25ed1c6cd788f7fdb6ffb7fab5f967488f75dd2431ef95646c"
+    },
+    {
+      "path": "tools/risk.py",
+      "bytes": 1505,
+      "sha256": "ec98c27b9b4e12803cacd3684948d6c35d2019ccb38862cbd69c30c4c9a508fa"
+    },
+    {
+      "path": "tools/run_heldout_docker.py",
+      "bytes": 7201,
+      "sha256": "133b146e0206f10be92f3302289971885e0730ff5d44fc89a50b62116d7e0d89"
+    }
+  ],
+  "external_eval_gt_archive": {
+    "status": "bundled_in_hf_evaluator_archive",
+    "note": "Heldout recordings and speech stems are bundled in omniale-evaluator-assets.tar on Hugging Face.",
+    "contents": "heldout/heldout_*.mp4 (6 recordings) + gt/stems/*.wav (53 speech stems)",
+    "unpack_target": "evaluation/selective_av_privacy_redaction/ (or /srv/omniale-eval-gt/selective_av_privacy_redaction/ with FPR_DATA_DIR)"
+  }
+}

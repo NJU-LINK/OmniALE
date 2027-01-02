@@ -1,0 +1,67 @@
+{
+  "task_id": "bird_identification_field_guide",
+  "case_number": "08",
+  "source_acquisition_by": "environment/support",
+  "files": [
+    {
+      "path": "RESEARCH.md",
+      "package_path": "environment/materials/RESEARCH.md",
+      "bytes": 671,
+      "sha256": "862c8d4fd496b33d3dcb4f2d405228eedde3a8aa2789c80b4d46728cd6077e1c",
+      "phase": 1
+    },
+    {
+      "path": "birds_source.mp4",
+      "package_path": "environment/materials/birds_source.mp4",
+      "bytes": 62605681,
+      "sha256": "f72bafdc520233d255118192789a7eff694e295be4217dad404f7e98469354ce",
+      "phase": 1,
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "42693120/1424453"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "avg_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "duration": "185.504000",
+          "filename": "environment/materials/birds_source.mp4"
+        }
+      }
+    },
+    {
+      "path": "chapters.json",
+      "package_path": "environment/materials/chapters.json",
+      "bytes": 536,
+      "sha256": "ee3aefad1cd84db13243a1cd608291fae36831c29fb13774689ac022f22ba637",
+      "phase": 1
+    },
+    {
+      "path": "MATERIALS.md",
+      "package_path": "environment/materials/MATERIALS.md",
+      "bytes": 325,
+      "sha256": "1c60cb3b9952a71d7866453f7d966cd27240dd79ab36812d625045428b1a9310",
+      "phase": 1
+    },
+    {
+      "path": "segments.schema.json",
+      "package_path": "environment/materials/segments.schema.json",
+      "bytes": 6244,
+      "sha256": "4d96adede3663f68bf8787b16346a5c25f14347ba40041c2af085fe034a7f8d3",
+      "phase": 1
+    }
+  ]
+}

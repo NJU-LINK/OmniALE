@@ -1,0 +1,55 @@
+{
+  "task_id": "quintet_score_reconstruction",
+  "stage_one": {
+    "mounts": [
+      {
+        "source": "instruction.md",
+        "target": "/workspace/instruction.md",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/ENVIRONMENT.md",
+        "target": "/workspace/ENVIRONMENT.md",
+        "mode": "ro"
+      },
+      {
+        "source": "run:models",
+        "target": "/models",
+        "mode": "ro"
+      },
+      {
+        "source": "run:scratch",
+        "target": "/workspace/work",
+        "mode": "rw"
+      },
+      {
+        "source": "run:submission",
+        "target": "/workspace/output",
+        "mode": "rw"
+      },
+      {
+        "source": "environment/materials/engrave.py",
+        "target": "/workspace/materials/engrave.py",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/format.md",
+        "target": "/workspace/materials/format.md",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/performance.mp4",
+        "target": "/workspace/materials/performance.mp4",
+        "mode": "ro"
+      }
+    ]
+  },
+  "forbidden_paths": [
+    "solution",
+    "tests",
+    "organizer",
+    "licenses",
+    "review_web"
+  ],
+  "stage_two": null
+}

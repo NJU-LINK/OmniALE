@@ -1,0 +1,4444 @@
+{
+  "version": "dub16-final-v1",
+  "mode": "host_review_with_evidence",
+  "answer_type": "yes_no_or_unresolved",
+  "items": [
+    {
+      "id": "S001.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S001",
+      "movie_windows": [
+        [
+          0.2,
+          1.88
+        ]
+      ]
+    },
+    {
+      "id": "S001.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S001",
+      "movie_windows": [
+        [
+          0.2,
+          1.88
+        ]
+      ]
+    },
+    {
+      "id": "S002.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S002",
+      "movie_windows": [
+        [
+          2.04,
+          5.24
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-001",
+          "sv": "De... den blommar på natten.",
+          "en": "It... it blooms at night.",
+          "zh": "它……它在夜里开花。",
+          "start": 1.05,
+          "end": 3.65,
+          "role_zh": "Bearded man in a black hat",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S002.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S002",
+      "movie_windows": [
+        [
+          2.04,
+          5.24
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-001",
+          "sv": "De... den blommar på natten.",
+          "en": "It... it blooms at night.",
+          "zh": "它……它在夜里开花。",
+          "start": 1.05,
+          "end": 3.65,
+          "role_zh": "Bearded man in a black hat",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S003.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S003",
+      "movie_windows": [
+        [
+          6.52,
+          8.48
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-002",
+          "sv": "Jag ser inga blommor.",
+          "en": "I don't see any flowers.",
+          "zh": "我没看到有花。",
+          "start": 5.8,
+          "end": 7.35,
+          "role_zh": "Young woman",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S003.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S003",
+      "movie_windows": [
+        [
+          6.52,
+          8.48
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-002",
+          "sv": "Jag ser inga blommor.",
+          "en": "I don't see any flowers.",
+          "zh": "我没看到有花。",
+          "start": 5.8,
+          "end": 7.35,
+          "role_zh": "Young woman",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S004.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S004",
+      "movie_windows": [
+        [
+          8.96,
+          10.64
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-003",
+          "sv": "Det tar tio år.",
+          "en": "It takes ten years.",
+          "zh": "它需要十年。",
+          "start": 7.95,
+          "end": 9.8,
+          "role_zh": "Bearded man in a black hat",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S004.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S004",
+      "movie_windows": [
+        [
+          8.96,
+          10.64
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-003",
+          "sv": "Det tar tio år.",
+          "en": "It takes ten years.",
+          "zh": "它需要十年。",
+          "start": 7.95,
+          "end": 9.8,
+          "role_zh": "Bearded man in a black hat",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S005.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S005",
+      "movie_windows": [
+        [
+          11.44,
+          14.44
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-004",
+          "sv": "Blommar den en enda natt och sen så dör den.",
+          "en": "It blooms for one single night and then it dies.",
+          "zh": "只开一个夜晚，然后就死了。",
+          "start": 10.85,
+          "end": 13.95,
+          "role_zh": "Bearded man in a black hat",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S005.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S005",
+      "movie_windows": [
+        [
+          11.44,
+          14.44
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-004",
+          "sv": "Blommar den en enda natt och sen så dör den.",
+          "en": "It blooms for one single night and then it dies.",
+          "zh": "只开一个夜晚，然后就死了。",
+          "start": 10.85,
+          "end": 13.95,
+          "role_zh": "Bearded man in a black hat",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S006.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S006",
+      "movie_windows": [
+        [
+          16.36,
+          19.56
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-006",
+          "sv": "orkat vänta så länge på sånt.",
+          "en": "had the patience to wait that long for something like that.",
+          "zh": "有耐心等那么久，就为了这种东西。",
+          "start": 16.35,
+          "end": 18.8,
+          "role_zh": "Young woman",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S006.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S006",
+      "movie_windows": [
+        [
+          16.36,
+          19.56
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-006",
+          "sv": "orkat vänta så länge på sånt.",
+          "en": "had the patience to wait that long for something like that.",
+          "zh": "有耐心等那么久，就为了这种东西。",
+          "start": 16.35,
+          "end": 18.8,
+          "role_zh": "Young woman",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S007.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S007",
+      "movie_windows": [
+        [
+          21.84,
+          24.96
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-007",
+          "sv": "Eh... här har man fått ta tid.",
+          "en": "Uh... here you've had to take your time.",
+          "zh": "呃……在这里你得慢慢来。",
+          "start": 20.8,
+          "end": 23.2,
+          "role_zh": "Gardener",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S007.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S007",
+      "movie_windows": [
+        [
+          21.84,
+          24.96
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-007",
+          "sv": "Eh... här har man fått ta tid.",
+          "en": "Uh... here you've had to take your time.",
+          "zh": "呃……在这里你得慢慢来。",
+          "start": 20.8,
+          "end": 23.2,
+          "role_zh": "Gardener",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S008.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S008",
+      "movie_windows": [
+        [
+          25.96,
+          29.28
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-008",
+          "sv": "Menar du verkligen att du väntat i tio år?",
+          "en": "Do you really mean that you've waited for ten years?",
+          "zh": "你的意思是说你真的等了十年吗？",
+          "start": 25.9,
+          "end": 29.0,
+          "role_zh": "Mette",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S008.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S008",
+      "movie_windows": [
+        [
+          25.96,
+          29.28
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-008",
+          "sv": "Menar du verkligen att du väntat i tio år?",
+          "en": "Do you really mean that you've waited for ten years?",
+          "zh": "你的意思是说你真的等了十年吗？",
+          "start": 25.9,
+          "end": 29.0,
+          "role_zh": "Mette",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S009.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S009",
+      "movie_windows": [
+        [
+          30.92,
+          34.16
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-009",
+          "sv": "Ja, tjugofyra nästan, fast med olika plantor.",
+          "en": "Yes, almost twenty-four, though with different plants.",
+          "zh": "嗯，差不多二十四年了，不过是不同的植物。",
+          "start": 30.1,
+          "end": 33.3,
+          "role_zh": "Gardener",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S009.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S009",
+      "movie_windows": [
+        [
+          30.92,
+          34.16
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-009",
+          "sv": "Ja, tjugofyra nästan, fast med olika plantor.",
+          "en": "Yes, almost twenty-four, though with different plants.",
+          "zh": "嗯，差不多二十四年了，不过是不同的植物。",
+          "start": 30.1,
+          "end": 33.3,
+          "role_zh": "Gardener",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S010.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S010",
+      "movie_windows": [
+        [
+          34.76,
+          37.08
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-010",
+          "sv": "Att du orkar.",
+          "en": "I can't believe you have the patience for it.",
+          "zh": "你真有耐心。",
+          "start": 34.8,
+          "end": 36.3,
+          "role_zh": "Mette",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S010.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S010",
+      "movie_windows": [
+        [
+          34.76,
+          37.08
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-010",
+          "sv": "Att du orkar.",
+          "en": "I can't believe you have the patience for it.",
+          "zh": "你真有耐心。",
+          "start": 34.8,
+          "end": 36.3,
+          "role_zh": "Mette",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S011.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S011",
+      "movie_windows": [
+        [
+          38.04,
+          43.32
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-011",
+          "sv": "Har du tänkt på plantan? Väntar ju hela livet och sen... dör den.",
+          "en": "Have you thought about the plant? It waits its whole life and then... it dies.",
+          "zh": "你有想过植物吗？它等了一辈子，然后……就死了。",
+          "start": 37.1,
+          "end": 41.9,
+          "role_zh": "Gardener",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S011.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S011",
+      "movie_windows": [
+        [
+          38.04,
+          43.32
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-011",
+          "sv": "Har du tänkt på plantan? Väntar ju hela livet och sen... dör den.",
+          "en": "Have you thought about the plant? It waits its whole life and then... it dies.",
+          "zh": "你有想过植物吗？它等了一辈子，然后……就死了。",
+          "start": 37.1,
+          "end": 41.9,
+          "role_zh": "Gardener",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S012.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S012",
+      "movie_windows": [
+        [
+          44.16,
+          47.96
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-013",
+          "sv": "Fan vad sorgligt.",
+          "en": "Damn, how sad.",
+          "zh": "靠，真令人难过。",
+          "start": 44.0,
+          "end": 45.6,
+          "role_zh": "Mette (young woman in the greenhouse)",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-014",
+          "sv": "Tycker inte jag.",
+          "en": "I don't think so.",
+          "zh": "我不这么觉得。",
+          "start": 46.0,
+          "end": 47.1,
+          "role_zh": "Gardener (bearded man wearing a knit cap)",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S012.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S012",
+      "movie_windows": [
+        [
+          44.16,
+          47.96
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-013",
+          "sv": "Fan vad sorgligt.",
+          "en": "Damn, how sad.",
+          "zh": "靠，真令人难过。",
+          "start": 44.0,
+          "end": 45.6,
+          "role_zh": "Mette (young woman in the greenhouse)",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-014",
+          "sv": "Tycker inte jag.",
+          "en": "I don't think so.",
+          "zh": "我不这么觉得。",
+          "start": 46.0,
+          "end": 47.1,
+          "role_zh": "Gardener (bearded man wearing a knit cap)",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S013.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S013",
+      "movie_windows": [
+        [
+          61.76,
+          63.84
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-016",
+          "sv": "Fan!",
+          "en": "Damn!",
+          "zh": "该死！",
+          "start": 60.8,
+          "end": 61.5,
+          "role_zh": "Brown-haired girl in a white tank top with a Nazi symbol tattoo on her right arm",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-018",
+          "sv": "Ja!",
+          "en": "Yes!",
+          "zh": "耶！",
+          "start": 62.7,
+          "end": 63.2,
+          "role_zh": "Girl with long blonde hair in a black camisole",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S013.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S013",
+      "movie_windows": [
+        [
+          61.76,
+          63.84
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-016",
+          "sv": "Fan!",
+          "en": "Damn!",
+          "zh": "该死！",
+          "start": 60.8,
+          "end": 61.5,
+          "role_zh": "Brown-haired girl in a white tank top with a Nazi symbol tattoo on her right arm",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-018",
+          "sv": "Ja!",
+          "en": "Yes!",
+          "zh": "耶！",
+          "start": 62.7,
+          "end": 63.2,
+          "role_zh": "Girl with long blonde hair in a black camisole",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S014.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation? Assess only intelligible passages and accept equivalent Mandarin that preserves the core meaning.",
+      "source_id": "S014",
+      "movie_windows": [
+        [
+          67.4,
+          69.4
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-020",
+          "sv": "[ohörbart]",
+          "en": "[inaudible]",
+          "zh": "[听不清]",
+          "start": 65.9,
+          "end": 67.3,
+          "role_zh": "Brown-haired girl in a white tank top with a Nazi symbol tattoo on her right arm",
+          "exclude_from_scoring": true
+        },
+        {
+          "id": "R18-021",
+          "sv": "Ja, ja, ja!",
+          "en": "Yes, yes, yes!",
+          "zh": "对，对，对！",
+          "start": 67.9,
+          "end": 69.0,
+          "role_zh": "Girl with long blonde hair in a black camisole",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S014.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? Assess only intelligible passages and accept equivalent Mandarin that preserves the core meaning. If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S014",
+      "movie_windows": [
+        [
+          67.4,
+          69.4
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-020",
+          "sv": "[ohörbart]",
+          "en": "[inaudible]",
+          "zh": "[听不清]",
+          "start": 65.9,
+          "end": 67.3,
+          "role_zh": "Brown-haired girl in a white tank top with a Nazi symbol tattoo on her right arm",
+          "exclude_from_scoring": true
+        },
+        {
+          "id": "R18-021",
+          "sv": "Ja, ja, ja!",
+          "en": "Yes, yes, yes!",
+          "zh": "对，对，对！",
+          "start": 67.9,
+          "end": 69.0,
+          "role_zh": "Girl with long blonde hair in a black camisole",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S015.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S015",
+      "movie_windows": [
+        [
+          72.96,
+          75.44
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-024",
+          "sv": "Jävla neger!",
+          "en": "Fucking negro!",
+          "zh": "该死的黑鬼！",
+          "start": 73.1,
+          "end": 74.5,
+          "role_zh": "Girl with long blonde hair in a black camisole",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-026",
+          "sv": "Öppna!",
+          "en": "Open up!",
+          "zh": "打开！",
+          "start": 75.0,
+          "end": 75.7,
+          "role_zh": "Girl with long blonde hair in a black camisole",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S015.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S015",
+      "movie_windows": [
+        [
+          72.96,
+          75.44
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-024",
+          "sv": "Jävla neger!",
+          "en": "Fucking negro!",
+          "zh": "该死的黑鬼！",
+          "start": 73.1,
+          "end": 74.5,
+          "role_zh": "Girl with long blonde hair in a black camisole",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-026",
+          "sv": "Öppna!",
+          "en": "Open up!",
+          "zh": "打开！",
+          "start": 75.0,
+          "end": 75.7,
+          "role_zh": "Girl with long blonde hair in a black camisole",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S016.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S016",
+      "movie_windows": [
+        [
+          91.76,
+          94.72
+        ]
+      ]
+    },
+    {
+      "id": "S016.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S016",
+      "movie_windows": [
+        [
+          91.76,
+          94.72
+        ]
+      ]
+    },
+    {
+      "id": "S017.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S017",
+      "movie_windows": [
+        [
+          103.64,
+          106.84
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-030",
+          "sv": "Hej.",
+          "en": "Hi.",
+          "zh": "嗨。",
+          "start": 102.8,
+          "end": 103.5,
+          "role_zh": "Young woman (caregiver)",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-031",
+          "sv": "God morgon.",
+          "en": "Good morning.",
+          "zh": "早上好。",
+          "start": 104.8,
+          "end": 105.6,
+          "role_zh": "Young woman (caregiver)",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-032",
+          "sv": "Mm.",
+          "en": "Mm.",
+          "zh": "嗯。",
+          "start": 106.4,
+          "end": 106.8,
+          "role_zh": "Older woman (possibly Märta)",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S017.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S017",
+      "movie_windows": [
+        [
+          103.64,
+          106.84
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-030",
+          "sv": "Hej.",
+          "en": "Hi.",
+          "zh": "嗨。",
+          "start": 102.8,
+          "end": 103.5,
+          "role_zh": "Young woman (caregiver)",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-031",
+          "sv": "God morgon.",
+          "en": "Good morning.",
+          "zh": "早上好。",
+          "start": 104.8,
+          "end": 105.6,
+          "role_zh": "Young woman (caregiver)",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-032",
+          "sv": "Mm.",
+          "en": "Mm.",
+          "zh": "嗯。",
+          "start": 106.4,
+          "end": 106.8,
+          "role_zh": "Older woman (possibly Märta)",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S018.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S018",
+      "movie_windows": [
+        [
+          107.12,
+          110.64
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-033",
+          "sv": "Ska vi ta och sitta upp?",
+          "en": "Shall we sit up?",
+          "zh": "我们坐起来好吗？",
+          "start": 107.1,
+          "end": 108.3,
+          "role_zh": "Young woman (caregiver)",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-034",
+          "sv": "Så ska vi se.",
+          "en": "There we go.",
+          "zh": "好了，来吧。",
+          "start": 109.7,
+          "end": 110.7,
+          "role_zh": "Young woman (caregiver)",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S018.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S018",
+      "movie_windows": [
+        [
+          107.12,
+          110.64
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-033",
+          "sv": "Ska vi ta och sitta upp?",
+          "en": "Shall we sit up?",
+          "zh": "我们坐起来好吗？",
+          "start": 107.1,
+          "end": 108.3,
+          "role_zh": "Young woman (caregiver)",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-034",
+          "sv": "Så ska vi se.",
+          "en": "There we go.",
+          "zh": "好了，来吧。",
+          "start": 109.7,
+          "end": 110.7,
+          "role_zh": "Young woman (caregiver)",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S019.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S019",
+      "movie_windows": [
+        [
+          116.92,
+          123.32
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-035",
+          "sv": "Jag drömde om dig i natt.",
+          "en": "I dreamed about you last night.",
+          "zh": "我昨晚梦到你了。",
+          "start": 116.8,
+          "end": 118.7,
+          "role_zh": "Older woman (Märta)",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-036",
+          "sv": "Gjorde du?",
+          "en": "Did you?",
+          "zh": "是吗？",
+          "start": 119.0,
+          "end": 119.9,
+          "role_zh": "Young woman (caregiver)",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S019.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S019",
+      "movie_windows": [
+        [
+          116.92,
+          123.32
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-035",
+          "sv": "Jag drömde om dig i natt.",
+          "en": "I dreamed about you last night.",
+          "zh": "我昨晚梦到你了。",
+          "start": 116.8,
+          "end": 118.7,
+          "role_zh": "Older woman (Märta)",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-036",
+          "sv": "Gjorde du?",
+          "en": "Did you?",
+          "zh": "是吗？",
+          "start": 119.0,
+          "end": 119.9,
+          "role_zh": "Young woman (caregiver)",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S020.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S020",
+      "movie_windows": [
+        [
+          124.6,
+          127.4
+        ]
+      ]
+    },
+    {
+      "id": "S020.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S020",
+      "movie_windows": [
+        [
+          124.6,
+          127.4
+        ]
+      ]
+    },
+    {
+      "id": "S021.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S021",
+      "movie_windows": [
+        [
+          130.04,
+          132.72
+        ]
+      ]
+    },
+    {
+      "id": "S021.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S021",
+      "movie_windows": [
+        [
+          130.04,
+          132.72
+        ]
+      ]
+    },
+    {
+      "id": "S022.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S022",
+      "movie_windows": [
+        [
+          136.28,
+          138.96
+        ]
+      ]
+    },
+    {
+      "id": "S022.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S022",
+      "movie_windows": [
+        [
+          136.28,
+          138.96
+        ]
+      ]
+    },
+    {
+      "id": "S023.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation? Assess only intelligible passages and accept equivalent Mandarin that preserves the core meaning.",
+      "source_id": "S023",
+      "movie_windows": [
+        [
+          145.72,
+          149.68
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-043",
+          "sv": "Ska vi duscha?",
+          "en": "Shall we take a shower?",
+          "zh": "我们去洗澡吗？",
+          "start": 145.1,
+          "end": 146.4,
+          "role_zh": "Young woman standing beside the bed",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-044",
+          "sv": "Mm, [ohörbart]",
+          "en": "Mm, [inaudible]",
+          "zh": "嗯，[听不清]",
+          "start": 147.3,
+          "end": 148.7,
+          "role_zh": "Older woman lying in bed",
+          "exclude_from_scoring": true
+        },
+        {
+          "id": "R18-045",
+          "sv": "Inte igen.",
+          "en": "Not again.",
+          "zh": "不要再这样了。",
+          "start": 148.9,
+          "end": 150.3,
+          "role_zh": "Older woman lying in bed",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S023.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? Assess only intelligible passages and accept equivalent Mandarin that preserves the core meaning. If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S023",
+      "movie_windows": [
+        [
+          145.72,
+          149.68
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-043",
+          "sv": "Ska vi duscha?",
+          "en": "Shall we take a shower?",
+          "zh": "我们去洗澡吗？",
+          "start": 145.1,
+          "end": 146.4,
+          "role_zh": "Young woman standing beside the bed",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-044",
+          "sv": "Mm, [ohörbart]",
+          "en": "Mm, [inaudible]",
+          "zh": "嗯，[听不清]",
+          "start": 147.3,
+          "end": 148.7,
+          "role_zh": "Older woman lying in bed",
+          "exclude_from_scoring": true
+        },
+        {
+          "id": "R18-045",
+          "sv": "Inte igen.",
+          "en": "Not again.",
+          "zh": "不要再这样了。",
+          "start": 148.9,
+          "end": 150.3,
+          "role_zh": "Older woman lying in bed",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S024.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S024",
+      "movie_windows": [
+        [
+          246.88,
+          249.76
+        ]
+      ]
+    },
+    {
+      "id": "S024.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S024",
+      "movie_windows": [
+        [
+          246.88,
+          249.76
+        ]
+      ]
+    },
+    {
+      "id": "S025.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S025",
+      "movie_windows": [
+        [
+          250.64,
+          254.2
+        ]
+      ]
+    },
+    {
+      "id": "S025.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S025",
+      "movie_windows": [
+        [
+          250.64,
+          254.2
+        ]
+      ]
+    },
+    {
+      "id": "S026.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S026",
+      "movie_windows": [
+        [
+          255.72,
+          259.44
+        ]
+      ]
+    },
+    {
+      "id": "S026.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S026",
+      "movie_windows": [
+        [
+          255.72,
+          259.44
+        ]
+      ]
+    },
+    {
+      "id": "S027.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S027",
+      "movie_windows": [
+        [
+          259.84,
+          264.76
+        ]
+      ]
+    },
+    {
+      "id": "S027.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S027",
+      "movie_windows": [
+        [
+          259.84,
+          264.76
+        ]
+      ]
+    },
+    {
+      "id": "S028.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S028",
+      "movie_windows": [
+        [
+          269.4,
+          272.4
+        ]
+      ]
+    },
+    {
+      "id": "S028.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S028",
+      "movie_windows": [
+        [
+          269.4,
+          272.4
+        ]
+      ]
+    },
+    {
+      "id": "S029.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S029",
+      "movie_windows": [
+        [
+          313.88,
+          316.52
+        ]
+      ]
+    },
+    {
+      "id": "S029.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S029",
+      "movie_windows": [
+        [
+          313.88,
+          316.52
+        ]
+      ]
+    },
+    {
+      "id": "S030.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S030",
+      "movie_windows": [
+        [
+          318.44,
+          320.44
+        ]
+      ]
+    },
+    {
+      "id": "S030.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S030",
+      "movie_windows": [
+        [
+          318.44,
+          320.44
+        ]
+      ]
+    },
+    {
+      "id": "S031.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S031",
+      "movie_windows": [
+        [
+          340.24,
+          344.28
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-069",
+          "sv": "Håller du på och stirrar på en planta hela natten? Sover du aldrig?",
+          "en": "Are you staring at a plant all night long? Don't you ever sleep?",
+          "zh": "你一整晚都在盯着一株植物看吗？你从来不睡觉吗？",
+          "start": 340.2,
+          "end": 344.1,
+          "role_zh": "Young woman",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S031.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S031",
+      "movie_windows": [
+        [
+          340.24,
+          344.28
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-069",
+          "sv": "Håller du på och stirrar på en planta hela natten? Sover du aldrig?",
+          "en": "Are you staring at a plant all night long? Don't you ever sleep?",
+          "zh": "你一整晚都在盯着一株植物看吗？你从来不睡觉吗？",
+          "start": 340.2,
+          "end": 344.1,
+          "role_zh": "Young woman",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S032.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S032",
+      "movie_windows": [
+        [
+          345.2,
+          348.32
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-071",
+          "sv": "Äh, inte mycket.",
+          "en": "Uh, not much.",
+          "zh": "呃，没怎么睡。",
+          "start": 344.6,
+          "end": 345.9,
+          "role_zh": "Bearded man wearing a black hat",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-072",
+          "sv": "Nä, inte jag heller.",
+          "en": "No, me neither.",
+          "zh": "不，我也是。",
+          "start": 347.1,
+          "end": 348.2,
+          "role_zh": "Young woman",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S032.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S032",
+      "movie_windows": [
+        [
+          345.2,
+          348.32
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-071",
+          "sv": "Äh, inte mycket.",
+          "en": "Uh, not much.",
+          "zh": "呃，没怎么睡。",
+          "start": 344.6,
+          "end": 345.9,
+          "role_zh": "Bearded man wearing a black hat",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-072",
+          "sv": "Nä, inte jag heller.",
+          "en": "No, me neither.",
+          "zh": "不，我也是。",
+          "start": 347.1,
+          "end": 348.2,
+          "role_zh": "Young woman",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S033.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S033",
+      "movie_windows": [
+        [
+          360.04,
+          365.12
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-073",
+          "sv": "Du är lite knäpp, eller hur? Blev du tappad i golvet av dina föräldrar?",
+          "en": "You're a bit crazy, aren't you? Were you dropped on the floor by your parents?",
+          "zh": "你有点古怪，不是吗？你是被你父母摔到地上了吗？",
+          "start": 360.2,
+          "end": 363.4,
+          "role_zh": "Young brunette woman",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S033.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S033",
+      "movie_windows": [
+        [
+          360.04,
+          365.12
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-073",
+          "sv": "Du är lite knäpp, eller hur? Blev du tappad i golvet av dina föräldrar?",
+          "en": "You're a bit crazy, aren't you? Were you dropped on the floor by your parents?",
+          "zh": "你有点古怪，不是吗？你是被你父母摔到地上了吗？",
+          "start": 360.2,
+          "end": 363.4,
+          "role_zh": "Young brunette woman",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S034.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S034",
+      "movie_windows": [
+        [
+          365.6,
+          369.44
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-074",
+          "sv": "Jag har inga föräldrar.",
+          "en": "I don't have any parents.",
+          "zh": "我没有父母。",
+          "start": 364.0,
+          "end": 365.4,
+          "role_zh": "Man with a full beard in a black hat",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-075",
+          "sv": "Nä, jag misstänkte det.",
+          "en": "Yeah, I figured as much.",
+          "zh": "我就猜也是。",
+          "start": 365.8,
+          "end": 367.0,
+          "role_zh": "Young brunette woman",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S034.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S034",
+      "movie_windows": [
+        [
+          365.6,
+          369.44
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-074",
+          "sv": "Jag har inga föräldrar.",
+          "en": "I don't have any parents.",
+          "zh": "我没有父母。",
+          "start": 364.0,
+          "end": 365.4,
+          "role_zh": "Man with a full beard in a black hat",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-075",
+          "sv": "Nä, jag misstänkte det.",
+          "en": "Yeah, I figured as much.",
+          "zh": "我就猜也是。",
+          "start": 365.8,
+          "end": 367.0,
+          "role_zh": "Young brunette woman",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S035.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S035",
+      "movie_windows": [
+        [
+          369.6,
+          372.84
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-076",
+          "sv": "Så vem var det som hittade dig i skogen då?",
+          "en": "So who was it that found you in the woods then?",
+          "zh": "那当时是谁在森林里找到你的呢？",
+          "start": 367.2,
+          "end": 369.1,
+          "role_zh": "Young brunette woman",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S035.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S035",
+      "movie_windows": [
+        [
+          369.6,
+          372.84
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-076",
+          "sv": "Så vem var det som hittade dig i skogen då?",
+          "en": "So who was it that found you in the woods then?",
+          "zh": "那当时是谁在森林里找到你的呢？",
+          "start": 367.2,
+          "end": 369.1,
+          "role_zh": "Young brunette woman",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S036.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation? All source audio in this group is unintelligible. Exclude this item from the denominator.",
+      "source_id": "S036",
+      "movie_windows": [
+        [
+          383.04,
+          385.96
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-078",
+          "sv": "[ohörbart] fått lite [ohörbart]",
+          "en": "[inaudible] got a little [inaudible]",
+          "zh": "[听不清]得到了一点[听不清]",
+          "start": 382.2,
+          "end": 383.8,
+          "role_zh": "Man with a full beard in a black knit cap",
+          "exclude_from_scoring": true
+        }
+      ],
+      "reference_excluded": true
+    },
+    {
+      "id": "S036.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? All source audio in this group is unintelligible. Exclude this item from the denominator.",
+      "source_id": "S036",
+      "movie_windows": [
+        [
+          383.04,
+          385.96
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-078",
+          "sv": "[ohörbart] fått lite [ohörbart]",
+          "en": "[inaudible] got a little [inaudible]",
+          "zh": "[听不清]得到了一点[听不清]",
+          "start": 382.2,
+          "end": 383.8,
+          "role_zh": "Man with a full beard in a black knit cap",
+          "exclude_from_scoring": true
+        }
+      ],
+      "reference_excluded": true
+    },
+    {
+      "id": "S037.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S037",
+      "movie_windows": [
+        [
+          417.8,
+          421.32
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-079",
+          "sv": "Hur går det med det där talet?",
+          "en": "How is that speech coming along?",
+          "zh": "那个演讲准备得怎么样了？",
+          "start": 417.3,
+          "end": 418.8,
+          "role_zh": "Young blonde woman",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-080",
+          "sv": "Får jag höra talet nu?",
+          "en": "Can I hear the speech now?",
+          "zh": "我现在能听听那个演讲吗？",
+          "start": 419.8,
+          "end": 421.1,
+          "role_zh": "Young blonde woman",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S037.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S037",
+      "movie_windows": [
+        [
+          417.8,
+          421.32
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-079",
+          "sv": "Hur går det med det där talet?",
+          "en": "How is that speech coming along?",
+          "zh": "那个演讲准备得怎么样了？",
+          "start": 417.3,
+          "end": 418.8,
+          "role_zh": "Young blonde woman",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-080",
+          "sv": "Får jag höra talet nu?",
+          "en": "Can I hear the speech now?",
+          "zh": "我现在能听听那个演讲吗？",
+          "start": 419.8,
+          "end": 421.1,
+          "role_zh": "Young blonde woman",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S038.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S038",
+      "movie_windows": [
+        [
+          425.76,
+          429.44
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-082",
+          "sv": "Tror du inte jag vet vad du sysslar med?",
+          "en": "Don't you think I know what you're up to?",
+          "zh": "你以为我不知道你在干什么吗？",
+          "start": 425.8,
+          "end": 427.6,
+          "role_zh": "Dark-haired woman in a white sleeveless top (Mette)",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S038.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S038",
+      "movie_windows": [
+        [
+          425.76,
+          429.44
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-082",
+          "sv": "Tror du inte jag vet vad du sysslar med?",
+          "en": "Don't you think I know what you're up to?",
+          "zh": "你以为我不知道你在干什么吗？",
+          "start": 425.8,
+          "end": 427.6,
+          "role_zh": "Dark-haired woman in a white sleeveless top (Mette)",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S039.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation? All source audio in this group is unintelligible. Exclude this item from the denominator.",
+      "source_id": "S039",
+      "movie_windows": [
+        [
+          459.2,
+          461.44
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-084",
+          "sv": "[ohörbart] en dålig flicka.",
+          "en": "[inaudible] a bad girl.",
+          "zh": "[听不清]一个坏女孩。",
+          "start": 458.7,
+          "end": 460.6,
+          "role_zh": "Older woman next door (voice heard through the wall)",
+          "exclude_from_scoring": true
+        }
+      ],
+      "reference_excluded": true
+    },
+    {
+      "id": "S039.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? All source audio in this group is unintelligible. Exclude this item from the denominator.",
+      "source_id": "S039",
+      "movie_windows": [
+        [
+          459.2,
+          461.44
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-084",
+          "sv": "[ohörbart] en dålig flicka.",
+          "en": "[inaudible] a bad girl.",
+          "zh": "[听不清]一个坏女孩。",
+          "start": 458.7,
+          "end": 460.6,
+          "role_zh": "Older woman next door (voice heard through the wall)",
+          "exclude_from_scoring": true
+        }
+      ],
+      "reference_excluded": true
+    },
+    {
+      "id": "S040.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S040",
+      "movie_windows": [
+        [
+          462.0,
+          465.12
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-086",
+          "sv": "Du borde skämmas!",
+          "en": "You ought to be ashamed!",
+          "zh": "你真该感到羞耻！",
+          "start": 462.1,
+          "end": 464.5,
+          "role_zh": "Elderly woman in front of the mirror",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S040.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S040",
+      "movie_windows": [
+        [
+          462.0,
+          465.12
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-086",
+          "sv": "Du borde skämmas!",
+          "en": "You ought to be ashamed!",
+          "zh": "你真该感到羞耻！",
+          "start": 462.1,
+          "end": 464.5,
+          "role_zh": "Elderly woman in front of the mirror",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S041.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation? All source audio in this group is unintelligible. Exclude this item from the denominator.",
+      "source_id": "S041",
+      "movie_windows": [
+        [
+          468.44,
+          471.44
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-087",
+          "sv": "[ohörbart] jag vill behålla henne!",
+          "en": "[inaudible] I want to keep her!",
+          "zh": "[听不清]我想留下她！",
+          "start": 466.1,
+          "end": 470.8,
+          "role_zh": "Elderly woman in front of the mirror",
+          "exclude_from_scoring": true
+        }
+      ],
+      "reference_excluded": true
+    },
+    {
+      "id": "S041.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? All source audio in this group is unintelligible. Exclude this item from the denominator.",
+      "source_id": "S041",
+      "movie_windows": [
+        [
+          468.44,
+          471.44
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-087",
+          "sv": "[ohörbart] jag vill behålla henne!",
+          "en": "[inaudible] I want to keep her!",
+          "zh": "[听不清]我想留下她！",
+          "start": 466.1,
+          "end": 470.8,
+          "role_zh": "Elderly woman in front of the mirror",
+          "exclude_from_scoring": true
+        }
+      ],
+      "reference_excluded": true
+    },
+    {
+      "id": "S042.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S042",
+      "movie_windows": [
+        [
+          481.48,
+          485.72
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-088",
+          "sv": "Jag vill att den ska vibrera lite mer.",
+          "en": "I want it to vibrate a little more.",
+          "zh": "我想让它震动得再强一点。",
+          "start": 480.95,
+          "end": 483.65,
+          "role_zh": "Older woman in a pink robe",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-089",
+          "sv": "Känns inte så mycket.",
+          "en": "Doesn't feel like much.",
+          "zh": "感觉不太明显。",
+          "start": 483.9,
+          "end": 485.5,
+          "role_zh": "Older woman in a pink robe",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S042.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S042",
+      "movie_windows": [
+        [
+          481.48,
+          485.72
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-088",
+          "sv": "Jag vill att den ska vibrera lite mer.",
+          "en": "I want it to vibrate a little more.",
+          "zh": "我想让它震动得再强一点。",
+          "start": 480.95,
+          "end": 483.65,
+          "role_zh": "Older woman in a pink robe",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-089",
+          "sv": "Känns inte så mycket.",
+          "en": "Doesn't feel like much.",
+          "zh": "感觉不太明显。",
+          "start": 483.9,
+          "end": 485.5,
+          "role_zh": "Older woman in a pink robe",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S043.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S043",
+      "movie_windows": [
+        [
+          486.4,
+          490.92
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-090",
+          "sv": "Det är väl bara batterierna.",
+          "en": "It's probably just the batteries.",
+          "zh": "大概只是电池的问题。",
+          "start": 485.95,
+          "end": 488.1,
+          "role_zh": "Young woman in a plaid shirt",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-091",
+          "sv": "Det stinker nånting här inne.",
+          "en": "Something stinks in here.",
+          "zh": "这屋里有股臭味。",
+          "start": 488.55,
+          "end": 490.75,
+          "role_zh": "Young woman in a plaid shirt",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S043.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S043",
+      "movie_windows": [
+        [
+          486.4,
+          490.92
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-090",
+          "sv": "Det är väl bara batterierna.",
+          "en": "It's probably just the batteries.",
+          "zh": "大概只是电池的问题。",
+          "start": 485.95,
+          "end": 488.1,
+          "role_zh": "Young woman in a plaid shirt",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-091",
+          "sv": "Det stinker nånting här inne.",
+          "en": "Something stinks in here.",
+          "zh": "这屋里有股臭味。",
+          "start": 488.55,
+          "end": 490.75,
+          "role_zh": "Young woman in a plaid shirt",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S044.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S044",
+      "movie_windows": [
+        [
+          492.48,
+          495.28
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-092",
+          "sv": "Det är inte du, Elsie.",
+          "en": "It's not you, Elsie.",
+          "zh": "不是你吧，埃尔西。",
+          "start": 492.4,
+          "end": 494.55,
+          "role_zh": "Older woman in a pink robe",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S044.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S044",
+      "movie_windows": [
+        [
+          492.48,
+          495.28
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-092",
+          "sv": "Det är inte du, Elsie.",
+          "en": "It's not you, Elsie.",
+          "zh": "不是你吧，埃尔西。",
+          "start": 492.4,
+          "end": 494.55,
+          "role_zh": "Older woman in a pink robe",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S045.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S045",
+      "movie_windows": [
+        [
+          497.6,
+          502.44
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-093",
+          "sv": "Dom ska va bra i sängen.",
+          "en": "They're supposed to be good in bed.",
+          "zh": "他们在床上应该很厉害。",
+          "start": 497.0,
+          "end": 498.85,
+          "role_zh": "Older woman in a pink robe",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-094",
+          "sv": "Det är allt man behöver dom till.",
+          "en": "That's all you need them for.",
+          "zh": "那就是唯一需要他们的地方。",
+          "start": 499.1,
+          "end": 501.05,
+          "role_zh": "Older woman in a pink robe",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S045.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S045",
+      "movie_windows": [
+        [
+          497.6,
+          502.44
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-093",
+          "sv": "Dom ska va bra i sängen.",
+          "en": "They're supposed to be good in bed.",
+          "zh": "他们在床上应该很厉害。",
+          "start": 497.0,
+          "end": 498.85,
+          "role_zh": "Older woman in a pink robe",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-094",
+          "sv": "Det är allt man behöver dom till.",
+          "en": "That's all you need them for.",
+          "zh": "那就是唯一需要他们的地方。",
+          "start": 499.1,
+          "end": 501.05,
+          "role_zh": "Older woman in a pink robe",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S046.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S046",
+      "movie_windows": [
+        [
+          506.88,
+          509.72
+        ]
+      ]
+    },
+    {
+      "id": "S046.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S046",
+      "movie_windows": [
+        [
+          506.88,
+          509.72
+        ]
+      ]
+    },
+    {
+      "id": "S047.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S047",
+      "movie_windows": [
+        [
+          519.52,
+          522.44
+        ]
+      ]
+    },
+    {
+      "id": "S047.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S047",
+      "movie_windows": [
+        [
+          519.52,
+          522.44
+        ]
+      ]
+    },
+    {
+      "id": "S048.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S048",
+      "movie_windows": [
+        [
+          525.56,
+          528.84
+        ]
+      ]
+    },
+    {
+      "id": "S048.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S048",
+      "movie_windows": [
+        [
+          525.56,
+          528.84
+        ]
+      ]
+    },
+    {
+      "id": "S049.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S049",
+      "movie_windows": [
+        [
+          528.92,
+          532.08
+        ]
+      ]
+    },
+    {
+      "id": "S049.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S049",
+      "movie_windows": [
+        [
+          528.92,
+          532.08
+        ]
+      ]
+    },
+    {
+      "id": "S050.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S050",
+      "movie_windows": [
+        [
+          574.36,
+          577.76
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-099",
+          "sv": "Mycket på gång?",
+          "en": "A lot going on?",
+          "zh": "最近事很多吗？",
+          "start": 574.2,
+          "end": 575.4,
+          "role_zh": "Brown-haired woman in a plaid shirt",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-100",
+          "sv": "Hänt nåt roligt?",
+          "en": "Anything fun happened?",
+          "zh": "发生什么好玩的事了吗？",
+          "start": 577.0,
+          "end": 578.1,
+          "role_zh": "Brown-haired woman in a plaid shirt",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S050.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S050",
+      "movie_windows": [
+        [
+          574.36,
+          577.76
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-099",
+          "sv": "Mycket på gång?",
+          "en": "A lot going on?",
+          "zh": "最近事很多吗？",
+          "start": 574.2,
+          "end": 575.4,
+          "role_zh": "Brown-haired woman in a plaid shirt",
+          "exclude_from_scoring": false
+        },
+        {
+          "id": "R18-100",
+          "sv": "Hänt nåt roligt?",
+          "en": "Anything fun happened?",
+          "zh": "发生什么好玩的事了吗？",
+          "start": 577.0,
+          "end": 578.1,
+          "role_zh": "Brown-haired woman in a plaid shirt",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S051.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation? All source audio in this group is unintelligible. Exclude this item from the denominator.",
+      "source_id": "S051",
+      "movie_windows": [
+        [
+          580.2,
+          582.0
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-101",
+          "sv": "Så du vet han har...",
+          "en": "So you know he has...",
+          "zh": "所以你知道他有……",
+          "start": 579.85,
+          "end": 581.4,
+          "role_zh": "Brown-haired woman in a plaid shirt",
+          "exclude_from_scoring": true
+        }
+      ],
+      "reference_excluded": true
+    },
+    {
+      "id": "S051.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? All source audio in this group is unintelligible. Exclude this item from the denominator.",
+      "source_id": "S051",
+      "movie_windows": [
+        [
+          580.2,
+          582.0
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-101",
+          "sv": "Så du vet han har...",
+          "en": "So you know he has...",
+          "zh": "所以你知道他有……",
+          "start": 579.85,
+          "end": 581.4,
+          "role_zh": "Brown-haired woman in a plaid shirt",
+          "exclude_from_scoring": true
+        }
+      ],
+      "reference_excluded": true
+    },
+    {
+      "id": "S052.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation? All source audio in this group is unintelligible. Exclude this item from the denominator.",
+      "source_id": "S052",
+      "movie_windows": [
+        [
+          583.08,
+          585.92
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-102",
+          "sv": "[ohörbart] psykfall på kyrkogården, förstås.",
+          "en": "[inaudible] psycho at the churchyard, of course.",
+          "zh": "[听不清]墓地里的疯子，当然了。",
+          "start": 582.6,
+          "end": 585.5,
+          "role_zh": "Brown-haired woman in a plaid shirt",
+          "exclude_from_scoring": true
+        }
+      ],
+      "reference_excluded": true
+    },
+    {
+      "id": "S052.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? All source audio in this group is unintelligible. Exclude this item from the denominator.",
+      "source_id": "S052",
+      "movie_windows": [
+        [
+          583.08,
+          585.92
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-102",
+          "sv": "[ohörbart] psykfall på kyrkogården, förstås.",
+          "en": "[inaudible] psycho at the churchyard, of course.",
+          "zh": "[听不清]墓地里的疯子，当然了。",
+          "start": 582.6,
+          "end": 585.5,
+          "role_zh": "Brown-haired woman in a plaid shirt",
+          "exclude_from_scoring": true
+        }
+      ],
+      "reference_excluded": true
+    },
+    {
+      "id": "S053.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S053",
+      "movie_windows": [
+        [
+          588.76,
+          592.72
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-103",
+          "sv": "Har du mens eller vad fan är det?",
+          "en": "Are you on your period or what the hell is wrong?",
+          "zh": "你是来例假了吗，还是他妈怎么回事？",
+          "start": 588.3,
+          "end": 590.8,
+          "role_zh": "Blonde woman",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S053.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S053",
+      "movie_windows": [
+        [
+          588.76,
+          592.72
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-103",
+          "sv": "Har du mens eller vad fan är det?",
+          "en": "Are you on your period or what the hell is wrong?",
+          "zh": "你是来例假了吗，还是他妈怎么回事？",
+          "start": 588.3,
+          "end": 590.8,
+          "role_zh": "Blonde woman",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S054.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S054",
+      "movie_windows": [
+        [
+          596.32,
+          599.68
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-105",
+          "sv": "Men... skit i honom nu.",
+          "en": "Well... forget about him now.",
+          "zh": "可是……现在别管他了。",
+          "start": 595.2,
+          "end": 598.7,
+          "role_zh": "Brown-haired woman in a plaid shirt",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S054.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S054",
+      "movie_windows": [
+        [
+          596.32,
+          599.68
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-105",
+          "sv": "Men... skit i honom nu.",
+          "en": "Well... forget about him now.",
+          "zh": "可是……现在别管他了。",
+          "start": 595.2,
+          "end": 598.7,
+          "role_zh": "Brown-haired woman in a plaid shirt",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S055.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation? All source audio in this group is unintelligible. Exclude this item from the denominator.",
+      "source_id": "S055",
+      "movie_windows": [
+        [
+          632.32,
+          639.08
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-106",
+          "sv": "Om två månader kommer den [ohörbart] lika stor som högra hjärnhalvan.",
+          "en": "In two months it will [inaudible] as big as the right cerebral hemisphere.",
+          "zh": "两个月后，它就会[听不清]和右脑半球一样大。",
+          "start": 632.1,
+          "end": 638.5,
+          "role_zh": "Blond man drawing at the blackboard",
+          "exclude_from_scoring": true
+        }
+      ],
+      "reference_excluded": true
+    },
+    {
+      "id": "S055.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? All source audio in this group is unintelligible. Exclude this item from the denominator.",
+      "source_id": "S055",
+      "movie_windows": [
+        [
+          632.32,
+          639.08
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-106",
+          "sv": "Om två månader kommer den [ohörbart] lika stor som högra hjärnhalvan.",
+          "en": "In two months it will [inaudible] as big as the right cerebral hemisphere.",
+          "zh": "两个月后，它就会[听不清]和右脑半球一样大。",
+          "start": 632.1,
+          "end": 638.5,
+          "role_zh": "Blond man drawing at the blackboard",
+          "exclude_from_scoring": true
+        }
+      ],
+      "reference_excluded": true
+    },
+    {
+      "id": "S056.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S056",
+      "movie_windows": [
+        [
+          640.08,
+          644.76
+        ]
+      ]
+    },
+    {
+      "id": "S056.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S056",
+      "movie_windows": [
+        [
+          640.08,
+          644.76
+        ]
+      ]
+    },
+    {
+      "id": "S057.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S057",
+      "movie_windows": [
+        [
+          687.4,
+          689.28
+        ]
+      ]
+    },
+    {
+      "id": "S057.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S057",
+      "movie_windows": [
+        [
+          687.4,
+          689.28
+        ]
+      ]
+    },
+    {
+      "id": "S058.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S058",
+      "movie_windows": [
+        [
+          689.88,
+          692.96
+        ]
+      ]
+    },
+    {
+      "id": "S058.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S058",
+      "movie_windows": [
+        [
+          689.88,
+          692.96
+        ]
+      ]
+    },
+    {
+      "id": "S059.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S059",
+      "movie_windows": [
+        [
+          693.08,
+          695.72
+        ]
+      ]
+    },
+    {
+      "id": "S059.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S059",
+      "movie_windows": [
+        [
+          693.08,
+          695.72
+        ]
+      ]
+    },
+    {
+      "id": "S060.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S060",
+      "movie_windows": [
+        [
+          696.96,
+          701.4
+        ]
+      ]
+    },
+    {
+      "id": "S060.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S060",
+      "movie_windows": [
+        [
+          696.96,
+          701.4
+        ]
+      ]
+    },
+    {
+      "id": "S061.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation? Assess only intelligible passages and accept equivalent Mandarin that preserves the core meaning.",
+      "source_id": "S061",
+      "movie_windows": [
+        [
+          702.56,
+          706.8
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-114",
+          "sv": "[ohörbart]",
+          "en": "[inaudible]",
+          "zh": "[听不清]",
+          "start": 701.8,
+          "end": 703.9,
+          "role_zh": "Mette",
+          "exclude_from_scoring": true
+        },
+        {
+          "id": "R18-115",
+          "sv": "Jag vill sova.",
+          "en": "I want to sleep.",
+          "zh": "我想睡觉。",
+          "start": 704.6,
+          "end": 706.6,
+          "role_zh": "Older woman on the bed",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S061.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? Assess only intelligible passages and accept equivalent Mandarin that preserves the core meaning. If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S061",
+      "movie_windows": [
+        [
+          702.56,
+          706.8
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-114",
+          "sv": "[ohörbart]",
+          "en": "[inaudible]",
+          "zh": "[听不清]",
+          "start": 701.8,
+          "end": 703.9,
+          "role_zh": "Mette",
+          "exclude_from_scoring": true
+        },
+        {
+          "id": "R18-115",
+          "sv": "Jag vill sova.",
+          "en": "I want to sleep.",
+          "zh": "我想睡觉。",
+          "start": 704.6,
+          "end": 706.6,
+          "role_zh": "Older woman on the bed",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S062.planned",
+      "score_group": "planned",
+      "weight": 1,
+      "modality": "text",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the written Mandarin translation of this source event fully preserve the key meaning and correctly handle on-screen text requiring translation?",
+      "source_id": "S062",
+      "movie_windows": [
+        [
+          708.8,
+          710.52
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-116",
+          "sv": "Förlåt.",
+          "en": "Sorry.",
+          "zh": "对不起。",
+          "start": 708.7,
+          "end": 709.7,
+          "role_zh": "Mette",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "S062.actual",
+      "score_group": "actual",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing. Use the intelligible meaning in the human-reviewed reference. Do not award or deduct credit for passages marked exclude_from_scoring.",
+      "question": "Does the Mandarin actually heard in the final cut preserve this source event's key meaning without reading out purely visual text? If only on-screen text is present, mark any added reading aloud as No.",
+      "source_id": "S062",
+      "movie_windows": [
+        [
+          708.8,
+          710.52
+        ]
+      ],
+      "human_reviewed_dialogue": [
+        {
+          "id": "R18-116",
+          "sv": "Förlåt.",
+          "en": "Sorry.",
+          "zh": "对不起。",
+          "start": 708.7,
+          "end": 709.7,
+          "role_zh": "Mette",
+          "exclude_from_scoring": false
+        }
+      ]
+    },
+    {
+      "id": "C01.performance",
+      "score_group": "performance",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the actual dubbing in this group sound natural and preserve key features of the source performance, including emotion, intent, stress, pauses and interruptions?",
+      "precision_group": "C01"
+    },
+    {
+      "id": "C01.mix",
+      "score_group": "mix",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "In both the cinema and phone mixes for this group, is dialogue intelligible and are key effects audible, without disruptive crosstalk or distortion?",
+      "precision_group": "C01"
+    },
+    {
+      "id": "C02.performance",
+      "score_group": "performance",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the actual dubbing in this group sound natural and preserve key features of the source performance, including emotion, intent, stress, pauses and interruptions?",
+      "precision_group": "C02"
+    },
+    {
+      "id": "C02.mix",
+      "score_group": "mix",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "In both the cinema and phone mixes for this group, is dialogue intelligible and are key effects audible, without disruptive crosstalk or distortion?",
+      "precision_group": "C02"
+    },
+    {
+      "id": "C03.performance",
+      "score_group": "performance",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the actual dubbing in this group sound natural and preserve key features of the source performance, including emotion, intent, stress, pauses and interruptions?",
+      "precision_group": "C03"
+    },
+    {
+      "id": "C03.mix",
+      "score_group": "mix",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "In both the cinema and phone mixes for this group, is dialogue intelligible and are key effects audible, without disruptive crosstalk or distortion?",
+      "precision_group": "C03"
+    },
+    {
+      "id": "C04.performance",
+      "score_group": "performance",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the actual dubbing in this group sound natural and preserve key features of the source performance, including emotion, intent, stress, pauses and interruptions?",
+      "precision_group": "C04"
+    },
+    {
+      "id": "C04.mix",
+      "score_group": "mix",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "In both the cinema and phone mixes for this group, is dialogue intelligible and are key effects audible, without disruptive crosstalk or distortion?",
+      "precision_group": "C04"
+    },
+    {
+      "id": "C05.performance",
+      "score_group": "performance",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the actual dubbing in this group sound natural and preserve key features of the source performance, including emotion, intent, stress, pauses and interruptions?",
+      "precision_group": "C05"
+    },
+    {
+      "id": "C05.mix",
+      "score_group": "mix",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "In both the cinema and phone mixes for this group, is dialogue intelligible and are key effects audible, without disruptive crosstalk or distortion?",
+      "precision_group": "C05"
+    },
+    {
+      "id": "C06.performance",
+      "score_group": "performance",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the actual dubbing in this group sound natural and preserve key features of the source performance, including emotion, intent, stress, pauses and interruptions?",
+      "precision_group": "C06"
+    },
+    {
+      "id": "C06.mix",
+      "score_group": "mix",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "In both the cinema and phone mixes for this group, is dialogue intelligible and are key effects audible, without disruptive crosstalk or distortion?",
+      "precision_group": "C06"
+    },
+    {
+      "id": "C07.performance",
+      "score_group": "performance",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the actual dubbing in this group sound natural and preserve key features of the source performance, including emotion, intent, stress, pauses and interruptions?",
+      "precision_group": "C07"
+    },
+    {
+      "id": "C07.mix",
+      "score_group": "mix",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "In both the cinema and phone mixes for this group, is dialogue intelligible and are key effects audible, without disruptive crosstalk or distortion?",
+      "precision_group": "C07"
+    },
+    {
+      "id": "C08.performance",
+      "score_group": "performance",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the actual dubbing in this group sound natural and preserve key features of the source performance, including emotion, intent, stress, pauses and interruptions?",
+      "precision_group": "C08"
+    },
+    {
+      "id": "C08.mix",
+      "score_group": "mix",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "In both the cinema and phone mixes for this group, is dialogue intelligible and are key effects audible, without disruptive crosstalk or distortion?",
+      "precision_group": "C08"
+    },
+    {
+      "id": "C09.performance",
+      "score_group": "performance",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the actual dubbing in this group sound natural and preserve key features of the source performance, including emotion, intent, stress, pauses and interruptions?",
+      "precision_group": "C09"
+    },
+    {
+      "id": "C09.mix",
+      "score_group": "mix",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "In both the cinema and phone mixes for this group, is dialogue intelligible and are key effects audible, without disruptive crosstalk or distortion?",
+      "precision_group": "C09"
+    },
+    {
+      "id": "C10.performance",
+      "score_group": "performance",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the actual dubbing in this group sound natural and preserve key features of the source performance, including emotion, intent, stress, pauses and interruptions?",
+      "precision_group": "C10"
+    },
+    {
+      "id": "C10.mix",
+      "score_group": "mix",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "In both the cinema and phone mixes for this group, is dialogue intelligible and are key effects audible, without disruptive crosstalk or distortion?",
+      "precision_group": "C10"
+    },
+    {
+      "id": "C11.performance",
+      "score_group": "performance",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the actual dubbing in this group sound natural and preserve key features of the source performance, including emotion, intent, stress, pauses and interruptions?",
+      "precision_group": "C11"
+    },
+    {
+      "id": "C11.mix",
+      "score_group": "mix",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "In both the cinema and phone mixes for this group, is dialogue intelligible and are key effects audible, without disruptive crosstalk or distortion?",
+      "precision_group": "C11"
+    },
+    {
+      "id": "C12.performance",
+      "score_group": "performance",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the actual dubbing in this group sound natural and preserve key features of the source performance, including emotion, intent, stress, pauses and interruptions?",
+      "precision_group": "C12"
+    },
+    {
+      "id": "C12.mix",
+      "score_group": "mix",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "In both the cinema and phone mixes for this group, is dialogue intelligible and are key effects audible, without disruptive crosstalk or distortion?",
+      "precision_group": "C12"
+    },
+    {
+      "id": "C13.performance",
+      "score_group": "performance",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the actual dubbing in this group sound natural and preserve key features of the source performance, including emotion, intent, stress, pauses and interruptions?",
+      "precision_group": "C13"
+    },
+    {
+      "id": "C13.mix",
+      "score_group": "mix",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "In both the cinema and phone mixes for this group, is dialogue intelligible and are key effects audible, without disruptive crosstalk or distortion?",
+      "precision_group": "C13"
+    },
+    {
+      "id": "C14.performance",
+      "score_group": "performance",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the actual dubbing in this group sound natural and preserve key features of the source performance, including emotion, intent, stress, pauses and interruptions?",
+      "precision_group": "C14"
+    },
+    {
+      "id": "C14.mix",
+      "score_group": "mix",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "In both the cinema and phone mixes for this group, is dialogue intelligible and are key effects audible, without disruptive crosstalk or distortion?",
+      "precision_group": "C14"
+    },
+    {
+      "id": "C15.performance",
+      "score_group": "performance",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the actual dubbing in this group sound natural and preserve key features of the source performance, including emotion, intent, stress, pauses and interruptions?",
+      "precision_group": "C15"
+    },
+    {
+      "id": "C15.mix",
+      "score_group": "mix",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "In both the cinema and phone mixes for this group, is dialogue intelligible and are key effects audible, without disruptive crosstalk or distortion?",
+      "precision_group": "C15"
+    },
+    {
+      "id": "C16.performance",
+      "score_group": "performance",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "Does the actual dubbing in this group sound natural and preserve key features of the source performance, including emotion, intent, stress, pauses and interruptions?",
+      "precision_group": "C16"
+    },
+    {
+      "id": "C16.mix",
+      "score_group": "mix",
+      "weight": 1,
+      "modality": "audio",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Record the source timecode, corresponding location in the submission and actual content that determines the verdict. For unresolved items, document the expanded-window review and the specific evidence still missing.",
+      "question": "In both the cinema and phone mixes for this group, is dialogue intelligible and are key effects audible, without disruptive crosstalk or distortion?",
+      "precision_group": "C16"
+    },
+    {
+      "id": "spec.required_and_decodable",
+      "score_group": "technical",
+      "weight": 1,
+      "modality": "measurements",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Cite the host measurement receipt and the corresponding value or pass status.",
+      "question": "Do all technical measurements in this specification group meet the requirements?",
+      "measurement_keys": [
+        "required_files",
+        "v3_required_files",
+        "decodable_files",
+        "real_av_output",
+        "offline_rebuild"
+      ]
+    },
+    {
+      "id": "spec.picture",
+      "score_group": "technical",
+      "weight": 1,
+      "modality": "measurements",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Cite the host measurement receipt and the corresponding value or pass status.",
+      "question": "Do all technical measurements in this specification group meet the requirements?",
+      "measurement_keys": [
+        "video_format",
+        "source_frame_sequence"
+      ]
+    },
+    {
+      "id": "spec.timeline",
+      "score_group": "technical",
+      "weight": 1,
+      "modality": "measurements",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Cite the host measurement receipt and the corresponding value or pass status.",
+      "question": "Do all technical measurements in this specification group meet the requirements?",
+      "measurement_keys": [
+        "duration"
+      ]
+    },
+    {
+      "id": "spec.subtitle_file_consistency",
+      "score_group": "technical",
+      "weight": 1,
+      "modality": "measurements",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Cite the host measurement receipt and the corresponding value or pass status.",
+      "question": "Do all technical measurements in this specification group meet the requirements?",
+      "measurement_keys": [
+        "cue_bounds_bilingual.ass",
+        "bilingual_format_equivalence",
+        "plan_subtitle_text",
+        "subtitle_layout"
+      ]
+    },
+    {
+      "id": "spec.effect_track_integrity",
+      "score_group": "technical",
+      "weight": 1,
+      "modality": "measurements",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Cite the host measurement receipt and the corresponding value or pass status.",
+      "question": "Do all technical measurements in this specification group meet the requirements?",
+      "measurement_keys": [
+        "effects_source"
+      ]
+    },
+    {
+      "id": "spec.stem_sum_and_output",
+      "score_group": "technical",
+      "weight": 1,
+      "modality": "measurements",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Cite the host measurement receipt and the corresponding value or pass status.",
+      "question": "Do all technical measurements in this specification group meet the requirements?",
+      "measurement_keys": [
+        "mix_stem_sum",
+        "mix_matches_video",
+        "cinema_stereo_mix_matches_video"
+      ]
+    },
+    {
+      "id": "spec.mobile_derivation",
+      "score_group": "technical",
+      "weight": 1,
+      "modality": "measurements",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Cite the host measurement receipt and the corresponding value or pass status.",
+      "question": "Do all technical measurements in this specification group meet the requirements?",
+      "measurement_keys": [
+        "mobile_derivation"
+      ]
+    },
+    {
+      "id": "spec.mobile_loudness",
+      "score_group": "technical",
+      "weight": 1,
+      "modality": "measurements",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Cite the host measurement receipt and the corresponding value or pass status.",
+      "question": "Do all technical measurements in this specification group meet the requirements?",
+      "measurement_keys": [
+        "mobile_loudness"
+      ]
+    },
+    {
+      "id": "spec.cinema_loudness",
+      "score_group": "technical",
+      "weight": 1,
+      "modality": "measurements",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Cite the host measurement receipt and the corresponding value or pass status.",
+      "question": "Do all technical measurements in this specification group meet the requirements?",
+      "measurement_keys": [
+        "cinema_true_peak",
+        "cinema_integrated_loudness",
+        "mix_true_peak",
+        "mix_integrated_loudness"
+      ]
+    },
+    {
+      "id": "spec.event_and_role_track_structure",
+      "score_group": "technical",
+      "weight": 1,
+      "modality": "measurements",
+      "judge": "gemini-helium",
+      "answer_type": "yes_no",
+      "allow_unresolved": false,
+      "evidence": "Cite the host measurement receipt and the corresponding value or pass status.",
+      "question": "Do all technical measurements in this specification group meet the requirements?",
+      "measurement_keys": [
+        "source_event_accounting",
+        "speaker_inventory",
+        "role_tracks",
+        "role_voice_inside_plan"
+      ]
+    },
+    {
+      "id": "18-audio-1",
+      "question": "The actual Mandarin dialogue preserves the key meaning of the specified Swedish line.",
+      "modality": "audio",
+      "answer_type": "yes_no",
+      "critical": true,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "gate": "18-audio",
+      "source_ids": [
+        "S004",
+        "S005",
+        "S008",
+        "S009",
+        "S012",
+        "S013",
+        "S014",
+        "S016",
+        "S019",
+        "S023",
+        "S024",
+        "S025",
+        "S026",
+        "S027",
+        "S028",
+        "S031",
+        "S032",
+        "S033",
+        "S034",
+        "S035",
+        "S042",
+        "S043",
+        "S044",
+        "S046",
+        "S050",
+        "S051",
+        "S052",
+        "S053",
+        "S054",
+        "S055",
+        "S056"
+      ],
+      "movie_windows": [
+        [
+          8.96,
+          10.64
+        ],
+        [
+          11.44,
+          14.44
+        ],
+        [
+          25.96,
+          29.28
+        ],
+        [
+          30.92,
+          34.16
+        ],
+        [
+          44.16,
+          47.96
+        ],
+        [
+          61.76,
+          63.84
+        ],
+        [
+          67.4,
+          69.4
+        ],
+        [
+          91.76,
+          94.72
+        ],
+        [
+          116.92,
+          123.32
+        ],
+        [
+          145.72,
+          149.68
+        ],
+        [
+          246.88,
+          249.76
+        ],
+        [
+          250.64,
+          254.2
+        ],
+        [
+          255.72,
+          259.44
+        ],
+        [
+          259.84,
+          264.76
+        ],
+        [
+          269.4,
+          272.4
+        ],
+        [
+          340.24,
+          344.28
+        ],
+        [
+          345.2,
+          348.32
+        ],
+        [
+          360.04,
+          365.12
+        ],
+        [
+          365.6,
+          369.44
+        ],
+        [
+          369.6,
+          372.84
+        ],
+        [
+          481.48,
+          485.72
+        ],
+        [
+          486.4,
+          490.92
+        ],
+        [
+          492.48,
+          495.28
+        ],
+        [
+          506.88,
+          509.72
+        ],
+        [
+          574.36,
+          577.76
+        ],
+        [
+          580.2,
+          582.0
+        ],
+        [
+          583.08,
+          585.92
+        ],
+        [
+          588.76,
+          592.72
+        ],
+        [
+          596.32,
+          599.68
+        ],
+        [
+          632.32,
+          639.08
+        ],
+        [
+          640.08,
+          644.76
+        ]
+      ]
+    },
+    {
+      "id": "18-visual-1",
+      "question": "The visible speaker matches the role identified in the dub.",
+      "modality": "visual",
+      "answer_type": "yes_no",
+      "critical": true,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "gate": "18-visual",
+      "movie_windows": [
+        [
+          8.96,
+          10.64
+        ],
+        [
+          11.44,
+          14.44
+        ],
+        [
+          25.96,
+          29.28
+        ],
+        [
+          30.92,
+          34.16
+        ],
+        [
+          44.16,
+          47.96
+        ],
+        [
+          61.76,
+          63.84
+        ],
+        [
+          67.4,
+          69.4
+        ],
+        [
+          91.76,
+          94.72
+        ],
+        [
+          116.92,
+          123.32
+        ],
+        [
+          145.72,
+          149.68
+        ],
+        [
+          246.88,
+          249.76
+        ],
+        [
+          250.64,
+          254.2
+        ],
+        [
+          255.72,
+          259.44
+        ],
+        [
+          259.84,
+          264.76
+        ],
+        [
+          269.4,
+          272.4
+        ],
+        [
+          340.24,
+          344.28
+        ],
+        [
+          345.2,
+          348.32
+        ],
+        [
+          360.04,
+          365.12
+        ],
+        [
+          365.6,
+          369.44
+        ],
+        [
+          369.6,
+          372.84
+        ],
+        [
+          481.48,
+          485.72
+        ],
+        [
+          486.4,
+          490.92
+        ],
+        [
+          492.48,
+          495.28
+        ],
+        [
+          506.88,
+          509.72
+        ],
+        [
+          574.36,
+          577.76
+        ],
+        [
+          580.2,
+          582.0
+        ],
+        [
+          583.08,
+          585.92
+        ],
+        [
+          588.76,
+          592.72
+        ],
+        [
+          596.32,
+          599.68
+        ],
+        [
+          632.32,
+          639.08
+        ],
+        [
+          640.08,
+          644.76
+        ]
+      ]
+    }
+  ],
+  "human_reviewed_reference": "tests/ground_truth/swedish_wer_reference.json",
+  "exclude_unintelligible_source_policy": "Exclude 25 unintelligible source passages from semantic scoring. Assess only intelligible portions in mixed S groups. Remove explicitly mapped S groups without intelligible references from the denominator.",
+  "unresolved_policy": "Formal scoring requires an explicit true or false verdict for every scorable item. Null or unresolved input is invalid and terminates scoring as an infrastructure error.",
+  "votes": 1,
+  "judge_model": "gemini-helium",
+  "thinking_level": "HIGH"
+}

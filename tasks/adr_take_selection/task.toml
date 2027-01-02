@@ -1,0 +1,18 @@
+task_id = "adr_take_selection"
+domain = "audio_post_and_sound_engineering"
+source_license = "CC BY-NC-SA 4.0"
+sensory_tag = "cross_software_production"
+docker_image = "omniale:v1.0"
+requires_gui = true
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Multi-Take Dialogue Line Selection and Performance Matching"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Distinguish actor, line, emotion and intensity in the real recordings"
+visual_necessity = "Determine intended performance and align speech to visible articulation"
+
+[pass_criteria]
+status = "score_only"
+summary = "All required gates and case-specific evidence checks must pass. Locked frame and native render verification. Credit actor/line only with ≥90% source coverage. Match emotion and intensity separately."
+rationale = "A complete submission is required to assess task quality. The score is reported without a separate pass threshold."

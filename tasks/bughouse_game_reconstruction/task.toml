@@ -1,0 +1,14 @@
+task_id = "bughouse_game_reconstruction"
+domain = "archive_retrieval_and_evidence_research"
+source_license = "Third-Party Copyright (Public Web Video)"
+sensory_tag = "asr_signal_solvable"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Four-Player Bughouse Chess Rules Listening and Game Reconstruction"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "Silent match footage cannot establish which changes were announced or the full conditions and effects of those changes. The spoken briefing is needed to compare the announced rules with the supplied baseline."
+visual_necessity = "The pregame briefing contains no record of either board's moves, the physical transfers between boards, or the team result. These must be recovered from the match footage."

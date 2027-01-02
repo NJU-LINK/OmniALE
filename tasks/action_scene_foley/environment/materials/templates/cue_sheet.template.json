@@ -1,0 +1,29 @@
+{
+  "schema_version": "1",
+  "time_base": "seconds from the supplied picture start; 24 fps",
+  "cues": [
+    {
+      "cue_id": "YOUR_CUE_ID",
+      "observed_action": "Your own observation",
+      "source_owner": "Your own identification",
+      "picture_start_s": null,
+      "picture_end_s": null,
+      "bus": "FOLEY_PROPS",
+      "items": [
+        {
+          "asset_id": "YOUR_ASSET_ID",
+          "source_offset_s": null,
+          "source_duration_s": null,
+          "timeline_start_s": null,
+          "playback_rate": 1.0,
+          "gain_db": 0.0,
+          "processing": []
+        }
+      ],
+      "audition_check": {
+        "performed": false,
+        "observation": null
+      }
+    }
+  ]
+}

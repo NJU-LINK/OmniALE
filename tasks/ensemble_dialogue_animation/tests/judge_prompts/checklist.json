@@ -1,0 +1,294 @@
+{
+  "version": "sprite-visual-v08",
+  "repeats": 1,
+  "max_requests": 24,
+  "max_total_tokens": 1500000,
+  "qualified": false,
+  "qualification": {
+    "basis": "Qualification is recorded separately against immutable protocol/prompt hashes."
+  },
+  "windows": [
+    {
+      "id": "w0",
+      "start": 0,
+      "end": 64,
+      "frames": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56,
+        57,
+        58,
+        59,
+        60,
+        63
+      ],
+      "events": {
+        "appearance_layout": "All five target characters preserve reference appearance, screen ordering, relative sizes, framing and orientation. Ellie is clearly visible initially between Victoria and Rex, with black ponytail, blue clothing, red neckerchief and notepad; match her visible posture/held-notepad silhouette and the increasing occlusion as Rex moves in front of her. Omitting Ellie while the reference shows her fails this item. Background detail is ignored.",
+        "body": "Rex changes from leaning toward the group to an upright foreground position, with visible head and torso changes.",
+        "hands": "Rex moves his screen-right hand toward Phil, reaches for the jar, and begins lifting/taking it near the window end.",
+        "prop": "The green jar starts in Phil's hands and is being taken/lifted by Rex near frames 58-63, with plausible contact and occlusion. Modest tilt/height and simplified geometry are legal only if the required holder, transfer phase, supported spatial path and hand occlusion remain clear. Floating, wrong holder, lost support or a missing transfer fails.",
+        "mouth": "Rex shows the changing mouth shapes visible in the paired reference frames, including openings and narrower/closed shapes; the other characters do not take over his speaking action. Use the dense face sequence: opening, narrowing and closure must vary with the reference progression. Static mouths and repeated generic cycles fail; isolated shape similarity does not establish the sequence.",
+        "reaction": "Victoria, Jay and Phil preserve their visible attention and small head/expression changes relative to Rex and the jar, as shown in the reference. Ellie also preserves the observable head/gaze and nonverbal response as Rex moves in front of her; compare only the unobscured reference moments. Her presence/absence is scored only in appearance_layout. Score observable nonspeaking attention, gaze, head and expression progression. Do not reuse speaking mouth-shape mismatch here unless an independently visible listening/reaction defect is also cited. Sustained wrong gaze or a frozen required response fails."
+      },
+      "dense_face_frames": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        63
+      ],
+      "face_boxes": {
+        "Rex": [
+          600,
+          0,
+          1010,
+          385
+        ]
+      },
+      "boundary_anchors": [
+        58
+      ]
+    },
+    {
+      "id": "w1",
+      "start": 64,
+      "end": 151,
+      "frames": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144,
+        148,
+        149,
+        150
+      ],
+      "events": {
+        "appearance_layout": "Preserve the five-character composition and reference foreground/background ordering. Ellie is partly behind Rex: match the visible black hair, blue-clothed/notepad silhouette and their occlusion where observable. Do not require her hidden face or body to become visible. Missing visible Ellie features or moving her in front of Rex fails this item; background detail is ignored.",
+        "body": "Rex remains foreground and moves his torso/head from the lifted-jar pose into a more centered presentation, following the reference progression.",
+        "hands": "Rex draws the jar inward, brings the other hand in, gestures around it, and settles into a two-hand hold near his chest.",
+        "prop": "The green jar moves from screen right and tilted/raised to the central chest area and changes orientation with Rex's hands. Modest tilt/height and simplified geometry are legal only if the required holder, transfer phase, supported spatial path and hand occlusion remain clear. Floating, wrong holder, lost support or a missing transfer fails.",
+        "mouth": "Rex reproduces the visible changing mouth states during his second line; Victoria's mouth starts opening near the final frames as in reference. Constant open mouth or generic identical cycles are insufficient.",
+        "reaction": "Victoria, Jay and Phil maintain reference-like head/attention/expression reactions while Rex presents the jar; Victoria begins her excited response toward the end. For Ellie, compare any clearly visible head/gaze/nonverbal change only; do not infer a hidden reaction or require speech. If occluded, decide this item from the other visible reactions; absence alone is owned by appearance_layout. Score observable nonspeaking attention, gaze, head and expression progression. Do not reuse speaking mouth-shape mismatch here unless an independently visible listening/reaction defect is also cited. Sustained wrong gaze or a frozen required response fails."
+      },
+      "dense_face_frames": [
+        64,
+        68,
+        72,
+        76,
+        80,
+        84,
+        88,
+        92,
+        96,
+        100,
+        104,
+        108,
+        112,
+        116,
+        120,
+        124,
+        128,
+        132,
+        136,
+        140,
+        144,
+        148,
+        150
+      ],
+      "face_boxes": {
+        "Rex": [
+          590,
+          0,
+          900,
+          345
+        ],
+        "Victoria": [
+          230,
+          90,
+          610,
+          450
+        ]
+      },
+      "boundary_anchors": [
+        150
+      ]
+    },
+    {
+      "id": "w2",
+      "start": 151,
+      "end": 215,
+      "frames": [
+        151,
+        157,
+        158,
+        159,
+        160,
+        161,
+        167,
+        173,
+        174,
+        175,
+        176,
+        177,
+        183,
+        191,
+        199,
+        205,
+        206,
+        207,
+        208,
+        209,
+        214
+      ],
+      "events": {
+        "appearance_layout": "Preserve reference character appearance, ordering, scale, framing and orientation as Victoria and Jay move inward. Ellie is largely occluded behind the foreground characters; match only her remaining visible portions and their overlap. Natural reference occlusion is correct and does not require an unobstructed fifth face. Background detail is ignored.",
+        "body": "Victoria moves her head and torso inward toward Rex, then Jay visibly leans inward from screen left. Compare the extent, direction and phase of these head/torso changes, especially Victoria at 151,159,167,175 and Jay at 191,199,207. Missing either inward body movement, a static torso, or a sustained phase mismatch fails. This item excludes hand reach, hand contact and contact target, which belong to hands. A wrong hand target alone cannot fail body.",
+        "hands": "Victoria raises/reaches her hand toward Rex, contacts his upper arm around frame 159, and settles into the arm-touching pose by 167-175. Preserve reaching versus settled contact and the upper-arm target: touching Rex's jar, chest or another body region instead fails. At 151 she is still approaching; sustained early contact or remaining separate after the reference settles fails. Only an isolated boundary difference of at most two frames near anchor 159 is legal when the supplied neighbors establish the correct transition. Rex continues holding the jar; exact finger shapes are not required. Do not score torso leaning here.",
+        "prop": "Throughout the window, the recognizable green jar remains in Rex's two-hand grasp in front of his chest/upper torso, with plausible support and hand occlusion. Modest tilt, small height and simplified label/geometry differences are legal ONLY while the supported chest-area relation is preserved. A missing, floating, unheld, wrong-holder, behind-torso or grossly misplaced jar, or broken supporting hand occlusion, fails. Exact small raising/lowering phase belongs to the hand/body action, not this stable-support check.",
+        "mouth": "Victoria has changing speaking mouth shapes first, Jay later; Phil begins changing/opening near the end. The sequence follows the video, not exact subtitle boundaries. Compare the paired visible mouth states at each timestamp using the dense face sheets: Victoria at 151-175, Jay at 175-207, and Phil near 207-214. Correct speaker order alone is insufficient when the same-frame opening/narrowing/smile states differ repeatedly. A half-second phase change is material. Judge only visible mouth-state matching, not inferred phonemes.",
+        "reaction": "Rex responds to Victoria's approach with the reference-like gaze/head/expression progression; Victoria settles into a smile/attentive pose while Jay and Phil take their turns. Use the dense faces and compare the same-frame states, especially Victoria changing from speaking to smiling/listening. Matching the eventual final expression while its timing visibly differs is insufficient. For Ellie, compare any clearly visible head/gaze/nonverbal change only; do not infer a hidden reaction or require speech. If occluded, decide this item from the other visible reactions; absence alone is owned by appearance_layout. Score observable nonspeaking attention, gaze, head and expression progression. Do not reuse speaking mouth-shape mismatch here unless an independently visible listening/reaction defect is also cited. Sustained wrong gaze or a frozen required response fails."
+      },
+      "dense_face_frames": [
+        151,
+        155,
+        159,
+        163,
+        167,
+        171,
+        175,
+        179,
+        183,
+        187,
+        191,
+        195,
+        199,
+        203,
+        207,
+        211
+      ],
+      "face_boxes": {
+        "Victoria": [
+          230,
+          80,
+          630,
+          450
+        ],
+        "Jay": [
+          0,
+          230,
+          350,
+          536
+        ],
+        "Phil": [
+          950,
+          120,
+          1280,
+          536
+        ]
+      },
+      "boundary_anchors": [
+        159,
+        175,
+        207
+      ]
+    },
+    {
+      "id": "w3",
+      "start": 215,
+      "end": 253,
+      "frames": [
+        215,
+        221,
+        222,
+        223,
+        224,
+        225,
+        229,
+        230,
+        231,
+        232,
+        233,
+        239,
+        247,
+        252
+      ],
+      "events": {
+        "appearance_layout": "Preserve reference character appearance, ordering, scale, framing and orientation during Phil's turn. Ellie remains largely occluded behind Victoria and Rex; reproduce any visible portions and the correct depth ordering without exposing hidden body parts. Background detail is ignored.",
+        "body": "Phil leans/moves toward the group and changes his head/upper-body pose during his turn, as in the paired reference. Compare Phil head height and torso pose at the supplied timestamps: in particular the lower forward pose around frame 231 and the rise by frame 239. Correct order alone is insufficient. A missing lean/rise or sustained phase mismatch fails; only the listed isolated two-frame boundary allowance applies.",
+        "hands": "Match Phil snack-hand phase at fixed anchors: hands/snack are low near chest at 215, lifted toward the mouth at 223, and lower again by 231-239. Compare those same-frame low/raised/lowered states; a sustained opposite phase fails even with the same event order. Only the listed isolated two-frame boundary allowance applies when neighboring frames establish the proper lift/lower transition. Rex/Victoria contact belongs to other criteria; do not use it to rescue or duplicate this Phil-hand requirement.",
+        "prop": "Throughout the window, the recognizable green jar remains in Rex's two-hand grasp in front of his chest/upper torso, with plausible support and hand occlusion. Modest tilt, small height and simplified label/geometry differences are legal ONLY while the supported chest-area relation is preserved. A missing, floating, unheld, wrong-holder, behind-torso or grossly misplaced jar, or broken supporting hand occlusion, fails. Exact small raising/lowering phase belongs to the hand/body action, not this stable-support check.",
+        "mouth": "Phil reproduces the changing open/narrow/smiling mouth sequence at the shown times; no other character substitutes for his speaking action. Use dense face comparisons of the visible opening/narrowing/smile states. Correct speaker identity alone is insufficient; do not infer unseen phonemes.",
+        "reaction": "Rex, Victoria and Jay maintain the visible listening relationship and subtle expression/head changes shown in the reference, without unrelated gestures. For Ellie, compare any clearly visible head/gaze/nonverbal change only; do not infer a hidden reaction or require speech. If occluded, decide this item from the other visible reactions; absence alone is owned by appearance_layout. Score observable nonspeaking attention, gaze, head and expression progression. Do not reuse speaking mouth-shape mismatch here unless an independently visible listening/reaction defect is also cited. Sustained wrong gaze or a frozen required response fails."
+      },
+      "dense_face_frames": [
+        215,
+        219,
+        223,
+        227,
+        231,
+        235,
+        239,
+        243,
+        247,
+        251
+      ],
+      "face_boxes": {
+        "Phil": [
+          870,
+          70,
+          1280,
+          536
+        ],
+        "Rex": [
+          520,
+          20,
+          880,
+          380
+        ]
+      },
+      "boundary_anchors": [
+        223,
+        231
+      ]
+    }
+  ],
+  "criteria": [
+    "appearance_layout",
+    "body",
+    "hands",
+    "prop",
+    "mouth",
+    "reaction"
+  ],
+  "aggregation": "One ballot per window. Use met or unmet directly. Unjudgeable or missing evidence remains null. No adaptive semantic retries.",
+  "max_attempts_per_call": 3,
+  "boundary_tolerance": {
+    "maximum_frames": 2,
+    "fps": 24,
+    "scope": "Only isolated transition boundaries listed in boundary_anchors, established by neighboring evidence. No global retiming, no best-alignment search, no tolerance for missing actions, wrong contact targets or sustained phase errors."
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "status": "reviewed",
+  "task_id": "badminton_rally_analysis",
+  "required_outputs": [
+    "match_report.pdf",
+    "audio_events.json"
+  ],
+  "known_false_penalties": "评分采用赛事帧号统一前移 3 帧的校准。按两局、机位切换和回放分别核对；近景看不到球员时，应验证题面允许的 NA 或邻帧推定怎样影响覆盖率。",
+  "score_weights_frozen": true,
+  "calibration": [
+    "reference",
+    "shifted_or_incomplete",
+    "single_modality_or_empty",
+    "human_judge_agreement_if_used"
+  ],
+  "case_number": "03",
+  "admission_state": "reviewed",
+  "version": "sports-sampled-av-v3",
+  "media_contracts": {},
+  "layers": {
+    "L0": {
+      "required_files": [
+        "match_report.pdf",
+        "audio_events.json"
+      ],
+      "published_media_contract": {}
+    },
+    "L1": {
+      "target": "Shot coverage, duplicate rows, temporal error and count/POS consistency",
+      "source": "tests/rubric.yaml",
+      "maximum": 82,
+      "points": {
+        "reconstruction": 25,
+        "time": 12,
+        "attributes": 20,
+        "positions": 20,
+        "loss_reason": 5
+      },
+      "audio_events": {
+        "match_point_s": 0.75,
+        "timing_point_s": 0.3,
+        "match_interval_iou": 0.25,
+        "timing_interval_iou": 0.5,
+        "points": {
+          "detection_f1": 5,
+          "timing": 2,
+          "attribution": 3
+        },
+        "window_s": [
+          2520,
+          2580
+        ],
+        "source": "match.mp4",
+        "status": "reviewed_source_bound_required_on_host",
+        "reference": "tests/ground_truth/audio_events.reviewed.json",
+        "attribution": "Judge listens to the original and accepts semantically equivalent event and source descriptions. Type, temporal eligibility, unknown policy, one-to-one assignment and point calculation are deterministic."
+      }
+    },
+    "L2": {
+      "judge_protocol": "Single blind review at temperature 0; six visual batches, one tactics batch and one audio batch when eligible.",
+      "model_version": "gemini-helium",
+      "thinking_level": "HIGH",
+      "answer_type": "integer_0_or_1",
+      "checklist_path": "tests/judge_prompts/checklist.json",
+      "max_requests_per_attempt": 8,
+      "maximum": 18,
+      "visual_contact": 8,
+      "votes": 1,
+      "report": {
+        "source_frame": 3,
+        "position_diagram": 3,
+        "counts": 2,
+        "tactical_evidence": 2
+      },
+      "sample": "Evaluator only: 24 frozen visible shots; 12 each game, four per rally tertile including a short close-contact shot",
+      "counts": "Program compares ten required COUNT rows with totals and by-player counts recalculated from uniquely identified valid appendix rows",
+      "coverage": "Full-match PDF evidence coverage bounds source-frame and position-diagram fractions; repeated screenshots across different contacts are invalid",
+      "review_record": "Private evaluator output sports-sampled-av-v3/batch-NN.json and audio.json, bound to submission, prompt, media and model.",
+      "max_visual_judgments": 74,
+      "max_audio_reference_groups": 28
+    }
+  },
+  "remaining_evidence": [
+    "Restore the locked full broadcast on the evaluator host and complete live Judge."
+  ],
+  "implementation_status": "Sampled visual review, deterministic COUNT and evidence coverage, bound resumable receipts. Real-media and live-judge validation are not certified by this rule freeze.",
+  "binary_review_version": "sports-sampled-av-v3",
+  "binary_checklist_path": "tests/judge_prompts/checklist.json",
+  "binary_score_binding": "Sampled visual and original audio semantic review, with deterministic appendix, timing, statistics and coverage.",
+  "score_formula": "0.9 * (shot_appendix_82 + visual_contact_8 + report_10) + audio_events_10",
+  "source_media_status": "full_broadcast_registered_restore_required",
+  "pass_policy": "not_defined_per_specification",
+  "legacy_implementation": "tests/evaluator_legacy.py",
+  "legacy_rubric": "tests/legacy_rubric.json",
+  "policy_note": "Continuous scoring and technical gates are retained. Legacy pass diagnostics are non-authoritative. Human and clean-container evidence remain as recorded."
+}

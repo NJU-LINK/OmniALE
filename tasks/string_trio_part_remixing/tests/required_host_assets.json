@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "files": [
+    "tests/evaluator_impl.py",
+    "tests/ground_truth/AuSep_1_vn_12_Spring.wav",
+    "tests/ground_truth/AuSep_2_vn_12_Spring.wav",
+    "tests/ground_truth/AuSep_3_vc_12_Spring.wav",
+    "tests/ground_truth/candidate_prelabel.json",
+    "tests/ground_truth/source_media.json",
+    "tests/ground_truth/spec.json",
+    "tests/judge_prompts/checklist.json",
+    "tests/rubric.yaml"
+  ]
+}

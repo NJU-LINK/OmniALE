@@ -1,0 +1,19 @@
+task_id = "kitchen_utensil_sound_detection"
+domain = "audio_post_and_sound_engineering"
+source_license = "CC BY-NC 4.0"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Marked Kitchen Utensil Impact and Friction Sound Detection"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "Distinguish audible contact or friction from quiet motions and other sounds and estimate audible boundaries"
+visual_necessity = "Use the marked frame to identify the target and follow its contacts"
+
+[pass_criteria]
+status = "score_only"
+summary = "Frozen CLI works on hidden queries and clips can be checked. Match class and coarse time one-to-one. Recall gates negative and boundary credit."
+rationale = "A complete submission is required to assess task quality. The score is reported without a separate pass threshold."

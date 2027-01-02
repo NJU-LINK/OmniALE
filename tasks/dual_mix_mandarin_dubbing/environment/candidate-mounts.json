@@ -1,0 +1,92 @@
+{
+  "task_id": "dual_mix_mandarin_dubbing",
+  "stage_one": {
+    "mounts": [
+      {
+        "source": "instruction.md",
+        "target": "/workspace/instruction.md",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/ENVIRONMENT.md",
+        "target": "/workspace/ENVIRONMENT.md",
+        "mode": "ro"
+      },
+      {
+        "source": "run:models",
+        "target": "/models",
+        "mode": "ro"
+      },
+      {
+        "source": "run:scratch",
+        "target": "/workspace/work",
+        "mode": "rw"
+      },
+      {
+        "source": "run:submission",
+        "target": "/workspace/output",
+        "mode": "rw"
+      },
+      {
+        "source": "environment/materials/README.md",
+        "target": "/workspace/materials/README.md",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/hard_constraints.json",
+        "target": "/workspace/materials/input/hard_constraints.json",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/music_effects.wav",
+        "target": "/workspace/materials/input/music_effects.wav",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/occurrence_catalog.json",
+        "target": "/workspace/materials/input/occurrence_catalog.json",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/source.mp4",
+        "target": "/workspace/materials/input/source.mp4",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/terminology.json",
+        "target": "/workspace/materials/input/terminology.json",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/submission_schema.json",
+        "target": "/workspace/materials/submission_schema.json",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/MATERIALS.md",
+        "target": "/workspace/materials/MATERIALS.md",
+        "mode": "ro"
+      }
+    ],
+    "material_files": [
+      "README.md",
+      "input/hard_constraints.json",
+      "input/music_effects.wav",
+      "input/occurrence_catalog.json",
+      "input/source.mp4",
+      "input/terminology.json",
+      "submission_schema.json",
+      "MATERIALS.md"
+    ],
+    "preflight_required": true,
+    "setup_command": "python3 environment/support/verify_materials.py --probe"
+  },
+  "private_directories": [
+    "environment/support",
+    "licenses",
+    "public_release",
+    "tests",
+    "solution",
+    "review_web"
+  ]
+}

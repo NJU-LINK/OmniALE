@@ -1,0 +1,17 @@
+task_id = "uptown_funk_music_video_qc"
+domain = "music_production_and_performance"
+source_license = "Third-Party Copyright (Link & Fetch)"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Uptown Funk Music Video Fault and Alignment Audit"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Detect pure-audio technical defects and voice/beat/contact audio-visual mismatches."
+visual_necessity = "Verify physical contacts, continuity, text, and scene coherence without false positives."
+
+[pass_criteria]
+summary = "Identify grounded defects across audio, visual, and AV dimensions using short independent intervals."
+rationale = "A professional reviewer needs an accurate and independently verifiable delivery."

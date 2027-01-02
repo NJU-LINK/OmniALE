@@ -1,0 +1,51 @@
+{
+  "task_id": "guitar_masked_note_recovery",
+  "delivery_phases": 1,
+  "material_root": "/workspace/materials",
+  "files": [
+    {
+      "path": "events.template.json",
+      "bytes": 3864,
+      "sha256": "776ab6c1ff61f746fb99cf6f26279f1ac25a53714c339343a41dd6f5a3a9edce",
+      "source": "repository",
+      "release_phase": 1
+    },
+    {
+      "path": "format.md",
+      "bytes": 2189,
+      "sha256": "e2e835badb72a3d187fb2daa7f984c1a0355d3e65e3f5f41f34b215d1a47015d",
+      "source": "repository",
+      "release_phase": 1
+    },
+    {
+      "path": "reconstructed_notes.schema.json",
+      "bytes": 2582,
+      "sha256": "c6509910991e31264b90cef992b6b6606e0a82cc20adde30332cfff643657fe0",
+      "source": "repository",
+      "release_phase": 1
+    },
+    {
+      "path": "segments.json",
+      "bytes": 612,
+      "sha256": "72d95b0c624a2d62994542276681256375309496be116a5f5e9d23271ad744a7",
+      "source": "repository",
+      "release_phase": 1
+    },
+    {
+      "path": "media/guitar_masked.mp4",
+      "bytes": 70507117,
+      "sha256": "3aaca4ea3913690ce56d7c694456ce92207a1f2d0d1ecbc5acc0a2fd0df36e15",
+      "source": "authorized-cache",
+      "release_phase": 1
+    },
+    {
+      "path": "media/guitar_masked.wav",
+      "bytes": 35991350,
+      "sha256": "9e9cd60d7de7161c9b16bbe11dada711fa974c0c28d63b1e681df4b674022a79",
+      "source": "authorized-cache",
+      "release_phase": 1
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

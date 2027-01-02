@@ -1,0 +1,83 @@
+{
+  "frame_rate": 30,
+  "interval": "global half-open seconds",
+  "files": [
+    "input/dubbed_review.mp4"
+  ],
+  "segments": [
+    {
+      "id": "Q01",
+      "start_s": 1.0,
+      "end_s": 9.833333333333334,
+      "first_frame": 30,
+      "end_frame_exclusive": 295
+    },
+    {
+      "id": "Q02",
+      "start_s": 10.833333333333334,
+      "end_s": 15.6,
+      "first_frame": 325,
+      "end_frame_exclusive": 468
+    },
+    {
+      "id": "Q03",
+      "start_s": 16.6,
+      "end_s": 20.833333333333332,
+      "first_frame": 498,
+      "end_frame_exclusive": 625
+    },
+    {
+      "id": "Q04",
+      "start_s": 21.833333333333332,
+      "end_s": 26.6,
+      "first_frame": 655,
+      "end_frame_exclusive": 798
+    },
+    {
+      "id": "Q05",
+      "start_s": 27.6,
+      "end_s": 32.833333333333336,
+      "first_frame": 828,
+      "end_frame_exclusive": 985
+    },
+    {
+      "id": "Q06",
+      "start_s": 33.833333333333336,
+      "end_s": 40.8,
+      "first_frame": 1015,
+      "end_frame_exclusive": 1224
+    },
+    {
+      "id": "Q07",
+      "start_s": 41.8,
+      "end_s": 48.2,
+      "first_frame": 1254,
+      "end_frame_exclusive": 1446
+    },
+    {
+      "id": "Q08",
+      "start_s": 49.2,
+      "end_s": 57.266666666666666,
+      "first_frame": 1476,
+      "end_frame_exclusive": 1718
+    },
+    {
+      "id": "Q09",
+      "start_s": 58.266666666666666,
+      "end_s": 64.13333333333334,
+      "first_frame": 1748,
+      "end_frame_exclusive": 1924
+    },
+    {
+      "id": "Q10",
+      "start_s": 65.13333333333334,
+      "end_s": 69.7,
+      "first_frame": 1954,
+      "end_frame_exclusive": 2091
+    }
+  ],
+  "source_duration_s": 69.7,
+  "source_frame_count": 2091,
+  "evidence_context_seconds": 0.5,
+  "evidence_context_frames": 15
+}

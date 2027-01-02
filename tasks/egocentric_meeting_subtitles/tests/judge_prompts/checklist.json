@@ -1,0 +1,70 @@
+{
+  "version": "atomic-yes-no-v1",
+  "mode": "blind",
+  "temperature": 0,
+  "votes": 1,
+  "judge_model": "gemini-helium",
+  "items": [
+    {
+      "id": "19-audio-1",
+      "question": "Subtitles near the edit identify the speaker actually heard.",
+      "modality": "audio",
+      "answer_type": "yes_no",
+      "critical": true,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "gate": "19-audio"
+    },
+    {
+      "id": "19-visual-1",
+      "question": "The burned-in subtitles still distinguish the target speaker during camera motion.",
+      "modality": "visual",
+      "answer_type": "yes_no",
+      "critical": true,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "gate": "19-visual"
+    },
+    {
+      "id": "19-readability-speaker",
+      "question": "The on-screen label identifies the person speaking at this time.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "readability",
+      "weight": 3.0
+    },
+    {
+      "id": "19-readability-overlap",
+      "question": "Each of the two overlapping subtitles is readable.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "readability",
+      "weight": 3.0
+    },
+    {
+      "id": "19-readability-splice",
+      "question": "The current subtitle does not extend into an unrelated subsequent shot.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "readability",
+      "weight": 2.0
+    },
+    {
+      "id": "19-readability-text",
+      "question": "The burned-in text matches the corresponding subtitle event.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "readability",
+      "weight": 2.0
+    }
+  ],
+  "decision": "Each individual observation is boolean with an evidence citation. Omitted observations are pending. The evaluator computes fixed-weight subtotals; critical failure and technical checks are recorded separately.",
+  "answer_type": "yes_no",
+  "thinking_level": "HIGH"
+}

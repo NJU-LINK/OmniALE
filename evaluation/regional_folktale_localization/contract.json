@@ -1,0 +1,36 @@
+{
+  "task_id": "regional_folktale_localization",
+  "delivery": {
+    "required": [
+      "zh-CN.ass",
+      "segments.json",
+      "qc_report.json",
+      "repaired_subtitled.mkv"
+    ],
+    "mode": "dialect",
+    "json_keys": {
+      "segments.json": [
+        "segments"
+      ],
+      "qc_report.json": [
+        "shots"
+      ]
+    },
+    "media": {
+      "repaired_subtitled.mkv": {
+        "subtitle": {},
+        "video": {},
+        "audio": {}
+      }
+    }
+  },
+  "evaluation": {
+    "rubric_version": "dialect-v3.1-av-gated-semantic-gemini4",
+    "pass_rate_reported": false,
+    "layer0_hard_gate": "Layer 0：非黑屏、非静音、流时长完整、字幕语法及烧录像素检验",
+    "objective_share": "乘法 AV 门控因子",
+    "judge_share": "主导语义分",
+    "judge_protocol": "gemini-helium (thinkingLevel=HIGH)（24 镜方言普通话语义忠实度）× 乘法 AV 门控 (0.15 + 0.85 * AV_repair^0.7 * Vis^0.5)",
+    "benchmark_alignment": "同 dialect_story_subtitling v3.1"
+  }
+}

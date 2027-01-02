@@ -1,0 +1,9 @@
+{
+  "mix": "REPLACE_WITH_ACTUAL_MIX_RELATIVE_PATH.wav",
+  "stems": [
+    "REPLACE_WITH_ACTUAL_STEM_RELATIVE_PATH.wav"
+  ],
+  "sources": [
+    "REPLACE_WITH_ACTUAL_SOURCE_RELATIVE_PATH.wav"
+  ]
+}

@@ -1,0 +1,24 @@
+task_id = "brand_ident_animation"
+author = "OmniALE Contributors"
+revision = "v3"
+scoring_version = "deer-A-strict-80-15-5-v3"
+domain = "film_broadcast_and_visual_postproduction"
+source_license = "Third-Party Copyright (Link & Fetch) + CC BY-NC 4.0 + CC0 1.0"
+sensory_tag = "cross_software_production"
+wall_time_limit_sec = 18000
+requires_gui = false
+docker_image = "omniale:v1.0"
+title = "Code-Reconstructed Brand Motion Graphics and Audio Sync"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "The supplied soundtrack determines the times and shape of the rhythmic response."
+visual_necessity = "Visible completion, foreground occlusion and the placement and fine antler edges of the supplied red deer must be checked in the rendered frames."
+
+[input_delivery]
+delivery_phases = 1
+mode = "preloaded_local_materials"
+organizer_only_directory = "environment/support"
+preflight = "python3 environment/support/verify_materials.py --probe"
+model_source_downloads = false
+preparation_outside_time_budget = true

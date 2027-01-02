@@ -1,0 +1,31 @@
+{
+  "task_id": "bilingual_sdh_film_subtitling",
+  "distribution": "direct",
+  "delivery": {
+    "required": [
+      "reel1.srt",
+      "reel2.srt",
+      "sdh_manifest.json"
+    ],
+    "mode": "sdh",
+    "json_keys": {
+      "sdh_manifest.json": [
+        "version",
+        "reels"
+      ]
+    }
+  },
+  "evaluation": {
+    "rubric_version": "sdh-v4",
+    "pass_rate_reported": false,
+    "layer0_hard_gate": "Layer 0：两卷 SRT 均缺失或无法解析 -> 0 分；单卷不可用时该卷在可读性中计一个不合规单位，WER/DER 按缺失计错；无非对白声音字幕时 F1_sound = 0 -> 总分 0",
+    "objective_share": "乘法聚合 total = 100 × F1_sound × Q：质量因子 Q（对白 WER 0.3 + 说话人 DER 0.3 + 角色命名 0.1 + Netflix/BBC 可读性 0.3）100% 程序化，F1_sound 时间配对与二分图匹配程序化",
+    "judge_share": "F1_sound 中的语义等价（文本二元）与参考外标签可闻性（音频二元）两类二元判项",
+    "judge_protocol": "官方统一目标裁判为 gemini-helium (thinkingLevel=HIGH, temperature 0)；sdh-v3-sem-3 文本二元语义等价、sdh-v3-pres-1 音频二元可闻性；按请求哈希缓存，失败记无分重试。",
+    "benchmark_alignment": "total = 100 × DCASE/sed_eval event-based F1（class-dependent, onset-only, ±1.0 s）× Q，其中 Q = 0.3×(1−WER)+（NIST sclite + Whisper 归一化）+ 0.3×(1−DER)+（NIST RT-09 md-eval, 0.25 s collar, 匈牙利映射）+ 0.1×命名说话人准确率 + 0.3×Netflix Timed Text / BBC Subtitle Guidelines 逐条合规率",
+    "gt_sha256": "97e54c4721a67f78a590b44ce6fcdb3a3b093e34d5b86ccd19b2b68bc5637364",
+    "n_events_required": 87,
+    "n_events_optional": 56,
+    "n_dialogue_utterances": 131
+  }
+}

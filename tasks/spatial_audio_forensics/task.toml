@@ -1,0 +1,22 @@
+task_id = "spatial_audio_forensics"
+author = "OmniALE Contributors"
+revision = "v1"
+domain = "audio_post_and_sound_engineering"
+source_license = "CC BY-NC-SA 4.0 (Link & Fetch)"
+sensory_tag = "non_speech_omni_native"
+wall_time_limit_sec = 18000
+requires_gui = false
+docker_image = "omniale:v1.0"
+title = "Four-Channel Spatial Audio Anomaly Investigation and Forensic Report"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "Audio locates mixed sound events and their directions; visual actions alone cannot determine the acoustic evidence."
+visual_necessity = "Visible motion and camera orientation disambiguate source attribution and scene-relative direction."
+
+[input_delivery]
+mode = "preloaded_local_materials"
+organizer_only_directory = "environment/support"
+preflight = "python3 environment/support/verify_materials.py --probe"
+model_source_downloads = false
+preparation_outside_time_budget = true

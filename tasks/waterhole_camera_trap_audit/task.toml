@@ -1,0 +1,14 @@
+task_id = "waterhole_camera_trap_audit"
+domain = "archive_retrieval_and_evidence_research"
+source_license = "CC BY-NC 4.0"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Waterhole Wildlife Camera-Trap Audit and Acoustic Retrieval"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "The recording audio is needed to recognize deer bellows, distinguish separate calls from the same call recorded across cameras, and match call timing between recordings."
+visual_necessity = "The picture is needed to distinguish individuals, measure when each is visible, verify whether a bellow came from a deer in view, and corroborate the same movements across cameras."

@@ -1,0 +1,13 @@
+{
+  "task_id": "badminton_rally_analysis",
+  "audience": "evaluator_host_only",
+  "files": [
+    {
+      "path": "tests/ground_truth/bwf_42m00_43m00.mp4",
+      "bytes": 5343121,
+      "sha256": "b5c82e02f542644f33fc81631e1273f9cd17cb4e96c93196fe0c119c1fb20457"
+    }
+  ],
+  "setup": "../environment/support/restore_package.py",
+  "note": "Restore before evaluation; never mount tests in the candidate container."
+}

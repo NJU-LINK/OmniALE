@@ -1,0 +1,68 @@
+{
+  "task_id": "mandarin_dub_lip_sync_review",
+  "stage_one": {
+    "mounts": [
+      {
+        "source": "instruction.md",
+        "target": "/workspace/instruction.md",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/ENVIRONMENT.md",
+        "target": "/workspace/ENVIRONMENT.md",
+        "mode": "ro"
+      },
+      {
+        "source": "run:models",
+        "target": "/models",
+        "mode": "ro"
+      },
+      {
+        "source": "run:scratch",
+        "target": "/workspace/work",
+        "mode": "rw"
+      },
+      {
+        "source": "run:submission",
+        "target": "/workspace/output",
+        "mode": "rw"
+      },
+      {
+        "source": "environment/materials/input/dubbed_review.mp4",
+        "target": "/workspace/materials/input/dubbed_review.mp4",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/segments.json",
+        "target": "/workspace/materials/segments.json",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/submission.schema.json",
+        "target": "/workspace/materials/submission.schema.json",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/MATERIALS.md",
+        "target": "/workspace/materials/MATERIALS.md",
+        "mode": "ro"
+      }
+    ],
+    "material_files": [
+      "input/dubbed_review.mp4",
+      "segments.json",
+      "submission.schema.json",
+      "MATERIALS.md"
+    ],
+    "preflight_required": true,
+    "setup_command": "python3 environment/support/verify_materials.py --probe"
+  },
+  "private_directories": [
+    "environment/support",
+    "licenses",
+    "public_release",
+    "tests",
+    "solution",
+    "review_web"
+  ]
+}

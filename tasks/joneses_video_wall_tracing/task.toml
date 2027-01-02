@@ -1,0 +1,14 @@
+task_id = "joneses_video_wall_tracing"
+domain = "archive_retrieval_and_evidence_research"
+source_license = "CC BY-SA 3.0"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Four-by-Four Multi-Screen Video Wall Audiovisual Source Tracing"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "The edit audio is needed to locate the audible start and end of each sound, including overlaps and boundaries independent of the pictures."
+visual_necessity = "The wall images and silent source films are needed to identify picture sources, screen positions and changes, and the picture showing each sourced sound event."

@@ -1,0 +1,40 @@
+{
+  "task_id": "joneses_video_wall_tracing",
+  "delivery": {
+    "required": [
+      "submission_video.csv",
+      "submission_audio.csv"
+    ],
+    "mode": "wall-tracing",
+    "csv_headers": {
+      "submission_video.csv": [
+        "video_segment_id",
+        "edit_interval",
+        "source_file",
+        "source_interval",
+        "change_labels",
+        "position_sequence"
+      ],
+      "submission_audio.csv": [
+        "audio_segment_id",
+        "edit_interval",
+        "source_file",
+        "source_interval",
+        "linked_video_segment_id"
+      ]
+    },
+    "csv_templates": {
+      "submission_video.csv": "../environment/materials/submission_video_template.csv",
+      "submission_audio.csv": "../environment/materials/submission_audio_template.csv"
+    }
+  },
+  "evaluation": {
+    "rubric_version": "joneses_video_wall_tracing",
+    "layer0_hard_gate": "A missing, unreadable or incorrectly headed required CSV results in zero for the entire task.",
+    "objective_share": "100%",
+    "judge_share": "0%",
+    "judge_protocol": "Video ledger: 70 points. Audio ledger: 30 points. Use global one-to-one assignment prioritizing the number of valid matches. Check complete position order and audio-picture association. Duplicate segment IDs within a ledger or duplicate labels within a video row prevent the affected rows from matching.",
+    "benchmark_alignment": "Global one-to-one assignment first maximizes valid match count, then the sum of row scores. For sourced rows, both the edit and source interval IoUs must reach 0.50. The row score is their product times 100. For no_source rows, the row score is the edit interval IoU times 100.",
+    "post_score_integrity_review": "A confirmed integrity violation sets the final score to zero. Retain the content scoring receipt."
+  }
+}

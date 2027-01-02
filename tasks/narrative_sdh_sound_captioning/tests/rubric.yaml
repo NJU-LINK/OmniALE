@@ -1,0 +1,38 @@
+task_id: narrative_sdh_sound_captioning
+score_version: sdh-sprite-bodega
+scoring_template: SDH timed transcription, attribution and event retrieval
+post_score_integrity_review: A confirmed integrity violation sets the final score to zero. Keep the content-scoring receipt.
+hard_gates:
+  subtitles: Both UTF-8 SRTs parse and contain timed cues with nonempty text.
+  manifest: UTF-8 JSON object with integer version 3, both reels and five named arrays per reel.
+  failure_score: 0
+objective_metrics:
+  score_range: [0, 100]
+  aggregate: "100 * sound_f1 * (0.70 * q_original + 0.15 * emotion_f1 + 0.15 * ocr_f1)"
+  q_original: "0.30 * q_dialogue + 0.30 * max(0, 1-DER) + 0.10 * names + 0.30 * readability"
+  dialogue:
+    implementation: dialogue.py
+    comparison: Align normalized English in SRT and manifest against the same reference words. Union wording, display timing and explicit speaker errors for each word. At the same insertion boundary take the larger surplus. One malformed extra row or invalid roster entry costs one unit. An unused roster ID, a non-null name on a mapped unnamed identity or a missing roster/description each makes that entry invalid, with at most one unit charged per entry. Wrong established names use the names metric. Divide errors by the pooled reference word count and subtract from one, floored at zero.
+    timing: Compare a cue with the span of its aligned phrases within the speaker's acoustic turn. Allow either boundary within 0.5 s or intersection at least the minimum of 0.5 s and a quarter of the shorter interval. Manifest words must coincide with their phrase within 0.5 s. Do not charge timing or speaker discrepancies already attributed to an incorrect diarization core twice.
+    speakers: Optimize voice overlap per reel. Count misses, false alarms and confusion once on 10 ms frames. Each voice has a local collar of the smaller of 250 ms and one quarter of the reference turn on each side. Other simultaneous distinguishable voices retain their own scoring regions. A single group identity is used for an inseparable unison response; an individual voice is never merged into a group for convenience.
+    names: Full match one established given or full name per mapped identity after case and space normalization. Accept arbitrary consistent speaker IDs.
+    readability: Fraction of cues meeting the public display limits, one loss per noncompliant cue.
+  sound_events:
+    implementation: sdh_v4.py
+    matching: Same reel, accepted category, onset within 1 second and equivalent meaning. Maximize match count then full matches then onset proximity. The SRT must show the manifest tag within the public layout tolerance.
+    credit: Matched labels receive 1. A language or end defect reduces the pair once to 0.5. End tolerance is 20 percent of reference duration clamped to 0.5 to 2 seconds. Minimum valid duration is the smaller of 0.25 seconds and one quarter of reference length. Missing ends are invalid.
+    aggregation: Twice the matched credit divided by twice the matched count plus misses and false positives. Audible extras are neutral up to max(10, floor(required/2)). Absent or excess events count as false positives. Each malformed, invalid-category or undisplayed manifest event, and each unlinked SRT caption, counts as one false positive. A single linked manifest and SRT caption with an invalid category is counted once. An invalid end on an unmatched event also counts as one false positive. Invalid predictions are excluded from presence sampling and the neutral allowance. Up to 150 unmatched events are sampled with seed to estimate the absent fraction.
+  emotion:
+    matching: Maximize one-to-one pair count then summed temporal IoU at 0.50 within mapped person and reel, independent of label.
+    aggregation: Class F1 weighted by reference support. Each unknown-class prediction contributes one false positive allocated by reference class prevalence.
+  ocr:
+    matching: Same reel, complete text normalized to NFC and collapsed whitespace, one-to-one IoU at least 0.50. Expand accepted combined document blocks into the same reference units before matching.
+    aggregation: Pooled event F1.
+semantic_review:
+  implementation: sdh_v4.py
+  prompts: judge_prompts/README.md
+  model: gemini-helium
+  thinking_level: HIGH
+  native_temperature: 0
+  protocol: Binary semantic equivalence, language review for mixed scripts and uncommon characters, and blind listening inventory followed by evidence review for unmatched predictions. No separate judge points. Use an isolated cache per delivery.
+  missing: judge_missing_no_score

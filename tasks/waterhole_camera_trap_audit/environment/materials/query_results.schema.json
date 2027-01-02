@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Retrieval results",
+  "type": "array",
+  "items": { "$ref": "#/$defs/query" },
+  "$defs": {
+    "clipId": { "type": "string", "pattern": "\\.mp4$" },
+    "nonnegativeInteger": { "type": "integer", "minimum": 0 },
+    "pair": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/clipId" }
+    },
+    "query": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["query_id", "answerable", "matches"],
+      "properties": {
+        "query_id": { "enum": ["Q1", "Q2", "Q3", "Q4", "Q5", "Q6", "Q7", "Q8"] },
+        "answerable": { "type": "boolean" },
+        "matches": { "type": "array" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "answerable": { "const": false } } },
+          "then": { "properties": { "matches": { "maxItems": 0 } } },
+          "else": { "properties": { "matches": { "minItems": 1 } } }
+        },
+        {
+          "if": { "properties": { "query_id": { "const": "Q1" } } },
+          "then": { "properties": { "matches": { "items": { "$ref": "#/$defs/clockMatch" } } } }
+        },
+        {
+          "if": { "properties": { "query_id": { "enum": ["Q2", "Q3"] } } },
+          "then": { "properties": { "matches": { "items": { "$ref": "#/$defs/basicMatch" } } } }
+        },
+        {
+          "if": { "properties": { "query_id": { "enum": ["Q4", "Q6", "Q8"] } } },
+          "then": { "properties": { "matches": { "items": { "$ref": "#/$defs/pairedMatch" } } } }
+        },
+        {
+          "if": { "properties": { "query_id": { "const": "Q5" } } },
+          "then": { "properties": { "matches": { "items": { "$ref": "#/$defs/pointMatch" } } } }
+        },
+        {
+          "if": { "properties": { "query_id": { "const": "Q7" } } },
+          "then": { "properties": { "matches": { "items": { "$ref": "#/$defs/reversedMatch" } } } }
+        }
+      ]
+    },
+    "match": {
+      "type": "object",
+      "required": ["event_id", "evidence"],
+      "properties": {
+        "event_id": { "type": "string" },
+        "evidence": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/interval" } }
+      }
+    },
+    "basicMatch": { "$ref": "#/$defs/match", "unevaluatedProperties": false },
+    "clockMatch": {
+      "$ref": "#/$defs/match",
+      "unevaluatedProperties": false,
+      "required": ["clock_offsets"],
+      "properties": {
+        "clock_offsets": { "type": "array", "items": { "$ref": "#/$defs/clock" } }
+      }
+    },
+    "pairedMatch": {
+      "$ref": "#/$defs/match",
+      "unevaluatedProperties": false,
+      "required": ["clip_pairs"],
+      "properties": {
+        "clip_pairs": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/pair" } }
+      }
+    },
+    "pointMatch": {
+      "$ref": "#/$defs/match",
+      "unevaluatedProperties": false,
+      "required": ["deer_frames"],
+      "properties": {
+        "deer_frames": { "type": "array", "items": { "$ref": "#/$defs/frame" } }
+      }
+    },
+    "reversedMatch": {
+      "$ref": "#/$defs/match",
+      "unevaluatedProperties": false,
+      "required": ["reversed_pairs"],
+      "properties": {
+        "reversed_pairs": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/pair" } }
+      }
+    },
+    "interval": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["clip_id", "start_sec", "end_sec"],
+      "properties": {
+        "clip_id": { "$ref": "#/$defs/clipId" },
+        "start_sec": { "type": "number", "minimum": 0 },
+        "end_sec": { "type": "number", "exclusiveMinimum": 0 }
+      }
+    },
+    "clock": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["clip_a", "clip_b", "offset_sec", "peak_deer_a", "peak_deer_b", "caller_confirmed_a", "caller_confirmed_b"],
+      "properties": {
+        "clip_a": { "$ref": "#/$defs/clipId" },
+        "clip_b": { "$ref": "#/$defs/clipId" },
+        "offset_sec": { "type": "number" },
+        "peak_deer_a": { "$ref": "#/$defs/nonnegativeInteger" },
+        "peak_deer_b": { "$ref": "#/$defs/nonnegativeInteger" },
+        "caller_confirmed_a": { "type": "boolean" },
+        "caller_confirmed_b": { "type": "boolean" }
+      }
+    },
+    "frame": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["clip_id", "frame", "points"],
+      "properties": {
+        "clip_id": { "$ref": "#/$defs/clipId" },
+        "frame": { "$ref": "#/$defs/nonnegativeInteger" },
+        "points": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "prefixItems": [
+              { "$ref": "#/$defs/nonnegativeInteger", "maximum": 1919 },
+              { "$ref": "#/$defs/nonnegativeInteger", "maximum": 1079 }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

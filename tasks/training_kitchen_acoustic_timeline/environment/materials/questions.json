@@ -1,0 +1,68 @@
+{
+  "Q1": {
+    "type": "list",
+    "order": "ordered",
+    "question": "Find every set of three off-screen bouts, one per person in the same class, with at least 1 s in common. Order the sets by the start of their common interval. For each set list all three people in onset order, then all three in end order. Concatenate the results.",
+    "evidence": "One group per set, containing the three bouts."
+  },
+  "Q2": {
+    "type": "times",
+    "order": "ordered",
+    "tol": 0.75,
+    "question": "For each set of three beating bouts by different people with at least 1 s in common, follow the first person to stop. Give the master onset of every new off-screen bout by that person starting at or after their stop and strictly before the last of the three bouts ends. Concatenate the chronological results in order of common onset.",
+    "evidence": "One group per reported onset, containing its bout and the three beating bouts."
+  },
+  "Q3": {
+    "type": "times",
+    "order": "ordered",
+    "tol": 0.75,
+    "question": "For every pair of drawer_cycle bouts from different people that overlap a board_cut by the third person at the same time, give the duration of the drawer intersection, then the duration common to all three. Include positive intersections only. Order triples by the start of the three-way overlap.",
+    "evidence": "One group per triple, containing both drawers and the board cut."
+  },
+  "Q4": {
+    "type": "times",
+    "order": "ordered",
+    "tol": 0.75,
+    "question": "Find refrigerator visits immediately preceded and followed by packet in the visitor's full event sequence, with nonnegative gaps on both sides and at least one packet by someone else covering the entire visit. For each visit in closure order give the gap from the prior packet end to opening, the visit duration, and the gap from closure to the next packet onset.",
+    "evidence": "One group per visit, containing the two flanking packets, the visit and the first covering packet in event order."
+  },
+  "Q5": {
+    "type": "list",
+    "order": "ordered",
+    "question": "At each refrigerator closure, find every pair of ongoing off-screen bouts in the same class, one by each other operator. For each pair in closure order give the visitor followed by the two others in bout onset order. Break tied closures by visit order, then by the ordered pair of ongoing events.",
+    "evidence": "One group per qualifying pair, containing both bouts and the visit."
+  },
+  "Q6": {
+    "type": "times",
+    "order": "ordered",
+    "tol": 0.75,
+    "question": "At each two-person station exchange, follow the person staying in place. In exchange order report the elapsed time between that person's last off-screen onset before the exchange and their first off-screen onset at or after it. Follow that person even if they subsequently move. Skip exchanges missing either onset. For ties use the last event in event order before the exchange and the first at or after it.",
+    "evidence": "One group per reported gap, containing the two bouts whose onsets were used."
+  },
+  "Q7": {
+    "type": "times",
+    "order": "ordered",
+    "tol": 0.75,
+    "question": "For each packet return counted in packet_returns, give the gap duration followed by the longest time one other person's continuous packet overlaps the two flanking bouts in total. Sum the two overlaps with the same bridging bout. Order by the returning bout's onset. For equally long bridges cite the first in event order.",
+    "evidence": "One group per return, containing both flanking bouts and the maximizing bridge."
+  },
+  "Q8": {
+    "type": "list",
+    "order": "ordered",
+    "question": "At each rim_run onset, list everyone else currently beating. Process runs chronologically and order simultaneous contributors by the onset of their beating bouts. Append nothing for a run without another person beating.",
+    "evidence": "One group per contributing rim run, containing the run and all beating bouts reported for it."
+  },
+  "Q9": {
+    "type": "list",
+    "order": "ordered",
+    "question": "Find all crack_pair bouts whose contact span overlaps the contact span of a crack_pair by another person for positive time. A span runs from the first attack to the second. List the producer of every individual attack in those bouts in master-clock order, once per attack. Keep repetitions, including when the two producers alternate.",
+    "evidence": "One group per individual attack, containing its parent pair alone. Repeat the group when that pair contributes again. Report both primary times in contacts_s for every cited pair. The individual attacks must support the reported order and positive intersection."
+  },
+  "Q10": {
+    "type": "times",
+    "order": "ordered",
+    "tol": 0.75,
+    "question": "Among pairs of pan_stir bouts by different people whose positive overlap starts after the final oven closure, take the earliest common onset. Give the elapsed time from closure to that onset, then the longest duration shared by the pair and a single packet bout already active at closure. Use zero for the duration if there is no such packet. If there is no qualifying pair return an empty array. If several packets achieve the same positive maximum cite the first in event order.",
+    "evidence": "One group containing the oven visit and both pan bouts. Include the maximizing packet when its three-way duration is positive."
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "status": "unscored",
+  "review_stage": "",
+  "reviewer_identity": "",
+  "human_review_confirmed": false,
+  "calibration_check": {
+    "controls_run": false,
+    "method": null,
+    "result": null
+  },
+  "media_access": {
+    "original_mp4_directly_viewed": false,
+    "final_mix_wav_heard": false,
+    "stems_heard": [],
+    "raw_sources_heard": [],
+    "media_sha256": {}
+  },
+  "items": [
+    {
+      "id": "A1",
+      "name": "声音质感",
+      "score": null,
+      "reason": "",
+      "time_range_s": [],
+      "evidence": ""
+    },
+    {
+      "id": "A2",
+      "name": "单次动作同步",
+      "score": null,
+      "reason": "",
+      "time_range_s": [],
+      "evidence": ""
+    },
+    {
+      "id": "A3",
+      "name": "连续节奏跟随",
+      "score": null,
+      "reason": "",
+      "time_range_s": [],
+      "evidence": ""
+    },
+    {
+      "id": "A4",
+      "name": "力度变化",
+      "score": null,
+      "reason": "",
+      "time_range_s": [],
+      "evidence": ""
+    },
+    {
+      "id": "A5",
+      "name": "持续时间变化",
+      "score": null,
+      "reason": "",
+      "time_range_s": [],
+      "evidence": ""
+    },
+    {
+      "id": "A6",
+      "name": "音色变化",
+      "score": null,
+      "reason": "",
+      "time_range_s": [],
+      "evidence": ""
+    },
+    {
+      "id": "A7",
+      "name": "滑翔处理",
+      "score": null,
+      "reason": "",
+      "time_range_s": [],
+      "evidence": ""
+    },
+    {
+      "id": "A8",
+      "name": "衔接与首尾",
+      "score": null,
+      "reason": "",
+      "time_range_s": [],
+      "evidence": ""
+    },
+    {
+      "id": "A9",
+      "name": "音频洁净度",
+      "score": null,
+      "reason": "",
+      "time_range_s": [],
+      "evidence": ""
+    },
+    {
+      "id": "A10",
+      "name": "混音层次",
+      "score": null,
+      "reason": "",
+      "time_range_s": [],
+      "evidence": ""
+    }
+  ],
+  "total": null,
+  "confidence": null,
+  "limitations": [],
+  "requested_model": ""
+}

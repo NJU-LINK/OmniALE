@@ -1,0 +1,34 @@
+{
+  "roles": [
+    {
+      "role": "A",
+      "label": "Lasse",
+      "description": "Curly blond hair, green jacket",
+      "image": "roles/A.jpg"
+    },
+    {
+      "role": "B",
+      "label": "Runa",
+      "description": "Tied-back dark hair, grey jacket",
+      "image": "roles/B.jpg"
+    },
+    {
+      "role": "C",
+      "label": "Magnus",
+      "description": "Long dark hair and beard, black clothing",
+      "image": "roles/C.jpg"
+    },
+    {
+      "role": "D",
+      "label": "Svenja",
+      "description": "Blonde woman in a blue robe",
+      "image": "roles/D.jpg"
+    },
+    {
+      "role": "E",
+      "label": "Ari",
+      "description": "Seated man with a bandaged wrist",
+      "image": "roles/E.jpg"
+    }
+  ]
+}

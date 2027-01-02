@@ -1,0 +1,23 @@
+task_id = "guitar_masked_note_recovery"
+title = "Classical Guitar Masked Interval Audiovisual Note Recovery"
+domain = "audio_post_and_sound_engineering"
+source_license = "CC BY-NC-SA 4.0 + Restricted Academic (Link & Fetch)"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+revision = "1.0.0-draft"
+scoring_revision = "event-exact-v1"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "Intact playing establishes sounding pitch, tuning, rhythmic phrasing and how picking gestures map to audible attacks. Muted frames leave fretted but silent strings and occluded fingerings ambiguous."
+visual_necessity = "The same room tone replaces the performance in both soundtracks. Picking and fretting gestures in the continuous picture locate new attacks and distinguish variations between similar phrases."
+
+[input_delivery]
+mode = "preloaded_local_materials"
+organizer_only_directory = "organizer"
+preflight = 'python3 -B organizer/verify_materials.py --cache "$CACHE" --probe'
+model_source_downloads = false
+preparation_outside_time_budget = true

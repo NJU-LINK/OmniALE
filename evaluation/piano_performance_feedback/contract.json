@@ -1,0 +1,30 @@
+{
+  "task_id": "piano_performance_feedback",
+  "delivery": {
+    "required": [
+      "feedback.json",
+      "followup.json",
+      "clips/",
+      "practice_plan.md"
+    ],
+    "mode": "piano",
+    "json_keys": {
+      "feedback.json": [
+        "issues",
+        "patterns"
+      ],
+      "followup.json": [
+        "items"
+      ]
+    }
+  },
+  "evaluation": {
+    "rubric_version": "piano-v4-mireval50ms-clipverified",
+    "pass_rate_reported": false,
+    "layer0_hard_gate": "Layer 0 音频真实性硬门控：feedback/followup/practice_plan 齐全且至少 1 段经原录音互相关验证（corr >= 0.70, 1.5–8.0s）的错误音频片段",
+    "objective_share": "100%",
+    "judge_share": "0%",
+    "judge_protocol": "全确定性 MIR 对齐（每个命中错音须通过互相关音频片段验证才计完整 1.0 TP）",
+    "benchmark_alignment": "MIR 领域标准 `mir_eval.transcription`（音符起音容差 50ms、拍位容差 0.25 拍）：55% 片段验证错音 F1 + 35% 严格系统规律 F1 + 5% 跟进 + 5% 练琴计划"
+  }
+}

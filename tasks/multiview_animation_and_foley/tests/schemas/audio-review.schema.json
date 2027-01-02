@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Original Gemini A1-A10 0/1 report; 20-point conversion is external",
+  "type": "object",
+  "$defs": {
+    "second": { "type": "number", "minimum": 0, "maximum": 6 },
+    "interval": {
+      "description": "Use [start, end] in seconds. The evaluator also accepts named endpoints and checks start < end.",
+      "oneOf": [
+        {
+          "type": "array",
+          "items": { "$ref": "#/$defs/second" },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        {
+          "type": "object",
+          "required": ["start", "end"],
+          "additionalProperties": false,
+          "properties": {
+            "start": { "$ref": "#/$defs/second" },
+            "end": { "$ref": "#/$defs/second" }
+          }
+        }
+      ]
+    }
+  },
+  "required": [
+    "status",
+    "reviewer_identity",
+    "human_review_confirmed",
+    "calibration_check",
+    "media_access",
+    "items",
+    "total",
+    "review_stage",
+    "requested_model",
+    "confidence",
+    "limitations"
+  ],
+  "properties": {
+    "status": {
+      "enum": [
+        "scored",
+        "unscored"
+      ]
+    },
+    "reviewer_identity": {
+      "type": "string"
+    },
+    "human_review_confirmed": {
+      "type": "boolean"
+    },
+    "calibration_check": {
+      "type": "object",
+      "required": [
+        "controls_run"
+      ],
+      "properties": {
+        "controls_run": {
+          "type": "boolean"
+        }
+      }
+    },
+    "media_access": {
+      "type": "object",
+      "required": [
+        "original_mp4_directly_viewed",
+        "final_mix_wav_heard",
+        "media_sha256"
+      ],
+      "properties": {
+        "original_mp4_directly_viewed": {
+          "type": "boolean"
+        },
+        "final_mix_wav_heard": {
+          "type": "boolean"
+        },
+        "media_sha256": {
+          "type": "object"
+        }
+      }
+    },
+    "items": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "score",
+          "reason"
+        ],
+        "anyOf": [
+          { "required": ["time_range_s"] },
+          { "required": ["evidence_intervals_s"] }
+        ],
+        "if": { "properties": { "score": { "type": "integer" } } },
+        "then": { "properties": { "time_range_s": { "$ref": "#/$defs/interval" } } },
+        "properties": {
+          "id": {
+            "enum": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "A5",
+              "A6",
+              "A7",
+              "A8",
+              "A9",
+              "A10"
+            ]
+          },
+          "name": {
+            "type": "string"
+          },
+          "score": {
+            "enum": [
+              0,
+              1,
+              null
+            ]
+          },
+          "reason": {
+            "type": "string"
+          },
+          "time_range_s": {
+            "anyOf": [
+              { "$ref": "#/$defs/interval" },
+              { "const": [] }
+            ]
+          },
+          "evidence_intervals_s": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "$ref": "#/$defs/interval" }
+          }
+        }
+      }
+    },
+    "total": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 10
+    },
+    "confidence": {
+      "type": [
+        "string",
+        "number",
+        "null"
+      ]
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "requested_model": {
+      "type": "string"
+    },
+    "review_stage": {
+      "type": "string"
+    }
+  }
+}

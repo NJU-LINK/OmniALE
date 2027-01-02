@@ -1,0 +1,10 @@
+{
+  "task_id": "regional_folktale_localization",
+  "binary_assets": [
+    {
+      "path": "gt/clean_master.wav",
+      "bytes": 19937324,
+      "sha256": "6b5db5f8e235ca1f2f7a441d1ce1aff2999f9415e469e274bbca5f898fa3c94f"
+    }
+  ]
+}

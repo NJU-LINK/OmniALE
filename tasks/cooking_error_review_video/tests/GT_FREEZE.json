@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "freeze_id": "cooking_error_review_video-v1.0",
+  "task_id": "cooking_error_review_video",
+  "revision": "step260-audio-window-additive-v2",
+  "status": "reviewed",
+  "files": [
+    {
+      "path": "tests/ground_truth/audio_events.gemini_reference.json",
+      "bytes": 22157,
+      "sha256": "e0b7b7d2c8e9e834c64952a8cba78d41b3d512ddaab891194cdcffac424310ba"
+    },
+    {
+      "path": "tests/ground_truth/audio_events.gemini_reference.md",
+      "bytes": 15651,
+      "sha256": "24cc1a684218a7ea65b64d6c6448684bb92a75d312e19d761bf3030a7bd2855f"
+    },
+    {
+      "path": "tests/ground_truth/audio_events.reviewed.json",
+      "bytes": 13461,
+      "sha256": "d6e82f492b5fee5cb257b8fb65f5b84c4c14b3f690bd9b9842427b494e4489f9"
+    },
+    {
+      "path": "tests/ground_truth/reference_events.json",
+      "bytes": 1805,
+      "sha256": "f0050bfd4c62efcbb25d31ee0941dca53fb8e40a743775f9adb9328f4c16d64e"
+    },
+    {
+      "path": "tests/ground_truth/reference_provenance.json",
+      "bytes": 593,
+      "sha256": "287d48a44235c47414d2396d836e0a5782339a7917e72116463996f560bebba7"
+    },
+    {
+      "path": "tests/ground_truth/source_labels/answer_key.json",
+      "bytes": 1805,
+      "sha256": "f0050bfd4c62efcbb25d31ee0941dca53fb8e40a743775f9adb9328f4c16d64e"
+    },
+    {
+      "path": "tests/ground_truth/source_labels/audio_events.provisional.json",
+      "bytes": 1837,
+      "sha256": "2fd1426bfe204a9be4146b74c4e8b08c2da948a430f4d322cb7921071b460957"
+    }
+  ]
+}

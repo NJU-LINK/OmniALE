@@ -1,0 +1,88 @@
+{
+  "schema_version": "omniale-agent-harnesses-v2",
+  "note": "Pinned CLI harness versions and non-interactive container execution flags for reproducible OmniALE evaluation runs. Harnesses are NOT baked into Docker images; install externally on the host or mount read-only at runtime.",
+  "baked_into_docker_images": false,
+  "deployment_mode": "external_runtime_or_readonly_mount",
+  "runtime_node": "v22.23.5",
+  "harnesses": {
+    "codex": {
+      "npm_package": "@openai/codex",
+      "version": "0.174.0",
+      "install_command": "npm install -g @openai/codex@0.174.0",
+      "version_check_command": "codex --version",
+      "expected_output": "codex-cli 0.174.0",
+      "highest_permission_flag": "--yolo (alias of --dangerously-bypass-approvals-and-sandbox)",
+      "non_interactive_command": "codex exec --yolo --skip-git-repo-check --json \"<prompt>\"",
+      "ale_reference_pin": "0.163.0"
+    },
+    "claude_code": {
+      "npm_package": "@anthropic-ai/claude-code",
+      "version": "2.1.337",
+      "install_command": "npm install -g @anthropic-ai/claude-code@2.1.337",
+      "version_check_command": "claude --version",
+      "expected_output": "2.1.337 (Claude Code)",
+      "highest_permission_flag": "--dangerously-skip-permissions (requires non-root UID 10001)",
+      "non_interactive_command": "claude --dangerously-skip-permissions -p \"<prompt>\" --output-format stream-json --verbose",
+      "ale_reference_pin": "2.1.280"
+    },
+    "antigravity_cli": {
+      "binary": "agy",
+      "version": "1.5.25",
+      "install_note": "Official Antigravity CLI release pinned to 1.5.25 (download official binary and verify SHA-512; NOT baked into Docker images)",
+      "releases": {
+        "linux_amd64": {
+          "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.25-4542227695927296/linux-x64/cli_linux_x64.tar.gz",
+          "sha512": "b14aeb6be86ba4111ed327e18c6b7b624bb17d34dbf9d72b9e3abb77af7caf1108a45fe6f480764f1e95adeb684bc4112642bc0ce4d5a7637a6eef74edf85e0a"
+        },
+        "windows_amd64": {
+          "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.25-4542227695927296/windows-x64/cli_windows_x64.exe",
+          "sha512": "e1fed5a7e87a1235822a3714f898481bffa0597be98fa72bc6b1fce7e31930daf1b0d47c1d6ba949202d8853862551b3c9ab382d7c935a7af0e1d0bbc646f2e5"
+        }
+      },
+      "version_check_command": "agy --version",
+      "expected_output": "1.5.25",
+      "highest_permission_flag": "--dangerously-skip-permissions",
+      "non_interactive_command": "agy --dangerously-skip-permissions -p \"<prompt>\" --output-format stream-json",
+      "ale_reference_pin": "1.4.1"
+    },
+    "qwen_code": {
+      "npm_package": "@qwen-code/qwen-code",
+      "version": "0.29.4",
+      "min_node": ">=22",
+      "install_command": "npm install -g @qwen-code/qwen-code@0.29.4",
+      "version_check_command": "qwen --version",
+      "expected_output": "0.29.4",
+      "highest_permission_flag": "--approval-mode=yolo --sandbox=false",
+      "non_interactive_command": "qwen --approval-mode=yolo --sandbox=false -p \"<prompt>\"",
+      "ale_reference_pin": "0.25.3"
+    },
+    "qoder_cli": {
+      "binary": "qodercli",
+      "version": "1.1.88",
+      "install_note": "Official Qoder CLI release pinned to 1.1.88 (used for Qwen4-Max benchmark runs; mount externally or pass explicit command after `--` in environment/run_task.py)",
+      "version_check_command": "qodercli --version",
+      "expected_output": "1.1.88",
+      "non_interactive_command": "qodercli --yolo -p \"<prompt>\""
+    },
+    "opencode": {
+      "npm_package": "@opencode/cli",
+      "version": "2.4.5",
+      "install_command": "npm install -g @opencode/cli@2.4.5",
+      "version_check_command": "opencode --version",
+      "highest_permission_flag": "--auto (respects explicit deny; pair with OPENCODE_PERMISSION='{\"*\":\"allow\"}' for external_directory inside containers)",
+      "non_interactive_command": "opencode run --auto \"<prompt>\""
+    },
+    "pi": {
+      "npm_package": "@earendil-works/pi-coding-agent",
+      "version": "1.8.0",
+      "min_node": ">=22",
+      "install_command": "npm install -g @earendil-works/pi-coding-agent@1.8.0",
+      "version_check_command": "pi --version",
+      "expected_output": "1.8.0",
+      "recipes_manifest": "environment/pi/recipes.json",
+      "models_template": "environment/pi/models.example.json",
+      "highest_permission_flag": "container-sandboxed (non-interactive --print --mode json)",
+      "non_interactive_command": "pi --print --mode json --extension /opt/omniale/pi-recipe/index.ts \"<prompt>\""
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "task_id": "piano_transcription_and_fingering",
+  "files": [
+    {
+      "path": "assets/hands.blend",
+      "bytes": 234996,
+      "sha256": "8b47e3209f5c59f534d5e37b69ce9b4002d75c04aab15cee53ac8f13486a11cd",
+      "source": "repository"
+    },
+    {
+      "path": "assets/keybed.blend",
+      "bytes": 6701644,
+      "sha256": "2beff5a8643b010d3d90553e3a81c3846b43f72fbc48cab32faaeae6f1df48f6",
+      "source": "repository"
+    },
+    {
+      "path": "audio/reference.wav",
+      "bytes": 4429448,
+      "sha256": "52e3b21ef7da7dd1875a1e0079625475b04f00c5b5a89d13facd3624e9a064f8",
+      "source": "repository"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

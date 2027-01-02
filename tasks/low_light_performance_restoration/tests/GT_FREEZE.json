@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "freeze_id": "low_light_performance_restoration-v1.0",
+  "task_id": "low_light_performance_restoration",
+  "revision": "v1",
+  "status": "reviewed",
+  "files": [
+    {
+      "path": "tests/ground_truth/damage.reviewed.json",
+      "bytes": 12341,
+      "sha256": "dad060b19bd2bfc1ece85a9cf934e6fcca03136f85d30b40565cc7526377afc2"
+    },
+    {
+      "path": "tests/ground_truth/restoration/clean_audio.wav",
+      "bytes": 4992044,
+      "sha256": "4a7c46fb3117f94410c3121faf4601b21ca1d063636eeb444a40c86a569d72cc"
+    },
+    {
+      "path": "tests/ground_truth/restoration/display_provenance.json",
+      "bytes": 400,
+      "sha256": "6c731ba06026c8794bd560ca1f077572da12fd8254aaba7e3bb3df7a96e04948"
+    },
+    {
+      "path": "tests/ground_truth/restoration/display_rgb8.mkv",
+      "bytes": 159036961,
+      "sha256": "facb55dc6182e8745a75c94c7b7464b2b078011b08da3b2e1778f3acf03e6eb9"
+    },
+    {
+      "path": "tests/ground_truth/restoration/generation_report.json",
+      "bytes": 156718,
+      "sha256": "209f2279516971c58af4636952057e1aa3482006a6514ed431b34bada49b2b4d"
+    },
+    {
+      "path": "tests/ground_truth/restoration/ground_truth.json",
+      "bytes": 1430,
+      "sha256": "924cdb2f953a1bb7b725338eef2b7d2fbcdd85ee856f3b963e01920d12c2c825"
+    },
+    {
+      "path": "tests/ground_truth/restoration/motion_rebuild_check.json",
+      "bytes": 529,
+      "sha256": "00adeb91611c2c267a05c36ca98f8cf72666a0b6f787cd961e7d644201a2fdb6"
+    },
+    {
+      "path": "tests/ground_truth/restoration/motion_regenerated.npz",
+      "bytes": 118309108,
+      "sha256": "e110843c8c54d434045989f42d3234bd080363a893a2f6614434cef216b83176"
+    },
+    {
+      "path": "tests/ground_truth/restoration/target.mkv",
+      "bytes": 157691817,
+      "sha256": "f821e5d2bc437ddd0c86fdaf87fc1d501b889620512a5cdcd7cfe34884b33814"
+    },
+    {
+      "path": "tests/ground_truth/source_labels/audio_construction.json",
+      "bytes": 6289,
+      "sha256": "505770a65067c3392a152b9711c1241b92265d463726b17c7c60ed6b4ea3c94b"
+    },
+    {
+      "path": "tests/ground_truth/source_labels/music_clean.wav",
+      "bytes": 4992044,
+      "sha256": "4a7c46fb3117f94410c3121faf4601b21ca1d063636eeb444a40c86a569d72cc"
+    }
+  ]
+}

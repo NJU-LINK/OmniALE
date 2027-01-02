@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "files": [
+    "tests/evaluator_legacy.py",
+    "tests/ground_truth/audio_events.reviewed.json",
+    "tests/ground_truth/contact.reviewed.json",
+    "tests/ground_truth/sampled_visual_review.json",
+    "tests/ground_truth/source_labels/upstream_shots.json",
+    "tests/judge_prompts/checklist.json",
+    "tests/legacy_rubric.json",
+    "tests/rubric.yaml",
+    "tests/sports_sampled.py",
+    "tests/sport_score.py",
+    "tests/audio_events.py",
+    "tests/sports_report.py"
+  ]
+}

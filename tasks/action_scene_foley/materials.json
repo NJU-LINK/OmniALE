@@ -1,0 +1,45 @@
+{
+  "task_id": "action_scene_foley",
+  "noncommercial": false,
+  "mount_path": "/workspace/materials",
+  "files": [
+    {
+      "path": "format.md",
+      "bytes": 1478,
+      "sha256": "212464fd2f043acd15a3867144be2af17645c45579c348f1fb05228c672cb0f8",
+      "source": "repository"
+    },
+    {
+      "path": "input/input_manifest.json",
+      "bytes": 293,
+      "sha256": "a35dbb829dfaeef0bc4ad64201f2ea91a91d4567d0f88bc380e5a97b47368a23",
+      "source": "repository"
+    },
+    {
+      "path": "input/picture_v1.mp4",
+      "source": "authorized-cache",
+      "sha256": "65bf926cdba1b90de4ed08399ecd4ea0eda6fd5add7fcbf43f04f58191ccee4c"
+    },
+    {
+      "path": "templates/asset_manifest.template.json",
+      "bytes": 413,
+      "sha256": "a6c55a360a095e9c722c2908c127c137b9d96e379d1c0e5e9283291475328e6f",
+      "source": "repository"
+    },
+    {
+      "path": "templates/cue_sheet.template.json",
+      "bytes": 737,
+      "sha256": "84690814b4e7fedc783e8f380f7ccc30c9e645a9825893da8f2a4b67a7bdbf4b",
+      "source": "repository"
+    },
+    {
+      "path": "templates/processing_manifest.template.json",
+      "bytes": 319,
+      "sha256": "163635bb619408bcee0b2fd0ef4898d9b3c4ae7ebffc73a109af7905c4a3ac2e",
+      "source": "repository"
+    }
+  ],
+  "delivery_phases": 1,
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

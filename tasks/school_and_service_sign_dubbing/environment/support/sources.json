@@ -1,0 +1,23 @@
+{
+  "task_id": "school_and_service_sign_dubbing",
+  "audience": "dataset_user_or_evaluation_organizer_only",
+  "model_visible": false,
+  "source_groups": {
+    "kokoro_mandarin": {
+      "author": "OmniALE authors; hexgrad / Kokoro contributors",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh",
+      "license": "Apache-2.0 (model); source text and CE-CSL material retain their respective terms.",
+      "transform": "Offline Mandarin synthesis with Kokoro-82M-v1.1-zh zf_001, resampled to mono 48 kHz; original text and allowed time windows retained.",
+      "model_sha256": "b1d8410fa44dfb5c15471fd6c4225ea6b4e9ac7fa03c98e8bea47a9928476e2b",
+      "voice_sha256": "9bdc9a87e13e9bb1ea3e7803259c2ecbfebaeeb2ff80b5d0c76df1a464c1c962"
+    }
+  },
+  "source_urls": [
+    "https://github.com/woshisad159/TFNet",
+    "https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh",
+    "https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh"
+  ],
+  "source_documents": [],
+  "preparation_notes": "Acquire the independent CE-CSL test samples. Preserve the 20-turn Kokoro context and signing timeline; preserve the exact target signing timeline. Original translations remain evaluator-only. Use the current registered prepared source.mkv.",
+  "source_version_details": "../../../THIRD_PARTY_LICENSES.md"
+}

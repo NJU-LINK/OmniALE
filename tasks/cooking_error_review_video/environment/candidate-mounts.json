@@ -1,0 +1,86 @@
+{
+  "task_id": "cooking_error_review_video",
+  "stage_one": {
+    "mounts": [
+      {
+        "source": "instruction.md",
+        "target": "/workspace/instruction.md",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/ENVIRONMENT.md",
+        "target": "/workspace/ENVIRONMENT.md",
+        "mode": "ro"
+      },
+      {
+        "source": "run:models",
+        "target": "/models",
+        "mode": "ro"
+      },
+      {
+        "source": "run:scratch",
+        "target": "/workspace/work",
+        "mode": "rw"
+      },
+      {
+        "source": "run:submission",
+        "target": "/workspace/output",
+        "mode": "rw"
+      },
+      {
+        "source": "environment/materials/audio_events.schema.json",
+        "target": "/workspace/materials/audio_events.schema.json",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/A.mp4",
+        "target": "/workspace/materials/input/A.mp4",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/B.mp4",
+        "target": "/workspace/materials/input/B.mp4",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/C.mp4",
+        "target": "/workspace/materials/input/C.mp4",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/recipes.md",
+        "target": "/workspace/materials/input/recipes.md",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/submission.schema.json",
+        "target": "/workspace/materials/submission.schema.json",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/MATERIALS.md",
+        "target": "/workspace/materials/MATERIALS.md",
+        "mode": "ro"
+      }
+    ],
+    "material_files": [
+      "audio_events.schema.json",
+      "input/A.mp4",
+      "input/B.mp4",
+      "input/C.mp4",
+      "input/recipes.md",
+      "submission.schema.json",
+      "MATERIALS.md"
+    ],
+    "preflight_required": true,
+    "setup_command": "python3 environment/support/verify_materials.py --probe"
+  },
+  "private_directories": [
+    "environment/support",
+    "licenses",
+    "public_release",
+    "tests",
+    "solution",
+    "review_web"
+  ]
+}

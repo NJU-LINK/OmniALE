@@ -1,0 +1,59 @@
+{
+  "task_id": "visual_speech_dub_verification",
+  "case_number": "02A",
+  "source_acquisition_by": "organizer",
+  "files": [
+    {
+      "path": "input/dubbed_review.mp4",
+      "package_path": "environment/materials/input/dubbed_review.mp4",
+      "bytes": 3610108,
+      "sha256": "5534a3e8e2135d6f068af604c4409d7d62f0789a0c82c98228a9497ec9084985",
+      "phase": 1,
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30/1",
+            "nb_frames": "2091"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "16000",
+            "avg_frame_rate": "0/0",
+            "nb_frames": "1091"
+          }
+        ],
+        "format": {
+          "duration": "69.700000",
+          "filename": "environment/materials/input/dubbed_review.mp4"
+        }
+      }
+    },
+    {
+      "path": "segments.json",
+      "package_path": "environment/materials/segments.json",
+      "bytes": 1755,
+      "sha256": "435aed04c67a0e3f83cf06db3485d51930b3fa366caf26032e60b1005af69127",
+      "phase": 1
+    },
+    {
+      "path": "submission.schema.json",
+      "package_path": "environment/materials/submission.schema.json",
+      "bytes": 5028,
+      "sha256": "984857cca1f33b046649763a384b7a22d49de0c5c112f403bd57ae0985f3c3da",
+      "phase": 1
+    },
+    {
+      "path": "MATERIALS.md",
+      "package_path": "environment/materials/MATERIALS.md",
+      "bytes": 299,
+      "sha256": "cb12088ddbfeeb7ebd275e888026ce98e31ae8146bbf2aaa5b99bf8df0feb6d7",
+      "phase": 1
+    }
+  ]
+}

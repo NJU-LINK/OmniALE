@@ -1,0 +1,95 @@
+{
+  "status": "reviewed",
+  "task_id": "animation_audio_description",
+  "required_outputs": [
+    "accessible.mp4",
+    "base_track.wav",
+    "ducked_base_track.wav",
+    "ad_track.wav",
+    "mix.wav",
+    "ad.vtt",
+    "cues/",
+    "ad_plan.json",
+    "self_check.json",
+    "player_config.json",
+    "player.html",
+    "rebuild.json",
+    "README.md"
+  ],
+  "known_false_penalties": "Six visual facts have frame evidence, but each may admit multiple narration windows. Reviewers should record narration at normal speed to verify tradeoffs, reveal order, sound protection and equivalent descriptions.",
+  "score_weights_frozen": true,
+  "calibration": [
+    "reference",
+    "shifted_or_incomplete",
+    "single_modality_or_empty",
+    "human_judge_agreement_if_used"
+  ],
+  "offline_rebuild_entry": "Equivalent offline reconstruction scripts allowed",
+  "case_number": "20",
+  "admission_state": "reviewed",
+  "version": "round1-final",
+  "media_contracts": {
+    "accessible.mp4": {
+      "duration": 81,
+      "audio": true,
+      "tolerance": 0.08,
+      "frames": 1944
+    }
+  },
+  "layers": {
+    "L0": {
+      "required_files": [
+        "accessible.mp4",
+        "base_track.wav",
+        "ducked_base_track.wav",
+        "ad_track.wav",
+        "mix.wav",
+        "ad.vtt",
+        "cues/",
+        "ad_plan.json",
+        "self_check.json",
+        "player_config.json",
+        "player.html",
+        "rebuild.json",
+        "README.md"
+      ],
+      "published_media_contract": {
+        "accessible.mp4": {
+          "duration": 81,
+          "audio": true,
+          "tolerance": 0.08,
+          "frames": 1944
+        }
+      }
+    },
+    "L1": {
+      "target": "81-second cue and mix timing; six source facts and player toggle",
+      "source": "tests/rubric.yaml"
+    },
+    "L2": {
+      "judge_protocol": "blind, single review, no voting aggregation, temperature 0",
+      "model_version": "gemini-helium",
+      "answer_type": "yes_no",
+      "checklist_path": "tests/judge_prompts/checklist.json",
+      "item_count": 32,
+      "votes": 1,
+      "thinking_level": "HIGH"
+    }
+  },
+  "remaining_evidence": [
+    "The listener needs timely description and an uninterrupted original sound option.",
+    "Independent audiovisual review with bound observations",
+    "Reference, degraded and single-modality calibration in the formal runtime",
+    "A/B threshold sign-off"
+  ],
+  "implementation_status": "The reference delivery passed audio timing and audible description checks. Muting narration triggered a hard failure. Reveal windows and listening review still require verification.",
+  "binary_review_version": "sprite-bound-yes-no-v2",
+  "binary_checklist_path": "tests/judge_prompts/checklist.json",
+  "binary_score_binding": "32 human/VLM criteria and 3 evaluator-measured criteria. Checklist digest binds the six versioned visual facts. Final score V × Q / 65.",
+  "pass_policy": "not_defined_per_specification",
+  "legacy_implementation": "tests/evaluator_legacy.py",
+  "legacy_rubric": "tests/legacy_rubric.json",
+  "policy_note": "Continuous scoring and technical gates are retained. Legacy pass diagnostics are non-authoritative. Human and clean-container evidence remain as recorded.",
+  "narration_playback_policy": "The earliest reveal time is when the described action first becomes visible. For internal listening, use the current checklist windows for dialogue, chorus and narrative effects.",
+  "delivery_contract_revision": "v2-pcm-track-contract"
+}

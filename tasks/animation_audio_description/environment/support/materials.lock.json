@@ -1,0 +1,74 @@
+{
+  "task_id": "animation_audio_description",
+  "case_number": "20",
+  "source_acquisition_by": "environment/support",
+  "files": [
+    {
+      "path": "input/SUBTITLE_NOTES.md",
+      "package_path": "environment/materials/input/SUBTITLE_NOTES.md",
+      "bytes": 412,
+      "sha256": "4a579e8fd8a2f5ba9abc2bb091d7bf1dc21a22773f1d196b29de317861fd0d0e",
+      "phase": 1
+    },
+    {
+      "path": "input/source.mp4",
+      "package_path": "environment/materials/input/source.mp4",
+      "bytes": 19697785,
+      "sha256": "f8a3c4887cb79d408391a2b0254d2495f71cd11c13b0d55dfe151b42a9bd9a1e",
+      "phase": 1,
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 536,
+            "avg_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "avg_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "duration": "81.000000",
+          "filename": "environment/materials/input/source.mp4"
+        }
+      }
+    },
+    {
+      "path": "input_manifest.json",
+      "package_path": "environment/materials/input_manifest.json",
+      "bytes": 578,
+      "sha256": "daca76540f7e367378c54601559ba8308e201ae9de81bfc5a49a8609896f87ac",
+      "phase": 1
+    },
+    {
+      "path": "player.html",
+      "package_path": "environment/materials/player.html",
+      "bytes": 3164,
+      "sha256": "006b66877c4ed75403562e43703f4011e6d9b09109a7728f362f4e06917e3ba0",
+      "phase": 1
+    },
+    {
+      "path": "submission_schema.json",
+      "package_path": "environment/materials/submission_schema.json",
+      "bytes": 5409,
+      "sha256": "31f8198212bcbaa2f0d0ca0d3553919555c1f451dd4652cd69cd1eba8a40cdad",
+      "phase": 1
+    },
+    {
+      "path": "MATERIALS.md",
+      "package_path": "environment/materials/MATERIALS.md",
+      "bytes": 380,
+      "sha256": "d9e10bab56925b9b3bef86b8b9c38b6854ea9ebbc5660da1f304b06e7e90dac1",
+      "phase": 1
+    }
+  ]
+}

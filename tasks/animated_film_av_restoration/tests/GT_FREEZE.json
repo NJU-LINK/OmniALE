@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "freeze_id": "animated_film_av_restoration-v1.0",
+  "task_id": "animated_film_av_restoration",
+  "revision": "v1",
+  "status": "reviewed",
+  "files": [
+    {
+      "path": "tests/ground_truth/audio_construction.json",
+      "bytes": 2521,
+      "sha256": "858dea4bbc3bad8fdd2bd5b57fe59bc1ce363e3d20e76d19a6a41ec3199395ee"
+    },
+    {
+      "path": "tests/ground_truth/damage.reviewed.json",
+      "bytes": 11542,
+      "sha256": "4bfebe036baade6e61bb98b94fc6ad1d57cdff14f1251d4840e9855cd5923354"
+    },
+    {
+      "path": "tests/ground_truth/music_clean.wav",
+      "bytes": 4992044,
+      "sha256": "d050dfcc92931062c1b14ef3e5d7e7044cc83f55a11a60a767a26bf15ed080f8"
+    },
+    {
+      "path": "tests/ground_truth/restoration/clean_audio.wav",
+      "bytes": 4992044,
+      "sha256": "d050dfcc92931062c1b14ef3e5d7e7044cc83f55a11a60a767a26bf15ed080f8"
+    },
+    {
+      "path": "tests/ground_truth/restoration/display_base.mkv",
+      "bytes": 84864422,
+      "sha256": "2f8c26dc0069765e2b8aab556d93d37191e34c2186e59c10dbc3d46afc682e40"
+    },
+    {
+      "path": "tests/ground_truth/restoration/generation_report.json",
+      "bytes": 156681,
+      "sha256": "a763fc1d452a26782986cd8821a0eaae34f63b556c416a30c58966a59a0488c3"
+    },
+    {
+      "path": "tests/ground_truth/restoration/ground_truth.json",
+      "bytes": 1211,
+      "sha256": "5e1a79a261d00d21d4b4a2dc02ba7170203701dfdd649823aba83d5951c5b4fb"
+    },
+    {
+      "path": "tests/ground_truth/restoration/motion.npz",
+      "bytes": 126677180,
+      "sha256": "3ac06a00741339ec68bdb779717262df311ca87e39bafaddbb426ef7e52d246a"
+    },
+    {
+      "path": "tests/ground_truth/restoration/shot_cuts.json",
+      "bytes": 44,
+      "sha256": "a7e45ac118ca6f1780b0dd682c3ba56ef3afa0ec4ff35eb4398b6f75fea8533a"
+    },
+    {
+      "path": "tests/ground_truth/restoration/target.mkv",
+      "bytes": 86197026,
+      "sha256": "c7f4d8225314aaff00e2043b71e9d516d386a815b651a2b6abe9ffc15873d1f3"
+    },
+    {
+      "path": "tests/ground_truth/score_onsets.json",
+      "bytes": 2429,
+      "sha256": "c868aed5601ab918b75705976e598869c4f935b9e4f6f29db7be8a354feeba46"
+    }
+  ]
+}

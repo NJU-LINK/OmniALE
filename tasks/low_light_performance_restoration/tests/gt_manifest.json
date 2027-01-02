@@ -1,0 +1,33 @@
+{
+  "task_id": "low_light_performance_restoration",
+  "audience": "evaluator_host_only",
+  "files": [
+    {
+      "path": "tests/ground_truth/restoration/clean_audio.wav",
+      "bytes": 4992044,
+      "sha256": "4a7c46fb3117f94410c3121faf4601b21ca1d063636eeb444a40c86a569d72cc"
+    },
+    {
+      "path": "tests/ground_truth/restoration/display_rgb8.mkv",
+      "bytes": 159036961,
+      "sha256": "facb55dc6182e8745a75c94c7b7464b2b078011b08da3b2e1778f3acf03e6eb9"
+    },
+    {
+      "path": "tests/ground_truth/restoration/motion_regenerated.npz",
+      "bytes": 118309108,
+      "sha256": "e110843c8c54d434045989f42d3234bd080363a893a2f6614434cef216b83176"
+    },
+    {
+      "path": "tests/ground_truth/restoration/target.mkv",
+      "bytes": 157691817,
+      "sha256": "f821e5d2bc437ddd0c86fdaf87fc1d501b889620512a5cdcd7cfe34884b33814"
+    },
+    {
+      "path": "tests/ground_truth/source_labels/music_clean.wav",
+      "bytes": 4992044,
+      "sha256": "4a7c46fb3117f94410c3121faf4601b21ca1d063636eeb444a40c86a569d72cc"
+    }
+  ],
+  "setup": "../environment/support/restore_package.py",
+  "note": "Restore before evaluation; never mount tests in the candidate container."
+}

@@ -1,0 +1,14 @@
+{
+  "task_id": "esports_team_replay_dashboard",
+  "inspector": "",
+  "reviewed_at": "",
+  "submission_files_sha256": {},
+  "gates": [
+    {
+      "id": "execution_integrity",
+      "status": "not_checked",
+      "reason": "Inspection not performed",
+      "evidence": []
+    }
+  ]
+}

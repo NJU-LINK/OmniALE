@@ -1,0 +1,13 @@
+# Python packages for the scoring container and calibration checks.
+# The host driver uses the Python 3.12 standard library.
+facenet-pytorch
+faster-whisper
+jsonschema
+numpy
+opencv-python-headless
+Pillow
+rapidocr-onnxruntime
+scipy
+soundfile
+speechbrain
+torch

@@ -1,0 +1,1 @@
+See /workspace/ENVIRONMENT.md for the runtime. Use the supplied candidate excerpts with REAPER and Shotcut/MLT. The public edit-plan fields and output paths are defined in /workspace/materials/format.md. The candidate index lists parent utterance text. Listen to the individual file to verify its actual contents.

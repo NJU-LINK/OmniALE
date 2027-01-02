@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "freeze_id": "animation_audio_description-v1.0",
+  "task_id": "animation_audio_description",
+  "revision": "v1",
+  "status": "reviewed",
+  "files": [
+    {
+      "path": "tests/ground_truth/visual_reference.json",
+      "bytes": 6073,
+      "sha256": "ddb296b5f0d47bb239f190e39626e9e206815ee2ad6ab4b9c106c15f4e33c5ab"
+    }
+  ]
+}

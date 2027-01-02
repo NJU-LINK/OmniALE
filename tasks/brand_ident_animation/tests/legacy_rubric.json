@@ -1,0 +1,140 @@
+{
+  "status": "reviewed",
+  "task_id": "brand_ident_animation",
+  "required_outputs": [
+    "reconstruction.mp4",
+    "revision.mp4",
+    "render.py",
+    "project/",
+    "audio_events.json",
+    "edit_map.json",
+    "diagnostics/",
+    "README.md",
+    "project/revision.json",
+    "diagnostics/deer_alpha.mp4",
+    "diagnostics/deer_checker.mp4",
+    "diagnostics/antler_overflow.mp4",
+    "diagnostics/control_signals.csv",
+    "diagnostics/pulse_off.mp4"
+  ],
+  "known_false_penalties": "Some project parameter changes are invisible at normal speed. Score visible response separately from audio peak measurement.",
+  "score_weights_frozen": true,
+  "scoring_edition_status": "final",
+  "freeze_scope": "Frozen rubric specification.",
+  "calibration": [
+    "reference",
+    "shifted_or_incomplete",
+    "single_modality_or_empty",
+    "human_judge_agreement_if_used"
+  ],
+  "case_number": "07",
+  "admission_state": "reviewed",
+  "version": "deer-A-strict-80-15-5-v3",
+  "historical": {
+    "source": "tests/rubric.yaml",
+    "rule": "85 overall; visual 70, audio 25, engineering 5",
+    "scope": "tests/strict_grade.py computes current scores. See tests/judge_prompts/checklist.json."
+  },
+  "media_contracts": {
+    "reconstruction.mp4": {
+      "duration": 10,
+      "audio": false,
+      "tolerance": 0.08,
+      "frames": 240,
+      "width": 1920,
+      "height": 1080
+    },
+    "revision.mp4": {
+      "duration": 10,
+      "audio": true,
+      "tolerance": 0.08,
+      "frames": 240,
+      "width": 1920,
+      "height": 1080
+    },
+    "diagnostics/pulse_off.mp4": {
+      "duration": 10,
+      "audio": false,
+      "tolerance": 0.08,
+      "frames": 240,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "layers": {
+    "L0": {
+      "required_files": [
+        "reconstruction.mp4",
+        "revision.mp4",
+        "render.py",
+        "project/",
+        "audio_events.json",
+        "edit_map.json",
+        "diagnostics/",
+        "README.md",
+        "project/revision.json",
+        "diagnostics/deer_alpha.mp4",
+        "diagnostics/deer_checker.mp4",
+        "diagnostics/antler_overflow.mp4",
+        "diagnostics/control_signals.csv",
+        "diagnostics/pulse_off.mp4"
+      ],
+      "published_media_contract": {
+        "reconstruction.mp4": {
+          "duration": 10,
+          "audio": false,
+          "tolerance": 0.08,
+          "frames": 240,
+          "width": 1920,
+          "height": 1080
+        },
+        "revision.mp4": {
+          "duration": 10,
+          "audio": true,
+          "tolerance": 0.08,
+          "frames": 240,
+          "width": 1920,
+          "height": 1080
+        },
+        "diagnostics/pulse_off.mp4": {
+          "duration": 10,
+          "audio": false,
+          "tolerance": 0.08,
+          "frames": 240,
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "scope": "Only unsafe entries, no usable main video or exact reference copy invalidate the whole submission. Pulse comparison affects only the 3 pulse points."
+    },
+    "L1": {
+      "target": "74 frame fidelity points, six object points, 15 audiovisual points and five engineering points.",
+      "source": "tests/judge_prompts/checklist.json"
+    },
+    "L2": {
+      "judge_protocol": "blind, single review, no voting aggregation, temperature 0",
+      "model_version": "gemini-helium",
+      "answer_type": "yes_no",
+      "checklist_path": "tests/judge_prompts/checklist.json",
+      "item_count": 74,
+      "votes": 1,
+      "thinking_level": "HIGH"
+    }
+  },
+  "remaining_evidence": [
+    "Independent review of the current answer and control pair",
+    "V3 reference, negative and single-modality calibration on the scoring host"
+  ],
+  "implementation_status": "Initial fidelity 72, red deer and occlusion 3, specified edits 3, later revision fidelity 2. Peaks and envelope 3, soundtrack 3, three actions 2 each, local response 3. Static project completeness and editability 5. Local response uses the submitted pulse-off video.",
+  "binary_review_version": "atomic-yes-no-v1",
+  "binary_checklist_path": "tests/judge_prompts/checklist.json",
+  "binary_score_binding": "Functional and timing items bind to the host observations. Strict frame comparison and score composition use strict_grade.py.",
+  "scoring_method": "tests/rubric.yaml",
+  "scoring_weights": {
+    "picture": 80,
+    "audio_visual": 15,
+    "engineering": 5
+  },
+  "strict_grader_sha256": "859f98b678bdb9d1f97cb23a18e3f40fb9a244b0b887718d19c6d75af607eaab",
+  "development_result": "tests/development_results/strict-score.json"
+}

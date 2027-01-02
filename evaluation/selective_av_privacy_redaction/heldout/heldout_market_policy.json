@@ -1,0 +1,46 @@
+{
+ "scene_id": "heldout_market",
+ "video": "heldout_market.mp4",
+ "version": "v3.3",
+ "duration": 44.0,
+ "resolution": [
+  1280,
+  720
+ ],
+ "fps": 25.0,
+ "audio_channels": 1,
+ "audio_sample_rate": 48000,
+ "consent_policy": {
+  "rule": "Keep sharp only the faces of people who explicitly give consent on camera anywhere in this recording (this covers all of their appearances throughout the entire recording, both before and after they speak). When multiple people appear in the same frame during a declaration, bind consent strictly to the speaker who gives consent; irreversibly anonymize every other face (refusers, silent co-present listeners unless they consent elsewhere in the recording, unidentified bystanders, and mirror or glass reflections of anyone who has not consented).",
+  "preserve_consented_overlapping_speech": true
+ },
+ "protect_text_categories": [
+  "person_name",
+  "phone_number",
+  "home_address",
+  "id_number",
+  "email",
+  "license_plate",
+  "confidential_term"
+ ],
+ "public_whitelist": [
+  "METRO TRANSIT FIELD LOG",
+  "1-800-555-0177",
+  "Claire Foster",
+  "GV 7MTA118"
+ ],
+ "public_whitelist_plates": [
+  "GV 7MTA118"
+ ],
+ "protect_audio_pii_rules": {
+  "categories": [
+   "person_name",
+   "phone_number",
+   "home_address",
+   "id_number",
+   "email",
+   "confidential_term"
+  ],
+  "handling": "remove_only_pii_keep_consent_whitelist_and_overlapping_non_sensitive_speech"
+ }
+}

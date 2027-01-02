@@ -1,0 +1,17 @@
+{
+  "file": "judge_prompts/AUDIO_JUDGE.md",
+  "source": "tests/judge_prompts/prompt.md",
+  "source_sha256": "0a942e9232b8fc44b5a68a1622bc2d0ccf67dc8a7c5527e1d7d2128a8161af8d",
+  "packaged_sha256": "a95be088d2a6ff7a0dba7d9b198149ff7da497548f47118e6dbc4c72ddb888e2",
+  "operation": "English translation of the original Gemini prompt. Preserves A1–A10, evidence requirements, media paths and raw output scale.",
+  "original_scale": {
+    "items": 10,
+    "points_per_item": [
+      0,
+      1
+    ],
+    "maximum": 10
+  },
+  "score_weighting": "External report aggregation multiplies raw score by 2 to obtain 20 points. Original judge report preserved.",
+  "original_package_file": "prompts/AUDIO_JUDGE.md"
+}

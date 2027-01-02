@@ -1,0 +1,20 @@
+{
+  "task_id": "concert_four_stem_separation",
+  "source_acquisition_by": "organizer",
+  "files": [
+    {
+      "path": "format.md",
+      "bytes": 1134,
+      "sha256": "1fd77e57a522b19e6605203d93a39ba45b974393ac66e3c1e33c8f962001c43e",
+      "package_path": "environment/materials/format.md",
+      "phase": 1
+    },
+    {
+      "path": "input.mp4",
+      "bytes": 16390207,
+      "sha256": "1c9c6037079dd9cc6c4565e8fc599264671bdbaf794bb0b9acbbea7c3010e3cc",
+      "package_path": "environment/materials/input.mp4",
+      "phase": 1
+    }
+  ]
+}

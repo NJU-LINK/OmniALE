@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "files": [
+    "tests/evaluator_impl.py",
+    "tests/evaluator_legacy.py",
+    "tests/ground_truth/critical_units.json",
+    "tests/ground_truth/truth.json",
+    "tests/ground_truth/utterances.json",
+    "tests/ground_truth/words.json",
+    "tests/judge_prompts/checklist.json",
+    "tests/legacy_rubric.json",
+    "tests/rubric.yaml"
+  ]
+}

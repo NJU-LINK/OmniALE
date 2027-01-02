@@ -1,0 +1,22 @@
+title = "Four-Channel Spatial Incident Evidence Localization and Review"
+task_id = "multichannel_acoustic_evidence"
+author = "OmniALE Contributors"
+revision = "variant-v1"
+domain = "audio_post_and_sound_engineering"
+source_license = "CC BY-NC-SA 4.0 (Link & Fetch)"
+sensory_tag = "non_speech_omni_native"
+wall_time_limit_sec = 18000
+requires_gui = false
+docker_image = "omniale:v1.0"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "Audio locates mixed sound events and their directions; visual actions alone cannot determine the acoustic evidence."
+visual_necessity = "Visible motion and camera orientation disambiguate source attribution and scene-relative direction."
+
+[input_delivery]
+mode = "preloaded_local_materials"
+organizer_only_directory = "organizer"
+preflight = "python3 organizer/verify_materials.py --probe"
+model_source_downloads = false
+preparation_outside_time_budget = true

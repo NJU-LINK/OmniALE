@@ -1,0 +1,49 @@
+{
+  "task_id": "heavy_mech_animation_and_foley",
+  "files": [
+    {
+      "path": "ASSET-ATTRIBUTION.txt",
+      "bytes": 644,
+      "sha256": "8fef456927eac255cf910e2c0b2a3cbce36f05476b228e9c921d4d8733a21cd9",
+      "source": "repository"
+    },
+    {
+      "path": "cameras.json",
+      "bytes": 5960,
+      "sha256": "18836c43fd9c5fd0d1b2e5e1650aee4f010fc612ab8a6599c37d4f4ef45c5f72",
+      "source": "repository"
+    },
+    {
+      "path": "reference/I1.mp4",
+      "bytes": 1241956,
+      "sha256": "7451f7be362a8a0c9169db0c6c38dfbd53bccf58e58470c6f26465bb8ba9a9dd",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "reference/I2.mp4",
+      "bytes": 1339076,
+      "sha256": "834cd650cf0b2376844dd0a4e1d09ffb71d5b3a90ff1c94c83640eebcb5a10c1",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "reference/I3.mp4",
+      "bytes": 1432955,
+      "sha256": "27b080049af70a5d15d75504556ddbcf30c38513b14f4e08ddb56455e6890a24",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "scene_setup.json",
+      "bytes": 2697,
+      "sha256": "34bf8ce8ac7cc9d4de55bfb6b2de773e3ca981563f0b88e43b99d5b677031225",
+      "source": "repository"
+    },
+    {
+      "path": "timeline.json",
+      "bytes": 269,
+      "sha256": "54f7319779510c3b2a32c380af085e1ba12189919a1c0e4bdf640b93f5b632f6",
+      "source": "repository"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

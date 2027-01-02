@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "freeze_id": "badminton_rally_analysis-v1.0",
+  "task_id": "badminton_rally_analysis",
+  "revision": "sports-sampled-av-v3",
+  "status": "reviewed",
+  "files": [
+    {
+      "path": "tests/ground_truth/audio_events.reviewed.json",
+      "bytes": 11442,
+      "sha256": "e28e8302e92f9bf7f5132e5b998367b3fa30913b551768483bc373a8773730db"
+    },
+    {
+      "path": "tests/ground_truth/bwf_42m00_43m00.mp4",
+      "bytes": 5343121,
+      "sha256": "b5c82e02f542644f33fc81631e1273f9cd17cb4e96c93196fe0c119c1fb20457"
+    },
+    {
+      "path": "tests/ground_truth/contact.reviewed.json",
+      "bytes": 181464,
+      "sha256": "01441534c3d68930eaf82241c79a76483f2a27d21b2a57001d033c1f9abb1db3"
+    },
+    {
+      "path": "tests/ground_truth/sampled_visual_review.json",
+      "bytes": 1042,
+      "sha256": "009153dbca848c8d505f252a81f8c1134207f4ed36deb7f796a23c1aa2b614ce"
+    },
+    {
+      "path": "tests/ground_truth/source_labels/upstream_shots.json",
+      "bytes": 359407,
+      "sha256": "13bee38400aa50d86253995004c73b9ee64060fef8c8492452f112174d3fcf00"
+    }
+  ]
+}

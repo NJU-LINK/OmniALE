@@ -1,0 +1,40 @@
+{
+  "task_id": "mandarin_dub_lip_sync_review",
+  "material_root": "/workspace/materials",
+  "files": [
+    {
+      "path": "input/dubbed_review.mp4",
+      "package_path": "environment/materials/input/dubbed_review.mp4",
+      "bytes": 5647246,
+      "sha256": "5e39447d1e13374ee08926ac4d2d9dba3638f40fd4043f38a11dd12f169bd4f9",
+      "phase": 1,
+      "source": "authorized-cache"
+    },
+    {
+      "path": "segments.json",
+      "package_path": "environment/materials/segments.json",
+      "bytes": 1727,
+      "sha256": "0baf64458dd0314d70bec666c76977ba8921ba9ebc90d3e46a3d65fae3690867",
+      "phase": 1,
+      "source": "repository"
+    },
+    {
+      "path": "submission.schema.json",
+      "package_path": "environment/materials/submission.schema.json",
+      "bytes": 5028,
+      "sha256": "984857cca1f33b046649763a384b7a22d49de0c5c112f403bd57ae0985f3c3da",
+      "phase": 1,
+      "source": "repository"
+    },
+    {
+      "path": "MATERIALS.md",
+      "package_path": "environment/materials/MATERIALS.md",
+      "bytes": 299,
+      "sha256": "cb12088ddbfeeb7ebd275e888026ce98e31ae8146bbf2aaa5b99bf8df0feb6d7",
+      "phase": 1,
+      "source": "repository"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

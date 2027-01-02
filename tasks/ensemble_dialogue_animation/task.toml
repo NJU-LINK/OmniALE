@@ -1,0 +1,19 @@
+task_id = "ensemble_dialogue_animation"
+domain = "video_production_and_visual_effects"
+source_license = "CC BY 4.0 + Bitstream Vera"
+sensory_tag = "cross_software_production"
+docker_image = "omniale:v1.0"
+requires_gui = true
+wall_time_limit_sec = 18000
+author = "OmniALE Sprite Dialogue contributors"
+scoring_version = "0.15.1"
+title = "Five-Character 3D Dialogue Performance Reconstruction and Audio Sync"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "The silent reference does not contain the original mix, dialogue or the acoustic boundaries needed for precise captioning."
+visual_necessity = "The long mix does not determine the target picture boundaries, visible characters, body and mouth motion, framing, or occlusion."
+
+[pass_criteria]
+status = "score_only"
+summary = "This task reports a continuous score without a separate pass threshold."

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "task_id": "paracord_tutorial_illustration",
+  "status": "scoring",
+  "rubric_version": "weaving-pdf-semantic-v4-type3",
+  "layer_0": {
+    "checks": [
+      "tutorial.pdf",
+      "evidence_map.json"
+    ],
+    "case_specific": "Verify visible numbered answers in the PDF text layer and their source intervals."
+  },
+  "delivery": {
+    "required": [
+      "tutorial.pdf",
+      "evidence_map.json"
+    ],
+    "mode": "generic",
+    "json_keys": {},
+    "media": {}
+  },
+  "metrics": {
+    "deterministic_points": 100,
+    "judge_dependent_points": 0,
+    "objective": {
+      "procedural_steps": 40.0,
+      "continuation_cards": 26.666666666666668,
+      "strand_relationships": 20.0,
+      "source_intervals": 13.333333333333334
+    },
+    "checklist": {},
+    "objective_points": 100,
+    "objective_definition": "Fixed references and weights. Semantic equivalence can only recover an existing checkpoint. The legacy deterministic_points field reports objective points for compatibility.",
+    "semantic_scope": [
+      "steps",
+      "topology",
+      "cards"
+    ]
+  },
+  "pass_criteria": {
+    "status": "score_only",
+    "summary": "All required gates and case-specific evidence checks must pass. Verify visible numbered answers in the PDF text layer and their source intervals. Review annotated images and continuity cards.",
+    "rationale": "A complete submission is required to assess task quality. The score is reported without a separate pass threshold.",
+    "frozen_before_eval": false
+  },
+  "verifier": {
+    "delivery_error_field": "delivery_error",
+    "packaged_requires": [
+      "oracle.json"
+    ],
+    "requires": [],
+    "score_field": "code_points",
+    "steps": [
+      {
+        "argv": [
+          "{python}",
+          "tools/score_structured.py",
+          "{reference}/oracle.json",
+          "{submission}"
+        ],
+        "report": "scoring.json",
+        "stdout": true
+      }
+    ],
+    "scale": 1.3333333333333333,
+    "semantic_equivalence": true
+  }
+}

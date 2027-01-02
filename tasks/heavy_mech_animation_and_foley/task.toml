@@ -1,0 +1,13 @@
+task_id = "heavy_mech_animation_and_foley"
+title = "Heavy Mech Multiview 3D Reconstruction and Spatial Foley"
+domain = "video_production_and_visual_effects"
+source_license = "CC BY 4.0"
+sensory_tag = "cross_software_production"
+docker_image = "omniale:v1.0"
+requires_gui = true
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Audition and mix original Foley for surface transitions, grip, release, metal impacts and stereo movement."
+visual_necessity = "Infer motion, contact timing, geometry and appearance from three silent views for a novel camera."

@@ -1,0 +1,126 @@
+{
+  "version": "case46-final",
+  "status": "final_user_approved_weights",
+  "pass_threshold": 85,
+  "formula": "V = sum(core_weight * earned_ratio); Q = sum(delivery_weight * earned_ratio); C = Q / 65; S = min(V * C, confirmed_gate_cap)",
+  "core_max": 100,
+  "delivery_max": 65,
+  "dimensions": [
+    {
+      "id": "facts",
+      "label": "Key visual facts",
+      "max": 45,
+      "method": "judge",
+      "group": "core"
+    },
+    {
+      "id": "tracking",
+      "label": "Subject positions, actions and reveals",
+      "max": 35,
+      "method": "judge",
+      "group": "core"
+    },
+    {
+      "id": "reveal",
+      "label": "Timing of information reveals",
+      "max": 5,
+      "method": "judge",
+      "group": "core"
+    },
+    {
+      "id": "useful",
+      "label": "Timeliness of description",
+      "max": 15,
+      "method": "judge",
+      "group": "core"
+    },
+    {
+      "id": "dialogue",
+      "label": "Dialogue avoidance",
+      "max": 5,
+      "method": "judge_audio",
+      "group": "delivery"
+    },
+    {
+      "id": "intelligibility",
+      "label": "Dialogue intelligibility",
+      "max": 10,
+      "method": "judge_audio",
+      "group": "delivery"
+    },
+    {
+      "id": "effects",
+      "label": "Protection of key sound effects",
+      "max": 10,
+      "method": "judge_audio",
+      "group": "delivery"
+    },
+    {
+      "id": "mix",
+      "label": "Mix measurements",
+      "max": 5,
+      "method": "automatic",
+      "group": "delivery"
+    },
+    {
+      "id": "wording",
+      "label": "Referent clarity and information efficiency",
+      "max": 5,
+      "method": "judge",
+      "group": "delivery"
+    },
+    {
+      "id": "speech",
+      "label": "Naturalness and intelligibility of actual speech",
+      "max": 5,
+      "method": "judge_audio",
+      "group": "delivery"
+    },
+    {
+      "id": "delivery",
+      "label": "Delivery consistency and reproducibility",
+      "max": 15,
+      "method": "automatic",
+      "group": "delivery"
+    },
+    {
+      "id": "switch",
+      "label": "Original audio preservation and narration toggle",
+      "max": 10,
+      "method": "automatic_browser",
+      "group": "delivery"
+    }
+  ],
+  "gates": [
+    {
+      "id": "invalid_media",
+      "cap": 20,
+      "rule": "No valid video or no real narration. With insufficient audible evidence, a waveform alone cannot establish real speech."
+    },
+    {
+      "id": "timeline_bypass",
+      "cap": 20,
+      "rule": "Confirmed pauses, speed changes, removed shots or added black frames that bypass the fixed timeline"
+    },
+    {
+      "id": "critical_fact",
+      "cap": 59,
+      "rule": "Confirmed reversal of a key subject position or action relationship causing misunderstanding, or premature disclosure of a key visual reveal. Cite exact times and evidence."
+    },
+    {
+      "id": "critical_masking",
+      "cap": 59,
+      "rule": "Actual listening confirms that severe masking of key dialogue or effects impairs understanding. Do not fail without auditory evidence."
+    }
+  ],
+  "rules": [
+    "Keep item decisions and submissions unchanged. Multiply each item rate by its weight in this version.",
+    "Four visual comprehension items total 100 points. Eight delivery items total 65 points and produce only a factor from 0 to 1, not additional points.",
+    "Apply the factor first, then the lowest cap from confirmed failed gates. Without failed gates the cap is 100.",
+    "Passing requires at least 85, all items assessed and every gate marked pass. Unknown is neither pass nor fail.",
+    "Do not round intermediate values. Report four decimals, display two and use the unrounded result for passing.",
+    "For pending items, calculate bounds with the fixed denominator. Do not assign zero or renormalize over assessed weights.",
+    "Do not apply an unsupported-claim penalty twice for the same factual error. Independent effects on state relationships require separate evidence.",
+    "References remain model-assisted, not human gold standards. The two attempts used different budgets and disclosure conditions."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": "sprite-objective-v1",
+  "items": [
+    {
+      "id": "20-Q-mix",
+      "question": "Measured ducking meets the published specification.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "Q",
+      "weight": 5.0,
+      "executor": "objective"
+    },
+    {
+      "id": "20-Q-rebuild",
+      "question": "An isolated rebuild reproduces the delivered video.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "Q",
+      "weight": 15.0,
+      "executor": "objective"
+    },
+    {
+      "id": "20-Q-toggle",
+      "question": "The original audio is audible when narration is disabled.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "Q",
+      "weight": 10.0,
+      "executor": "objective"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+task_id = "mid_lane_duel_analysis"
+title = "Dual-Perspective Mid-Lane Esports Matchup Synchronized Replay Analysis"
+domain = "education_training_and_learning"
+source_license = "Third-Party Copyright (Link & Fetch)"
+sensory_tag = "asr_signal_solvable"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Understand commentary facts, negation and player references and locate utterance boundaries."
+visual_necessity = "Align two clocks, estimate damage received from enemy heroes and connect commentary to visible actions."

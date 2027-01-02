@@ -1,0 +1,10 @@
+# External Python: CPython 3.12.x; frozen numerical package versions.
+numpy==2.2.6
+scipy==1.18.1
+Pillow==13.0.0
+scikit-image==0.25.2
+networkx==3.7
+imageio==2.38.2
+tifffile==2026.11.16
+packaging==26.3
+lazy-loader==0.6

@@ -1,0 +1,314 @@
+{
+  "status": "reviewed",
+  "task_id": "animated_film_av_restoration",
+  "required_outputs": [
+    "submission.json",
+    "restored.mkv",
+    "repair.mkv",
+    "preview.mp4",
+    "project.json",
+    "report.json",
+    "restored_audio.wav",
+    "restored_av.mp4",
+    "audio_report.json"
+  ],
+  "known_false_penalties": "Calibrate low-light detail, score attacks, original-mix transients and artifacts against Spring reference controls. Formal listening review covers narrative effects.",
+  "score_weights_frozen": true,
+  "calibration": [
+    "reference",
+    "shifted_or_incomplete",
+    "single_modality_or_empty",
+    "human_judge_agreement_if_used"
+  ],
+  "case_number": "15",
+  "admission_state": "reviewed",
+  "version": "case15-l1-50-50",
+  "pass_criteria": {
+    "summary": "Total ≥80, picture ≥30/50 and sound ≥30/50; protect original movie effects, satisfy repair/replay gates and resolve listening judgments with randomized playback order.",
+    "rationale": "A final-film handoff must retain both the image and the original sound design.",
+    "frozen": true,
+    "scope": "Historical diagnostic only. The released continuous score defines no binary pass threshold.",
+    "authoritative": false
+  },
+  "historical": {
+    "source": "tests/rubric.yaml",
+    "rule": "80 overall, 42/70 picture and 18/30 sound"
+  },
+  "media_contracts": {
+    "restored_av.mp4": {
+      "duration": 26,
+      "audio": true,
+      "tolerance": 0.08,
+      "frames": 624
+    }
+  },
+  "layers": {
+    "L0": {
+      "required_files": [
+        "submission.json",
+        "restored.mkv",
+        "repair.mkv",
+        "preview.mp4",
+        "project.json",
+        "report.json",
+        "restored_audio.wav",
+        "restored_av.mp4",
+        "audio_report.json"
+      ],
+      "published_media_contract": {
+        "restored_av.mp4": {
+          "duration": 26,
+          "audio": true,
+          "tolerance": 0.08,
+          "frames": 624
+        }
+      },
+      "audio_thresholds": {
+        "band_seconds": [
+          [
+            2,
+            8
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            19,
+            24
+          ]
+        ],
+        "min_output_snr_db": 3,
+        "min_snr_gain_db": 0.5,
+        "protected_seconds": [
+          [
+            0,
+            2
+          ],
+          [
+            24,
+            26
+          ]
+        ],
+        "min_protected_snr_db": 30,
+        "min_interleaved_pearson": 0.65,
+        "min_normalized_peak": 0.0001,
+        "sample_rate": 48000,
+        "sample_frames": 1248000,
+        "channels": 2,
+        "sample_format": "PCM16",
+        "max_trailing_aac_frames": 1024,
+        "min_aac_to_master_snr_db": 25,
+        "bounds": "inclusive"
+      }
+    },
+    "L1": {
+      "target": "100 objective points against pre-damage picture and clean stereo, with 50 points per modality.",
+      "source": "tests/rubric.yaml",
+      "picture_points": {
+        "restoration": 15,
+        "motion_detail": 9,
+        "temporal": 4,
+        "lighting": 11,
+        "protected": 3,
+        "motion_boundary": 4,
+        "local_artifact": 3,
+        "light_direction": 1
+      },
+      "program": "tests/restoration_weighting.py (piecewise partial credit and strict full-credit anchors), tests/evaluator.py and tests/restoration_picture.py",
+      "audio_points": {
+        "relative_improvement": 11,
+        "absolute_waveform": 9,
+        "spectral_fidelity": 9,
+        "onset_timing": 4,
+        "damage_events": 2,
+        "stereo_preservation": 3,
+        "normal_protection": 4,
+        "onset_strength": 3,
+        "narrative_effects": 2,
+        "added_pumping": 1.5,
+        "metallic_artifacts": 1.5
+      },
+      "picture_anchors": {
+        "restoration": [
+          14.0,
+          2.0
+        ],
+        "motion_interior": [
+          0.005,
+          0.04
+        ],
+        "motion_edges": [
+          0.04,
+          0.45
+        ],
+        "temporal": [
+          0.002,
+          0.022
+        ],
+        "lighting": [
+          0.0012,
+          0.015
+        ],
+        "protected": [
+          0.0004,
+          0.004
+        ],
+        "motion_boundary": [
+          0.05,
+          0.4
+        ],
+        "local_artifact": [
+          0.055,
+          0.44
+        ],
+        "light_direction": [
+          0.05,
+          0.28
+        ]
+      },
+      "audio_anchors": {
+        "relative_improvement": [
+          25.0,
+          0.5
+        ],
+        "absolute_waveform": [
+          44.0,
+          3.0
+        ],
+        "spectral_fidelity": [
+          0.4,
+          7.7
+        ],
+        "onset_timing": [
+          1.25,
+          11.0
+        ],
+        "damage_events": [
+          38.0,
+          6.0
+        ],
+        "stereo_preservation": [
+          0.005,
+          0.15
+        ],
+        "normal_protection": [
+          57.0,
+          32.0
+        ],
+        "onset_strength": [
+          0.65,
+          4.2
+        ],
+        "narrative_effects": [
+          0.075,
+          0.55
+        ],
+        "added_pumping": [
+          0.18,
+          1.5
+        ],
+        "metallic_artifacts": [
+          0.065,
+          0.62
+        ]
+      },
+      "anchor_order": [
+        "full_credit",
+        "zero_credit"
+      ],
+      "pooling": "Mean and worst-quarter mean are weighted equally where multiple windows are scored.",
+      "motion_boundary_meaning": "Motion boundaries",
+      "local_artifact_meaning": "Shadow boundaries",
+      "intermediate_anchors": {
+        "picture.motion_boundary": [
+          0.27,
+          0.48
+        ],
+        "picture.local_artifact": [
+          0.27,
+          0.48
+        ],
+        "audio.relative_improvement": [
+          3.5,
+          0.7
+        ],
+        "audio.absolute_waveform": [
+          6.0,
+          0.55
+        ],
+        "audio.spectral_fidelity": [
+          5.6,
+          0.63
+        ]
+      }
+    },
+    "L2": {
+      "judge_protocol": "blind, single review, no voting aggregation, temperature 0",
+      "model_version": "gemini-helium",
+      "answer_type": "yes_no",
+      "checklist_path": "tests/judge_prompts/checklist.json",
+      "item_count": 0,
+      "score_points": 0,
+      "purpose": "Objective picture and audio quality only.",
+      "votes": 1,
+      "thinking_level": "HIGH"
+    }
+  },
+  "remaining_evidence": [
+    "A final-film handoff must retain both the image and the original sound design.",
+    "Independent audiovisual review with bound observations",
+    "Reference, degraded and single-modality calibration in the formal runtime",
+    "A/B threshold sign-off"
+  ],
+  "decision_conditions": [
+    {
+      "id": "15-audio",
+      "op": "verified",
+      "meaning": "The restored track retains the identified narrative effect."
+    },
+    {
+      "id": "15-visual",
+      "op": "verified",
+      "meaning": "The repair preserves intended low-light detail in the shot."
+    },
+    {
+      "id": "task_specific_acceptance",
+      "op": "verified",
+      "meaning": "Total ≥80, picture ≥30/50 and sound ≥30/50; protect original movie effects, satisfy repair/replay gates and resolve listening judgments with randomized playback order."
+    },
+    {
+      "id": "offline_integrity",
+      "op": "verified",
+      "meaning": "All required isolated rebuild and runtime integrity checks completed according to the task."
+    },
+    {
+      "id": "calibration",
+      "op": "verified",
+      "meaning": "The frozen objective and perceptual thresholds passed the documented reference, negative and independent-review calibration."
+    },
+    {
+      "id": "total_score",
+      "op": "ge",
+      "minimum": 80
+    },
+    {
+      "id": "picture_points",
+      "op": "ge",
+      "minimum": 30
+    },
+    {
+      "id": "audio_points",
+      "op": "ge",
+      "minimum": 30
+    }
+  ],
+  "implementation_status": "Host computes strict L1 picture /50 and sound /50. Two independent evidence-backed checks gate formal Pass.",
+  "binary_review_version": "atomic-yes-no-v1",
+  "binary_checklist_path": "tests/judge_prompts/checklist.json",
+  "binary_score_binding": "Host-signed objective measurements where existing scorer has no metric, evaluated from fixed checklists. Checklist digest is mandatory."
+}

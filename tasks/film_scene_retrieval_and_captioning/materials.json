@@ -1,0 +1,20 @@
+{
+  "task_id": "film_scene_retrieval_and_captioning",
+  "noncommercial": false,
+  "files": [
+    {
+      "path": "film.mp4",
+      "bytes": 3413859075,
+      "sha256": "122f0b8a2e53dfbc6c2c27a43a9bb05f3c3403ea9753334ebd563e9260b3d01d",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "requests.json",
+      "bytes": 1627,
+      "sha256": "05f67e5a8a36492f2d6689486a955f9e3b5ec216b6fd003f1b6236fea15b8858",
+      "source": "authorized-cache"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

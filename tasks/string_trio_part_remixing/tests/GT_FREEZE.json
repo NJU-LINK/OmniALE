@@ -1,0 +1,33 @@
+{
+  "freeze_id": "string_trio_part_remixing-v1.0",
+  "task_id": "string_trio_part_remixing",
+  "revision": "1.0.0",
+  "files": {
+    "tests/ground_truth/AuSep_1_vn_12_Spring.wav": {
+      "bytes": 18854078,
+      "sha256": "1e5a34a0fe2a5f146edce73505b2812b420493042b0cf110893e473e4f8bc37e"
+    },
+    "tests/ground_truth/AuSep_2_vn_12_Spring.wav": {
+      "bytes": 18854078,
+      "sha256": "8d8afaeb63745217b2f338e46b0ef0a64575ae904b7648f3896376253a6e5b83"
+    },
+    "tests/ground_truth/AuSep_3_vc_12_Spring.wav": {
+      "bytes": 18854078,
+      "sha256": "8d0af3c7b7f7978db2ee7a73e4a32a79ed9d01bb05df6f1fa78ee1613778a509"
+    },
+    "tests/ground_truth/candidate_prelabel.json": {
+      "bytes": 14093,
+      "sha256": "614c954caa71c9b0a62e0c1a9e84f4950103b8727c39e9c2af82a9e1f7601f6a"
+    },
+    "tests/ground_truth/source_media.json": {
+      "bytes": 216,
+      "sha256": "2e2eb33305a79e2fe30227a41c937bdb67d1b290947536463f74b6a8da6090d6"
+    },
+    "tests/ground_truth/spec.json": {
+      "bytes": 469,
+      "sha256": "245c2ea7edd1602badad97c4a713fa91dff2ab85e04e0d660945ae18369fbc76"
+    }
+  },
+  "schema_version": 1,
+  "status": "reviewed"
+}

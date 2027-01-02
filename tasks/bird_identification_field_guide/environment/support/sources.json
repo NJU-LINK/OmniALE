@@ -1,0 +1,33 @@
+{
+  "task_id": "bird_identification_field_guide",
+  "audience": "dataset_user_or_evaluation_organizer_only",
+  "model_visible": false,
+  "source_groups": {
+    "recording": {
+      "author": "Individual recordists and original uploaders; identify per chapter",
+      "url": null,
+      "license": "Chapters 4–6 exact Commons matches marked public domain; chapters 1–3 redistribution rights pending.",
+      "transform": "Concatenate six normalized observations with their first original audio stream. See chapter register.",
+      "distribution": "verify each audiovisual recording and attribution"
+    },
+    "team": {
+      "author": "OmniALE task authors / upstream tool authors where identified in file notices",
+      "url": null,
+      "license": "team-authored task layer or adapted tooling; public grant not recorded",
+      "transform": "Task redaction, packaging, editorial aids, contracts and benchmark-specific reference processing. Preserve file-level upstream notices.",
+      "distribution": "team release decision and upstream terms for incorporated work"
+    }
+  },
+  "source_urls": [
+    "https://commons.wikimedia.org/wiki/File:Albatross_courtship_dance_at_Midway_Atoll_NWR_(55078275671",
+    "https://commons.wikimedia.org/wiki/File:Black-footed_albatross_feeding_(55329262558",
+    "https://commons.wikimedia.org/wiki/File:Virginia_Rails_(Rallus_limicola",
+    "https://dearkitty1.wordpress.com/2015/05/11/new-bird-species-discovery-in-china/",
+    "https://macaulaylibrary.org/asset/201977041",
+    "https://macaulaylibrary.org/asset/352463391",
+    "https://www.macaulaylibrary.org/how-to/request-media/"
+  ],
+  "source_documents": [],
+  "preparation_notes": "Acquire clips 1–3 through their source or media-request channel; a catalog webpage is not a downloadable original. Chapters 4–6 retain their public-domain provenance. Match upstream_sha256 in licenses/bird_chapters.json, retain the first original audio stream and assemble the six chapter boundaries in chapters.json. Do not expose species-bearing source pages, original filenames or the chapter-source mapping to the model.",
+  "source_version_details": "../../../THIRD_PARTY_LICENSES.md"
+}

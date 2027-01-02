@@ -1,0 +1,17 @@
+{
+  "freeze_id": "concert_lead_vocal_extraction-v1.0",
+  "task_id": "concert_lead_vocal_extraction",
+  "revision": "2.0.0",
+  "files": {
+    "tests/ground_truth/lead_vocal.wav": {
+      "bytes": 5313410,
+      "sha256": "6c48cba624d4ab7b0a2b215218407094d78dac1d8b6d0f3bc627afbee0417059"
+    },
+    "tests/ground_truth/provenance.json": {
+      "bytes": 592,
+      "sha256": "b8ced323e85b988c02a41b7b0a21cde9e5492fef72c9f5277fb400c1ee669aef"
+    }
+  },
+  "schema_version": 1,
+  "status": "reviewed"
+}

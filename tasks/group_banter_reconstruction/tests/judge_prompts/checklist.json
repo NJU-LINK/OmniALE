@@ -1,0 +1,438 @@
+{
+  "criteria": [
+    "appearance_layout",
+    "body",
+    "hands",
+    "prop",
+    "mouth",
+    "reaction"
+  ],
+  "repeats": 1,
+  "aggregation": "One ballot per window. Use met or unmet directly. Unjudgeable or missing evidence remains null.",
+  "windows": [
+    {
+      "id": "w0",
+      "interval": [
+        0,
+        100
+      ],
+      "frames": [
+        0,
+        12,
+        32,
+        36,
+        48,
+        64,
+        76,
+        80,
+        92,
+        96,
+        98,
+        99
+      ],
+      "expect": {
+        "appearance_layout": "Rex dominates center/right in blue with the bat. Victoria walks on the left. Match their relative size, depth, and tracking forest composition.",
+        "body": "Rex bobs through the walk, lowers his head around frames 32–36, and rounds his upper posture around 64–80. Victoria advances and leans near the end. Generic walking alone is insufficient.",
+        "hands": "Rex grips the bat during the walk. Victoria's raised can-holding hand and other gestures lower before she leans toward him.",
+        "prop": "Rex holds the upright bat as it changes angle. Victoria’s spray can follows her hand down and leaves the raised position on schedule. A can held aloft through the later walk beats does not satisfy this.",
+        "mouth": "Rex’s complaint shows distinct closed, rounded, stretched and open shapes in sequence. Victoria begins her own response near the end of this window. Attribute each mouth movement to the visible speaker and beat.",
+        "reaction": "Victoria changes gaze and expression while listening and approaching Rex. Evaluate the listener response separately from her own speech."
+      },
+      "face_tracks": {
+        "Rex": [
+          [
+            0,
+            78,
+            12,
+            90,
+            82
+          ],
+          [
+            48,
+            72,
+            8,
+            94,
+            86
+          ],
+          [
+            84,
+            102,
+            0,
+            92,
+            96
+          ],
+          [
+            99,
+            107,
+            0,
+            90,
+            94
+          ]
+        ],
+        "Victoria": [
+          [
+            0,
+            5,
+            29,
+            51,
+            63
+          ],
+          [
+            48,
+            0,
+            27,
+            60,
+            69
+          ],
+          [
+            84,
+            8,
+            34,
+            64,
+            63
+          ],
+          [
+            99,
+            57,
+            25,
+            63,
+            76
+          ]
+        ]
+      },
+      "face_frames": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        28,
+        36,
+        44,
+        52,
+        60,
+        68,
+        76,
+        84,
+        92,
+        96
+      ],
+      "boundary_anchors": [
+        {
+          "frame": 98,
+          "before": 96,
+          "after": 99,
+          "criteria": [
+            "hands"
+          ],
+          "transition": "Victoria reaches full near-hand contact on Rex’s upper arm as her fingers settle; compare the visible approach and held contact."
+        }
+      ]
+    },
+    {
+      "id": "w1",
+      "interval": [
+        100,
+        211
+      ],
+      "frames": [
+        100,
+        110,
+        124,
+        144,
+        158,
+        174,
+        192,
+        210
+      ],
+      "expect": {
+        "appearance_layout": "Victoria is pressed beside Rex, and the shot drifts from the two-shot toward the trailing group. Match relative screen positions and occlusion.",
+        "body": "Victoria leans in close and changes head angle and torso posture across both utterances. The walk continues with Rex largely forward.",
+        "hands": "Victoria's near hand contacts Rex's upper arm and she briefly gestures with her free hand. Their arm contact and motion stay spatially coherent.",
+        "prop": "The bat stays held and the boombox becomes increasingly visible behind and to the left, maintaining its attachment to the trailing performer.",
+        "mouth": "Victoria speaks through two distinct utterances with a visible pause and distinct shape changes timed to the reference. Rex does not deliver her lines.",
+        "reaction": "Rex's gaze/face and Victoria's expression shift as they continue walking, including her playful closing smile. Do not require a face to be visible where it is cropped off in the reference."
+      },
+      "face_tracks": {
+        "Victoria": [
+          [
+            100,
+            49,
+            15,
+            79,
+            86
+          ],
+          [
+            132,
+            48,
+            12,
+            95,
+            92
+          ],
+          [
+            156,
+            39,
+            10,
+            109,
+            95
+          ],
+          [
+            168,
+            85,
+            10,
+            106,
+            95
+          ],
+          [
+            184,
+            139,
+            10,
+            102,
+            95
+          ],
+          [
+            210,
+            155,
+            8,
+            100,
+            93
+          ]
+        ]
+      },
+      "face_frames": [
+        100,
+        104,
+        108,
+        112,
+        120,
+        128,
+        136,
+        144,
+        152,
+        160,
+        168,
+        176,
+        184,
+        192,
+        200,
+        208
+      ],
+      "boundary_anchors": []
+    },
+    {
+      "id": "w2",
+      "interval": [
+        211,
+        278
+      ],
+      "frames": [
+        211,
+        216,
+        224,
+        232,
+        244,
+        254,
+        267,
+        277
+      ],
+      "expect": {
+        "appearance_layout": "The tracking view shifts to Jay's hood and slatted glasses with the boombox, and Phil with backpack and can to Jay's left. Match crop/scale and relative depth.",
+        "body": "Jay walks under the weight of the boombox and bobs/turns while speaking. Phil keeps pace, bends his head toward the can and then looks up.",
+        "hands": "Phil holds the can with one hand and brings the other to its top to manipulate it. Compare actual finger/hand contact at the top, not proximity or generic activity. Jay supports the boombox through his walk and gesture.",
+        "prop": "The large boombox keeps stable shoulder contact and does not float. Phil's can remains between the interacting hands as the opening action develops.",
+        "mouth": "Jay speaks beneath the hood and glasses, with visible mouth/jaw changes at reference times. Phil does not substitute for Jay's delivery.",
+        "reaction": "Phil alternates attention between the can and companions, with a corresponding head and expression change while Jay talks."
+      },
+      "face_tracks": {
+        "Jay": [
+          [
+            211,
+            1,
+            19,
+            108,
+            89
+          ],
+          [
+            224,
+            11,
+            19,
+            118,
+            89
+          ],
+          [
+            232,
+            53,
+            19,
+            108,
+            89
+          ],
+          [
+            251,
+            62,
+            15,
+            115,
+            93
+          ],
+          [
+            277,
+            73,
+            12,
+            125,
+            96
+          ]
+        ],
+        "Phil": [
+          [
+            211,
+            0,
+            0,
+            53,
+            63
+          ],
+          [
+            228,
+            4,
+            0,
+            69,
+            66
+          ],
+          [
+            253,
+            10,
+            0,
+            78,
+            60
+          ],
+          [
+            277,
+            9,
+            2,
+            76,
+            68
+          ]
+        ]
+      },
+      "face_frames": [
+        212,
+        216,
+        220,
+        224,
+        228,
+        232,
+        236,
+        240,
+        244,
+        248,
+        252,
+        256,
+        260,
+        264,
+        268,
+        272,
+        276
+      ],
+      "boundary_anchors": []
+    },
+    {
+      "id": "w3",
+      "interval": [
+        278,
+        324
+      ],
+      "frames": [
+        278,
+        284,
+        291,
+        298,
+        304,
+        312,
+        316,
+        318,
+        320,
+        323
+      ],
+      "expect": {
+        "appearance_layout": "Phil is prominent toward the left and Jay and his speaker continue across the right foreground. Match the moving crop, proportion and relative placement.",
+        "body": "Phil straightens and turns toward the others while walking. During the closing action his head visibly tips back as he drinks.",
+        "hands": "Phil moves from working the can to raising it outward in acknowledgment, then brings it to his mouth for the visible drink over frames 318–323. Check the moving hand, grip and final contact.",
+        "prop": "Phil’s can stays in the correct hand, rises outward, then visibly meets his lips and tips with him over frames 318–323. A can beside Jay or below Phil’s chin is insufficient. Jay’s boombox remains supported while visible.",
+        "mouth": "Phil uses distinctly open or teeth-visible and rounded shapes in the closing response. Check wider expression around frames 292/296/312 and rounder shaping around 284/300. A generic repeated flat slit or opening cycle is insufficient. Jay is not the speaker.",
+        "reaction": "Jay has visible non-speaking head movement under the speaker weight. Phil changes expression and gaze as he addresses his companions."
+      },
+      "face_tracks": {
+        "Phil": [
+          [
+            278,
+            13,
+            4,
+            82,
+            70
+          ],
+          [
+            300,
+            28,
+            4,
+            80,
+            78
+          ],
+          [
+            323,
+            41,
+            4,
+            90,
+            82
+          ]
+        ],
+        "Jay": [
+          [
+            278,
+            89,
+            24,
+            89,
+            84
+          ],
+          [
+            302,
+            134,
+            16,
+            98,
+            92
+          ],
+          [
+            323,
+            171,
+            20,
+            85,
+            88
+          ]
+        ]
+      },
+      "face_frames": [
+        280,
+        284,
+        288,
+        292,
+        296,
+        300,
+        304,
+        308,
+        312,
+        316,
+        320,
+        323
+      ],
+      "boundary_anchors": [
+        {
+          "frame": 318,
+          "before": 316,
+          "after": 320,
+          "criteria": [
+            "hands",
+            "prop"
+          ],
+          "transition": "Phil’s presented can comes up against his mouth and then stays at his mouth as he tips it to drink."
+        }
+      ]
+    }
+  ]
+}

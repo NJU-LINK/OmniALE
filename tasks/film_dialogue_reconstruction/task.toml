@@ -1,0 +1,18 @@
+task_id = "film_dialogue_reconstruction"
+domain = "audio_post_and_sound_engineering"
+source_license = "CC BY 3.0"
+sensory_tag = "cross_software_production"
+docker_image = "omniale:v1.0"
+requires_gui = true
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Cross-Cut Film Dialogue Reconstruction and Role Track Assembly"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Use real candidate audio to identify the speaker and line and retain the voiced portion"
+visual_necessity = "Disambiguate visible and offscreen speech, reaction shots and across-cut continuity"
+
+[pass_criteria]
+status = "score_only"
+summary = "All required gates and case-specific evidence checks must pass. Locked picture and native replay. A line needs the right role and source family and ≥90% spoken coverage."
+rationale = "A complete submission is required to assess task quality. The score is reported without a separate pass threshold."

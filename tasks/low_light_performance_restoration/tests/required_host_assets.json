@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "files": [
+    "tests/evaluator_impl.py",
+    "tests/evaluator_legacy.py",
+    "tests/ground_truth/damage.reviewed.json",
+    "tests/ground_truth/restoration/clean_audio.wav",
+    "tests/ground_truth/restoration/display_provenance.json",
+    "tests/ground_truth/restoration/display_rgb8.mkv",
+    "tests/ground_truth/restoration/generation_report.json",
+    "tests/ground_truth/restoration/ground_truth.json",
+    "tests/ground_truth/restoration/motion_rebuild_check.json",
+    "tests/ground_truth/restoration/motion_regenerated.npz",
+    "tests/ground_truth/restoration/target.mkv",
+    "tests/ground_truth/source_labels/audio_construction.json",
+    "tests/ground_truth/source_labels/music_clean.wav",
+    "tests/judge_prompts/checklist.json",
+    "tests/legacy_rubric.json",
+    "tests/rubric.yaml"
+  ]
+}

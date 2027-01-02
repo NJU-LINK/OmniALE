@@ -1,0 +1,54 @@
+{
+  "main_output": "dub_zh.mp4",
+  "required_files": [
+    "dub_zh.mp4",
+    "mix.wav",
+    "subtitles_zh.srt",
+    "subtitles_en.srt",
+    "bilingual.ass",
+    "speakers.json",
+    "translation_plan.json",
+    "rebuild.json",
+    "README.md",
+    "effects_track.wav",
+    "mobile_mix.wav",
+    "mix_config.json",
+    "continuity_ledger.json",
+    "transcript_en.txt",
+    "transcript_zh.txt",
+    "source_events.json",
+    "voice_provenance.json"
+  ],
+  "case_number": 9,
+  "original_case_id": 40,
+  "version": "dub16-fidelity-v1",
+  "task_summary": "将525 秒英语原片译配成普通话，交付影院和手机混音，以 16 组进行表演和混音精测。",
+  "passing_score": 80,
+  "scoring_status": "frozen_for_admission",
+  "rebuild_timeout": 600,
+  "score_formula": "planned + actual + 15*(consistency/6)*(distinction/4) + 10*voice_fidelity + performance + mix + technical",
+  "source_transcript_provided": false,
+  "judge_protocol": {
+    "checklist": "../judge_prompts/checklist.json",
+    "precision_groups": 16
+  },
+  "source_reference_policy": "Official subtitles are coarse and may conflict with actual audio; label conflicts pending. WER is provisional until source speech transcript reviewed.",
+  "voice_minimum_policy": "Voice fidelity contributes continuous points. Critical speaker attribution is reviewed independently.",
+  "run_conditions": {
+    "solver_effort": "high",
+    "wall_seconds": 3600,
+    "maximum_parallel_solvers": 2,
+    "maximum_api_requests": 2,
+    "local_voice_tool": "F5-TTS v1 Base/Vocos CPU, optional; common System.Speech and offline ASR also available",
+    "resources": "Two solvers share host CPU/disk; GPU not exposed; actual disk space visible; batch inference recommended"
+  },
+  "weights": {
+    "planned": 15,
+    "actual": 15,
+    "voice": 25,
+    "performance": 25,
+    "mix": 10,
+    "technical": 10
+  },
+  "voice_fidelity": "See VOICE_FIDELITY.md and rubric.yaml."
+}

@@ -1,0 +1,20 @@
+{
+  "task_id": "string_trio_part_remixing",
+  "source_acquisition_by": "organizer",
+  "files": [
+    {
+      "path": "format.md",
+      "bytes": 707,
+      "sha256": "c75ea7b934f17971f6b03591a4f31e269c44ae1ff02fef42d84ffc83eacf8a63",
+      "package_path": "environment/materials/format.md",
+      "phase": 1
+    },
+    {
+      "path": "source.mp4",
+      "bytes": 276328224,
+      "sha256": "a8841d0fe2d63107566c97adb056616d445f44262d0515660838c7e944619a74",
+      "package_path": "environment/materials/source.mp4",
+      "phase": 1
+    }
+  ]
+}

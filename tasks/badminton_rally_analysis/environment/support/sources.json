@@ -1,0 +1,41 @@
+{
+  "task_id": "badminton_rally_analysis",
+  "audience": "dataset_user_or_evaluation_organizer_only",
+  "model_visible": false,
+  "source_groups": {
+    "labels": {
+      "author": "DShuttleNet v7, Kaggle depositor anonymousay58dki; credit upstream annotators separately",
+      "url": "https://www.kaggle.com/datasets/anonymousay58dki/dshuttlenet/versions/7",
+      "license": "CC BY-NC-SA 4.0 per version listing in case audit",
+      "transform": "Select match 2, join game/rally/strike tables, align decoded frames.",
+      "distribution": "noncommercial, attribution and share-alike"
+    },
+    "broadcast": {
+      "author": "BWF broadcast, underlying rights holder to verify",
+      "url": "https://www.youtube.com/watch?v=ZzySpDUHyzo",
+      "license": "broadcast redistribution grant unverified",
+      "transform": "Complete 3255-second broadcast downloaded as formats 136+140, remuxed without re-encoding, full decode checked; zero-based timeline retained.",
+      "distribution": "Local organizer-prepared input. Broadcast is excluded from the metadata export; redistribution grant remains unverified."
+    },
+    "team": {
+      "author": "OmniALE task authors / upstream tool authors where identified in file notices",
+      "url": null,
+      "license": "team-authored task layer or adapted tooling; public grant not recorded",
+      "transform": "Task redaction, packaging, editorial aids, contracts and benchmark-specific reference processing. Preserve file-level upstream notices.",
+      "distribution": "team release decision and upstream terms for incorporated work"
+    }
+  },
+  "source_urls": [
+    "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "https://www.kaggle.com/datasets/anonymousay58dki/dshuttlenet/versions/7",
+    "https://www.youtube.com/watch?v=ZzySpDUHyzo"
+  ],
+  "source_documents": [],
+  "preparation_notes": "Obtain the complete BWF TV video ZzySpDUHyzo. Preserve its zero-based full-broadcast timeline and original audio. The registered excerpt at 42:00–43:00 is an author-side cross-check, not a replacement for the full input. No model download is allowed.",
+  "source_version_details": "../../../THIRD_PARTY_LICENSES.md",
+  "current_availability": {
+    "ready": true,
+    "registered_media": "environment/materials/match.mp4",
+    "verification": "materials.lock.json and verify_materials.py --probe"
+  }
+}

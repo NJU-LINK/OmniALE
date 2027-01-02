@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "freeze_id": "mandarin_dub_lip_sync_review-v1.0",
+  "task_id": "mandarin_dub_lip_sync_review",
+  "revision": "v2-mandarin-kokoro",
+  "status": "reviewed",
+  "files": [
+    {
+      "path": "tests/ground_truth/comparison_key.json",
+      "bytes": 18967,
+      "sha256": "50cb38de247d815eda0d1726210f806677d2a31d396d5f2ebe9390047d61ba84"
+    },
+    {
+      "path": "tests/ground_truth/independent_lip_review.json",
+      "bytes": 11050,
+      "sha256": "12f1e49f3f4ccac8a03fefee146dd6b26dc2267bae7a21f0b5ef3426f6d4d883"
+    },
+    {
+      "path": "tests/ground_truth/source_labels/comparison_key.provisional.json",
+      "bytes": 9746,
+      "sha256": "3022f5df7858ed52c9aae5ca16c46a3b663aaa1f06867fa5ac5c9cfada810b8f"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "task_id": "concert_four_stem_separation",
+  "score_weights_frozen": true,
+  "files": [
+    {
+      "path": "environment/candidate-mounts.json",
+      "bytes": 1079,
+      "sha256": "a6b156d223a0ad57d4bc41e17b3dec9589f8c133971e2c147404b6ecec2542cf"
+    },
+    {
+      "path": "environment/Dockerfile",
+      "bytes": 44,
+      "sha256": "c7a73c578c7301fdcb8aacb391e6dfa08f80cb812d9352b361a70c040cee65c6"
+    },
+    {
+      "path": "environment/ENVIRONMENT.md",
+      "bytes": 1914,
+      "sha256": "54fe4e0266c071f0cc7c437e0b78a9f0b5bd3056b48289a3c6a839af05925ee8"
+    },
+    {
+      "path": "environment/materials/format.md",
+      "bytes": 1134,
+      "sha256": "1fd77e57a522b19e6605203d93a39ba45b974393ac66e3c1e33c8f962001c43e"
+    },
+    {
+      "path": "environment/materials-manifest.json",
+      "bytes": 275,
+      "sha256": "40cddc41c5cb54f5ff5077afc9b5bf16c421f5c69b0984bfc5e121a1ce15aef1"
+    },
+    {
+      "path": "environment/model-lock.json",
+      "bytes": 1416,
+      "sha256": "64221b959ad7e7c5f10d907e1e4c42262c0d9a52d4de4630247bbb5850c4e4d1"
+    },
+    {
+      "path": "instruction.md",
+      "bytes": 3016,
+      "sha256": "a13701f2cb5e4e8965db7d40438d28d4fd0c922032ca0ebe12696dcd45529025"
+    },
+    {
+      "path": "materials.json",
+      "bytes": 608,
+      "sha256": "4582218d62da21742fc6a928a20132074cbc60627f35af31511c09d3849240a8"
+    },
+    {
+      "path": "organizer/fetch_materials.py",
+      "bytes": 2346,
+      "sha256": "8e78c427894a303acb8617160fdabcd6233b113f6e502722616f8fc5d16c6f37"
+    },
+    {
+      "path": "organizer/materials.lock.json",
+      "bytes": 547,
+      "sha256": "d0c01f076aadbc0a76f3623223708a5dc8f728b99fd95886cde35f7ec2b75a3a"
+    },
+    {
+      "path": "organizer/materials_tool.py",
+      "bytes": 5024,
+      "sha256": "e81d0dd1d0751cb13d99cb7cb7bcf6cbc2d4e2d0b2523f07287472107ab27d48"
+    },
+    {
+      "path": "organizer/SETUP.md",
+      "bytes": 1653,
+      "sha256": "94f0328aeb38867387eef51a7e6c13a9fe8ea06c2ac805621dc79abf2f28a5ef"
+    },
+    {
+      "path": "organizer/sources.json",
+      "bytes": 926,
+      "sha256": "5ebe75ad1c18ec55137fe59f81731fb6cba94d8e7bf4ab3692e30085421b9d75"
+    },
+    {
+      "path": "organizer/verify_materials.py",
+      "bytes": 132,
+      "sha256": "1bc1b6040d2f4262f8a8ff3a2ffa412cb6a12da471c8e37de688fa976df2aa31"
+    },
+    {
+      "path": "task.toml",
+      "bytes": 1141,
+      "sha256": "471c9f71e88ac48f119da60ce36b5a8686f3678ffdf216bf7af537ae49f6850f"
+    },
+    {
+      "path": "tests/evaluator.py",
+      "bytes": 7715,
+      "sha256": "3cfa41d8a446f7c73c36d1f557622eecae12fa76408e36285ca07c1d051da58a"
+    },
+    {
+      "path": "tests/evaluator_impl.py",
+      "bytes": 2662,
+      "sha256": "60f1870d14bdcf37775ae14851e887195dfd3e69c95f47530707b63815449971"
+    },
+    {
+      "path": "tests/GT_FREEZE.json",
+      "bytes": 977,
+      "sha256": "1df766b2ae0eb874c5972f1d1a4f6fee341cff239efec1a8a77efde38335c026"
+    },
+    {
+      "path": "tests/host_preflight.py",
+      "bytes": 3386,
+      "sha256": "17d8344261de3259110ea1c964cfe5ccca3cc4c1b494476c58a8327e31a6526c"
+    },
+    {
+      "path": "tests/media.py",
+      "bytes": 4004,
+      "sha256": "588a09e25b5210f6ac52e16d45d08b0b1c2e2167ea05558d781f5ffa77367414"
+    },
+    {
+      "path": "tests/required_host_assets.json",
+      "bytes": 389,
+      "sha256": "cbb36a8dcc2ffbc52dfe0fa706806e8e99ed4ad0d9285fff0a43cc64f161b7d3"
+    },
+    {
+      "path": "tests/requirements.txt",
+      "bytes": 27,
+      "sha256": "e99fcbaffee6c0cf1420d166baa820ed57a3f8f50503d8017d62191c0c0721fb"
+    },
+    {
+      "path": "tests/rubric.yaml",
+      "bytes": 1862,
+      "sha256": "07517f7f73df0b92b10113dade3961c35afa392f1738482452886af41ce14a7a"
+    },
+    {
+      "path": "tests/similarity.py",
+      "bytes": 2591,
+      "sha256": "0b0c9562139eae826855c0a63693cc1fba48f78d34128dbda8ad71f098f7bbc8"
+    },
+    {
+      "path": "tests/test_wrapper_output_boundary.py",
+      "bytes": 8117,
+      "sha256": "217d7861d5e4e393c17007777ff6bf9bad786c3c0088790f545f89be1b1b65f0"
+    },
+    {
+      "path": "environment/materials/input.mp4",
+      "bytes": 16390207,
+      "sha256": "1c9c6037079dd9cc6c4565e8fc599264671bdbaf794bb0b9acbbea7c3010e3cc",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/acoustic_guitar.wav",
+      "bytes": 5313410,
+      "sha256": "5df9b69b1dc1242b55182e5f15f0858e22432f1c2ef8a5ace28073e6eccd61bd",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/cymbals.wav",
+      "bytes": 5313410,
+      "sha256": "b8bc828f0a331c5af4a1eb7c3f082dd862c670ca494a992a3d16d9234fe196ab",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/electric_guitar.wav",
+      "bytes": 5313410,
+      "sha256": "255f5223b6d2bfd881a413c80498647a52a044f93c018f7a6ea73c661fc18224",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/lead_vocal.wav",
+      "bytes": 5313410,
+      "sha256": "9a7cc196e470dec632bbee687ba608d4eab94b48a1d1c6b8e545081c48286842",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/provenance.json",
+      "bytes": 3155,
+      "sha256": "78444ad5585f959a62ea241b3f16e5923793da92d83a6138553a60c478ad38db",
+      "storage": "host_archive"
+    }
+  ]
+}

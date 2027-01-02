@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "task_id": "valkaama_dialogue_assembly",
+  "status": "frozen",
+  "rubric_version": "valkaama_dialogue_assembly-v1.0",
+  "layer_0": {
+    "checks": [
+      "mix.wav",
+      "reaper/session.rpp",
+      "reaper/executed_plan.json",
+      "timeline.mlt",
+      "final.mp4",
+      "edit_plan.json",
+      "cue_sheet.json",
+      "role_A.wav",
+      "role_B.wav",
+      "role_C.wav",
+      "role_D.wav",
+      "role_E.wav"
+    ],
+    "case_specific": "Locked picture and native replay. A line needs the right role and source family and ≥90% spoken coverage."
+  },
+  "delivery": {
+    "required": [
+      "mix.wav",
+      "reaper/session.rpp",
+      "reaper/executed_plan.json",
+      "timeline.mlt",
+      "final.mp4",
+      "edit_plan.json",
+      "cue_sheet.json",
+      "role_A.wav",
+      "role_B.wav",
+      "role_C.wav",
+      "role_D.wav",
+      "role_E.wav"
+    ],
+    "mode": "generic",
+    "json_keys": {
+      "cue_sheet.json": [
+        "cues"
+      ],
+      "edit_plan.json": [
+        "duration",
+        "tracks"
+      ],
+      "reaper/executed_plan.json": [
+        "duration",
+        "tracks"
+      ]
+    },
+    "media": {
+      "mix.wav": {
+        "audio": {
+          "sample_rate": 48000
+        },
+        "seconds": [
+          183.94,
+          184.06
+        ]
+      },
+      "final.mp4": {
+        "video": {
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "25/1",
+          "nb_frames": 4600
+        },
+        "audio": {
+          "sample_rate": 48000
+        }
+      },
+      "role_A.wav": {
+        "audio": {
+          "sample_rate": 48000
+        },
+        "seconds": [
+          183.94,
+          184.06
+        ]
+      },
+      "role_B.wav": {
+        "audio": {
+          "sample_rate": 48000
+        },
+        "seconds": [
+          183.94,
+          184.06
+        ]
+      },
+      "role_C.wav": {
+        "audio": {
+          "sample_rate": 48000
+        },
+        "seconds": [
+          183.94,
+          184.06
+        ]
+      },
+      "role_D.wav": {
+        "audio": {
+          "sample_rate": 48000
+        },
+        "seconds": [
+          183.94,
+          184.06
+        ]
+      },
+      "role_E.wav": {
+        "audio": {
+          "sample_rate": 48000
+        },
+        "seconds": [
+          183.94,
+          184.06
+        ]
+      }
+    }
+  },
+  "metrics": {
+    "deterministic_points": 100,
+    "judge_dependent_points": 0,
+    "objective": {
+      "complete_line": 77.77777777777777,
+      "synchronization_iou": 8.88888888888889,
+      "cross_shot_continuity": 13.333333333333334
+    },
+    "checklist": {}
+  },
+  "pass_criteria": {
+    "status": "score_only",
+    "summary": "Locked picture and native replay. A line needs the right role and source family and ≥90% spoken coverage.",
+    "rationale": "A complete submission is required to assess task quality. The score is reported without a separate pass threshold.",
+    "frozen_before_eval": false
+  },
+  "verifier": {
+    "requires": [],
+    "score_field": "code_points",
+    "steps": [
+      {
+        "argv": [
+          "{python}",
+          "tools/measure_adr_render.py",
+          "{reference}/case-root",
+          "{submission}",
+          "{reference}/oracle.json",
+          "{out}/measured.json",
+          "--public-materials",
+          "{materials}/input"
+        ],
+        "report": "measured.json",
+        "stdout": false
+      },
+      {
+        "argv": [
+          "{python}",
+          "tools/score_adr.py",
+          "05",
+          "{reference}/oracle.json",
+          "{out}/measured.json"
+        ],
+        "report": "scoring.json",
+        "stdout": true
+      }
+    ],
+    "scale": 1.1111111111111112,
+    "packaged_requires": [
+      "oracle.json",
+      "case-root/private/candidate-source-map.json"
+    ],
+    "default_materials": "candidate-materials",
+    "materials_require": [
+      "input/candidates/"
+    ]
+  }
+}

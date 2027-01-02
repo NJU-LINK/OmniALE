@@ -1,0 +1,8 @@
+# Local organizer cache and excluded review/solution content.
+/solution/
+/review_web/
+__pycache__/
+*.py[cod]
+/environment/materials/input/red_deer_live_action.mp4
+/environment/materials/input/reference_silent_10s.mp4
+/stage2_release/input/brand_B_10s.wav

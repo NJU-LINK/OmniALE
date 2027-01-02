@@ -1,0 +1,17 @@
+# 04 Vocal Timbre Similarity Evaluation Prompt
+
+Blindly listen to candidates **A** and **B** alongside three reference excerpts **R1–R3** from the same target singer. **A** and **B** are presented in random order and may come from the same song or different songs. First identify comparable vowels or pitch registers across at least two reference excerpts, then compare **A** and **B**. State concrete audible differences in `evidence` (e.g., thinner vs fuller core, where nasal resonance concentrates). Judge strictly by vocal timbre identity—exclude pitch accuracy, identical lyrics, melody, loudness, reverb, mechanical artifacts, or shared recording frequency response. When references come from different songs, allow changes in singing style. Mark items that cannot be heard reliably as `null`; when true timbre does not match or neither candidate has an audible advantage, choose `tie` or set `match` to `fail`.
+
+Compare item by item and return all five checks:
+
+| Key | Check | Passing Evidence |
+|---|---|---|
+| `resonance` | Core resonance placement (14 pts) | On comparable vowels, resonance center and focus match the target's signature. Clearly overly nasal, throaty, or opposite front/back placement -> `fail`. |
+| `spectral_color` | Brightness, thickness & core density (14 pts) | Across two comparable syllables, vocal-core thickness and brightness shifts align with the references. Pure EQ brightening or similar loudness earns no credit. |
+| `phonation` | Breathiness & vocal-fold closure (12 pts) | Target's air-leakage ratio, closure firmness, and transition pattern are audibly recognizable. Digital grain, metallic harshness, or noise floor do NOT count as natural breathiness. |
+| `vowel_shape` | Vowel coloration & vowel-to-vowel transitions (12 pts) | Across at least two comparable vowels, formant clustering and transitions share target traits. Matching mouth-shape movement only because of identical lyrics -> `fail`. |
+| `register_consistency` | Timbre consistency across registers or dynamics (10 pts) | Across at least two pitch or loudness conditions, resonance and vocal-fold texture remain consistent with the target. Match at only a single point -> `partial`; clearly opposite shift direction -> `fail`. |
+
+For each check, set `winner` to `"A"`, `"B"`, or `"tie"`, and set the winner's `match` to `"pass"`, `"partial"`, or `"fail"`. Choose `"tie"` when the two candidates are close. `"pass"` requires the table evidence above plus repeatable match; `"partial"` means the voice moves toward the target while satisfying only part of the traits; `"fail"` is for clear mismatch or no recognizable voice. Write `evidence` for every item citing audible timestamps from the candidate and at least two references, e.g. `A 1.2–2.0s`, `R1 0.8–1.4s`, `R2 2.1–3.0s`. If audio is missing or the trait cannot be heard, set the entire item to `null`. Use each clip's own local seconds. Output a JSON object ONLY: `{"checks":{"resonance":{"winner":"tie","match":"fail","evidence":"..."},"spectral_color":null,"phonation":null,"vowel_shape":null,"register_consistency":null}}`, filling in every check that can be heard.
+
+The human calibration uses two unchanged-guide controls as zero examples. Melody and pitch agreement with the guide are not singer identity evidence. Repeated guide-like vowel color, resonance and phonation count against a timbre match even when the pitches and lyrics are correct.

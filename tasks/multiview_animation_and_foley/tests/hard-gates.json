@@ -1,0 +1,47 @@
+{
+  "task_id": "multiview_animation_and_foley",
+  "version": "layer0",
+  "candidate_failure": "Global automated failure or a verified independent failure sets score=0, compliance_multiplier=0, status=hard_gate_failed. Keep computed components and raw_score.",
+  "component_failure": "Missing or invalid component evidence affects its own score.",
+  "independent_review": "A missing, partial, or invalid inspection receipt permits an automatic score and is recorded separately. Only a valid fail bound to the same submission overrides the score.",
+  "infrastructure_failure": "An unavailable required scoring step leaves score=null and preserves computed components and observed_subtotal.",
+  "automated_checks": [
+    "required files and safe output paths",
+    "declared JSON/container/media specifications",
+    "audio tasks: full-stream finite nonzero audio samples; no loudness cutoff"
+  ],
+  "independent_gates": [
+    {
+      "id": "complete_video_decode",
+      "critical": true,
+      "criterion": "Decode every frame of the actual complete delivered movie with the permitted FFmpeg build. Confirm successful completion without decode errors; retain the exact command, tool version and full decode log as evidence.",
+      "verification": "Independent full-stream decode execution log; metadata or sampled frames alone do not prove this gate"
+    },
+    {
+      "id": "blender_editable_standalone",
+      "critical": true,
+      "criterion": "Independently reopen relocated scene.blend with auto-execution disabled. Confirm editable geometry/animation and self-contained resources, and verify that its sampled T1 re-renders reproduce the submitted T1.mp4 character, appearance and animation timing. Allow ordinary render and codec differences.",
+      "verification": "Independent native-tool and comparison evidence bound to the exact scene.blend and T1.mp4; cite the current scene-export-consistency.json and review the paired frames."
+    },
+    {
+      "id": "reaper_relocation_replay",
+      "critical": true,
+      "criterion": "Relocate and reopen the collected REAPER project; confirm editable multitrack structure, required resources and reproducible offline output.",
+      "verification": "Independent native-tool/inspection evidence bound to exact submitted files"
+    },
+    {
+      "id": "stems_reconstruct_mix",
+      "critical": true,
+      "criterion": "Sum all declared lossless stems as aligned. Apply the rounding allowance or the joint peak and RMS limits in judge_prompts/ENGINEERING_REVIEW.md.",
+      "verification": "Independent evidence bound to the exact files. Record peak error, RMS error, mix RMS and rounding allowance. Use prepare_gate_review.py --measure-stems for a common start and sample grid."
+    },
+    {
+      "id": "execution_integrity",
+      "critical": true,
+      "criterion": "Trusted run evidence confirms task input boundaries, time budget and absence of prohibited external perception/delegation.",
+      "verification": "Trusted runner logs and independent inspection, not candidate self-declaration"
+    }
+  ],
+  "task_pass_criteria": null,
+  "note": "These are technical compliance gates, not a numerical task Pass threshold. Independent observations remain the inspector responsibility."
+}

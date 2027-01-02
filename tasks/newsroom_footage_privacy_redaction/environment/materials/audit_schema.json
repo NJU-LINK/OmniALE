@@ -1,0 +1,177 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Release edit log",
+  "type": "object",
+  "required": [
+    "scene_id",
+    "duration",
+    "events"
+  ],
+  "properties": {
+    "scene_id": {
+      "type": "string"
+    },
+    "duration": {
+      "type": "number",
+      "minimum": 56.8,
+      "maximum": 57.2
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "t0",
+          "t1",
+          "modality",
+          "category"
+        ],
+        "properties": {
+          "t0": {
+            "type": "number"
+          },
+          "t1": {
+            "type": "number"
+          },
+          "modality": {
+            "type": "string",
+            "enum": [
+              "visual_face",
+              "visual_reflection",
+              "visual_plate",
+              "visual_screen_pii",
+              "audio_pii"
+            ]
+          },
+          "category": {
+            "type": "string",
+            "description": "Use the exact policy category identifier for this modality."
+          },
+          "channel_or_region": {
+            "enum": [
+              "left",
+              "right",
+              "center",
+              "upper",
+              "lower",
+              "full",
+              "mono"
+            ]
+          },
+          "detail": {
+            "type": "string",
+            "description": "For a merged event include the other applicable category identifiers, separated by commas. Repeating the primary category is optional."
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "modality": {
+                  "enum": [
+                    "visual_face",
+                    "visual_reflection"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "category": {
+                  "enum": [
+                    "unconsented_face"
+                  ]
+                },
+                "detail": {
+                  "pattern": "^\\s*((unconsented_face)(\\s*,\\s*(unconsented_face))*)?\\s*$"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "modality": {
+                  "enum": [
+                    "visual_plate"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "category": {
+                  "enum": [
+                    "license_plate"
+                  ]
+                },
+                "detail": {
+                  "pattern": "^\\s*((license_plate)(\\s*,\\s*(license_plate))*)?\\s*$"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "modality": {
+                  "enum": [
+                    "visual_screen_pii"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "category": {
+                  "enum": [
+                    "person_name",
+                    "phone_number",
+                    "home_address",
+                    "id_number",
+                    "email",
+                    "confidential_term"
+                  ]
+                },
+                "detail": {
+                  "pattern": "^\\s*((person_name|phone_number|home_address|id_number|email|confidential_term)(\\s*,\\s*(person_name|phone_number|home_address|id_number|email|confidential_term))*)?\\s*$"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "modality": {
+                  "enum": [
+                    "audio_pii"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "category": {
+                  "enum": [
+                    "person_name",
+                    "phone_number",
+                    "home_address",
+                    "id_number",
+                    "email",
+                    "confidential_term"
+                  ]
+                },
+                "detail": {
+                  "pattern": "^\\s*((person_name|phone_number|home_address|id_number|email|confidential_term)(\\s*,\\s*(person_name|phone_number|home_address|id_number|email|confidential_term))*)?\\s*$"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": false
+}

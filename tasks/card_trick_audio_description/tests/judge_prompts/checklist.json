@@ -1,0 +1,978 @@
+{
+  "version": "atomic-yes-no-v1",
+  "mode": "blind",
+  "temperature": 0,
+  "votes": 1,
+  "judge_model": "gemini-helium",
+  "items": [
+    {
+      "id": "10-audio-1",
+      "question": "Key descriptions are intelligible at normal playback speed.",
+      "modality": "audio",
+      "answer_type": "yes_no",
+      "critical": true,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "gate": "10-audio"
+    },
+    {
+      "id": "10-audio-2",
+      "question": "Protected source sounds remain identifiable in the described mix.",
+      "modality": "audio",
+      "answer_type": "yes_no",
+      "critical": true,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "gate": "10-audio"
+    },
+    {
+      "id": "10-visual-1",
+      "question": "The card action is visible before its narration begins.",
+      "modality": "visual",
+      "answer_type": "yes_no",
+      "critical": true,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "gate": "10-visual"
+    },
+    {
+      "id": "10-Q-avoid",
+      "question": "The description does not overlap dialogue that must be avoided.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "Q",
+      "weight": 5.0
+    },
+    {
+      "id": "10-Q-dialogue",
+      "question": "Key original dialogue remains intelligible.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "Q",
+      "weight": 10.0
+    },
+    {
+      "id": "10-Q-fx",
+      "question": "Key sound effects remain identifiable.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "Q",
+      "weight": 10.0
+    },
+    {
+      "id": "10-Q-mix",
+      "question": "Measured ducking meets the published specification.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "Q",
+      "weight": 5.0,
+      "executor": "objective"
+    },
+    {
+      "id": "10-Q-pronoun",
+      "question": "Listeners can identify the referent of the pronoun.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "Q",
+      "weight": 5.0
+    },
+    {
+      "id": "10-Q-speech",
+      "question": "This description is clear at normal playback speed.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "Q",
+      "weight": 5.0
+    },
+    {
+      "id": "10-Q-rebuild",
+      "question": "An isolated rebuild reproduces the delivered video.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "Q",
+      "weight": 15.0,
+      "executor": "objective"
+    },
+    {
+      "id": "10-Q-toggle",
+      "question": "The player actually outputs the original audio when narration is disabled.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "Q",
+      "weight": 10.0,
+      "executor": "objective"
+    },
+    {
+      "id": "10-F01-fact",
+      "question": "The audible description accurately conveys this reference fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_fact",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F01",
+        "start": 14.5,
+        "end": 18
+      }
+    },
+    {
+      "id": "10-F01-relation",
+      "question": "The description attributes the action to the correct subject for this fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_relation",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F01",
+        "start": 14.5,
+        "end": 18
+      }
+    },
+    {
+      "id": "10-F01-reveal",
+      "question": "The fact is knowable before narration begins.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_reveal",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F01",
+        "start": 14.5,
+        "end": 18
+      }
+    },
+    {
+      "id": "10-F01-timely",
+      "question": "The description finishes while the fact is still useful.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_timely",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F01",
+        "start": 14.5,
+        "end": 18
+      }
+    },
+    {
+      "id": "10-F02-fact",
+      "question": "The audible description accurately conveys this reference fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_fact",
+      "weight": 1,
+      "scope": {
+        "fact_id": "F02",
+        "start": 19.5,
+        "end": 20
+      }
+    },
+    {
+      "id": "10-F02-relation",
+      "question": "The description attributes the action to the correct subject for this fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_relation",
+      "weight": 1,
+      "scope": {
+        "fact_id": "F02",
+        "start": 19.5,
+        "end": 20
+      }
+    },
+    {
+      "id": "10-F02-reveal",
+      "question": "The fact is knowable before narration begins.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_reveal",
+      "weight": 1,
+      "scope": {
+        "fact_id": "F02",
+        "start": 19.5,
+        "end": 20
+      }
+    },
+    {
+      "id": "10-F02-timely",
+      "question": "The description finishes while the fact is still useful.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_timely",
+      "weight": 1,
+      "scope": {
+        "fact_id": "F02",
+        "start": 19.5,
+        "end": 20
+      }
+    },
+    {
+      "id": "10-F03-fact",
+      "question": "The audible description accurately conveys this reference fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_fact",
+      "weight": 3,
+      "scope": {
+        "fact_id": "F03",
+        "start": 25.5,
+        "end": 30
+      }
+    },
+    {
+      "id": "10-F03-relation",
+      "question": "The description attributes the action to the correct subject for this fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_relation",
+      "weight": 3,
+      "scope": {
+        "fact_id": "F03",
+        "start": 25.5,
+        "end": 30
+      }
+    },
+    {
+      "id": "10-F03-reveal",
+      "question": "The fact is knowable before narration begins.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_reveal",
+      "weight": 3,
+      "scope": {
+        "fact_id": "F03",
+        "start": 25.5,
+        "end": 30
+      }
+    },
+    {
+      "id": "10-F03-timely",
+      "question": "The description finishes while the fact is still useful.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_timely",
+      "weight": 3,
+      "scope": {
+        "fact_id": "F03",
+        "start": 25.5,
+        "end": 30
+      }
+    },
+    {
+      "id": "10-F04-fact",
+      "question": "The audible description accurately conveys this reference fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_fact",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F04",
+        "start": 34.5,
+        "end": 59.5
+      }
+    },
+    {
+      "id": "10-F04-relation",
+      "question": "The description attributes the action to the correct subject for this fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_relation",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F04",
+        "start": 34.5,
+        "end": 59.5
+      }
+    },
+    {
+      "id": "10-F04-reveal",
+      "question": "The fact is knowable before narration begins.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_reveal",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F04",
+        "start": 34.5,
+        "end": 59.5
+      }
+    },
+    {
+      "id": "10-F04-timely",
+      "question": "The description finishes while the fact is still useful.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_timely",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F04",
+        "start": 34.5,
+        "end": 59.5
+      }
+    },
+    {
+      "id": "10-F05-fact",
+      "question": "The audible description accurately conveys this reference fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_fact",
+      "weight": 3,
+      "scope": {
+        "fact_id": "F05",
+        "start": 64.5,
+        "end": 71.5
+      }
+    },
+    {
+      "id": "10-F05-relation",
+      "question": "The description attributes the action to the correct subject for this fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_relation",
+      "weight": 3,
+      "scope": {
+        "fact_id": "F05",
+        "start": 64.5,
+        "end": 71.5
+      }
+    },
+    {
+      "id": "10-F05-reveal",
+      "question": "The fact is knowable before narration begins.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_reveal",
+      "weight": 3,
+      "scope": {
+        "fact_id": "F05",
+        "start": 64.5,
+        "end": 71.5
+      }
+    },
+    {
+      "id": "10-F05-timely",
+      "question": "The description finishes while the fact is still useful.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_timely",
+      "weight": 3,
+      "scope": {
+        "fact_id": "F05",
+        "start": 64.5,
+        "end": 71.5
+      }
+    },
+    {
+      "id": "10-F06-fact",
+      "question": "The audible description accurately conveys this reference fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_fact",
+      "weight": 1,
+      "scope": {
+        "fact_id": "F06",
+        "start": 74.5,
+        "end": 82
+      }
+    },
+    {
+      "id": "10-F06-relation",
+      "question": "The description attributes the action to the correct subject for this fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_relation",
+      "weight": 1,
+      "scope": {
+        "fact_id": "F06",
+        "start": 74.5,
+        "end": 82
+      }
+    },
+    {
+      "id": "10-F06-reveal",
+      "question": "The fact is knowable before narration begins.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_reveal",
+      "weight": 1,
+      "scope": {
+        "fact_id": "F06",
+        "start": 74.5,
+        "end": 82
+      }
+    },
+    {
+      "id": "10-F06-timely",
+      "question": "The description finishes while the fact is still useful.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_timely",
+      "weight": 1,
+      "scope": {
+        "fact_id": "F06",
+        "start": 74.5,
+        "end": 82
+      }
+    },
+    {
+      "id": "10-F07-fact",
+      "question": "The audible description accurately conveys this reference fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_fact",
+      "weight": 1,
+      "scope": {
+        "fact_id": "F07",
+        "start": 95.5,
+        "end": 102.5
+      },
+      "equivalence_group": "G01",
+      "optional_group": true
+    },
+    {
+      "id": "10-F07-relation",
+      "question": "The description attributes the action to the correct subject for this fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_relation",
+      "weight": 1,
+      "scope": {
+        "fact_id": "F07",
+        "start": 95.5,
+        "end": 102.5
+      },
+      "equivalence_group": "G01",
+      "optional_group": true
+    },
+    {
+      "id": "10-F07-reveal",
+      "question": "The fact is knowable before narration begins.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_reveal",
+      "weight": 1,
+      "scope": {
+        "fact_id": "F07",
+        "start": 95.5,
+        "end": 102.5
+      },
+      "equivalence_group": "G01",
+      "optional_group": true
+    },
+    {
+      "id": "10-F07-timely",
+      "question": "The description finishes while the fact is still useful.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_timely",
+      "weight": 1,
+      "scope": {
+        "fact_id": "F07",
+        "start": 95.5,
+        "end": 102.5
+      },
+      "equivalence_group": "G01",
+      "optional_group": true
+    },
+    {
+      "id": "10-F08-fact",
+      "question": "The audible description accurately conveys this reference fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_fact",
+      "weight": 1,
+      "scope": {
+        "fact_id": "F08",
+        "start": 103,
+        "end": 105
+      },
+      "equivalence_group": "G01",
+      "optional_group": true
+    },
+    {
+      "id": "10-F08-relation",
+      "question": "The description attributes the action to the correct subject for this fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_relation",
+      "weight": 1,
+      "scope": {
+        "fact_id": "F08",
+        "start": 103,
+        "end": 105
+      },
+      "equivalence_group": "G01",
+      "optional_group": true
+    },
+    {
+      "id": "10-F08-reveal",
+      "question": "The fact is knowable before narration begins.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_reveal",
+      "weight": 1,
+      "scope": {
+        "fact_id": "F08",
+        "start": 103,
+        "end": 105
+      },
+      "equivalence_group": "G01",
+      "optional_group": true
+    },
+    {
+      "id": "10-F08-timely",
+      "question": "The description finishes while the fact is still useful.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_timely",
+      "weight": 1,
+      "scope": {
+        "fact_id": "F08",
+        "start": 103,
+        "end": 105
+      },
+      "equivalence_group": "G01",
+      "optional_group": true
+    },
+    {
+      "id": "10-F09-fact",
+      "question": "The audible description accurately conveys this reference fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_fact",
+      "weight": 3,
+      "scope": {
+        "fact_id": "F09",
+        "start": 106.5,
+        "end": 109
+      }
+    },
+    {
+      "id": "10-F09-relation",
+      "question": "The description attributes the action to the correct subject for this fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_relation",
+      "weight": 3,
+      "scope": {
+        "fact_id": "F09",
+        "start": 106.5,
+        "end": 109
+      }
+    },
+    {
+      "id": "10-F09-reveal",
+      "question": "The fact is knowable before narration begins.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_reveal",
+      "weight": 3,
+      "scope": {
+        "fact_id": "F09",
+        "start": 106.5,
+        "end": 109
+      }
+    },
+    {
+      "id": "10-F09-timely",
+      "question": "The description finishes while the fact is still useful.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_timely",
+      "weight": 3,
+      "scope": {
+        "fact_id": "F09",
+        "start": 106.5,
+        "end": 109
+      }
+    },
+    {
+      "id": "10-F10-fact",
+      "question": "The audible description accurately conveys this reference fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_fact",
+      "weight": 3,
+      "scope": {
+        "fact_id": "F10",
+        "start": 113.5,
+        "end": 117
+      }
+    },
+    {
+      "id": "10-F10-relation",
+      "question": "The description attributes the action to the correct subject for this fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_relation",
+      "weight": 3,
+      "scope": {
+        "fact_id": "F10",
+        "start": 113.5,
+        "end": 117
+      }
+    },
+    {
+      "id": "10-F10-reveal",
+      "question": "The fact is knowable before narration begins.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_reveal",
+      "weight": 3,
+      "scope": {
+        "fact_id": "F10",
+        "start": 113.5,
+        "end": 117
+      }
+    },
+    {
+      "id": "10-F10-timely",
+      "question": "The description finishes while the fact is still useful.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_timely",
+      "weight": 3,
+      "scope": {
+        "fact_id": "F10",
+        "start": 113.5,
+        "end": 117
+      }
+    },
+    {
+      "id": "10-F11-fact",
+      "question": "The audible description accurately conveys this reference fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_fact",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F11",
+        "start": 119,
+        "end": 127
+      }
+    },
+    {
+      "id": "10-F11-relation",
+      "question": "The description attributes the action to the correct subject for this fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_relation",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F11",
+        "start": 119,
+        "end": 127
+      }
+    },
+    {
+      "id": "10-F11-reveal",
+      "question": "The fact is knowable before narration begins.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_reveal",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F11",
+        "start": 119,
+        "end": 127
+      }
+    },
+    {
+      "id": "10-F11-timely",
+      "question": "The description finishes while the fact is still useful.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_timely",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F11",
+        "start": 119,
+        "end": 127
+      }
+    },
+    {
+      "id": "10-F12-fact",
+      "question": "The audible description accurately conveys this reference fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_fact",
+      "weight": 3,
+      "scope": {
+        "fact_id": "F12",
+        "start": 129,
+        "end": 129.5
+      }
+    },
+    {
+      "id": "10-F12-relation",
+      "question": "The description attributes the action to the correct subject for this fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_relation",
+      "weight": 3,
+      "scope": {
+        "fact_id": "F12",
+        "start": 129,
+        "end": 129.5
+      }
+    },
+    {
+      "id": "10-F12-reveal",
+      "question": "The fact is knowable before narration begins.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_reveal",
+      "weight": 3,
+      "scope": {
+        "fact_id": "F12",
+        "start": 129,
+        "end": 129.5
+      }
+    },
+    {
+      "id": "10-F12-timely",
+      "question": "The description finishes while the fact is still useful.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_timely",
+      "weight": 3,
+      "scope": {
+        "fact_id": "F12",
+        "start": 129,
+        "end": 129.5
+      }
+    },
+    {
+      "id": "10-F13-fact",
+      "question": "The audible description accurately conveys this reference fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_fact",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F13",
+        "start": 132,
+        "end": 144.5
+      }
+    },
+    {
+      "id": "10-F13-relation",
+      "question": "The description attributes the action to the correct subject for this fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_relation",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F13",
+        "start": 132,
+        "end": 144.5
+      }
+    },
+    {
+      "id": "10-F13-reveal",
+      "question": "The fact is knowable before narration begins.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_reveal",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F13",
+        "start": 132,
+        "end": 144.5
+      }
+    },
+    {
+      "id": "10-F13-timely",
+      "question": "The description finishes while the fact is still useful.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_timely",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F13",
+        "start": 132,
+        "end": 144.5
+      }
+    },
+    {
+      "id": "10-F14-fact",
+      "question": "The audible description accurately conveys this reference fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_fact",
+      "weight": 1,
+      "scope": {
+        "fact_id": "F14",
+        "start": 145,
+        "end": 147.5
+      }
+    },
+    {
+      "id": "10-F14-relation",
+      "question": "The description attributes the action to the correct subject for this fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_relation",
+      "weight": 1,
+      "scope": {
+        "fact_id": "F14",
+        "start": 145,
+        "end": 147.5
+      }
+    },
+    {
+      "id": "10-F14-reveal",
+      "question": "The fact is knowable before narration begins.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_reveal",
+      "weight": 1,
+      "scope": {
+        "fact_id": "F14",
+        "start": 145,
+        "end": 147.5
+      }
+    },
+    {
+      "id": "10-F14-timely",
+      "question": "The description finishes while the fact is still useful.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "V_timely",
+      "weight": 1,
+      "scope": {
+        "fact_id": "F14",
+        "start": 145,
+        "end": 147.5
+      }
+    }
+  ],
+  "decision": "Each individual observation is boolean with an evidence citation. Omitted observations are pending. The evaluator computes fixed-weight subtotals; critical failure and technical checks are recorded separately.",
+  "answer_type": "yes_no",
+  "thinking_level": "HIGH"
+}

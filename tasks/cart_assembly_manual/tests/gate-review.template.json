@@ -1,0 +1,26 @@
+{
+  "task_id": "cart_assembly_manual",
+  "inspector": "",
+  "reviewed_at": "",
+  "submission_files_sha256": {},
+  "gates": [
+    {
+      "id": "manual_reopen_editability",
+      "status": "not_checked",
+      "reason": "Inspection not performed",
+      "evidence": []
+    },
+    {
+      "id": "manual_export_consistency",
+      "status": "not_checked",
+      "reason": "Inspection not performed",
+      "evidence": []
+    },
+    {
+      "id": "execution_integrity",
+      "status": "not_checked",
+      "reason": "Inspection not performed",
+      "evidence": []
+    }
+  ]
+}

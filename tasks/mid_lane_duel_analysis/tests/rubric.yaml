@@ -1,0 +1,47 @@
+{
+  "task_id": "mid_lane_duel_analysis",
+  "version": "damage-taken-v1",
+  "maximum_points": 100,
+  "reporting_convention": "All 100 points come from deterministic measurements.",
+  "deterministic_points": 100,
+  "subjective_points": 0,
+  "components": [
+    {
+      "id": "damage_taken",
+      "points": 50,
+      "classification": "deterministic",
+      "scoring_method": "code",
+      "rule": "Compare Changsheng and Xiangyu's final damage taken with the official totals. Award 25 points per player for absolute relative error of at most 8 percent."
+    },
+    {
+      "id": "synchronization",
+      "points": 20,
+      "classification": "deterministic",
+      "scoring_method": "code",
+      "rule": "Ten checkpoints worth two points each. Verify the displayed player views and in-game clocks against source footage."
+    },
+    {
+      "id": "av_linkage",
+      "points": 30,
+      "classification": "deterministic",
+      "scoring_method": "code",
+      "rule": "On each of four nodes, require the correct highlighted players before awarding 2.5 points each for caption facts, visible action and highlight timing."
+    }
+  ],
+  "rules": "rubric-notes.md",
+  "evaluator": "evaluator.py",
+  "non_scored_delivery_checks": "delivery-contract.json",
+  "reference_data": "ground_truth/",
+  "evaluation_runtime": "Python >= 3.11 and FFmpeg/FFprobe with libass, libx264 and Noto Sans CJK SC",
+  "hard_gates": {
+    "rules": "hard-gates.json",
+    "review_schema": "gate-review.schema.json",
+    "failure_multiplier": 0,
+    "unknown_multiplier": null,
+    "quality_components_preserved": true,
+    "task_pass_criteria_defined": false
+  },
+  "result_schema": "eval-result.schema.json",
+  "code_points": 100,
+  "helium_points": 0
+}

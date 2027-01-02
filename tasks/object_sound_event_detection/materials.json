@@ -1,0 +1,137 @@
+{
+  "task_id": "object_sound_event_detection",
+  "noncommercial": true,
+  "mount_path": "/workspace/materials",
+  "files": [
+    {
+      "path": "format.md",
+      "bytes": 1043,
+      "sha256": "53b1b1e0b7e5e4d70ef12a96298d2707c4bc7f7e0e6946e7957a643eb7b4eab9",
+      "source": "repository"
+    },
+    {
+      "path": "input/A/audio.wav",
+      "source": "authorized-cache",
+      "sha256": "bf8fb8b873789dbda1e73e1adac8615a958dc389b62441cf8c04d077c93f37d8",
+      "bytes": 18466662
+    },
+    {
+      "path": "input/A/scene.mp4",
+      "source": "authorized-cache",
+      "sha256": "dd01e70f38edfc88bffcd83c9834aa2608d313dd5431ba66c08e45e16493d795",
+      "bytes": 18003780
+    },
+    {
+      "path": "input/A/targets/Q1/reference.png",
+      "source": "authorized-cache",
+      "sha256": "d7ad7fd300271e2524edf3898d2436980843a67528a318ae36f27e4c57d041d3",
+      "bytes": 846502,
+      "recover_from_frame": {
+        "seconds": 36,
+        "rgb24_sha256": "92fa3f57431df9ab7f6de72e750b1b727407ff1de2e1bc08913c452b59666cff"
+      }
+    },
+    {
+      "path": "input/A/targets/Q1/target.json",
+      "source": "authorized-cache",
+      "sha256": "63ae93a7e63414d0ceaabe27df06bf524916e43ad44971ee5fc25926ecfaca94",
+      "bytes": 328
+    },
+    {
+      "path": "input/A/targets/Q1/target.png",
+      "source": "authorized-cache",
+      "sha256": "2862b8a2c9082b85b0c9020ec680326d45c35e06e503f31ec1af8bbbf6015a57",
+      "bytes": 550946
+    },
+    {
+      "path": "input/A/targets/Q2/reference.png",
+      "source": "authorized-cache",
+      "sha256": "d7ad7fd300271e2524edf3898d2436980843a67528a318ae36f27e4c57d041d3",
+      "bytes": 846502,
+      "recover_from_frame": {
+        "seconds": 36,
+        "rgb24_sha256": "92fa3f57431df9ab7f6de72e750b1b727407ff1de2e1bc08913c452b59666cff"
+      }
+    },
+    {
+      "path": "input/A/targets/Q2/target.json",
+      "source": "authorized-cache",
+      "sha256": "2349f23866947a6312faaffdc02aa565f9cc97735c30753e2f3d4c936b41b150",
+      "bytes": 334
+    },
+    {
+      "path": "input/A/targets/Q2/target.png",
+      "source": "authorized-cache",
+      "sha256": "098d16beb37290e689f13048402a977346cd0570eee7a67d6ed839c2e4e29c0d",
+      "bytes": 550695
+    },
+    {
+      "path": "input/B/audio.wav",
+      "source": "authorized-cache",
+      "sha256": "0da0caa0213f24ebf411fbb0540c95cb6ead6aa862ac1bf23cbf02096f1e5ad4",
+      "bytes": 8732262
+    },
+    {
+      "path": "input/B/scene.mp4",
+      "source": "authorized-cache",
+      "sha256": "71de2f2cbed9c294bd032efb4e8a8bb34037da9c0694ddd7fd77c172626e163c",
+      "bytes": 10067136
+    },
+    {
+      "path": "input/B/targets/Q1/reference.png",
+      "source": "authorized-cache",
+      "sha256": "4f0b43d81bf4bfaa975bd1fcb00ccdf84a6ce2345d8d35448f6cb81815a0865c",
+      "bytes": 624434,
+      "recover_from_frame": {
+        "seconds": 9,
+        "rgb24_sha256": "d69173655ac3b91e6206bf47f0e2f592f55599733e38cb51f44bab5c6e456f4b"
+      }
+    },
+    {
+      "path": "input/B/targets/Q1/target.json",
+      "source": "authorized-cache",
+      "sha256": "dab27f358b9af840209f1e674e64d4c304eeb201befa2773e8f188d284e84b7c",
+      "bytes": 312
+    },
+    {
+      "path": "input/B/targets/Q1/target.png",
+      "source": "authorized-cache",
+      "sha256": "00c4602cf6bba8917c77590bd78cc615ead3fc30865fcb77f15f6abc47a7d31d",
+      "bytes": 414848
+    },
+    {
+      "path": "input/B/targets/Q2/reference.png",
+      "source": "authorized-cache",
+      "sha256": "4f0b43d81bf4bfaa975bd1fcb00ccdf84a6ce2345d8d35448f6cb81815a0865c",
+      "bytes": 624434,
+      "recover_from_frame": {
+        "seconds": 9,
+        "rgb24_sha256": "d69173655ac3b91e6206bf47f0e2f592f55599733e38cb51f44bab5c6e456f4b"
+      }
+    },
+    {
+      "path": "input/B/targets/Q2/target.json",
+      "source": "authorized-cache",
+      "sha256": "6587084b43ec0cbe84e19346a7088b7a3e456ef8e90fbc54cdb9c740135f7082",
+      "bytes": 351
+    },
+    {
+      "path": "input/B/targets/Q2/target.png",
+      "source": "authorized-cache",
+      "sha256": "6bab68ff64e77f9ca21d014394be73b1ac774a7ddbcbbf4fe9a0068b79e03e46",
+      "bytes": 413498
+    },
+    {
+      "path": "schemas/events.schema.json",
+      "bytes": 890,
+      "sha256": "0267025b66562ab4ee361d975649dcb5940261f6624a72404cd364ce5f02e4a6",
+      "source": "repository"
+    }
+  ],
+  "evaluation_prerequisites": [
+    "For every public and holdout query, stage scene.mp4, audio.wav, target.json, the image named by target.json.marked_image, and the image named by target.json.reference_image before running any detector or computing a score.",
+    "Preflight the complete query set in one pass. If any required source or image is missing or fails its registered checksum, report pending/unscored and run no detector; never treat infrastructure incompleteness as a model failure."
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

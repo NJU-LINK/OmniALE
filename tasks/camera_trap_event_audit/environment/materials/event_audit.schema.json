@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Event ledger",
+  "type": "array",
+  "items": { "$ref": "#/$defs/event" },
+  "$defs": {
+    "clipId": { "type": "string", "pattern": "\\.mp4$" },
+    "byTaxon": {
+      "type": "object",
+      "propertyNames": { "enum": ["deer", "fox", "wolf", "hare"] }
+    },
+    "counts": {
+      "$ref": "#/$defs/byTaxon",
+      "additionalProperties": { "type": "integer", "minimum": 1 }
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["event_id", "individual_counts", "individual_clip_groups", "observations", "clip_observations"],
+      "properties": {
+        "event_id": { "type": "string" },
+        "individual_counts": { "$ref": "#/$defs/counts" },
+        "individual_clip_groups": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/byTaxon",
+            "additionalProperties": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": { "$ref": "#/$defs/clipId" }
+              }
+            }
+          }
+        },
+        "observations": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "enum": ["deer_bellow", "water_pawing"] }
+        },
+        "clip_observations": { "type": "array", "items": { "$ref": "#/$defs/clip" } }
+      }
+    },
+    "clip": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["clip_id", "peak_counts", "visible_spans", "bellowing_taxa"],
+      "properties": {
+        "clip_id": { "$ref": "#/$defs/clipId" },
+        "peak_counts": { "$ref": "#/$defs/counts" },
+        "visible_spans": {
+          "$ref": "#/$defs/byTaxon",
+          "additionalProperties": { "type": "array", "items": { "$ref": "#/$defs/sighting" } }
+        },
+        "bellowing_taxa": { "enum": [[], ["deer"]] }
+      }
+    },
+    "sighting": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["first_sec", "last_sec"],
+      "properties": {
+        "first_sec": { "type": "number", "minimum": 0 },
+        "last_sec": { "type": "number", "minimum": 0 }
+      }
+    }
+  }
+}

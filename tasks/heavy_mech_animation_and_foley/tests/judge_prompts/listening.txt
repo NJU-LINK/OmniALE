@@ -1,0 +1,4 @@
+Listen to this short audio clip and select the single option that best matches what you hear. Return JSON only.
+{options}
+
+Response format: {"choice":"A"}

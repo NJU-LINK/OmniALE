@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "files": [
+    "tests/evaluator_impl.py",
+    "tests/ground_truth/candidate_prelabel.json",
+    "tests/ground_truth/checklist_fp.json",
+    "tests/ground_truth/checklist_if.json",
+    "tests/ground_truth/goals.json",
+    "tests/ground_truth/source_media.json",
+    "tests/ground_truth/task.json",
+    "tests/judge_prompts/checklist.json",
+    "tests/rubric.yaml",
+    "tests/replay_binding.py"
+  ]
+}

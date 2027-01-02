@@ -1,0 +1,98 @@
+{
+  "task_id": "spatial_audio_forensics",
+  "stage_one": {
+    "mounts": [
+      {
+        "source": "instruction.md",
+        "target": "/workspace/instruction.md",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/ENVIRONMENT.md",
+        "target": "/workspace/ENVIRONMENT.md",
+        "mode": "ro"
+      },
+      {
+        "source": "run:models",
+        "target": "/models",
+        "mode": "ro"
+      },
+      {
+        "source": "run:scratch",
+        "target": "/workspace/work",
+        "mode": "rw"
+      },
+      {
+        "source": "run:submission",
+        "target": "/workspace/output",
+        "mode": "rw"
+      },
+      {
+        "source": "environment/materials/INPUT_CONVENTIONS.md",
+        "target": "/workspace/materials/INPUT_CONVENTIONS.md",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/coverage_manifest.json",
+        "target": "/workspace/materials/coverage_manifest.json",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/evidence_manifest.template.json",
+        "target": "/workspace/materials/evidence_manifest.template.json",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/findings.schema.json",
+        "target": "/workspace/materials/findings.schema.json",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/findings.template.json",
+        "target": "/workspace/materials/findings.template.json",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/incident.mp4",
+        "target": "/workspace/materials/incident.mp4",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/render_report.py",
+        "target": "/workspace/materials/render_report.py",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/MATERIALS.md",
+        "target": "/workspace/materials/MATERIALS.md",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/evidence_manifest.schema.json",
+        "target": "/workspace/materials/evidence_manifest.schema.json",
+        "mode": "ro"
+      }
+    ],
+    "material_files": [
+      "INPUT_CONVENTIONS.md",
+      "coverage_manifest.json",
+      "evidence_manifest.template.json",
+      "findings.schema.json",
+      "findings.template.json",
+      "incident.mp4",
+      "render_report.py",
+      "MATERIALS.md",
+      "evidence_manifest.schema.json"
+    ],
+    "preflight_required": true,
+    "setup_command": "python3 environment/support/verify_materials.py --probe"
+  },
+  "private_directories": [
+    "environment/support",
+    "licenses",
+    "public_release",
+    "tests",
+    "solution",
+    "review_web"
+  ]
+}

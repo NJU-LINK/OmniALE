@@ -1,0 +1,138 @@
+{
+  "version": "2.0-hard",
+  "duration": 720,
+  "challenges": [
+    {
+      "id": "C01",
+      "source_ids": [
+        "S004",
+        "S005",
+        "S008",
+        "S009"
+      ],
+      "requirement": "Distinguish the flowering cycle from years spent waiting. Preserve the flowering duration and what followed.",
+      "minimum_evidence_intervals": 2
+    },
+    {
+      "id": "C02",
+      "source_ids": [
+        "S012",
+        "S013",
+        "S014"
+      ],
+      "requirement": "Preserve the identities of the two speakers and the repeated responses after the scene transition.",
+      "minimum_evidence_intervals": 1
+    },
+    {
+      "id": "C03",
+      "source_ids": [
+        "S016",
+        "S019",
+        "S023"
+      ],
+      "requirement": "Verify the greeting's addressee, the person seen in the dream and the speaker and tone of the rejected bathing proposal.",
+      "minimum_evidence_intervals": 2
+    },
+    {
+      "id": "C04",
+      "source_ids": [
+        "S024",
+        "S025",
+        "S026",
+        "S027",
+        "S028"
+      ],
+      "requirement": "Preserve the causal chain and negative scope involving the son's absence, the offer to intervene and the future condition.",
+      "minimum_evidence_intervals": 2
+    },
+    {
+      "id": "C05",
+      "source_ids": [
+        "S031",
+        "S032",
+        "S033",
+        "S034",
+        "S035"
+      ],
+      "requirement": "Distinguish the sleep and parent questions, counterquestion, judgment and responses.",
+      "minimum_evidence_intervals": 2
+    },
+    {
+      "id": "C06",
+      "source_ids": [
+        "S042",
+        "S043",
+        "S044",
+        "S046"
+      ],
+      "requirement": "Distinguish the question about an object from a comment about its smell, the form of address and the later reference to smell.",
+      "minimum_evidence_intervals": 2
+    },
+    {
+      "id": "C07",
+      "source_ids": [
+        "S050",
+        "S051",
+        "S052",
+        "S053",
+        "S054"
+      ],
+      "requirement": "Preserve how different speakers address and refer to Harald and the attitude expressed.",
+      "minimum_evidence_intervals": 2
+    },
+    {
+      "id": "C08",
+      "source_ids": [
+        "S055",
+        "S056"
+      ],
+      "requirement": "Retain growth time, the body-part comparison and conditions for growth at night. Verify intelligibility in the mobile mix.",
+      "minimum_evidence_intervals": 2
+    }
+  ],
+  "audio_contract": {
+    "sample_rate": 48000,
+    "stereo_tracks": [
+      "mix.wav",
+      "effects_track.wav",
+      "all speaker wav files"
+    ],
+    "mono_tracks": [
+      "mobile_mix.wav"
+    ],
+    "duration_tolerance_seconds": 0.08,
+    "effects_gain_db_range": [
+      -12,
+      0
+    ],
+    "effects_formula": "effects_track = input/music_effects.wav * 10 ** (effects_gain_db / 20); no shifting, ducking, EQ, splicing, time stretching, or replacement",
+    "mix_formula": "mix.wav = effects_track.wav + sum(all final-gain speaker tracks); no post-sum processing",
+    "maximum_relative_waveform_error": 0.02,
+    "cinema_integrated_lufs": [
+      -17,
+      -15
+    ],
+    "cinema_true_peak_max_dbtp": -1,
+    "mobile_integrated_lufs": [
+      -19,
+      -17
+    ],
+    "mobile_true_peak_max_dbtp": -2,
+    "mobile_formula": "0.5*(mix.left+mix.right), followed only by declared global gain and peak limiter; no content edits",
+    "mobile_ffmpeg_filter": "pan=mono|c0=0.5*c0+0.5*c1,volume={gain_db}dB,alimiter=limit=0.7943282347:attack=5:release=50:level=0:latency=1"
+  },
+  "subtitle_contract": {
+    "max_lines_per_language": 2,
+    "zh_max_chars_per_line": 18,
+    "max_zh_chars_per_second": 10,
+    "regular_min_duration": 0.4,
+    "max_duration": 7,
+    "screen_text_may_overlap_speech": true,
+    "note": "Unicode non-whitespace code points; punctuation counts; speech cues must intersect corresponding plan event. Very short original interjections may last 0.2-0.4 s if source duration is similarly short and documented.",
+    "burn_in_required": true,
+    "burn_in_region": "bottom 32 percent of frame; both ZH and SV visible",
+    "sv_max_chars_per_line": 42
+  },
+  "reference_policy": "S001–S062 mark separate occurrences. Use their coarse times for search only. Split different speakers at the same ID. Attribute nonverbal and background sounds to the actual source.",
+  "minimum_roles": 4
+}

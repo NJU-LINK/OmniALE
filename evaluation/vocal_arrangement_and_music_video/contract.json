@@ -1,0 +1,70 @@
+{
+  "task_id": "vocal_arrangement_and_music_video",
+  "delivery": {
+    "required": [
+      "accompaniment.wav",
+      "mix.wav",
+      "mv.mp4",
+      "arrangement_notes.json",
+      "project/",
+      "README.md"
+    ],
+    "mode": "composition",
+    "media": {
+      "accompaniment.wav": {
+        "audio": {
+          "channels": 2,
+          "sample_rate": "48000"
+        },
+        "seconds": [
+          89.85,
+          90.15
+        ]
+      },
+      "mix.wav": {
+        "audio": {
+          "channels": 2,
+          "sample_rate": "48000"
+        },
+        "seconds": [
+          89.85,
+          90.15
+        ]
+      },
+      "mv.mp4": {
+        "video": {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "channels": 2,
+          "sample_rate": "48000"
+        },
+        "seconds": [
+          89.75,
+          90.25
+        ]
+      }
+    },
+    "json_keys": {
+      "arrangement_notes.json": [
+        "key",
+        "bpm",
+        "sections",
+        "instruments"
+      ]
+    }
+  },
+  "evaluation": {
+    "rubric_version": "code2av-v3-natural80-gemini4-bin16",
+    "pass_rate_reported": false,
+    "layer0_hard_gate": "L1 硬门控：FFprobe 格式/时长（90±0.25s）、零干声泄漏、零外部图片/生成媒体（copy_ref=0.0）",
+    "objective_share": "80%",
+    "judge_share": "20%",
+    "judge_protocol": "16 项 Yes/No 原子检查（1.25 分/项，gemini-helium thinkingLevel=HIGH）",
+    "benchmark_alignment": "MIR 节拍/和声（madmom/Krumhansl）+ CLAP APA + AudioBox + 音画节拍同步与结构评估（客观 80 + 视听二值核查 20）"
+  }
+}

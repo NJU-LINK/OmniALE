@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "freeze_id": "dual_mix_mandarin_dubbing-v1.0",
+  "task_id": "dual_mix_mandarin_dubbing",
+  "revision": "v1-dub16-fidelity-v1",
+  "status": "reviewed",
+  "files": [
+    {
+      "path": "tests/ground_truth/dialogue.reviewed.json",
+      "bytes": 43387,
+      "sha256": "5b1a69e980ed1c4072e0404ce34f068336b64a146fb1d221908544318775f7ed"
+    },
+    {
+      "path": "tests/ground_truth/dialogue_slot_map.json",
+      "bytes": 21445,
+      "sha256": "ae38c334d82cae3ec78f93f3207fd0170b37fa9e4714980218df7d9b2059e347"
+    },
+    {
+      "path": "tests/ground_truth/voice_fidelity_references.json",
+      "bytes": 2961,
+      "sha256": "bcef459377e344eadf45cbb95bffb15dd8b3ebb509746f29a6dc2da2517ef4fa"
+    },
+    {
+      "path": "tests/ground_truth/voice_fidelity_review_receipt.json",
+      "bytes": 4619,
+      "sha256": "e126fd179a859f653dd575279465165b8a7de61aa20896a4acc568d653110614"
+    }
+  ]
+}

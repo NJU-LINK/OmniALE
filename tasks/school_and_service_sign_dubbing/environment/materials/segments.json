@@ -1,0 +1,187 @@
+{
+  "fps": 30,
+  "sample_rate": 48000,
+  "frame_count": 6056,
+  "segments": [
+    {
+      "id": "S01",
+      "start_frame": 0,
+      "end_frame": 305,
+      "sign_start_frame": 91,
+      "sign_end_frame": 295,
+      "reply_start_frame": 91,
+      "reply_end_frame": 295
+    },
+    {
+      "id": "S02",
+      "start_frame": 305,
+      "end_frame": 626,
+      "sign_start_frame": 400,
+      "sign_end_frame": 616,
+      "reply_start_frame": 400,
+      "reply_end_frame": 616
+    },
+    {
+      "id": "S03",
+      "start_frame": 626,
+      "end_frame": 944,
+      "sign_start_frame": 730,
+      "sign_end_frame": 934,
+      "reply_start_frame": 730,
+      "reply_end_frame": 934
+    },
+    {
+      "id": "S04",
+      "start_frame": 944,
+      "end_frame": 1281,
+      "sign_start_frame": 1045,
+      "sign_end_frame": 1271,
+      "reply_start_frame": 1045,
+      "reply_end_frame": 1271
+    },
+    {
+      "id": "S05",
+      "start_frame": 1281,
+      "end_frame": 1529,
+      "sign_start_frame": 1361,
+      "sign_end_frame": 1519,
+      "reply_start_frame": 1361,
+      "reply_end_frame": 1519
+    },
+    {
+      "id": "S06",
+      "start_frame": 1529,
+      "end_frame": 1835,
+      "sign_start_frame": 1640,
+      "sign_end_frame": 1825,
+      "reply_start_frame": 1640,
+      "reply_end_frame": 1825
+    },
+    {
+      "id": "S07",
+      "start_frame": 1835,
+      "end_frame": 2114,
+      "sign_start_frame": 1927,
+      "sign_end_frame": 2104,
+      "reply_start_frame": 1927,
+      "reply_end_frame": 2104
+    },
+    {
+      "id": "S08",
+      "start_frame": 2114,
+      "end_frame": 2384,
+      "sign_start_frame": 2196,
+      "sign_end_frame": 2374,
+      "reply_start_frame": 2196,
+      "reply_end_frame": 2374
+    },
+    {
+      "id": "S09",
+      "start_frame": 2384,
+      "end_frame": 2739,
+      "sign_start_frame": 2485,
+      "sign_end_frame": 2729,
+      "reply_start_frame": 2485,
+      "reply_end_frame": 2729
+    },
+    {
+      "id": "S10",
+      "start_frame": 2739,
+      "end_frame": 3048,
+      "sign_start_frame": 2829,
+      "sign_end_frame": 3038,
+      "reply_start_frame": 2829,
+      "reply_end_frame": 3038
+    },
+    {
+      "id": "S11",
+      "start_frame": 3048,
+      "end_frame": 3330,
+      "sign_start_frame": 3125,
+      "sign_end_frame": 3320,
+      "reply_start_frame": 3125,
+      "reply_end_frame": 3320
+    },
+    {
+      "id": "S12",
+      "start_frame": 3330,
+      "end_frame": 3573,
+      "sign_start_frame": 3431,
+      "sign_end_frame": 3563,
+      "reply_start_frame": 3431,
+      "reply_end_frame": 3563
+    },
+    {
+      "id": "S13",
+      "start_frame": 3573,
+      "end_frame": 3869,
+      "sign_start_frame": 3677,
+      "sign_end_frame": 3859,
+      "reply_start_frame": 3677,
+      "reply_end_frame": 3859
+    },
+    {
+      "id": "S14",
+      "start_frame": 3869,
+      "end_frame": 4177,
+      "sign_start_frame": 3962,
+      "sign_end_frame": 4167,
+      "reply_start_frame": 3962,
+      "reply_end_frame": 4167
+    },
+    {
+      "id": "S15",
+      "start_frame": 4177,
+      "end_frame": 4485,
+      "sign_start_frame": 4267,
+      "sign_end_frame": 4475,
+      "reply_start_frame": 4267,
+      "reply_end_frame": 4475
+    },
+    {
+      "id": "S16",
+      "start_frame": 4485,
+      "end_frame": 4819,
+      "sign_start_frame": 4589,
+      "sign_end_frame": 4809,
+      "reply_start_frame": 4589,
+      "reply_end_frame": 4809
+    },
+    {
+      "id": "S17",
+      "start_frame": 4819,
+      "end_frame": 5194,
+      "sign_start_frame": 4932,
+      "sign_end_frame": 5184,
+      "reply_start_frame": 4932,
+      "reply_end_frame": 5184
+    },
+    {
+      "id": "S18",
+      "start_frame": 5194,
+      "end_frame": 5509,
+      "sign_start_frame": 5282,
+      "sign_end_frame": 5499,
+      "reply_start_frame": 5282,
+      "reply_end_frame": 5499
+    },
+    {
+      "id": "S19",
+      "start_frame": 5509,
+      "end_frame": 5775,
+      "sign_start_frame": 5615,
+      "sign_end_frame": 5765,
+      "reply_start_frame": 5615,
+      "reply_end_frame": 5765
+    },
+    {
+      "id": "S20",
+      "start_frame": 5775,
+      "end_frame": 6056,
+      "sign_start_frame": 5864,
+      "sign_end_frame": 6046,
+      "reply_start_frame": 5864,
+      "reply_end_frame": 6046
+    }
+  ]
+}

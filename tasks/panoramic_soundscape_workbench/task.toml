@@ -1,0 +1,17 @@
+task_id = "panoramic_soundscape_workbench"
+domain = "audio_post_and_sound_engineering"
+source_license = "MIT"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = true
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Panoramic Spatial Soundscape Browser Workbench and Event Tracking"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Detect overlapping acoustic events and decode 4-channel FOA audio interactively by yaw."
+visual_necessity = "Track anonymous performers across 360 panorama and verify azimuth/elevation projection."
+
+[pass_criteria]
+summary = "Deliver responsive FOA panorama workbench loading dynamic events.json and reviews.json via fetch."
+rationale = "A professional reviewer needs an accurate and independently verifiable delivery."

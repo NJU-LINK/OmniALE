@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "task_id": "listening_and_score_study_guide",
+  "status": "scoring",
+  "rubric_version": "listening_and_score_study_guide-v1.0",
+  "layer_0": {
+    "checks": [
+      "answers.json",
+      "evidence.json",
+      "site/index.html",
+      "README.md"
+    ],
+    "case_specific": "Check local audio playback and portability of the site separately. Match official answers by question ID. Require visible content and real local playback on at least one viewport. Record partial failures separately."
+  },
+  "delivery": {
+    "required": [
+      "answers.json",
+      "evidence.json",
+      "site/index.html",
+      "README.md"
+    ],
+    "mode": "generic",
+    "json_keys": {
+      "answers.json": [
+        "case_id",
+        "answers"
+      ],
+      "evidence.json": [
+        "case_id",
+        "items"
+      ]
+    },
+    "media": {},
+    "answer_template": "templates/answers.json"
+  },
+  "metrics": {
+    "deterministic_points": 100,
+    "judge_dependent_points": 0,
+    "objective": {
+      "official_knowledge": 100
+    },
+    "checklist": {},
+    "objective_points": 100,
+    "objective_definition": "Fixed references and weights. Semantic equivalence can only recover an existing checkpoint. The legacy deterministic_points field reports objective points for compatibility.",
+    "semantic_scope": [
+      "Q06"
+    ]
+  },
+  "pass_criteria": {
+    "status": "score_only",
+    "summary": "All required gates and case-specific evidence checks must pass. Check local audio playback and portability of the site separately. Match official answers by question ID.",
+    "rationale": "A complete submission is required to assess task quality. The score is reported without a separate pass threshold.",
+    "frozen_before_eval": false
+  },
+  "verifier": {
+    "requires": [
+      "website-gate.json",
+      "submission-sha256.json"
+    ],
+    "score_field": "score",
+    "steps": [
+      {
+        "argv": [
+          "node",
+          "{tests}/tools/score_expert_music.mjs",
+          "{tests}/tools",
+          "{submission}/answers.json"
+        ],
+        "report": "scoring.json",
+        "stdout": true
+      }
+    ],
+    "env": {
+      "OMNIALE_ANSWER_KEY": "{reference}/answer-key.json"
+    },
+    "gate_file": "website-gate.json",
+    "packaged_requires": [
+      "answer-key.json"
+    ],
+    "prepare": "website",
+    "default_materials": "materials",
+    "semantic_equivalence": true
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "task_id": "concert_four_stem_separation",
+  "upstream_id": "335fbaed-58c2-4feb-b425-3f3a6cb88a19",
+  "origin_urls": [
+    "https://www.yiny.org/videos/watch/335fbaed-58c2-4feb-b425-3f3a6cb88a19",
+    "https://www.yiny.org/api/v1/videos/335fbaed-58c2-4feb-b425-3f3a6cb88a19"
+  ],
+  "file_url": "https://www.yiny.org/static/streaming-playlists/hls/335fbaed-58c2-4feb-b425-3f3a6cb88a19/67f5bb69-6f26-464b-a24f-04fec5b80548-720-fragmented.mp4",
+  "source_sha256": "10cd107f9225fbcda6ef477a383862c7725c46fbb64a7ac0126eaeaa03274335",
+  "input_sha256": "1c9c6037079dd9cc6c4565e8fc599264671bdbaf794bb0b9acbbea7c3010e3cc",
+  "prepared_inputs": "organizer/materials.lock.json",
+  "source_download_by_model": false,
+  "licence": {
+    "id": 2,
+    "label": "Attribution - Share Alike"
+  },
+  "clip_seconds": [
+    121,
+    151
+  ],
+  "ffmpeg": "ffmpeg version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2000-2021 the FFmpeg developers"
+}

@@ -1,0 +1,225 @@
+{
+  "status": "reviewed",
+  "task_id": "swedish_film_localization",
+  "required_outputs": [
+    "dub_zh.mp4",
+    "mix.wav",
+    "subtitles_zh.srt",
+    "subtitles_sv.srt",
+    "bilingual.ass",
+    "speakers.json",
+    "translation_plan.json",
+    "rebuild.json",
+    "README.md",
+    "effects_track.wav",
+    "mobile_mix.wav",
+    "mix_config.json",
+    "continuity_ledger.json",
+    "transcript_sv.txt",
+    "transcript_zh.txt",
+    "source_events.json",
+    "voice_provenance.json"
+  ],
+  "known_false_penalties": "English translations are for semantic checks only. WER can penalize conversational variants, and Demucs backing tracks may retain source speech. A Swedish speaker must settle disputed words and roles. Use clean dubbing controls to calibrate voice identity, backing residue and leakage.",
+  "score_weights_frozen": true,
+  "calibration": [
+    "reference",
+    "shifted_or_incomplete",
+    "single_modality_or_empty",
+    "human_judge_agreement_if_used"
+  ],
+  "case_number": "18",
+  "admission_state": "reviewed",
+  "version": "dub16-fidelity-v1",
+  "media_contracts": {
+    "dub_zh.mp4": {
+      "duration": 720,
+      "audio": true,
+      "tolerance": 0.2
+    }
+  },
+  "layers": {
+    "L0": {
+      "required_files": [
+        "dub_zh.mp4",
+        "mix.wav",
+        "subtitles_zh.srt",
+        "subtitles_sv.srt",
+        "bilingual.ass",
+        "speakers.json",
+        "translation_plan.json",
+        "rebuild.json",
+        "README.md",
+        "effects_track.wav",
+        "mobile_mix.wav",
+        "mix_config.json",
+        "continuity_ledger.json",
+        "transcript_sv.txt",
+        "transcript_zh.txt",
+        "source_events.json",
+        "voice_provenance.json"
+      ],
+      "published_media_contract": {
+        "dub_zh.mp4": {
+          "duration": 720,
+          "audio": true,
+          "tolerance": 0.2
+        }
+      },
+      "release_streams": [
+        "visible cinema picture",
+        "non-silent cinema soundtrack"
+      ]
+    },
+    "L1": {
+      "target": "CAM++ dubbed voice consistency and distinction, cross-language speaker similarity against Swedish source dialogue, and ten technical measurement groups.",
+      "source": "tests/judge_prompts/voice_policy.json"
+    },
+    "L2": {
+      "judge_protocol": "One verdict per checklist item or registered evidence window, with cited audiovisual evidence. The host verifies complete evidence and computes the final score automatically.",
+      "model_version": "gemini-helium",
+      "answer_type": "yes_no",
+      "checklist_path": "tests/judge_prompts/checklist.json",
+      "item_count": 168,
+      "scored_perceptual_count": 156,
+      "technical_receipt_review_count": 10,
+      "critical_count": 2,
+      "votes": 1,
+      "thinking_level": "HIGH"
+    }
+  },
+  "remaining_evidence": [
+    "The source language and imperfect effects bed require independent translation and listening review.",
+    "Independent audiovisual review with bound observations",
+    "Reference, degraded and single-modality calibration in the formal runtime",
+    "A/B threshold sign-off",
+    "Independently reviewed same-film Swedish voice references for the fixed source-role roster."
+  ],
+  "implementation_status": "Independent review receipts exist for the source windows. The source review does not certify formal calibration or an A/B threshold. Offline rebuild counts toward required_and_decodable.",
+  "binary_review_version": "dub16-final-v1",
+  "binary_checklist_path": "tests/judge_prompts/checklist.json",
+  "binary_score_binding": "Evidence per checklist item and host-owned CAM++ and measured technical gates. The evaluator derives the total.",
+  "scoring": {
+    "weights": {
+      "planned": 15,
+      "actual": 15,
+      "voice": 25,
+      "performance": 25,
+      "mix": 10,
+      "technical": 10
+    },
+    "scored_items_by_group": {
+      "planned": 62,
+      "actual": 62,
+      "performance": 16,
+      "mix": 16,
+      "technical": 10
+    },
+    "source_events": 62,
+    "precision_groups": 16,
+    "technical_groups": {
+      "required_and_decodable": [
+        "required_files",
+        "v3_required_files",
+        "decodable_files",
+        "real_av_output",
+        "offline_rebuild"
+      ],
+      "picture": [
+        "video_format",
+        "source_frame_sequence"
+      ],
+      "timeline": [
+        "duration"
+      ],
+      "subtitle_file_consistency": [
+        "cue_bounds_bilingual.ass",
+        "bilingual_format_equivalence",
+        "plan_subtitle_text",
+        "subtitle_layout"
+      ],
+      "effect_track_integrity": [
+        "effects_source"
+      ],
+      "stem_sum_and_output": [
+        "mix_stem_sum",
+        "mix_matches_video",
+        "cinema_stereo_mix_matches_video"
+      ],
+      "mobile_derivation": [
+        "mobile_derivation"
+      ],
+      "mobile_loudness": [
+        "mobile_loudness"
+      ],
+      "cinema_loudness": [
+        "cinema_true_peak",
+        "cinema_integrated_loudness",
+        "mix_true_peak",
+        "mix_integrated_loudness"
+      ],
+      "event_and_role_track_structure": [
+        "source_event_accounting",
+        "speaker_inventory",
+        "role_tracks",
+        "role_voice_inside_plan"
+      ]
+    },
+    "score_formula": "planned + actual + 15*(consistency/6)*(distinction/4) + 10*voice_fidelity + performance + mix + technical",
+    "unresolved_credit": "Every checklist observation requires an explicit Boolean decision. A missing verdict never receives midpoint credit.",
+    "missing_voice_measurement": "Use the lower endpoint of each valid consistency and distinction interval. Missing CAM++ data or a failed judge request does not earn credit.",
+    "certification_inputs": {
+      "judge_prompts/checklist.json": "4a7344fb531b0182d0a7d1f90303c91fd533ef3ce16018f76da9fb6d575fe007",
+      "judge_prompts/precision_groups.json": "97e9ef91129ec08a8877c373a0d2aef79760288e75c1cd7345e981105c7af7f2",
+      "judge_prompts/voice_policy.json": "b426fe740cef166c5f089b361ef455b932ca40f33934cbf9c5976a1d43dc1c79",
+      "dub16_scoring.py": "7f1aeb4a04c6035149d41df46a233d745cdea2327e37fd8905092c2c71820bfc",
+      "measure_voice_fidelity.py": "d49c4a36a047a035ca9700e920b23c14209481685362946dbb6500c173506e85"
+    },
+    "voice_fidelity": {
+      "continuity_points": 15,
+      "points": 10,
+      "model": "iic/speech_campplus_sv_zh_en_16k-common_advanced",
+      "model_sha256": "92f29b94e6948786a26778c9e302525d185bb08c8b9f5252ed98776902840199",
+      "source_sha256": "3eae32619d60d5217173171d75459e48591e0caed73af9e5d6118147296c83b3",
+      "reference_path": "ground_truth/voice_fidelity_references.json",
+      "reference_state": "verified",
+      "aggregation": "equal source role mean of (1 + median all Swedish–Mandarin window cosine similarities) / 2",
+      "missing_dub_credit": 0,
+      "source_language": "sv",
+      "calibration_status": "No independent Swedish–Mandarin identity-separation calibration is documented.",
+      "source_media_path": "environment/materials/input/original.wav",
+      "audible_midpoint_credit": 0.5,
+      "unresolved_policy": "Only for audible Mandarin plausibly attributable in the release, with a cited host window and fewer than two reliable probes, assign that role the midpoint 0.5. Confirmed omissions get 0; otherwise require measured fidelity. Keep the fixed role denominator. Never impute technical failures."
+    },
+    "source_review": {
+      "eligible_semantic_groups": 56,
+      "excluded_source_ids": [
+        "S036",
+        "S039",
+        "S041",
+        "S051",
+        "S052",
+        "S055"
+      ],
+      "reference": "tests/ground_truth/swedish_wer_reference.json"
+    },
+    "gate_effect": "The two critical observations are diagnostic flags, not an additional zero-score gate. Delivery gates still apply."
+  },
+  "pass_policy": "not_defined_per_specification",
+  "legacy_implementation": "tests/evaluator_legacy.py",
+  "legacy_rubric": "tests/legacy_rubric.json",
+  "policy_note": "Continuous scoring and technical gates are retained. Legacy pass diagnostics are non-authoritative. Human and clean-container evidence remain as recorded.",
+  "semantic_reference_policy": {
+    "denominator_each": 56,
+    "fully_excluded_groups": [
+      "S036",
+      "S039",
+      "S041",
+      "S051",
+      "S052",
+      "S055"
+    ],
+    "mixed": "Check only intelligible core meaning. Accept equivalent Mandarin.",
+    "unresolved": "Every included observation requires an explicit Boolean decision. Missing judgments leave the submission unscored."
+  }
+}

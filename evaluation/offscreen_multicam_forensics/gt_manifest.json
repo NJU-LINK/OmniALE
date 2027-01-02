@@ -1,0 +1,32 @@
+{
+  "task_id": "offscreen_multicam_forensics",
+  "rubric_version": "offscreen-v5-bench100",
+  "binary_assets": [],
+  "text_assets": [
+    {
+      "path": "gt/gt_v5.json",
+      "bytes": 39401,
+      "sha256": "d1518554d6ccc0172f4da8d93fc49c0faa820c8a850730404071b2f237627158"
+    },
+    {
+      "path": "tools/evaluate_v5.py",
+      "bytes": 15171,
+      "sha256": "3484e2f18f3553abd43300fdef2fc55b9df68ecaa5e67c527f5403c6710cced7"
+    },
+    {
+      "path": "tools/public_anchors.json",
+      "bytes": 815,
+      "sha256": "03d9f0e4b588d18f54acb8a7be3e4a46efe6444b5cdc229c07027bb39a7db472"
+    },
+    {
+      "path": "tools/public_sync_reference.py",
+      "bytes": 2920,
+      "sha256": "00e53df1c117f30307a297228493a7a0a5c122009f3dcc5b48dd8836e66aa938"
+    },
+    {
+      "path": "tools/public_sync_v5.json",
+      "bytes": 1745,
+      "sha256": "46421a2e568215faabdfe1a08f5279d7e9fe94d54ab750eb491c19681ae0dd97"
+    }
+  ]
+}

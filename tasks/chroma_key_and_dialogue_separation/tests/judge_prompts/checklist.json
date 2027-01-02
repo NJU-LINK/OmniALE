@@ -1,0 +1,450 @@
+{
+  "version": "resolve-keying-v2-linux",
+  "mode": "blind",
+  "temperature": 0,
+  "votes": 1,
+  "judge_model": "gemini-helium",
+  "items": [
+    {
+      "id": "11-clip1-point1-edit",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "Keying was actually performed on this frame.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "corroboration"
+      }
+    },
+    {
+      "id": "11-clip1-point1-no-copy",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "This frame is not a direct copy of the input.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "corroboration"
+      }
+    },
+    {
+      "id": "11-clip1-point1-target",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "This frame retains the woman wearing glasses from the identity image and removes distractions including the man in blue and diagonal stripes. Check only visible portions.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "required_target"
+      }
+    },
+    {
+      "id": "11-clip1-point2-edit",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "Keying was actually performed on this frame.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "corroboration"
+      }
+    },
+    {
+      "id": "11-clip1-point2-no-copy",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "This frame is not a direct copy of the input.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "corroboration"
+      }
+    },
+    {
+      "id": "11-clip1-point2-target",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "This frame retains the woman wearing glasses from the identity image and removes distractions including the man in blue and diagonal stripes. Check only visible portions.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "required_target"
+      }
+    },
+    {
+      "id": "11-clip1-point3-edit",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "Keying was actually performed on this frame.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "corroboration"
+      }
+    },
+    {
+      "id": "11-clip1-point3-no-copy",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "This frame is not a direct copy of the input.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "corroboration"
+      }
+    },
+    {
+      "id": "11-clip1-point3-target",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "This frame retains the woman wearing glasses from the identity image and removes distractions including the man in blue and diagonal stripes. Check only visible portions.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "required_target"
+      }
+    },
+    {
+      "id": "11-clip1-point4-edit",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "Keying was actually performed on this frame.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "corroboration"
+      }
+    },
+    {
+      "id": "11-clip1-point4-no-copy",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "This frame is not a direct copy of the input.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "corroboration"
+      }
+    },
+    {
+      "id": "11-clip1-point4-target",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "This frame retains the woman wearing glasses from the identity image and removes distractions including the man in blue and diagonal stripes. Check only visible portions.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "required_target"
+      }
+    },
+    {
+      "id": "11-clip1-point5-edit",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "Keying was actually performed on this frame.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "corroboration"
+      }
+    },
+    {
+      "id": "11-clip1-point5-no-copy",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "This frame is not a direct copy of the input.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "corroboration"
+      }
+    },
+    {
+      "id": "11-clip1-point5-target",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "This frame retains the woman wearing glasses from the identity image and removes distractions including the man in blue and diagonal stripes. Check only visible portions.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "required_target"
+      }
+    },
+    {
+      "id": "11-clip2-point1-edit",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "Keying was actually performed on this frame.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "corroboration"
+      }
+    },
+    {
+      "id": "11-clip2-point1-no-copy",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "This frame is not a direct copy of the input.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "corroboration"
+      }
+    },
+    {
+      "id": "11-clip2-point1-target",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "This frame retains the woman taking a selfie and the girl from the identity image and removes distractions including the man in blue and diagonal stripes. Check only visible portions.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "required_target"
+      }
+    },
+    {
+      "id": "11-clip2-point2-edit",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "Keying was actually performed on this frame.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "corroboration"
+      }
+    },
+    {
+      "id": "11-clip2-point2-no-copy",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "This frame is not a direct copy of the input.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "corroboration"
+      }
+    },
+    {
+      "id": "11-clip2-point2-target",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "This frame retains the woman taking a selfie and the girl from the identity image and removes distractions including the man in blue and diagonal stripes. Check only visible portions.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "required_target"
+      }
+    },
+    {
+      "id": "11-clip2-point3-edit",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "Keying was actually performed on this frame.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "corroboration"
+      }
+    },
+    {
+      "id": "11-clip2-point3-no-copy",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "This frame is not a direct copy of the input.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "corroboration"
+      }
+    },
+    {
+      "id": "11-clip2-point3-target",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "This frame retains the woman taking a selfie and the girl from the identity image and removes distractions including the man in blue and diagonal stripes. Check only visible portions.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "required_target"
+      }
+    },
+    {
+      "id": "11-clip2-point4-edit",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "Keying was actually performed on this frame.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "corroboration"
+      }
+    },
+    {
+      "id": "11-clip2-point4-no-copy",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "This frame is not a direct copy of the input.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "corroboration"
+      }
+    },
+    {
+      "id": "11-clip2-point4-target",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "This frame retains the woman taking a selfie and the girl from the identity image and removes distractions including the man in blue and diagonal stripes. Check only visible portions.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "required_target"
+      }
+    },
+    {
+      "id": "11-clip2-point5-edit",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "Keying was actually performed on this frame.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "corroboration"
+      }
+    },
+    {
+      "id": "11-clip2-point5-no-copy",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "This frame is not a direct copy of the input.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "corroboration"
+      }
+    },
+    {
+      "id": "11-clip2-point5-target",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "visual",
+      "question": "This frame retains the woman taking a selfie and the girl from the identity image and removes distractions including the man in blue and diagonal stripes. Check only visible portions.",
+      "evidence": "Cite the host-sampled frame and corresponding input and output images.",
+      "frame_credit": {
+        "maximum": 7,
+        "role": "required_target"
+      }
+    },
+    {
+      "id": "11-audio-A-content",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "audio",
+      "question": "All scored dialogue for A is audible on the corresponding stem.",
+      "evidence": "Listen to stem A at 0–6 s on the original mix timeline, including overlapping speech. Compare with the identity reference. For a wrong speaker, record the track, timecode and voice actually heard. Check SOLO separately against the cue video.",
+      "score_group": "listening",
+      "weight": 0.625
+    },
+    {
+      "id": "11-audio-A-identity",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "audio",
+      "question": "The voice on stem A matches the speaker identified by listening to the reference.",
+      "evidence": "Listen to stem A at 0–6 s on the original mix timeline, including overlapping speech. Compare with the identity reference. For a wrong speaker, record the track, timecode and voice actually heard. Check SOLO separately against the cue video.",
+      "score_group": "listening",
+      "weight": 0.625
+    },
+    {
+      "id": "11-audio-B-content",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "audio",
+      "question": "All scored dialogue for B is audible on the corresponding stem.",
+      "evidence": "Listen to stem B at 5–16 s on the original mix timeline, including overlapping speech. Compare with the identity reference. For a wrong speaker, record the track, timecode and voice actually heard. Check SOLO separately against the cue video.",
+      "score_group": "listening",
+      "weight": 0.625
+    },
+    {
+      "id": "11-audio-B-identity",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "audio",
+      "question": "The voice on stem B matches the speaker identified by listening to the reference.",
+      "evidence": "Listen to stem B at 5–16 s on the original mix timeline, including overlapping speech. Compare with the identity reference. For a wrong speaker, record the track, timecode and voice actually heard. Check SOLO separately against the cue video.",
+      "score_group": "listening",
+      "weight": 0.625
+    },
+    {
+      "id": "11-audio-C-content",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "audio",
+      "question": "All scored dialogue for C is audible on the corresponding stem.",
+      "evidence": "Listen to stem C at 9–24 s on the original mix timeline, including overlapping speech. Compare with the identity reference. For a wrong speaker, record the track, timecode and voice actually heard. Check SOLO separately against the cue video.",
+      "score_group": "listening",
+      "weight": 0.625
+    },
+    {
+      "id": "11-audio-C-identity",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "audio",
+      "question": "The voice on stem C matches the speaker identified by listening to the reference.",
+      "evidence": "Listen to stem C at 9–24 s on the original mix timeline, including overlapping speech. Compare with the identity reference. For a wrong speaker, record the track, timecode and voice actually heard. Check SOLO separately against the cue video.",
+      "score_group": "listening",
+      "weight": 0.625
+    },
+    {
+      "id": "11-audio-leakage",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "audio",
+      "question": "Leakage from other speakers does not impair comprehension of the target speaker.",
+      "evidence": "Check each stem separately and report the listening windows used for the decision.",
+      "score_group": "listening",
+      "weight": 0.625
+    },
+    {
+      "id": "11-audio-artifacts",
+      "answer_type": "yes_no",
+      "critical": false,
+      "modality": "audio",
+      "question": "The stems introduce no processing artifacts that impair intelligibility.",
+      "evidence": "Check each stem separately and report the listening windows used for the decision.",
+      "score_group": "listening",
+      "weight": 0.625
+    }
+  ],
+  "thinking_level": "HIGH"
+}

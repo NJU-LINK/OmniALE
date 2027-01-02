@@ -1,0 +1,22 @@
+task_id = "egocentric_meeting_subtitles"
+author = "OmniALE Contributors"
+revision = "v1-portrait-references"
+domain = "localization_accessibility_and_distribution"
+source_license = "CC BY-NC 4.0"
+sensory_tag = "asr_signal_solvable"
+wall_time_limit_sec = 18000
+requires_gui = false
+docker_image = "omniale:v1.0"
+title = "Egocentric Meeting Off-Screen Speaker Attribution and Subtitle Alignment"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "Conversation timing, overlap and short confirmations require audio."
+visual_necessity = "The four original participant photographs (input/speaker_A.jpg through input/speaker_D.jpg) define the named identities. Match each photographed person to visible speaking turns in the moving-camera EasyCom footage, including re-entry after a cut and overlapping turns, then assign each voice and subtitle to that person. Anonymous audio-only speaker clusters do not identify which photographed person is speaking. The visual contribution awaits ablation."
+
+[input_delivery]
+mode = "preloaded_local_materials"
+organizer_only_directory = "environment/support"
+preflight = "python3 environment/support/verify_materials.py --probe"
+model_source_downloads = false
+preparation_outside_time_budget = true

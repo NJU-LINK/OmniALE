@@ -1,0 +1,18 @@
+{
+  "task_id": "screencast_guided_web_editing",
+  "delivery": {
+    "required": [
+      "edited.html"
+    ],
+    "mode": "web"
+  },
+  "evaluation": {
+    "rubric_version": "omni2web-118-det-v5",
+    "pass_rate_reported": false,
+    "layer0_hard_gate": "Layer 0：Chromium 可正常渲染非空页面（body 文本 > 100 字，零 JS 崩溃），非撤回 TG 须有 DOM/样式变化，Revision 受 EF>0 门控",
+    "objective_share": "100%（22/22 全确定性断言）",
+    "judge_share": "0%",
+    "judge_protocol": "全部 22 项采用 Playwright DOM/computedStyle 断言，支持内容等价的本地化资源核验",
+    "benchmark_alignment": "Omni2Web EFS 乘法无损公式：`No_Damage * (0.20*TG + 0.55*EF + 0.25*Rev_gated)`"
+  }
+}

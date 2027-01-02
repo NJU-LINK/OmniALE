@@ -1,0 +1,174 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "file_schemas": {
+    "edit_map.json": {
+      "type": "object",
+      "properties": {
+        "deer_source": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "const": "input/red_deer_live_action.mp4"
+            },
+            "start_s": {
+              "const": 1.0
+            }
+          },
+          "required": [
+            "file",
+            "start_s"
+          ]
+        },
+        "objects": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "id"
+            ]
+          },
+          "minItems": 1
+        },
+        "resources": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "For the resource point list input/brand_B_10s.wav, input/red_deer_live_action.mp4 and all custom assets under project/."
+        },
+        "dependencies": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "For the resource point list third-party Python import names. Use [] if none."
+        }
+      },
+      "required": [
+        "deer_source",
+        "objects"
+      ]
+    },
+    "audio_events.json": {
+      "type": "object",
+      "properties": {
+        "method": {
+          "type": "string",
+          "minLength": 1
+        },
+        "times_s": {
+          "type": "object",
+          "properties": {
+            "A": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "B": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "C": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 10
+            }
+          },
+          "required": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "actions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "event": {
+                "enum": [
+                  "A",
+                  "B",
+                  "C"
+                ]
+              },
+              "time_s": {
+                "type": "number"
+              },
+              "action": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "event",
+              "time_s",
+              "action"
+            ]
+          },
+          "minItems": 3
+        }
+      },
+      "required": [
+        "method",
+        "times_s",
+        "actions"
+      ]
+    },
+    "project/revision.json": {
+      "type": "object",
+      "properties": {
+        "path_text": {
+          "const": "CREATE ON"
+        },
+        "ui_gradient": {
+          "type": "object",
+          "properties": {
+            "from": {
+              "const": "#2563EB"
+            },
+            "to": {
+              "const": "#22D3EE"
+            }
+          },
+          "required": [
+            "from",
+            "to"
+          ]
+        },
+        "cursor_delay_s": {
+          "const": 0.25
+        },
+        "audio_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pulse_amount": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 0.12
+        },
+        "antler_overflow_px": {
+          "const": 36
+        }
+      },
+      "required": [
+        "path_text",
+        "ui_gradient",
+        "cursor_delay_s",
+        "audio_path",
+        "pulse_amount",
+        "antler_overflow_px"
+      ]
+    }
+  }
+}

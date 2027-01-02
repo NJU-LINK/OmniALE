@@ -1,0 +1,516 @@
+{
+  "note": "Coarse search intervals, not precise speech timing. No dialogue or speaker answers are supplied. Identify them by watching and listening.",
+  "occurrences": [
+    {
+      "source_id": "S001",
+      "search_window": [
+        0,
+        10
+      ]
+    },
+    {
+      "source_id": "S002",
+      "search_window": [
+        0,
+        10
+      ]
+    },
+    {
+      "source_id": "S003",
+      "search_window": [
+        0,
+        20
+      ]
+    },
+    {
+      "source_id": "S004",
+      "search_window": [
+        10,
+        20
+      ]
+    },
+    {
+      "source_id": "S005",
+      "search_window": [
+        10,
+        20
+      ]
+    },
+    {
+      "source_id": "S006",
+      "search_window": [
+        10,
+        20
+      ]
+    },
+    {
+      "source_id": "S007",
+      "search_window": [
+        10,
+        30
+      ]
+    },
+    {
+      "source_id": "S008",
+      "search_window": [
+        20,
+        30
+      ]
+    },
+    {
+      "source_id": "S009",
+      "search_window": [
+        20,
+        30
+      ]
+    },
+    {
+      "source_id": "S010",
+      "search_window": [
+        30,
+        40
+      ]
+    },
+    {
+      "source_id": "S011",
+      "search_window": [
+        40,
+        50
+      ]
+    },
+    {
+      "source_id": "S012",
+      "search_window": [
+        90,
+        100
+      ]
+    },
+    {
+      "source_id": "S013",
+      "search_window": [
+        110,
+        120
+      ]
+    },
+    {
+      "source_id": "S014",
+      "search_window": [
+        110,
+        120
+      ]
+    },
+    {
+      "source_id": "S015",
+      "search_window": [
+        170,
+        180
+      ]
+    },
+    {
+      "source_id": "S016",
+      "search_window": [
+        170,
+        180
+      ]
+    },
+    {
+      "source_id": "S017",
+      "search_window": [
+        170,
+        180
+      ]
+    },
+    {
+      "source_id": "S018",
+      "search_window": [
+        170,
+        190
+      ]
+    },
+    {
+      "source_id": "S019",
+      "search_window": [
+        180,
+        190
+      ]
+    },
+    {
+      "source_id": "S020",
+      "search_window": [
+        180,
+        190
+      ]
+    },
+    {
+      "source_id": "S021",
+      "search_window": [
+        180,
+        200
+      ]
+    },
+    {
+      "source_id": "S022",
+      "search_window": [
+        190,
+        200
+      ]
+    },
+    {
+      "source_id": "S023",
+      "search_window": [
+        200,
+        210
+      ]
+    },
+    {
+      "source_id": "S024",
+      "search_window": [
+        200,
+        210
+      ]
+    },
+    {
+      "source_id": "S025",
+      "search_window": [
+        200,
+        210
+      ]
+    },
+    {
+      "source_id": "S026",
+      "search_window": [
+        210,
+        220
+      ]
+    },
+    {
+      "source_id": "S027",
+      "search_window": [
+        210,
+        220
+      ]
+    },
+    {
+      "source_id": "S028",
+      "search_window": [
+        210,
+        220
+      ]
+    },
+    {
+      "source_id": "S029",
+      "search_window": [
+        210,
+        220
+      ]
+    },
+    {
+      "source_id": "S030",
+      "search_window": [
+        220,
+        230
+      ]
+    },
+    {
+      "source_id": "S031",
+      "search_window": [
+        220,
+        230
+      ]
+    },
+    {
+      "source_id": "S032",
+      "search_window": [
+        220,
+        230
+      ]
+    },
+    {
+      "source_id": "S033",
+      "search_window": [
+        270,
+        280
+      ]
+    },
+    {
+      "source_id": "S034",
+      "search_window": [
+        270,
+        280
+      ]
+    },
+    {
+      "source_id": "S035",
+      "search_window": [
+        270,
+        290
+      ]
+    },
+    {
+      "source_id": "S036",
+      "search_window": [
+        280,
+        290
+      ]
+    },
+    {
+      "source_id": "S037",
+      "search_window": [
+        290,
+        300
+      ]
+    },
+    {
+      "source_id": "S038",
+      "search_window": [
+        290,
+        300
+      ]
+    },
+    {
+      "source_id": "S039",
+      "search_window": [
+        300,
+        310
+      ]
+    },
+    {
+      "source_id": "S040",
+      "search_window": [
+        300,
+        310
+      ]
+    },
+    {
+      "source_id": "S041",
+      "search_window": [
+        310,
+        330
+      ]
+    },
+    {
+      "source_id": "S042",
+      "search_window": [
+        320,
+        330
+      ]
+    },
+    {
+      "source_id": "S043",
+      "search_window": [
+        320,
+        330
+      ]
+    },
+    {
+      "source_id": "S044",
+      "search_window": [
+        320,
+        330
+      ]
+    },
+    {
+      "source_id": "S045",
+      "search_window": [
+        330,
+        340
+      ]
+    },
+    {
+      "source_id": "S046",
+      "search_window": [
+        330,
+        350
+      ]
+    },
+    {
+      "source_id": "S047",
+      "search_window": [
+        340,
+        350
+      ]
+    },
+    {
+      "source_id": "S048",
+      "search_window": [
+        340,
+        350
+      ]
+    },
+    {
+      "source_id": "S049",
+      "search_window": [
+        340,
+        350
+      ]
+    },
+    {
+      "source_id": "S050",
+      "search_window": [
+        350,
+        360
+      ]
+    },
+    {
+      "source_id": "S051",
+      "search_window": [
+        350,
+        360
+      ]
+    },
+    {
+      "source_id": "S052",
+      "search_window": [
+        350,
+        360
+      ]
+    },
+    {
+      "source_id": "S053",
+      "search_window": [
+        350,
+        360
+      ]
+    },
+    {
+      "source_id": "S054",
+      "search_window": [
+        360,
+        370
+      ]
+    },
+    {
+      "source_id": "S055",
+      "search_window": [
+        360,
+        370
+      ]
+    },
+    {
+      "source_id": "S056",
+      "search_window": [
+        360,
+        370
+      ]
+    },
+    {
+      "source_id": "S057",
+      "search_window": [
+        360,
+        370
+      ]
+    },
+    {
+      "source_id": "S058",
+      "search_window": [
+        360,
+        370
+      ]
+    },
+    {
+      "source_id": "S059",
+      "search_window": [
+        370,
+        380
+      ]
+    },
+    {
+      "source_id": "S060",
+      "search_window": [
+        370,
+        380
+      ]
+    },
+    {
+      "source_id": "S061",
+      "search_window": [
+        380,
+        390
+      ]
+    },
+    {
+      "source_id": "S062",
+      "search_window": [
+        390,
+        400
+      ]
+    },
+    {
+      "source_id": "S063",
+      "search_window": [
+        390,
+        410
+      ]
+    },
+    {
+      "source_id": "S064",
+      "search_window": [
+        400,
+        410
+      ]
+    },
+    {
+      "source_id": "S065",
+      "search_window": [
+        400,
+        410
+      ]
+    },
+    {
+      "source_id": "S066",
+      "search_window": [
+        410,
+        420
+      ]
+    },
+    {
+      "source_id": "S067",
+      "search_window": [
+        470,
+        480
+      ]
+    },
+    {
+      "source_id": "S068",
+      "search_window": [
+        480,
+        490
+      ]
+    },
+    {
+      "source_id": "S069",
+      "search_window": [
+        480,
+        490
+      ]
+    },
+    {
+      "source_id": "S070",
+      "search_window": [
+        480,
+        490
+      ]
+    },
+    {
+      "source_id": "S071",
+      "search_window": [
+        490,
+        500
+      ]
+    },
+    {
+      "source_id": "S072",
+      "search_window": [
+        510,
+        520
+      ]
+    },
+    {
+      "source_id": "S073",
+      "search_window": [
+        510,
+        520
+      ]
+    }
+  ]
+}

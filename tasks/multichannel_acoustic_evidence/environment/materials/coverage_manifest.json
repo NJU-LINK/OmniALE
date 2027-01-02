@@ -1,0 +1,291 @@
+{
+  "task_id": "omniecho-investigation-s1081",
+  "duration_s": 45.034,
+  "sources": [
+    {
+      "source_id": "S1",
+      "description": "phone ringtone",
+      "label": "手机铃声"
+    },
+    {
+      "source_id": "S2",
+      "description": "music",
+      "label": "音乐"
+    },
+    {
+      "source_id": "S3",
+      "description": "dragging sound",
+      "label": "拖动物体"
+    }
+  ],
+  "coordinate_frames": {
+    "camera-body": "当前镜头朝向为前",
+    "world": "相机初始朝向为 +X，左为 +Y",
+    "camera": "相机自身转动",
+    "mixed": "相机转动与声源绕相机运动的一致性"
+  },
+  "records": [
+    {
+      "record_id": "C01",
+      "source_id": "camera",
+      "time_s": null,
+      "interval_s": [
+        0.5,
+        45.0
+      ],
+      "coordinate_frame": "camera",
+      "required_fields": [
+        "turn_direction",
+        "turn_degrees"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report whether the camera turns left or right.",
+        "Using the listed time and coordinate frame, report the angle of camera rotation in degrees."
+      ]
+    },
+    {
+      "record_id": "C02",
+      "source_id": "camera",
+      "time_s": null,
+      "interval_s": [
+        0.0,
+        17.0
+      ],
+      "coordinate_frame": "camera",
+      "required_fields": [
+        "turn_direction",
+        "turn_degrees"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report whether the camera turns left or right.",
+        "Using the listed time and coordinate frame, report the angle of camera rotation in degrees."
+      ]
+    },
+    {
+      "record_id": "C03",
+      "source_id": "S1",
+      "time_s": 10.5,
+      "interval_s": null,
+      "coordinate_frame": "camera-body",
+      "required_fields": [
+        "direction",
+        "turn_direction",
+        "turn_degrees"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report the categorical bearing to the listed source.",
+        "Which way should the camera turn to centre the source at this instant?",
+        "How many degrees must the camera turn to centre the source?"
+      ]
+    },
+    {
+      "record_id": "C04",
+      "source_id": "S1",
+      "time_s": 11.0,
+      "interval_s": null,
+      "coordinate_frame": "camera-body",
+      "required_fields": [
+        "direction",
+        "distance_m"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report the categorical bearing to the listed source.",
+        "Using the listed time and coordinate frame, report the metric distance to the listed source when calibrated evidence supports it."
+      ]
+    },
+    {
+      "record_id": "C05",
+      "source_id": "S1",
+      "time_s": null,
+      "interval_s": [
+        0.0,
+        17.0
+      ],
+      "coordinate_frame": "mixed",
+      "required_fields": [
+        "same_turn_direction"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report whether the listed source travels around the camera in the same overall left/right direction as the camera turns."
+      ]
+    },
+    {
+      "record_id": "C06",
+      "source_id": "S1",
+      "time_s": null,
+      "interval_s": [
+        0.5,
+        22.5
+      ],
+      "coordinate_frame": "world",
+      "required_fields": [
+        "motion_direction"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report the overall travel direction of the listed source."
+      ]
+    },
+    {
+      "record_id": "C07",
+      "source_id": "S1",
+      "time_s": 4.5,
+      "interval_s": null,
+      "coordinate_frame": "camera-body",
+      "required_fields": [
+        "direction"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report the categorical bearing to the listed source."
+      ]
+    },
+    {
+      "record_id": "C08",
+      "source_id": "S2",
+      "time_s": 25.5,
+      "interval_s": null,
+      "coordinate_frame": "camera-body",
+      "required_fields": [
+        "direction"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report the categorical bearing to the listed source."
+      ]
+    },
+    {
+      "record_id": "C09",
+      "source_id": "S2",
+      "time_s": 26.0,
+      "interval_s": null,
+      "coordinate_frame": "camera-body",
+      "required_fields": [
+        "direction",
+        "distance_m"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report the categorical bearing to the listed source.",
+        "Using the listed time and coordinate frame, report the metric distance to the listed source when calibrated evidence supports it."
+      ]
+    },
+    {
+      "record_id": "C10",
+      "source_id": "S2",
+      "time_s": null,
+      "interval_s": [
+        0.5,
+        45.0
+      ],
+      "coordinate_frame": "mixed",
+      "required_fields": [
+        "same_turn_direction"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report whether the listed source travels around the camera in the same overall left/right direction as the camera turns."
+      ]
+    },
+    {
+      "record_id": "C11",
+      "source_id": "S2",
+      "time_s": null,
+      "interval_s": [
+        25.0,
+        37.5
+      ],
+      "coordinate_frame": "world",
+      "required_fields": [
+        "motion_direction"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report the overall travel direction of the listed source."
+      ]
+    },
+    {
+      "record_id": "C12",
+      "source_id": "S2",
+      "time_s": 29.5,
+      "interval_s": null,
+      "coordinate_frame": "camera-body",
+      "required_fields": [
+        "turn_direction",
+        "turn_degrees"
+      ],
+      "requests": [
+        "Which way should the camera turn to centre the source at this instant?",
+        "How many degrees must the camera turn to centre the source?"
+      ]
+    },
+    {
+      "record_id": "C13",
+      "source_id": "S2",
+      "time_s": 35.5,
+      "interval_s": null,
+      "coordinate_frame": "camera-body",
+      "required_fields": [
+        "direction"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report the categorical bearing to the listed source."
+      ]
+    },
+    {
+      "record_id": "C14",
+      "source_id": "S3",
+      "time_s": null,
+      "interval_s": [
+        0.5,
+        45.0
+      ],
+      "coordinate_frame": "mixed",
+      "required_fields": [
+        "same_turn_direction"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report whether the listed source travels around the camera in the same overall left/right direction as the camera turns."
+      ]
+    },
+    {
+      "record_id": "C15",
+      "source_id": "S3",
+      "time_s": null,
+      "interval_s": [
+        38.0,
+        45.0
+      ],
+      "coordinate_frame": "world",
+      "required_fields": [
+        "motion_direction"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report the overall travel direction of the listed source."
+      ]
+    },
+    {
+      "record_id": "C16",
+      "source_id": "S3",
+      "time_s": 39.0,
+      "interval_s": null,
+      "coordinate_frame": "camera-body",
+      "required_fields": [
+        "turn_direction",
+        "turn_degrees"
+      ],
+      "requests": [
+        "Which way should the camera turn to centre the source at this instant?",
+        "How many degrees must the camera turn to centre the source?"
+      ]
+    },
+    {
+      "record_id": "C17",
+      "source_id": "S3",
+      "time_s": 41.5,
+      "interval_s": null,
+      "coordinate_frame": "camera-body",
+      "required_fields": [
+        "direction"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report the categorical bearing to the listed source."
+      ]
+    }
+  ],
+  "source_sha256": "795e29ca741ed58591aea23d2655505027aaa5cccb013d7ee9c87bab913724c2"
+}

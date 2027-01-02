@@ -1,0 +1,18 @@
+task_id = "listening_and_score_study_guide"
+domain = "music_production_and_performance"
+source_license = "CC BY-NC-SA 4.0 + CC BY 4.0 + Per-Track Jamendo CC (Link & Fetch)"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Multi-Movement Classical Score and Listening Study Website"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Hear performance choices and recognize patterns and styles in real recordings"
+visual_necessity = "Locate score evidence for the twelve joint questions"
+
+[pass_criteria]
+status = "score_only"
+summary = "All required gates and case-specific evidence checks must pass. Check local audio playback and portability of the site separately. Match official answers by question ID."
+rationale = "A complete submission is required to assess task quality. The score is reported without a separate pass threshold."

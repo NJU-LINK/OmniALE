@@ -1,0 +1,123 @@
+[
+  {
+    "segment": 1,
+    "start": 0,
+    "end": 46.066667,
+    "upstream_name": "clip_01.mp4",
+    "upstream_sha256": "22d65299f191c36498e171c59ad544e2bfdce9e91f0c35842460832fcf7a1c36",
+    "url": "https://dearkitty1.wordpress.com/2015/05/11/new-bird-species-discovery-in-china/",
+    "credit": null,
+    "rights": "Public redistribution not evidenced. Identify the uploader/producer and seek permission or use replacements.",
+    "transformation": "First source audio track retained on original timeline. Other track in clip03 remains in archived source, not mixed over first track.",
+    "dec03_evidence": "WordPress repost points to BBC News report; video rights holder not proven.",
+    "embedded_video": "https://www.youtube.com/watch?v=xFV9lcvgMWQ",
+    "release_recheck": "WordPress embed ID matches the author-side archive record. Photographer and permission to distribute that video and location sound remain unverified."
+  },
+  {
+    "segment": 2,
+    "start": 46.066667,
+    "end": 72.8,
+    "upstream_name": "clip_02.mp4",
+    "upstream_sha256": "1485c1e7ebf6288628dad7de67150e3275d77a6d097cd3a9a7fdcf023333a4e2",
+    "url": "https://macaulaylibrary.org/asset/201977041",
+    "credit": "Anonymous (Macaulay Library asset copyright credit)",
+    "rights": "Public redistribution not evidenced. Match actual audiovisual file to the catalog and request reuse permission.",
+    "transformation": "First source audio track retained on original timeline. Other track in clip03 remains in archived source, not mixed over first track.",
+    "dec03_evidence": "ML201977041 catalog metadata: Sichuan Bush Warbler, © Anonymous.",
+    "catalog_id": "ML201977041",
+    "historical_catalog_id": "IBC 1231960",
+    "release_recheck": "Catalog credit confirmed at metadata level. Request actual audiovisual file and explicit benchmark redistribution scope from Cornell; exact media match is pending."
+  },
+  {
+    "segment": 3,
+    "start": 72.8,
+    "end": 100.766667,
+    "upstream_name": "clip_03.mp4",
+    "upstream_sha256": "21bbab7b33291de0437efa7dcde1c529afc2c1e22382ffa0f715441b02b8f3e1",
+    "url": "https://macaulaylibrary.org/asset/352463391",
+    "credit": "Peter Hawrylyshyn",
+    "rights": "Public redistribution not evidenced. Match actual audiovisual file to the catalog and request reuse permission.",
+    "transformation": "First source audio track retained on original timeline. Other track in clip03 remains in archived source, not mixed over first track.",
+    "dec03_evidence": "ML352463391 catalog metadata: Alder Flycatcher, © Peter Hawrylyshyn.",
+    "catalog_id": "ML352463391",
+    "release_recheck": "Catalog credit confirmed at metadata level. Request actual audiovisual file and explicit benchmark redistribution scope from Cornell; exact media match is pending."
+  },
+  {
+    "segment": 4,
+    "start": 100.766667,
+    "end": 123.966667,
+    "upstream_name": "6.webm",
+    "upstream_sha256": "13f0d47c35048f946e25cef6c1de70ef43f209cf0a31d293e97e7856f877c8e1",
+    "url": "https://commons.wikimedia.org/wiki/File:Virginia_Rails_(Rallus_limicola)_-_%22Squeaky_Balloon%22_call_and_%22Kid-ick%22_song_-_Great_Meadows_NWR,_Concord,_MA_(7245581374).webm",
+    "credit": "U. S. Fish and Wildlife Service - Northeast Region",
+    "rights": "Public domain",
+    "transformation": "First source audio track retained on original timeline. Other track in clip03 remains in archived source, not mixed over first track.",
+    "evidence": {
+      "segment": 4,
+      "sha256": "13f0d47c35048f946e25cef6c1de70ef43f209cf0a31d293e97e7856f877c8e1",
+      "sha1": "9d25ef181c8e5667dcb7c9780625fdc1354a529e",
+      "page": "https://commons.wikimedia.org/wiki/File:Virginia_Rails_(Rallus_limicola)_-_%22Squeaky_Balloon%22_call_and_%22Kid-ick%22_song_-_Great_Meadows_NWR,_Concord,_MA_(7245581374).webm",
+      "bytes": 5060769,
+      "source": {
+        "Credit": "Virginia Rails (Rallus limicola) - \"Squeaky Balloon\" call and \"Kid-ick\" song - Great Meadows NWR, Concord, MA",
+        "Artist": "U. S. Fish and Wildlife Service - Northeast Region",
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain",
+        "AttributionRequired": "false",
+        "Restrictions": ""
+      }
+    }
+  },
+  {
+    "segment": 5,
+    "start": 123.966667,
+    "end": 158.466667,
+    "upstream_name": "3.webm",
+    "upstream_sha256": "3fc5a640b38c15aae792d0ce7094ca4d9e7e42437728e99fb5528697d72b8114",
+    "url": "https://commons.wikimedia.org/wiki/File:Black-footed_albatross_feeding_(55329262558).webm",
+    "credit": "USFWS Pacific",
+    "rights": "Public domain",
+    "transformation": "First source audio stream; normalization only, no temporal rearrangement.",
+    "evidence": {
+      "segment": 5,
+      "sha256": "3fc5a640b38c15aae792d0ce7094ca4d9e7e42437728e99fb5528697d72b8114",
+      "sha1": "15888e0aa6a0e5a180bb1905d6f8a5a4461adac4",
+      "page": "https://commons.wikimedia.org/wiki/File:Black-footed_albatross_feeding_(55329262558).webm",
+      "bytes": 7836205,
+      "source": {
+        "Credit": "Black-footed albatross feeding",
+        "Artist": "USFWS Pacific",
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain",
+        "AttributionRequired": "false",
+        "Restrictions": ""
+      }
+    }
+  },
+  {
+    "segment": 6,
+    "start": 158.466667,
+    "end": 185.466667,
+    "upstream_name": "4.webm",
+    "upstream_sha256": "027745a9c58942d832a14c52b990c13292438a0b6bb004b0e87ff02e651a8d40",
+    "url": "https://commons.wikimedia.org/wiki/File:Albatross_courtship_dance_at_Midway_Atoll_NWR_(55078275671).webm",
+    "credit": "USFWS Pacific",
+    "rights": "Public domain",
+    "transformation": "First source audio stream; normalization only, no temporal rearrangement.",
+    "evidence": {
+      "segment": 6,
+      "sha256": "027745a9c58942d832a14c52b990c13292438a0b6bb004b0e87ff02e651a8d40",
+      "sha1": "1808a072c8cb541b63388aebeb668d70b152f1b2",
+      "page": "https://commons.wikimedia.org/wiki/File:Albatross_courtship_dance_at_Midway_Atoll_NWR_(55078275671).webm",
+      "bytes": 11230467,
+      "source": {
+        "Credit": "Albatross courtship dance at Midway Atoll NWR",
+        "Artist": "USFWS Pacific",
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain",
+        "AttributionRequired": "false",
+        "Restrictions": ""
+      }
+    }
+  }
+]

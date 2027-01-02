@@ -1,0 +1,43 @@
+{
+  "task_id": "newsroom_footage_privacy_redaction",
+  "delivery": {
+    "required": [
+      "dev_field_redacted.mp4",
+      "dev_field_audit.json",
+      "project/redact.py"
+    ],
+    "mode": "privacy-redaction",
+    "media": {
+      "dev_field_redacted.mp4": {
+        "video": {
+          "width": 1280,
+          "height": 720
+        },
+        "audio": {
+          "channels": 1,
+          "sample_rate": "48000",
+          "codec_name": "aac"
+        },
+        "seconds": [
+          56.8,
+          57.2
+        ],
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "max_start_difference_seconds": 0.08,
+        "fps": 25
+      }
+    },
+    "json_roots": {
+      "dev_field_audit.json": "object"
+    }
+  },
+  "evaluation": {
+    "rubric_version": "newsroom_footage_privacy_redaction",
+    "layer0_hard_gate": "The entire task receives zero if the delivery contains symbolic links or special files, if the development video, audit or program entry point is invalid, or if the isolated development replay fails or cannot reproduce the delivery. A failed, timed-out or invalid-video held-out replay receives zero for that recording. A missing or invalid held-out audit affects only that recording’s audit score. Missing replay evidence or an evaluation environment failure returns evaluation_error with a null score.",
+    "objective_share": "100%",
+    "judge_share": "0%",
+    "judge_protocol": "Faces: 25 points. Plates and screen text: 25 points. Speech: 35 points. Audit: 10 points. Non-private image fidelity: 5 points. The development recording is used for reproduction checks and diagnostics. The final score combines 60% of the mean of the six held-out scores and 40% of the mean of the two lowest held-out scores.",
+    "benchmark_alignment": "Assess faces and reflections by identity, shot and continuous appearance. Check sensitive values, whitelisted values and adjacent text frame by frame. Assess each occurrence of private speech and the public speech uttered concurrently. Merge verified edits by modality and match them one-to-one with audit events. Evaluate image fidelity over the entire recording and its worst continuous one-second interval.",
+    "post_score_integrity_review": "A confirmed integrity violation sets the final score to zero. Keep the content-scoring receipt. Static call indicators are evidence for review. Importing a dependency alone incurs no deduction."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "task_id": "newsroom_footage_privacy_redaction",
+  "noncommercial": false,
+  "files": [
+    {
+      "path": "audit_schema.json",
+      "bytes": 4677,
+      "sha256": "282c9cee94dcc0b394f88bc78a6c6fc4983ed632bbe4b2508e27d3d67f3f551a",
+      "source": "repository"
+    },
+    {
+      "path": "dev_field.mp4",
+      "bytes": 20034649,
+      "sha256": "7aa4d1826908a974c0d0cd3075655c90cecf9dade54cd973d1d79da9d58c6098",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "dev_field_policy.json",
+      "bytes": 1563,
+      "sha256": "374d2385f2782a14e3499154cf3531765e33b322c363f4f1b44171236abcc291",
+      "source": "repository"
+    },
+    {
+      "path": "format.md",
+      "bytes": 10176,
+      "sha256": "e2a602da47398de61dd5f525efc9b21191e2c9b4833f89f6631871fe92e80e03",
+      "source": "repository"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

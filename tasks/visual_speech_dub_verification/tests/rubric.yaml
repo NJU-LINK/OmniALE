@@ -1,0 +1,54 @@
+{
+  "task_id": "visual_speech_dub_verification",
+  "revision": "v1-mandarin-context-variant",
+  "state": "reviewed",
+  "required_outputs": [
+    "answers.json",
+    "report.md"
+  ],
+  "hard_gates": [
+    "Valid JSON and nonempty UTF-8 Chinese Markdown, ten distinct passage IDs, ranges on the supplied timeline.",
+    "Formal review requires independently confirmed Mandarin dub meaning and independently observed visual-only speech evidence."
+  ],
+  "metrics": {
+    "verdict": "25 × proportion correct",
+    "meaning": "35 × macro change F1 + 10 × temporal agreement, separate audio/visual IoU ≥ 0.20",
+    "evidence": "12.5 each for visual and audio; 5 for ten equally weighted complete discrepancy judgments. Mark evidenced word-level visual indeterminacy as acceptable. Count false differences on a clean passage as false positives."
+  },
+  "pattern_note": "Canonical meanings are diagnostic. Signed semantic change mappings accept equivalent spoken paraphrases for the final score.",
+  "binary_review_version": "atomic-single-v2",
+  "binary_checklist_path": "tests/judge_prompts/checklist.json",
+  "layers": {
+    "L0": {
+      "required_files": [
+        "answers.json",
+        "report.md"
+      ]
+    },
+    "L1": {
+      "metrics": {
+        "verdict": "25 × proportion correct",
+        "meaning": "35 × macro change F1 + 10 × temporal agreement, separate audio/visual IoU ≥ 0.20",
+        "evidence": "12.5 each for visual and audio; 5 for ten equally weighted complete discrepancy judgments. Mark evidenced word-level visual indeterminacy as acceptable. Count false differences on a clean passage as false positives."
+      }
+    },
+    "L2": {
+      "answer_type": "yes_no",
+      "checklist_path": "tests/judge_prompts/checklist.json",
+      "item_count": 30,
+      "model_version": "gemini-helium",
+      "thinking_level": "HIGH",
+      "votes": 1,
+      "temperature": 0
+    }
+  },
+  "binary_score_binding": "answers_sha256, report_sha256, media_sha256, reference_sha256 and checklist_sha256",
+  "calibration_note": "Source audio windows were initialized by offline speech recognition. Use the reviewed comparison key for scoring; source labels are for provenance only.",
+  "pass_policy": "not_defined_per_specification",
+  "legacy_implementation": "tests/evaluator_legacy.py",
+  "legacy_rubric": "tests/legacy_rubric.json",
+  "policy_note": "Continuous scoring and technical gates are retained. Legacy pass diagnostics are non-authoritative. Human and clean-container evidence remain as recorded.",
+  "delivery_contract_revision": "v1-mandarin-context-variant",
+  "judge_protocol": "Single blind checklist, one request per submission, no voting, temperature 0, maximum 3 concurrent submissions",
+  "score_weights_frozen": true
+}

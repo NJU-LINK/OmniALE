@@ -1,0 +1,18 @@
+{
+  "revision": "lead-reference-min-v2",
+  "technical_gate": "Single complete synchronized MP4 with audible stereo AAC. Missing or invalid delivery gets zero.",
+  "reference": "Human-approved Seed WAV; no gain or lag fit. Decoder timestamps compensate standard AAC priming.",
+  "comparison_sample_rate": 32000,
+  "windows_seconds": 0.5,
+  "fft_sizes": [
+    512,
+    2048
+  ],
+  "hop_samples": 256,
+  "R": "Positive reference magnitude deficit (75%) plus envelope deficit (25%) in windows above -45 dBFS; 0 dB error = 0 points, -25 dB = 100.",
+  "C": "Power of magnitude exceeding 110% of reference divided by mix power; double weight on bins with reference below 40% of mix magnitude; -2 dB = 0, -30 dB = 100.",
+  "aggregation": "Per dimension: 50% average, 30% mean of lowest fifth, 20% worst window. Total = min(R,C).",
+  "passed": null,
+  "status": "reviewed",
+  "score_weights_frozen": true
+}

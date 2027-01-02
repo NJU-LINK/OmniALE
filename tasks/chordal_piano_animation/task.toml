@@ -1,0 +1,19 @@
+task_id = "chordal_piano_animation"
+domain = "education_training_and_learning"
+source_license = "CC BY-NC-SA 4.0 + MIT + CC0 1.0"
+sensory_tag = "cross_software_production"
+docker_image = "omniale:v1.0"
+requires_gui = true
+wall_time_limit_sec = 18000
+author = "OmniALE Piano Contact II contributors"
+scoring_version = "0.3.1"
+title = "Polyphonic Chordal Piano Transcription and Two-Hand Keystroke Animation"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "The recording establishes the pitches, timing and original tempo that the score, animation and synthesis must follow."
+visual_necessity = "Audio alone cannot establish whether fingers visibly drive and release the supplied piano keys or whether the filmed 3D demonstration is readable."
+
+[pass_criteria]
+status = "score_only"
+summary = "This task reports a continuous score without a separate pass threshold."

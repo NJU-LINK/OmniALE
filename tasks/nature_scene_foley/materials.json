@@ -1,0 +1,39 @@
+{
+  "task_id": "nature_scene_foley",
+  "noncommercial": false,
+  "mount_path": "/workspace/materials",
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "source": "authorized-cache",
+      "bytes": 750,
+      "sha256": "1e267d180445b2f1f275c1f042ff6ea9131b887870d2444dd548c776760d696d"
+    },
+    {
+      "path": "FILM-CREDIT.txt",
+      "bytes": 187,
+      "sha256": "647a587ed1b1a81947f1b15f25be71a7451d49d862bac91b0279da5baa13fc57",
+      "source": "repository"
+    },
+    {
+      "path": "format.md",
+      "bytes": 1675,
+      "sha256": "d954085766700bacd6b8ad4ac447e76057220c1b2a40bc97f10c89f3896a921c",
+      "source": "repository"
+    },
+    {
+      "path": "input_manifest.json",
+      "bytes": 438,
+      "sha256": "7120d4414ea23e053542435b6c25964fbbbb5b64cb0c66752f3eb9181943e34d",
+      "source": "repository"
+    },
+    {
+      "path": "media/picture_v1.mp4",
+      "source": "authorized-cache",
+      "sha256": "18bb121c5af7891d35e7c0606037cc86175fa69abe81021e3fa542a0d48f0a97"
+    }
+  ],
+  "delivery_phases": 1,
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

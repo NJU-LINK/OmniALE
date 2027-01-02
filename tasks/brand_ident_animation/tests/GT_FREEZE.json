@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "freeze_id": "brand_ident_animation-v1.0",
+  "task_id": "brand_ident_animation",
+  "revision": "v3",
+  "status": "reviewed",
+  "files": [
+    {
+      "path": "tests/ground_truth/annotation.reviewed.json",
+      "bytes": 3570,
+      "sha256": "fec3fb7e4869ed6bb937219978fb2e1e790bf10a2be262d54899b93622b01cf8"
+    },
+    {
+      "path": "tests/ground_truth/events_frozen.json",
+      "bytes": 728,
+      "sha256": "a18e5e1151373e6f6e4745e3f68030e656e899c8493c72aaf7c2de911b4fbd77"
+    }
+  ]
+}

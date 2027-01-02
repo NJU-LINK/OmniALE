@@ -1,0 +1,32 @@
+{
+  "task_id": "string_quartet_performance_qc",
+  "noncommercial": false,
+  "files": [
+    {
+      "path": "concert_cut.mp4",
+      "bytes": 101540644,
+      "sha256": "5dba9af1b0ee3dc071a19cc3f23b3fbe6564fb9c5259c730f92f6d4f7efe228f",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "forensics.schema.json",
+      "bytes": 14205,
+      "sha256": "b5a88bf6048bc7dccc8a604d98271f7895b2fe102e1d6d5c710c015d7b57c8f3",
+      "source": "repository"
+    },
+    {
+      "path": "format.md",
+      "bytes": 5159,
+      "sha256": "41bcf0d6c82d46073747e8dcf0a8a6ab4ac5a38bc0727dd0e4907c4bd06664df",
+      "source": "repository"
+    },
+    {
+      "path": "players.schema.json",
+      "bytes": 1270,
+      "sha256": "c078a2943cbeb6fed0c25083ef55d36c7cbccf5e85a7c346b1b4cd7f787fd49f",
+      "source": "repository"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

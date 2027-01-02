@@ -1,0 +1,68 @@
+{
+  "task_id": "multiview_animation_and_foley",
+  "version": "submission-format",
+  "maximum_points": 100,
+  "reporting_convention": "Code points are calculated without model observations. Helium points include fixed event matching and perceptual quality checks.",
+  "deterministic_points": 80,
+  "subjective_points": 20,
+  "components": [
+    {
+      "id": "geometry",
+      "points": 40,
+      "classification": "deterministic",
+      "rule": "Mean over 10 frames of exp(-14*d/D)",
+      "scoring_method": "code"
+    },
+    {
+      "id": "SSIM",
+      "points": 28,
+      "classification": "deterministic",
+      "rule": "Clip mean foreground RGB SSIM to [0,1]",
+      "scoring_method": "code"
+    },
+    {
+      "id": "IoU",
+      "points": 12,
+      "classification": "deterministic",
+      "rule": "Mean alpha-mask IoU over 4 views x 10 frames",
+      "scoring_method": "code"
+    },
+    {
+      "id": "audio",
+      "points": 20,
+      "classification": "subjective",
+      "rule": "Helium evaluates A1-A10, 0 or 2 each",
+      "scoring_method": "helium"
+    }
+  ],
+  "rules": "rubric-notes.md",
+  "judge_model": "gemini-helium",
+  "judge_reasoning": "high",
+  "evaluator": "evaluator.py",
+  "missing_review": "incomplete; never impute a score",
+  "non_scored_delivery_checks": "delivery-contract.json",
+  "reference_data": "ground_truth/",
+  "judge_instructions": "judge_prompts/",
+  "evaluation_runtime": "Python >= 3.11 with requirements.txt, FFmpeg, FFprobe, and Blender 5.2.2 from the evaluation container image. Blender 4.5.3 is supported for historical runs.",
+  "hard_gates": {
+    "rules": "hard-gates.json",
+    "review_schema": "gate-review.schema.json",
+    "failure_multiplier": 0,
+    "unknown_multiplier": null,
+    "quality_components_preserved": true,
+    "task_pass_criteria_defined": false
+  },
+  "result_schema": "eval-result.schema.json",
+  "code_points": 80,
+  "helium_points": 20,
+  "judge_protocol": {
+    "version": "helium-single-round-v1",
+    "thinking_level": "HIGH",
+    "rounds": 1,
+    "aggregation": "single_round",
+    "blind": true,
+    "units": [
+      "audio_review"
+    ]
+  }
+}

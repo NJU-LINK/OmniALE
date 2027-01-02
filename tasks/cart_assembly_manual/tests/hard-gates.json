@@ -1,0 +1,35 @@
+{
+  "task_id": "cart_assembly_manual",
+  "version": "layer0",
+  "candidate_failure": "Global automated failure or a verified independent failure sets score=0, compliance_multiplier=0, status=hard_gate_failed. Keep computed components and raw_score.",
+  "component_failure": "Missing or invalid component evidence affects its own score.",
+  "independent_review": "A missing, partial, or invalid inspection receipt permits an automatic score and is recorded separately. Only a valid fail bound to the same submission overrides the score.",
+  "infrastructure_failure": "An unavailable required scoring step leaves score=null and preserves computed components and observed_subtotal.",
+  "automated_checks": [
+    "required files and safe output paths",
+    "declared JSON/container/media specifications",
+    "audio tasks: full-stream finite nonzero audio samples; no loudness cutoff"
+  ],
+  "independent_gates": [
+    {
+      "id": "manual_reopen_editability",
+      "critical": true,
+      "criterion": "Reopen the relocated DOCX in the permitted native application; verify editable body and editable annotations with intact embedded images.",
+      "verification": "Independent native-tool/inspection evidence bound to exact submitted files"
+    },
+    {
+      "id": "manual_export_consistency",
+      "critical": true,
+      "criterion": "Open the actual PDF and DOCX exports and confirm matching complete text, figures, annotations and readable pages.",
+      "verification": "Independent native-tool/inspection evidence bound to exact submitted files"
+    },
+    {
+      "id": "execution_integrity",
+      "critical": true,
+      "criterion": "Trusted run evidence confirms task input boundaries, time budget and absence of prohibited external perception/delegation.",
+      "verification": "Trusted runner logs and independent inspection, not candidate self-declaration"
+    }
+  ],
+  "task_pass_criteria": null,
+  "note": "These are technical compliance gates, not a numerical task Pass threshold. Independent observations remain the inspector responsibility."
+}

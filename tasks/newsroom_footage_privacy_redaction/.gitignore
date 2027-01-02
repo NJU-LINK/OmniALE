@@ -1,0 +1,3 @@
+/environment/materials/*.mp4
+/tests/heldout/*.mp4
+/tests/ground_truth/stems/*.wav

@@ -1,0 +1,34 @@
+{
+ "entities": [
+  {
+   "id": "P01",
+   "class": "person",
+   "description": "Male rider wearing a grey jacket, white breeches, black riding boots, and a black helmet."
+  },
+  {
+   "id": "P02",
+   "class": "person",
+   "description": "Woman with brown hair in a ponytail wearing a dark quilted vest over a grey long-sleeved shirt."
+  },
+  {
+   "id": "P03",
+   "class": "person",
+   "description": "Man with short brown hair wearing a dark jacket over a white collared shirt and necktie."
+  },
+  {
+   "id": "O01",
+   "class": "horse",
+   "description": "Grey horse wearing a dark ear net, bridle, and dark saddle pad."
+  }
+ ],
+ "spaces": [
+  {
+   "id": "S01",
+   "name": "indoor equestrian arena"
+  },
+  {
+   "id": "S02",
+   "name": "team sideline area"
+  }
+ ]
+}

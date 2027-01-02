@@ -1,0 +1,67 @@
+task_id: training_kitchen_acoustic_timeline
+score_version: kitchen-mono-revised
+scoring_template: "Forensics / Retrieval / Alignment (JSON)"
+post_score_integrity_review: Review run integrity separately after scoring. A confirmed violation sets the final score to zero. Retain the content scoring receipt.
+hard_gates:
+  submission_structure: >-
+    Apply the public JSON field, type, ID, array, range and reference rules in instruction.md.
+    A cited ID must resolve within the submitted events. Structural failure returns hard_gate_failed.
+    Finite out-of-range camera offsets and citations outside their submitted events are content errors.
+  score_on_failure: 0
+objective_metrics:
+  implementation: evaluator.py
+  ground_truth: ground_truth/reconstructions.json
+  weight_percent: 100
+  score_range: [0, 100]
+  aggregation: >-
+    Score every accepted complete reconstruction independently. Take the highest total, first on a tie.
+    Round each component to four decimals then sum. Evaluation errors return evaluation_error and null score.
+  sync_5:
+    method: Mean camera credit. Offsets outside [-10, 10] s earn zero. Otherwise full through 0.35 s absolute error, linear to zero at 1.50 s.
+  events_60:
+    matching: >-
+      One-to-one within actor and class. Both endpoints within 0.75 s for operations or 0.35 s for
+      visible visits. Require IoU >= 0.50, correct onset zone where supported, and an accepted camera,
+      cue and inclusive frame in one evidence window. Require a reported offset in [-10, 10] s
+      and positive overlap of the frame's half-open master time interval with the submitted event
+      using that offset. Maximize cardinality then minimize sum of absolute
+      endpoint errors. Use the same mapping for contacts, scenes, links, visits and QA evidence.
+    aggregation: >-
+      Use F1 with all submitted and expected items in each denominator. Exclude empty-on-both
+      families and renormalize the applicable weights to 60. No activity earns zero.
+    complete_intervals_12: All operations except fridge_cycle and oven_cycle.
+    layers_6: >-
+      Match the exact set of actor and off-screen class pairs touching each integer second for positive
+      duration. Each nonempty second is one item.
+    contacts_8: >-
+      Match primary attacks in corresponding complete operations in time order, one to one within
+      0.08 s inclusive. Unmatched parent attacks remain in the denominators.
+    same_class_12: >-
+      Different operators in the same off-screen class. Require at least 1 s in common, except for
+      crack_pair where both pairs need two contacts and a positive intersection of their attack spans.
+      Require the same producer sequence for interleaved attacks. Both mapped events and
+      intersection IoU >= 0.50 are required.
+    different_classes_6: Different off-screen classes and producers, at least 1 s common and the same intersection test.
+    three_way_10: >-
+      One event per actor, at least one off-screen operation and at least 1 s common.
+      Both types of visible visit qualify. Match all parents and require common interval IoU >= 0.50.
+    actor_links_6: Every consecutive pair for each person in public event order, including visible visits and exchanges.
+  timeline_15:
+    positions_9: >-
+      Split at reference UNKNOWN. On each supported span average exact accuracy, normalized edit
+      similarity on collapsed runs, and run F1 at IoU 0.10, 0.25 and 0.50. Each predicted run
+      targets its best same-zone reference once in chronological order. Weight spans by length,
+      then average supported people equally. Predicted UNKNOWN earns no supported position match.
+    doors_3: F1 of open station and second pairs at midpoint. Mask the station within 0.12 s of either visible door edge.
+    visits_3: F1 of matched fridge_cycle and oven_cycle visits.
+  counts_5:
+    method: Four equal counts. Exact earns full credit, error one earns half.
+  qa_15:
+    method: >-
+      Each question earns 1.5 for the requested ordered answer and complete ordered evidence groups.
+      Resolve event IDs through the event assignment, ignoring order within groups. Compare actor lists
+      exactly and seconds within the public inclusive tolerance per element. Q9 also requires two
+      matched primary attacks per cited pair and the same positive span intersections and order
+      recovered from those submitted contacts.
+judge_weight_percent: 0
+judge_checklist: []

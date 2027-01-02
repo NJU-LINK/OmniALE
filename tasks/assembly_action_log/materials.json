@@ -1,0 +1,38 @@
+{
+  "task_id": "assembly_action_log",
+  "noncommercial": true,
+  "files": [
+    {
+      "path": "input/front.mp4",
+      "bytes": 73874019,
+      "sha256": "520563318afd44d371485018834d5fb35def97a367d80e3586f862028819608a",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "input/handover.wav",
+      "bytes": 8072108,
+      "sha256": "2a92d9d3a3f6475f92ff24a68698af57e2fe86e53d283572d6227598b8e84b20",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "input/top.mp4",
+      "bytes": 54301490,
+      "sha256": "420bc6f9d0f665d5640bd4f06ed12398aa28687cc90de2b98940eb445af095e4",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "local_asr.py",
+      "bytes": 1935,
+      "sha256": "775717bd1dbbcc88daf3d1ffe8e96a3e8add20ad8d7fd331fe09eee2d3ed7960",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "format.md",
+      "bytes": 1206,
+      "sha256": "0b172fd4547655d780f460ded4cd52be7832b84de13e0f5992ff82e5d5f5103e",
+      "source": "authorized-cache"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

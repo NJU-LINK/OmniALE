@@ -1,0 +1,14 @@
+{
+  "task_id": "dialect_story_subtitling",
+  "noncommercial": false,
+  "files": [
+    {
+      "path": "input/rough_cut.mp4",
+      "bytes": 42820070,
+      "sha256": "396015f639c3b2aedf80567be59dd49f58af5bbdca6b51cd0628c66372d4f24c",
+      "source": "authorized-cache"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

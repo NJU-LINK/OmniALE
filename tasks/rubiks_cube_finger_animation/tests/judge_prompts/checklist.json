@@ -1,0 +1,55 @@
+{
+  "source_scoring_version": "0.4.2",
+  "response_schema": {
+    "pass": "boolean or null",
+    "evidence": "nonempty string"
+  },
+  "checks": [
+    {
+      "id": "a",
+      "scope": "one check per teaching-film window",
+      "prompt": "visual_a.txt",
+      "question": "Does the shown part of the teaching film clearly present the cube and its hand actions?"
+    },
+    {
+      "id": "b",
+      "scope": "one check per multi-view window",
+      "prompt": "visual_b.txt",
+      "question": "Do the hands retain natural anatomy and credible contact in the window?",
+      "additional_evidence_prompt": "wide_contact.txt"
+    },
+    {
+      "id": "single_turn",
+      "scope": "one blind check per eligible atomic event",
+      "prompt": "audio_single_turn.txt",
+      "question": "Listen for a single quarter-turn of a small plastic 3x3 twisty puzzle. It should have a short sliding or rubbing motion and a credible settling click. Reject tonal beeps, speech, music, and generic effects without that mechanical texture."
+    },
+    {
+      "id": "double_turn",
+      "scope": "one blind check per eligible atomic event",
+      "prompt": "audio_double_turn.txt",
+      "question": "Listen for a 180-degree turn of a small plastic 3x3 twisty puzzle. Require two separately audible mechanical detents with movement or regrip between them. Reject one click, a synthetic double beep, or two unrelated impacts."
+    },
+    {
+      "id": "wide_turn",
+      "scope": "one blind check per eligible atomic event",
+      "prompt": "audio_wide_turn.txt",
+      "question": "Listen for two adjacent layers turning together on a small plastic 3x3 twisty puzzle. Look for a denser, layered plastic sliding or rubbing sound and a credible settling click. Reject an isolated beep or impact without that texture."
+    },
+    {
+      "id": "reorientation",
+      "scope": "one blind check per eligible atomic event",
+      "prompt": "audio_reorientation.txt",
+      "question": "Listen for a whole-cube regrip and yaw without a layer turn. A bounded, light rubbing or contact sound from fingers on plastic is appropriate. Reject a pronounced layer detent, a heavy impact, or unrelated sound."
+    },
+    {
+      "id": "table_handling",
+      "scope": "one blind check per eligible atomic event",
+      "prompt": "audio_table_handling.txt",
+      "question": "Listen for the pickup or set-down of a small plastic 3x3 twisty puzzle on a wooden tabletop. A brief contact or release transient and a natural decay should sound plausible. Reject a sustained tone, speech, music, or a heavy unrelated impact."
+    }
+  ],
+  "votes_per_check": 1,
+  "minimum_yes_votes": 1,
+  "judge_protocol": "rubik-fingertricks-stage2-draft.2"
+}

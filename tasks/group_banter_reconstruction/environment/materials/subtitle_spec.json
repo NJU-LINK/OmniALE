@@ -1,0 +1,61 @@
+{
+  "version": "0.1.0",
+  "fps": 24,
+  "frame_count": 324,
+  "width": 1280,
+  "picture_height": 536,
+  "subtitle_height": 104,
+  "font": "fonts/DejaVuSans.ttf",
+  "font_size": 28,
+  "max_characters_per_line": 42,
+  "max_lines": 2,
+  "font_sha256": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+  "background_rgb": [
+    0,
+    0,
+    0
+  ],
+  "text_rgb": [
+    255,
+    255,
+    255
+  ],
+  "canonical_case": "uppercase",
+  "text_layout": {
+    "font_engine": "Shotcut 24.08.29 native Subtitle Burn In",
+    "font_size_unit": "pixels",
+    "font_weight": "normal",
+    "font_style": "normal",
+    "text_box": {
+      "x": 0,
+      "y": 536,
+      "width": 1280,
+      "height": 104
+    },
+    "horizontal_alignment": "center",
+    "vertical_alignment": "center multiline block",
+    "line_spacing": "native default",
+    "coordinates": "final 1280x640 frame",
+    "outline": 0,
+    "shadow": false,
+    "auto_fit": false,
+    "rasterization": "Shotcut native font rendering"
+  },
+  "numbering": "Consecutive positive integers starting at 1, in display order; determine the number of captions from the media.",
+  "postproduction": {
+    "application": "Shotcut",
+    "version": "24.08.29",
+    "project": "post/film.mlt",
+    "media_directory": "post/media",
+    "subtitle_storage": "editable native subtitle track",
+    "srt_export": "subtitles.srt",
+    "final_export": "film.mp4",
+    "relative_paths_required": true
+  },
+  "srt_timing": {
+    "end_semantics": "inclusive last displayed frame (Shotcut native)",
+    "start_ms": "floor(start_frame * 1000 / 24)",
+    "end_ms": "floor((end_frame - 1) * 1000 / 24)",
+    "display_interval": "[start_frame, end_frame)"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "freeze_id": "school_and_service_sign_dubbing-v1.0",
+  "task_id": "school_and_service_sign_dubbing",
+  "revision": "csl-mandarin-context-v5-kokoro",
+  "status": "reviewed",
+  "files": [
+    {
+      "path": "tests/ground_truth/dialogue.json",
+      "bytes": 31882,
+      "sha256": "1bf0aca0c0ea025a9ac73bd51f9a21452e009fa5a47aada7e2777cf304036045"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Local organizer cache and excluded review/solution content.
+/solution/
+/review_web/
+__pycache__/
+*.py[cod]
+/environment/materials/birds_source.mp4
+
+# Restored external media; keep out of Git.
+/tests/ablation_inputs/black/birds_source.mp4
+/tests/ablation_inputs/silent/birds_source.mp4

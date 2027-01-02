@@ -1,0 +1,5 @@
+ARG TASK_BASE=omniale:v1.0
+FROM ${TASK_BASE}
+
+COPY ENVIRONMENT.md /workspace/ENVIRONMENT.md
+WORKDIR /workspace

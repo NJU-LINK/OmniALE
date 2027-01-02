@@ -1,0 +1,50 @@
+{
+  "task_id": "training_kitchen_acoustic_timeline",
+  "noncommercial": false,
+  "files": [
+    {
+      "path": "cam_a.mp4",
+      "bytes": 5208465,
+      "sha256": "884c6eea0e949679745b587b89cb4b0ba144bf9ae9127d1354f92889bc829da1",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "cam_b.mp4",
+      "bytes": 5475682,
+      "sha256": "769e7b3d4c63a8f48a09f270b6ecad521ecd6a45823a4e0e72fab026f86e45b0",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "cam_c.mp4",
+      "bytes": 4841949,
+      "sha256": "19960d752696e2353ed4257ac79f6ec80456faf9b9d8193fc985eaedd7df2992",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "floorplan.png",
+      "bytes": 55317,
+      "sha256": "d5efe6a568d407754959ff397776d232337586dbbbf63c12ca3c78adc38b98d9",
+      "source": "repository"
+    },
+    {
+      "path": "questions.json",
+      "bytes": 5409,
+      "sha256": "9314001871f4d2cb18863cf4a6329d2ea6a0651ee0d898f99d1b409e61f514ba",
+      "source": "repository"
+    },
+    {
+      "path": "room_audio.wav",
+      "bytes": 20640044,
+      "sha256": "a00a4ee17adf1ae8feed09e2f3b88506afaf8f5db6e691c1c2e34569ac3faafe",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "zones.json",
+      "bytes": 10709,
+      "sha256": "185fbe05c43a9873c46b9e95334c1dc7569cb83daed34d3637ea538dcf7c933f",
+      "source": "repository"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

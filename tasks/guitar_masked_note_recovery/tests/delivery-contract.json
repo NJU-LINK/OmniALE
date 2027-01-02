@@ -1,0 +1,15 @@
+{
+  "task_id": "guitar_masked_note_recovery",
+  "version": "event-exact-v1",
+  "delivery": {
+    "mode": "guitar-events",
+    "required": [
+      "reconstructed_notes.json"
+    ],
+    "json_keys": {
+      "reconstructed_notes.json": [
+        "events"
+      ]
+    }
+  }
+}

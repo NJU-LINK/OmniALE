@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "esports_team_replay_dashboard gated evaluation result",
+  "type": "object",
+  "required": [
+    "task_id",
+    "status",
+    "score",
+    "max_score",
+    "passed",
+    "compliance_multiplier",
+    "raw_score",
+    "observed_subtotal",
+    "components",
+    "pending",
+    "hard_gates",
+    "error"
+  ],
+  "properties": {
+    "task_id": {
+      "const": "esports_team_replay_dashboard"
+    },
+    "status": {
+      "enum": [
+        "hard_gate_failed",
+        "infrastructure_error",
+        "review_error",
+        "evaluation_error",
+        "incomplete",
+        "score_complete"
+      ]
+    },
+    "score": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 100
+    },
+    "max_score": {
+      "const": 100
+    },
+    "passed": {
+      "type": "null"
+    },
+    "compliance_multiplier": {
+      "enum": [
+        0,
+        1,
+        null
+      ]
+    },
+    "raw_score": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "observed_subtotal": {
+      "type": "number"
+    },
+    "components": {
+      "type": "object"
+    },
+    "pending": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "hard_gates": {
+      "type": "object",
+      "required": [
+        "status",
+        "checks"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "passed",
+            "automated_passed",
+            "failed",
+            "pending",
+            "infrastructure_error"
+          ]
+        },
+        "independent_review_status": {
+          "enum": ["not_checked", "partial", "passed", "failed", "invalid"]
+        },
+        "checks": {
+          "type": "array"
+        }
+      }
+    },
+    "error": {
+      "type": [
+        "object",
+        "null"
+      ]
+    }
+  }
+}

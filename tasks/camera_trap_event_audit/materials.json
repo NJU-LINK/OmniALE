@@ -1,0 +1,602 @@
+{
+  "task_id": "camera_trap_event_audit",
+  "noncommercial": true,
+  "files": [
+    {
+      "path": "event_audit.schema.json",
+      "bytes": 2268,
+      "sha256": "45db76662acf6a25811260da9714ddbe1d830535402b494bbc64b62cdf1965e5",
+      "source": "repository"
+    },
+    {
+      "path": "events/EVT_01/EVT_01_camA_01.mp4",
+      "bytes": 28342762,
+      "sha256": "b89a14a68183a1312228221ecd4a011bb09ee58bb2b8325cb1a3a51e7eba598b",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_02/EVT_02_camA_01.mp4",
+      "bytes": 33086304,
+      "sha256": "4655d33d72718646aac899c131e625b17bac4865acce1eb18d7a03d5fbe8136f",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_02/EVT_02_camB_01.mp4",
+      "bytes": 33312152,
+      "sha256": "ab197e9eadfabda2376518b076ce0d2b0f99d30be611c4f23091f92e8d6c6b8e",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_03/EVT_03_camA_01.mp4",
+      "bytes": 28491596,
+      "sha256": "18eb840e6104c6575054db8ab9b93c17c235c03e32cf308c8c2dd1aa21fcceb2",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_04/EVT_04_camA_01.mp4",
+      "bytes": 33098480,
+      "sha256": "18fa28a8e8ba9313263cece700b94a8c32c084b5789901205c7c3509e3453cab",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_04/EVT_04_camB_01.mp4",
+      "bytes": 32213302,
+      "sha256": "3356080bf5983921e159c8629e110e6fe31601666e955def5908453897e271a9",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_04/EVT_04_camC_01.mp4",
+      "bytes": 32887818,
+      "sha256": "12bfd214ef319a755241ff379586cbb1fd9bc0a1c81536a808118ad818619a29",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_05/EVT_05_camA_01.mp4",
+      "bytes": 96794256,
+      "sha256": "a36b642e8a27d8feded105ab8207da57f77f9b0f4b458e112ed00b212a5e5e3f",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_06/EVT_06_camA_01.mp4",
+      "bytes": 96738886,
+      "sha256": "fb16dbc9af1420f7507662bada4c365f4c9c8d12c447478545065db327302089",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_07/EVT_07_camA_01.mp4",
+      "bytes": 28298910,
+      "sha256": "d8cfee0275a2ba7706fd9f501dbbe6c8f06a3fca802d4e957acee9c094150f68",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_07/EVT_07_camA_02.mp4",
+      "bytes": 27666388,
+      "sha256": "f997b5c4edfee72645175a5a625d6c1d9a4f2eb79fb9c924b0b4703540d2f549",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_07/EVT_07_camB_01.mp4",
+      "bytes": 10031716,
+      "sha256": "6a6c248cddf402508acc38a0694301b31398e81bb5fd475807ba3d027a5b079d",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_07/EVT_07_camC_01.mp4",
+      "bytes": 31715400,
+      "sha256": "d98475ddadaa2e3319847f868757b67215d9d23cbec82447c902748a559377e9",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_07/EVT_07_camC_02.mp4",
+      "bytes": 32829768,
+      "sha256": "467076ef8726c4fbd8046865b58c75fc9e1aadb0ea0bc2be15475fd9f0a80b34",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_07/EVT_07_camC_03.mp4",
+      "bytes": 32604104,
+      "sha256": "1ecc163c3253890cc79225806eff96d03d90fd7a930f62b1b77c568bc4d80db9",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_08/EVT_08_camA_01.mp4",
+      "bytes": 24863706,
+      "sha256": "8e48dfcd9fe6c5ba69095ef599ddecc1894f521e9af0dbc5ca2532715f9aa747",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_08/EVT_08_camA_02.mp4",
+      "bytes": 32076192,
+      "sha256": "d8fd4dd89f9d5af64488f1ab2906a742534f02001d3c74eb9d56b17f0a1e3dd1",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_08/EVT_08_camA_03.mp4",
+      "bytes": 33147116,
+      "sha256": "7bcf5cbcdb0f390bcfa2646145d084373f4fd383453cf5176026c2d137bf1878",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_09/EVT_09_camA_01.mp4",
+      "bytes": 30283670,
+      "sha256": "c39c857e8b39740ebecd5cf31501ff93bf72a2acff1004199587019fee5bdc8e",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_09/EVT_09_camA_02.mp4",
+      "bytes": 29079750,
+      "sha256": "0ce41640a7f77686113ab3b2a6076fb607a819e37ac60bbc41fb42c0a2cb770e",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_09/EVT_09_camB_01.mp4",
+      "bytes": 32863888,
+      "sha256": "c5ae883f8234de8178a6243252ca1ebff3b15ef70aacc6f68341070a28a80224",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_09/EVT_09_camB_02.mp4",
+      "bytes": 32847050,
+      "sha256": "d338718d2f3bfdda58251dd8cb1e9a76a764461dc18dd3892ec9b1502b2fbfb7",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_09/EVT_09_camB_03.mp4",
+      "bytes": 32289886,
+      "sha256": "db94dce768b19a1387ee8e40b9d6c75121d425cb84c00c747a371fb8b40f1701",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_10/EVT_10_camA_01.mp4",
+      "bytes": 13562106,
+      "sha256": "ef4f16d4b1696bd4e85a039735db9f917e6bd42e37a70a586f25370ff97a81d7",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_10/EVT_10_camA_02.mp4",
+      "bytes": 3337574,
+      "sha256": "ca959b3c9f0e8ef50c96aebf7357dab7ded9728fc64ec455f06ca8c69224567b",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_10/EVT_10_camA_03.mp4",
+      "bytes": 4959364,
+      "sha256": "72e1202e3918e33cf3f655fe9ed20d703a26d7c142321fe5458a745f86551e37",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_10/EVT_10_camA_04.mp4",
+      "bytes": 1684348,
+      "sha256": "986e9f3102ea309c657835a2006d569374c3cd4a03b0fb9c3d76a797b002a03b",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_10/EVT_10_camA_05.mp4",
+      "bytes": 2869336,
+      "sha256": "299dd4f388af94b8106badad9c96cf1ff9a4fee86a13f9d96bbbd6b0791e6125",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_10/EVT_10_camA_06.mp4",
+      "bytes": 2904412,
+      "sha256": "0089e4608f231ce5a420a9ea7ade795fffc00b2f3b0fe903274d422054bd9026",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_10/EVT_10_camA_07.mp4",
+      "bytes": 1721972,
+      "sha256": "fe0d003a422054229b7e6c203253a42de3ebc60162de80e095e936675da64d52",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_10/EVT_10_camA_08.mp4",
+      "bytes": 1435988,
+      "sha256": "f5b01f0fce5df06c510b92de9cc2609dc02ccebdae919365ecd649c367ae84f2",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_10/EVT_10_camA_09.mp4",
+      "bytes": 1174460,
+      "sha256": "6195f02c22f195f0bc2ecedba5c04e3504e89e395d803461e5604697d602bfcd",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_10/EVT_10_camA_10.mp4",
+      "bytes": 948106,
+      "sha256": "adc75a18f7959ba897038f0d3f54ff36deeed98a787085ec516e9c84f381ecfc",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_10/EVT_10_camB_01.mp4",
+      "bytes": 1025896,
+      "sha256": "d06b8a0c06e599e633a8db66b74b5065d4997ac23e6c4e20b218bab37215377c",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_11/EVT_11_camA_01.mp4",
+      "bytes": 33321002,
+      "sha256": "b3e9240a7967b7a93c8e3380e1b6fb614400355afced52acae07124dc14da44a",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_11/EVT_11_camA_02.mp4",
+      "bytes": 26398826,
+      "sha256": "8ced8ed42f59d8a11f660441069325a2141b83d2597a668c91f3c41280066065",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_11/EVT_11_camA_03.mp4",
+      "bytes": 27567924,
+      "sha256": "1da8772500649df00147718859eedeca36509dbdb7ddfa44c6fa3d40c670765d",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_11/EVT_11_camA_04.mp4",
+      "bytes": 10313488,
+      "sha256": "fb1e494ecc3724f21040837c60baffaf96edce6ef8131121fa3207d0d365a01b",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_11/EVT_11_camA_05.mp4",
+      "bytes": 14410466,
+      "sha256": "8f5c6817106eab8ba0bea7c16ef11263a0653634fedbff474ee322ff06b911f1",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_11/EVT_11_camA_06.mp4",
+      "bytes": 2893964,
+      "sha256": "4fb09c509ddcbfa4973f9b0ebece7f07934544aa0a8e086a74cf674d35cfab5f",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_11/EVT_11_camA_07.mp4",
+      "bytes": 8084328,
+      "sha256": "6841e207c4aefa6dcbf834fc111bfe0e001dcf090211a2f2df971f38a3780e81",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_11/EVT_11_camA_08.mp4",
+      "bytes": 19368562,
+      "sha256": "44486ac236d7e5685270810062bd05f69e8f347ff9ae338297cd0d62ab5c7af8",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_11/EVT_11_camA_09.mp4",
+      "bytes": 3855522,
+      "sha256": "7a90cf970a63ae647f2b33d13f937389a35b8d6d782f032e1f3e42affa685fcc",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_11/EVT_11_camB_01.mp4",
+      "bytes": 25043586,
+      "sha256": "68c019c953f34fe020a8e93486379cce35644051448807d471d6fff4e0b22970",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_12/EVT_12_camA_01.mp4",
+      "bytes": 96744460,
+      "sha256": "1ba450aef084be471697e4fef8db48b93860e49bbed1797ec370557c13967254",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_12/EVT_12_camA_02.mp4",
+      "bytes": 27579382,
+      "sha256": "a08ad9465e02970db2e95884753329f20f9aa787ab0ec64dc6cc3a45869dc5b0",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_12/EVT_12_camA_03.mp4",
+      "bytes": 16492730,
+      "sha256": "709bba171aa98049bd188e0dedec83005059dbf6596ff1d563fb202c0ab52941",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_13/EVT_13_camA_01.mp4",
+      "bytes": 25934234,
+      "sha256": "a04375233a19ca7b7b5d57969688a0b2c1a28165b221bb0fef4a6e48c5ec0df3",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_13/EVT_13_camA_02.mp4",
+      "bytes": 25529010,
+      "sha256": "910ece36f87370bfbd85ead1b1c461563ed44740c2baf96fefb95b5d9829d447",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_13/EVT_13_camA_03.mp4",
+      "bytes": 26427726,
+      "sha256": "0ec129ec1d000219083991721f55f23831e5355089797f66982a294faba94528",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_13/EVT_13_camA_04.mp4",
+      "bytes": 25666896,
+      "sha256": "107f72e30ba49d9cf632307f41f7e4393ece2971fa6c31809efcdc546f6ef052",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_13/EVT_13_camA_05.mp4",
+      "bytes": 24901612,
+      "sha256": "84c8614b982c02ede4c7cbc24ddf525951f4b9109ecaa35b0ea2e6871c7c7eb6",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_13/EVT_13_camA_06.mp4",
+      "bytes": 24687136,
+      "sha256": "56d45f4687038b66d11abbad5668512a9200c502f16e6a4f50794eb100665bec",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_14/EVT_14_camA_01.mp4",
+      "bytes": 31332034,
+      "sha256": "eb0860ea7cd8a00655ebcccf5114a6554db30037df2aa5edd5a9fc7d49231d4a",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_14/EVT_14_camA_02.mp4",
+      "bytes": 32058416,
+      "sha256": "77464b81b9f02ced4bbdd49d6ff3de74a6af3eab86c3526798bbace2a49d257d",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_14/EVT_14_camB_01.mp4",
+      "bytes": 33032722,
+      "sha256": "236166d5a4d47e056bb96a9251b894a425bb0b29e2e51830c58bf3f2eca69c2f",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_14/EVT_14_camB_02.mp4",
+      "bytes": 33065856,
+      "sha256": "e51223d179258b15d111fcc07e587ffc2ba24209de5400b134ae4a817d19d7eb",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_14/EVT_14_camC_01.mp4",
+      "bytes": 32852920,
+      "sha256": "4a1c97008cd16c772d41ec6edea112993e2ea7f818cb600a386295dc34bdf761",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_15/EVT_15_camA_01.mp4",
+      "bytes": 28576430,
+      "sha256": "0263e28fc4f1f8829283194c39375970961cbc66dd5f3ef21ee2062ee4c68c36",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_16/EVT_16_camA_01.mp4",
+      "bytes": 96797170,
+      "sha256": "bd9a3e407cce45c626ea8320c1d401d0de9f007746a9ec7a451708cfaffe2390",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_17/EVT_17_camA_01.mp4",
+      "bytes": 32113036,
+      "sha256": "d646461a00a51119971191854c283488602576ee345c3615603db952bb0db1ae",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_18/EVT_18_camA_01.mp4",
+      "bytes": 33010262,
+      "sha256": "fed57710b403551066ef739533a5e7e6d815262315e0894032085089cdb594f9",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_18/EVT_18_camB_01.mp4",
+      "bytes": 32999232,
+      "sha256": "09f8cc7f0896187c8ce251133541a8b033a12c9227ef9d05b0a11a05d26cf9ed",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_19/EVT_19_camA_01.mp4",
+      "bytes": 1165872,
+      "sha256": "eca4c125afd04f9254d464e9d30321c15e65f083e4aba23df665dd33ffa55d5b",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_19/EVT_19_camA_02.mp4",
+      "bytes": 3836810,
+      "sha256": "ed6a67d9f2115e06135b9ea2ed837b48c046898af5706deda748a8d5918f8c18",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_19/EVT_19_camA_03.mp4",
+      "bytes": 1845400,
+      "sha256": "902c3bd5575ed37b4b2a5c02ad154f872ada2715832e41f7204dba4b5a5e94f4",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_19/EVT_19_camA_04.mp4",
+      "bytes": 7411058,
+      "sha256": "5a6be5f4757787ae197488e35adef421f00c99679fca553830d6279ea4f19ea5",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_20/EVT_20_camA_01.mp4",
+      "bytes": 33093646,
+      "sha256": "db98490e0a9120f4f48ba8ec8397db062b827ebb387736465b03b72aa49045d7",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_20/EVT_20_camB_01.mp4",
+      "bytes": 32696682,
+      "sha256": "d8b2ec51f6147174d3a48e876d2c84bc152fd2915a013f424af5dcb680699446",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_21/EVT_21_camA_01.mp4",
+      "bytes": 97000222,
+      "sha256": "c99425d7911d6554d57f5f2ae8d10ce4f1998bc7063d528b9fd7aac599fa9aad",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_22/EVT_22_camA_01.mp4",
+      "bytes": 28667504,
+      "sha256": "dc55062e404ebc1c1b1a37109d483072a93bbf4b4cb5193ed632863d979aa777",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_22/EVT_22_camA_02.mp4",
+      "bytes": 24911484,
+      "sha256": "c7df21338a07a098176a2c9dd97e68a0af3f84ce6a9a8d6f7ccacb63c21a0ed6",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_22/EVT_22_camA_03.mp4",
+      "bytes": 23703540,
+      "sha256": "5cb12b15ab4a51b170ddf2d16f6825437c50e75e40c751c2a067b3aac9fe9b9d",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_23/EVT_23_camA_01.mp4",
+      "bytes": 1756718,
+      "sha256": "13d45ba4b3e39a9cc2b250ef871963a88e82af803974c5023b01acfac460d214",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_23/EVT_23_camA_02.mp4",
+      "bytes": 1680646,
+      "sha256": "296568a6b1d183d84d977573ca0d090b4b246d28931600ecce7815888b218de4",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_24/EVT_24_camA_01.mp4",
+      "bytes": 9871232,
+      "sha256": "c4eed2a22fbbd10c7765706a678e85d97115d215273a4005a6db475ed26f0962",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_24/EVT_24_camA_02.mp4",
+      "bytes": 2175866,
+      "sha256": "a78951bf931713b2a034c584885996d24da003a956740af5693b94b1be6c1403",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_24/EVT_24_camA_03.mp4",
+      "bytes": 1673852,
+      "sha256": "830fd6917514607225256454927ac31f32c06d5c34f82135c7977a0b0e6e78bc",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_24/EVT_24_camA_04.mp4",
+      "bytes": 3282918,
+      "sha256": "8202e56d1b82d0db872b8f440ffbfc9de15e755ac8b99367ea2cd923b700fb47",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_24/EVT_24_camA_05.mp4",
+      "bytes": 2315904,
+      "sha256": "8cc85a489837423d78fe3ee35e327e47f14fa627bffd43ce3e81998115b3e5a4",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_24/EVT_24_camA_06.mp4",
+      "bytes": 3018624,
+      "sha256": "4f6598b2c81396b9767e403aee78d0e7c443051ea380a56f238d2f478ef10c3b",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_24/EVT_24_camA_07.mp4",
+      "bytes": 1866012,
+      "sha256": "a26f4921065f46c6b82ed421ed6972d35b389ce324fda0726c9031760433399c",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_25/EVT_25_camA_01.mp4",
+      "bytes": 7783920,
+      "sha256": "4d44f9aa33a6c7158658c0445985d47fc548d471ae3116c6791235eb18bf8303",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_25/EVT_25_camA_02.mp4",
+      "bytes": 2284500,
+      "sha256": "0e4dc64922236aa3540a27cf50c7662ecbaa410e70ff001ca4a09850dac240bd",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_25/EVT_25_camA_03.mp4",
+      "bytes": 2277702,
+      "sha256": "c0560f8d004da54139d2928a515fc25125baefbcf054aacc8455dee3e35f57f2",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_25/EVT_25_camA_04.mp4",
+      "bytes": 3623830,
+      "sha256": "7cab19e807987d8a7df1eb7cc2b66a49ca64959bf7a57420d60d085a41ff3947",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_26/EVT_26_camA_01.mp4",
+      "bytes": 4451230,
+      "sha256": "317581d0190f040b6d7fb1c620b579f30aee4ec3f4bc04d512100da15c7a4f65",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_26/EVT_26_camA_02.mp4",
+      "bytes": 1599058,
+      "sha256": "ee505e7dd8f0eab89a61cb1ea0482efe0d3dab661cb0094d68c1cf7f35ca0c1a",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_26/EVT_26_camA_03.mp4",
+      "bytes": 2690754,
+      "sha256": "c7480bcf57007815a6a8ac86d5edf854a9475b87ca173c33249115be93e426c0",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_26/EVT_26_camA_04.mp4",
+      "bytes": 2437016,
+      "sha256": "868cbf8807784ef15475c5c66be991b864b9163ef4dd7e87a2392b2fbf89364f",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_26/EVT_26_camA_05.mp4",
+      "bytes": 1509414,
+      "sha256": "e1bd46097e013b6d19db718b5a5f1b88db69291e60a0e3ed3c29a404e7077a19",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_26/EVT_26_camA_06.mp4",
+      "bytes": 1198714,
+      "sha256": "48f564a60a164f036769cc650c82c502c01490e5bfb903fde87abb2896f82207",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_26/EVT_26_camA_07.mp4",
+      "bytes": 1561788,
+      "sha256": "0e4816fced9fe7f4fe5cb559b62ccaa69128e3786b8633cf20f7bc9c0b8c31f4",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "events/EVT_26/EVT_26_camA_08.mp4",
+      "bytes": 1195346,
+      "sha256": "1678031578da12463a0c48af1fff8cceb3325af7ac70d5b3fb36d0d6821fbf66",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "format.md",
+      "bytes": 5182,
+      "sha256": "2f3a1c32286cc1f3167190df4f10330ba943a96146e0fdaa847ae15838467ad3",
+      "source": "repository"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 16880,
+      "sha256": "05e26876ca85e9337e3e5a1b35ca35f811b3f8f6e5912f2661c6063656203afe",
+      "source": "repository"
+    },
+    {
+      "path": "queries.md",
+      "bytes": 4445,
+      "sha256": "3943fb0645248b3a2069653be4a1e998b906b4ffd6c6cec1b0daa4fda4331325",
+      "source": "repository"
+    },
+    {
+      "path": "query_results.schema.json",
+      "bytes": 4842,
+      "sha256": "7078fffa45f83018c514120543b96dfcac5e4849371bcc77351e9135b5e0e18d",
+      "source": "repository"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

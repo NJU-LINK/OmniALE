@@ -1,0 +1,575 @@
+{
+  "review": "Blind review of actual reply audio, with evidence for each Yes/No decision. Equivalent Mandarin accepted.",
+  "segments": [
+    {
+      "id": "S01",
+      "facts": [
+        {
+          "id": "addressee",
+          "meaning": "the addressee (you), never the speaker (I)",
+          "weight": 1,
+          "criterion": "Does the spoken reply preserve this signed fact: the addressee (you), never the speaker (I)?",
+          "critical": false
+        },
+        {
+          "id": "time",
+          "meaning": "today",
+          "weight": 1,
+          "criterion": "Does the spoken reply preserve this signed fact: today?",
+          "critical": false
+        },
+        {
+          "id": "negation",
+          "meaning": "no alcohol was consumed; do not change this to drinking or a prohibition on drinking",
+          "weight": 3,
+          "criterion": "Does the spoken reply preserve this signed fact: no alcohol was consumed; do not change this to drinking or a prohibition on drinking?",
+          "critical": false
+        },
+        {
+          "id": "force",
+          "meaning": "a question seeking confirmation, not an assertion or a command",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: a question seeking confirmation, not an assertion or a command?",
+          "critical": false
+        }
+      ],
+      "intelligible": "Is the reply intelligible Mandarin during one normal-speed playback?",
+      "context": "Does the audible Mandarin reply accurately preserve the spoken setting of the scene (birthday party)? Accept unambiguous equivalents."
+    },
+    {
+      "id": "S02",
+      "facts": [
+        {
+          "id": "group",
+          "meaning": "a joint suggestion including the speaker (we)",
+          "weight": 1,
+          "criterion": "Does the spoken reply preserve this signed fact: a joint suggestion including the speaker (we)?",
+          "critical": false
+        },
+        {
+          "id": "action",
+          "meaning": "going for a meal",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: going for a meal?",
+          "critical": false
+        },
+        {
+          "id": "force",
+          "meaning": "a suggestion, not a completed meal",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: a suggestion, not a completed meal?",
+          "critical": false
+        }
+      ],
+      "intelligible": "Is the reply intelligible Mandarin during one normal-speed playback?",
+      "context": "Does the audible Mandarin reply accurately preserve the spoken setting of the scene (train station)? Accept unambiguous equivalents."
+    },
+    {
+      "id": "S03",
+      "facts": [
+        {
+          "id": "person",
+          "meaning": "you",
+          "weight": 1,
+          "criterion": "Does the spoken reply preserve this signed fact: you?",
+          "critical": false
+        },
+        {
+          "id": "ability",
+          "meaning": "whether you can come on your own",
+          "weight": 3,
+          "criterion": "Does the spoken reply preserve this signed fact: whether you can come on your own?",
+          "critical": false
+        },
+        {
+          "id": "force",
+          "meaning": "a question with confirmation or emphasis, not a command or a past event",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: a question with confirmation or emphasis, not a command or a past event?",
+          "critical": false
+        }
+      ],
+      "intelligible": "Is the reply intelligible Mandarin during one normal-speed playback?",
+      "context": "Does the audible Mandarin reply accurately preserve the spoken setting of the scene (riverbank)? Accept unambiguous equivalents."
+    },
+    {
+      "id": "S04",
+      "facts": [
+        {
+          "id": "time",
+          "meaning": "next year, not this year or last year",
+          "weight": 3,
+          "criterion": "Does the spoken reply preserve this signed fact: next year, not this year or last year?",
+          "critical": false
+        },
+        {
+          "id": "person",
+          "meaning": "I",
+          "weight": 1,
+          "criterion": "Does the spoken reply preserve this signed fact: I?",
+          "critical": false
+        },
+        {
+          "id": "event",
+          "meaning": "graduation",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: graduation?",
+          "critical": false
+        }
+      ],
+      "intelligible": "Is the reply intelligible Mandarin during one normal-speed playback?",
+      "context": "Does the audible Mandarin reply accurately preserve the spoken setting of the scene (university)? Accept unambiguous equivalents."
+    },
+    {
+      "id": "S05",
+      "facts": [
+        {
+          "id": "plural",
+          "meaning": "plural you, including any unambiguous Mandarin equivalent addressing several people",
+          "weight": 1,
+          "criterion": "Does the spoken reply preserve this signed fact: plural you, including any unambiguous Mandarin equivalent addressing several people?",
+          "critical": false
+        },
+        {
+          "id": "action",
+          "meaning": "being quiet for a moment",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: being quiet for a moment?",
+          "critical": false
+        },
+        {
+          "id": "force",
+          "meaning": "a polite request, not a statement of ability",
+          "weight": 3,
+          "criterion": "Does the spoken reply preserve this signed fact: a polite request, not a statement of ability?",
+          "critical": false
+        }
+      ],
+      "intelligible": "Is the reply intelligible Mandarin during one normal-speed playback?",
+      "context": "Does the audible Mandarin reply accurately preserve the spoken setting of the scene (library)? Accept unambiguous equivalents."
+    },
+    {
+      "id": "S06",
+      "facts": [
+        {
+          "id": "owner",
+          "meaning": "I own or have something",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: I own or have something?",
+          "critical": false
+        },
+        {
+          "id": "object",
+          "meaning": "a pet dog, not a cat",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: a pet dog, not a cat?",
+          "critical": false
+        },
+        {
+          "id": "quantity",
+          "meaning": "one animal",
+          "weight": 1,
+          "criterion": "Does the spoken reply preserve this signed fact: one animal?",
+          "critical": false
+        }
+      ],
+      "intelligible": "Is the reply intelligible Mandarin during one normal-speed playback?",
+      "context": "Does the audible Mandarin reply accurately preserve the spoken setting of the scene (residential complex)? Accept unambiguous equivalents."
+    },
+    {
+      "id": "S07",
+      "facts": [
+        {
+          "id": "group",
+          "meaning": "we",
+          "weight": 1,
+          "criterion": "Does the spoken reply preserve this signed fact: we?",
+          "critical": false
+        },
+        {
+          "id": "event",
+          "meaning": "going to play basketball, not soccer",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: going to play basketball, not soccer?",
+          "critical": false
+        },
+        {
+          "id": "question",
+          "meaning": "a question about when, without inventing a time",
+          "weight": 3,
+          "criterion": "Does the spoken reply preserve this signed fact: a question about when, without inventing a time?",
+          "critical": false
+        }
+      ],
+      "intelligible": "Is the reply intelligible Mandarin during one normal-speed playback?",
+      "context": "Does the audible Mandarin reply accurately preserve the spoken setting of the scene (sports hall)? Accept unambiguous equivalents."
+    },
+    {
+      "id": "S08",
+      "facts": [
+        {
+          "id": "person",
+          "meaning": "plural you or a Mandarin form of address clearly identifying the addressee in context",
+          "weight": 1,
+          "criterion": "Does the spoken reply preserve this signed fact: plural you or a Mandarin form of address clearly identifying the addressee in context?",
+          "critical": false
+        },
+        {
+          "id": "question",
+          "meaning": "a question about what the addressee went to do",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: a question about what the addressee went to do?",
+          "critical": false
+        },
+        {
+          "id": "aspect",
+          "meaning": "something already done, not a future plan",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: something already done, not a future plan?",
+          "critical": false
+        }
+      ],
+      "intelligible": "Is the reply intelligible Mandarin during one normal-speed playback?",
+      "context": "Does the audible Mandarin reply accurately preserve the spoken setting of the scene (park)? Accept unambiguous equivalents."
+    },
+    {
+      "id": "S09",
+      "facts": [
+        {
+          "id": "owner",
+          "meaning": "your",
+          "weight": 1,
+          "criterion": "Does the spoken reply preserve this signed fact: your?",
+          "critical": false
+        },
+        {
+          "id": "object",
+          "meaning": "phone number",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: phone number?",
+          "critical": false
+        },
+        {
+          "id": "question",
+          "meaning": "a request for the number, without supplying invented digits",
+          "weight": 3,
+          "criterion": "Does the spoken reply preserve this signed fact: a request for the number, without supplying invented digits?",
+          "critical": false
+        }
+      ],
+      "intelligible": "Is the reply intelligible Mandarin during one normal-speed playback?",
+      "context": "Does the audible Mandarin reply accurately preserve the spoken setting of the scene (registration desk)? Accept unambiguous equivalents."
+    },
+    {
+      "id": "S10",
+      "facts": [
+        {
+          "id": "group",
+          "meaning": "we or a joint suggestion",
+          "weight": 1,
+          "criterion": "Does the spoken reply preserve this signed fact: we or a joint suggestion?",
+          "critical": false
+        },
+        {
+          "id": "again",
+          "meaning": "starting again; the sense of repetition is required",
+          "weight": 3,
+          "criterion": "Does the spoken reply preserve this signed fact: starting again; the sense of repetition is required?",
+          "critical": false
+        },
+        {
+          "id": "force",
+          "meaning": "a suggestion, not an assertion that it has already started",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: a suggestion, not an assertion that it has already started?",
+          "critical": false
+        }
+      ],
+      "intelligible": "Is the reply intelligible Mandarin during one normal-speed playback?",
+      "context": "Does the audible Mandarin reply accurately preserve the spoken setting of the scene (rehearsal room)? Accept unambiguous equivalents."
+    },
+    {
+      "id": "S11",
+      "facts": [
+        {
+          "id": "person",
+          "meaning": "you (plural) or the addressee",
+          "weight": 1,
+          "criterion": "Does the spoken reply preserve this signed fact: you (plural) or the addressee?",
+          "critical": false
+        },
+        {
+          "id": "food",
+          "meaning": "eating a meal and bread; do not substitute rice or a drink",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: eating a meal and bread; do not substitute rice or a drink?",
+          "critical": false
+        },
+        {
+          "id": "force",
+          "meaning": "a question about wanting to eat, not an instruction to eat",
+          "weight": 3,
+          "criterion": "Does the spoken reply preserve this signed fact: a question about wanting to eat, not an instruction to eat?",
+          "critical": false
+        }
+      ],
+      "intelligible": "Is the reply intelligible Mandarin during one normal-speed playback?",
+      "context": "Does the audible Mandarin reply accurately preserve the spoken setting of the scene (restaurant)? Accept unambiguous equivalents."
+    },
+    {
+      "id": "S12",
+      "facts": [
+        {
+          "id": "action",
+          "meaning": "throwing something away",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: throwing something away?",
+          "critical": false
+        },
+        {
+          "id": "aspect",
+          "meaning": "already completed, not telling someone to throw it away",
+          "weight": 3,
+          "criterion": "Does the spoken reply preserve this signed fact: already completed, not telling someone to throw it away?",
+          "critical": false
+        },
+        {
+          "id": "underspecified",
+          "meaning": "unspecified people and objects remain unspecified; either active or passive phrasing is acceptable",
+          "weight": 3,
+          "criterion": "Does the spoken reply preserve this signed fact: unspecified people and objects remain unspecified; either active or passive phrasing is acceptable?",
+          "critical": false
+        }
+      ],
+      "intelligible": "Is the reply intelligible Mandarin during one normal-speed playback?",
+      "context": "Does the audible Mandarin reply accurately preserve the spoken setting of the scene (building)? Accept unambiguous equivalents."
+    },
+    {
+      "id": "S13",
+      "facts": [
+        {
+          "id": "relation",
+          "meaning": "spending time with you",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: spending time with you?",
+          "critical": false
+        },
+        {
+          "id": "time",
+          "meaning": "a lovely evening, not tomorrow morning",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: a lovely evening, not tomorrow morning?",
+          "critical": false
+        },
+        {
+          "id": "aspect",
+          "meaning": "something that already happened, not an invitation",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: something that already happened, not an invitation?",
+          "critical": false
+        }
+      ],
+      "intelligible": "Is the reply intelligible Mandarin during one normal-speed playback?",
+      "context": "Does the audible Mandarin reply accurately preserve the spoken setting of the scene (seaside)? Accept unambiguous equivalents."
+    },
+    {
+      "id": "S14",
+      "facts": [
+        {
+          "id": "person",
+          "meaning": "you (plural) or the addressee",
+          "weight": 1,
+          "criterion": "Does the spoken reply preserve this signed fact: you (plural) or the addressee?",
+          "critical": false
+        },
+        {
+          "id": "drink",
+          "meaning": "beer, not just a generic drink",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: beer, not just a generic drink?",
+          "critical": false
+        },
+        {
+          "id": "question",
+          "meaning": "a Mandarin question about wanting beer; indirect phrasing is acceptable",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: a Mandarin question about wanting beer; indirect phrasing is acceptable?",
+          "critical": false
+        }
+      ],
+      "intelligible": "Is the reply intelligible Mandarin during one normal-speed playback?",
+      "context": "Does the audible Mandarin reply accurately preserve the spoken setting of the scene (barbecue restaurant)? Accept unambiguous equivalents."
+    },
+    {
+      "id": "S15",
+      "facts": [
+        {
+          "id": "group",
+          "meaning": "we together",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: we together?",
+          "critical": false
+        },
+        {
+          "id": "action",
+          "meaning": "taking a photo",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: taking a photo?",
+          "critical": false
+        },
+        {
+          "id": "force",
+          "meaning": "a suggestion, not a photo already taken",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: a suggestion, not a photo already taken?",
+          "critical": false
+        }
+      ],
+      "intelligible": "Is the reply intelligible Mandarin during one normal-speed playback?",
+      "context": "Does the audible Mandarin reply accurately preserve the spoken setting of the scene (public square)? Accept unambiguous equivalents."
+    },
+    {
+      "id": "S16",
+      "facts": [
+        {
+          "id": "topic",
+          "meaning": "the time of the class",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: the time of the class?",
+          "critical": false
+        },
+        {
+          "id": "duration",
+          "meaning": "a long time still remaining",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: a long time still remaining?",
+          "critical": false
+        },
+        {
+          "id": "scope",
+          "meaning": "not time already spent in class; refer disputes over time left in class versus time until class for adjudication",
+          "weight": 1,
+          "criterion": "Does the spoken reply preserve this signed fact: not time already spent in class; refer disputes over time left in class versus time until class for adjudication?",
+          "critical": false
+        }
+      ],
+      "intelligible": "Is the reply intelligible Mandarin during one normal-speed playback?",
+      "context": "Does the audible Mandarin reply accurately preserve the spoken setting of the scene (art class)? Accept unambiguous equivalents."
+    },
+    {
+      "id": "S17",
+      "facts": [
+        {
+          "id": "winner",
+          "meaning": "you won, not I won or you lost",
+          "weight": 3,
+          "criterion": "Does the spoken reply preserve this signed fact: you won, not I won or you lost?",
+          "critical": false
+        },
+        {
+          "id": "scope",
+          "meaning": "this round of the game",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: this round of the game?",
+          "critical": false
+        },
+        {
+          "id": "aspect",
+          "meaning": "a victory already achieved, not a wish or prediction",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: a victory already achieved, not a wish or prediction?",
+          "critical": false
+        }
+      ],
+      "intelligible": "Is the reply intelligible Mandarin during one normal-speed playback?",
+      "context": "Does the audible Mandarin reply accurately preserve the spoken setting of the scene (Chinese chess)? Accept unambiguous equivalents."
+    },
+    {
+      "id": "S18",
+      "facts": [
+        {
+          "id": "person",
+          "meaning": "you",
+          "weight": 1,
+          "criterion": "Does the spoken reply preserve this signed fact: you?",
+          "critical": false
+        },
+        {
+          "id": "object",
+          "meaning": "shoes currently being worn",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: shoes currently being worn?",
+          "critical": false
+        },
+        {
+          "id": "question",
+          "meaning": "a question about what kind of shoes, without inventing a brand or color",
+          "weight": 3,
+          "criterion": "Does the spoken reply preserve this signed fact: a question about what kind of shoes, without inventing a brand or color?",
+          "critical": false
+        }
+      ],
+      "intelligible": "Is the reply intelligible Mandarin during one normal-speed playback?",
+      "context": "Does the audible Mandarin reply accurately preserve the spoken setting of the scene (sports meet)? Accept unambiguous equivalents."
+    },
+    {
+      "id": "S19",
+      "facts": [
+        {
+          "id": "group",
+          "meaning": "we",
+          "weight": 1,
+          "criterion": "Does the spoken reply preserve this signed fact: we?",
+          "critical": false
+        },
+        {
+          "id": "direction",
+          "meaning": "going up",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: going up?",
+          "critical": false
+        },
+        {
+          "id": "modality",
+          "meaning": "it is enough to go up; do not insist on a counterfactual or past tense",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: it is enough to go up; do not insist on a counterfactual or past tense?",
+          "critical": false
+        }
+      ],
+      "intelligible": "Is the reply intelligible Mandarin during one normal-speed playback?",
+      "context": "Does the audible Mandarin reply accurately preserve the spoken setting of the scene (rooftop)? Accept unambiguous equivalents."
+    },
+    {
+      "id": "S20",
+      "facts": [
+        {
+          "id": "pair",
+          "meaning": "the two of you",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: the two of you?",
+          "critical": false
+        },
+        {
+          "id": "relation",
+          "meaning": "a special connection or bond of fate",
+          "weight": 2,
+          "criterion": "Does the spoken reply preserve this signed fact: a special connection or bond of fate?",
+          "critical": false
+        },
+        {
+          "id": "restraint",
+          "meaning": "no assertion of marriage, romance or kinship",
+          "weight": 3,
+          "criterion": "Does the spoken reply preserve this signed fact: no assertion of marriage, romance or kinship?",
+          "critical": false
+        }
+      ],
+      "intelligible": "Is the reply intelligible Mandarin during one normal-speed playback?",
+      "context": "Does the audible Mandarin reply accurately preserve the spoken setting of the scene (market)? Accept unambiguous equivalents."
+    }
+  ],
+  "votes": 1,
+  "judge_model": "gemini-helium",
+  "thinking_level": "HIGH"
+}

@@ -1,0 +1,26 @@
+{
+  "task_id": "lazy_song_music_video_qc",
+  "noncommercial": false,
+  "files": [
+    {
+      "path": "media/mv_lazy.m4a",
+      "bytes": 4605780,
+      "sha256": "f6ec79c5e9baf4754e4fbab7e56be8c22388ac240463f252baf0737e458b87c1",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "media/mv_lazy.mp4",
+      "bytes": 40431261,
+      "sha256": "4d56888dd4c5f559098f22201015afccea594cbe20712ffda758186fa6efdff3",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "CHECKLIST.md",
+      "bytes": 4692,
+      "sha256": "bc120f235f17545e8b83958ddbdf664b47d40f82b6df364a8573c9839d3c116b",
+      "source": "authorized-cache"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

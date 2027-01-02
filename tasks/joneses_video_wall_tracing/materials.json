@@ -1,0 +1,86 @@
+{
+  "task_id": "joneses_video_wall_tracing",
+  "noncommercial": false,
+  "files": [
+    {
+      "path": "final.mp4",
+      "bytes": 57180053,
+      "sha256": "7bb103e9c9b8e9573c9630cff0c69abb7669aa10aa66c4871c1d5ef5545c3c28",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "format.md",
+      "bytes": 5177,
+      "sha256": "3b141a3961a1d283a50acaa97fda111481e6d4f840d1478a5f5f1ea854e432d0",
+      "source": "repository"
+    },
+    {
+      "path": "submission.schema.json",
+      "bytes": 5076,
+      "sha256": "6f91765c8c1766e20b5fff81670fd860092ab625e49b5fd83a9c3c50e0ba2ddb",
+      "source": "repository"
+    },
+    {
+      "path": "sources/source-01.mp4",
+      "bytes": 75759512,
+      "sha256": "7082af9ab0ca877fe6b368778ee769f8ae052bd8cb5db1940045dad4d043e2ad",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "sources/source-02.mp4",
+      "bytes": 66968286,
+      "sha256": "78bc6f997b7a9409519aa5cbdbe6fe13436351189d3169899de1fbf10dede084",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "sources/source-03.mp4",
+      "bytes": 62224856,
+      "sha256": "027c689e73fead36fd87055b7267335222524b4687ca141b9be86fa3f4acad6f",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "sources/source-04.mp4",
+      "bytes": 49700682,
+      "sha256": "d17d8c05a8ccf67b6820c24b718bf5b63a9e747fe5d6a04d5c206e8b8d9dfbd3",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "sources/source-05.mp4",
+      "bytes": 52553341,
+      "sha256": "e7813acf0e213cd29035f5051686ba6aafc99275a76ead96aafc807c0883b89c",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "sources/source-06.mp4",
+      "bytes": 61420451,
+      "sha256": "dd0b9239c91e42b5844b0a6be124c86eb124e78a1c25d6e055cd75bc7dbca2cc",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "sources/source-07.mp4",
+      "bytes": 57065844,
+      "sha256": "93b1e7cc708c61b528d0f28d56e756ec51dc1a21603f60488522480ab669e34e",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "sources/source-08.mp4",
+      "bytes": 65134614,
+      "sha256": "8703f1feb22a710e376e929dc9b6d028fc21d3c69016d42727ab7180900c32e6",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "submission_audio_template.csv",
+      "bytes": 83,
+      "sha256": "88e9d9c9cd0ec2218e7d34a1b620b58125edeb60ddab824263f8966a3dab4151",
+      "source": "repository"
+    },
+    {
+      "path": "submission_video_template.csv",
+      "bytes": 91,
+      "sha256": "342c27aab41e5ab8ec2a6897c522cd2b08ba2c31bc05ce48eafbd13f1f2ddb49",
+      "source": "repository"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

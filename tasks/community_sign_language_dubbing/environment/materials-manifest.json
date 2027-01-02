@@ -1,0 +1,22 @@
+[
+  {
+    "path": "input/source.mkv",
+    "bytes": 24436218,
+    "sha256": "75505c2d086854e835228ee819e0fab76c802b360a954c43107ae3180997706d"
+  },
+  {
+    "path": "output_schema.json",
+    "bytes": 906,
+    "sha256": "a34c253f47aac52ae2027bd3d0ed39474e8ad8a4fcf404279a85aedf2e5688d2"
+  },
+  {
+    "path": "segments.json",
+    "bytes": 4234,
+    "sha256": "c24ea238756e7ae7dbb8fbf79e264c217cda3e60bffd782a7b0acfde6b684ffe"
+  },
+  {
+    "path": "MATERIALS.md",
+    "bytes": 288,
+    "sha256": "bbd91390443de3707bf0636eed70784bc139d845289419bcdf040fe58f1f717a"
+  }
+]

@@ -1,0 +1,456 @@
+{
+  "task": "phoenix-character-reconstruction-and-foley",
+  "package_version": "1.0.1",
+  "frozen_truth_policy": "Use packaged original surfaces and images as authoritative truth; never regenerate or relabel.",
+  "reference_files": [
+    {
+      "file": "ground_truth/images/I1/0000.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I1/0000.png",
+      "source_sha256": "a44fbf04930ab9b2ae19620c6478460dd91d0affec78446479074d426a5ba4c8",
+      "packaged_sha256": "a44fbf04930ab9b2ae19620c6478460dd91d0affec78446479074d426a5ba4c8",
+      "bytes": 427421,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I1/0020.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I1/0020.png",
+      "source_sha256": "0257fb08a0abed2db99917aace5e8a5a3264c500db4b2ab51fec9bd462c712da",
+      "packaged_sha256": "0257fb08a0abed2db99917aace5e8a5a3264c500db4b2ab51fec9bd462c712da",
+      "bytes": 439584,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I1/0040.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I1/0040.png",
+      "source_sha256": "532f876f2caee9224317b6d9b23f8d2f8cb1ee07fc88ff8a88c24569f855fa02",
+      "packaged_sha256": "532f876f2caee9224317b6d9b23f8d2f8cb1ee07fc88ff8a88c24569f855fa02",
+      "bytes": 426650,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I1/0060.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I1/0060.png",
+      "source_sha256": "b0faee2e7e49d40560cdf712efe421ed4996d19e8284ea6f3099da17a24f711b",
+      "packaged_sha256": "b0faee2e7e49d40560cdf712efe421ed4996d19e8284ea6f3099da17a24f711b",
+      "bytes": 426198,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I1/0080.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I1/0080.png",
+      "source_sha256": "4a5fbca5f7a50f3329329ec2476b0a0cd442cde74b792a3a90d6e64c523c6982",
+      "packaged_sha256": "4a5fbca5f7a50f3329329ec2476b0a0cd442cde74b792a3a90d6e64c523c6982",
+      "bytes": 397437,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I1/0099.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I1/0099.png",
+      "source_sha256": "1f166a400845f15bd3a04df61d3db378c524f665f0a4e6627008de34250f224c",
+      "packaged_sha256": "1f166a400845f15bd3a04df61d3db378c524f665f0a4e6627008de34250f224c",
+      "bytes": 344769,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I1/0119.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I1/0119.png",
+      "source_sha256": "adaab4c9740527852d5e5f0a4e1c41bf786bfb1f89329cf997e7d2b3ebad4f40",
+      "packaged_sha256": "adaab4c9740527852d5e5f0a4e1c41bf786bfb1f89329cf997e7d2b3ebad4f40",
+      "bytes": 324464,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I1/0139.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I1/0139.png",
+      "source_sha256": "b581de50d65fdc6724de9bf3b114ef5f36ed6c4dd0834d03033730c68c9e63d2",
+      "packaged_sha256": "b581de50d65fdc6724de9bf3b114ef5f36ed6c4dd0834d03033730c68c9e63d2",
+      "bytes": 359716,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I1/0159.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I1/0159.png",
+      "source_sha256": "1531d40d14e63fb9b37881cd0e7bf4d451fa42fbcf8b4018aee4e66629801e42",
+      "packaged_sha256": "1531d40d14e63fb9b37881cd0e7bf4d451fa42fbcf8b4018aee4e66629801e42",
+      "bytes": 328081,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I1/0179.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I1/0179.png",
+      "source_sha256": "c7e0f0513eff296f7eb260bb03d050f60845abc4fe0fbfadcb5f497162ae118a",
+      "packaged_sha256": "c7e0f0513eff296f7eb260bb03d050f60845abc4fe0fbfadcb5f497162ae118a",
+      "bytes": 328127,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I2/0000.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I2/0000.png",
+      "source_sha256": "d493e5d28ca922f57580b83d8363faf4963f3c06f899ed479bc82a1bfd516b67",
+      "packaged_sha256": "d493e5d28ca922f57580b83d8363faf4963f3c06f899ed479bc82a1bfd516b67",
+      "bytes": 430000,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I2/0020.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I2/0020.png",
+      "source_sha256": "b54bf46c0784b899a883531486d3ebc586ad4757a98d255f374bd6ce5f1004bb",
+      "packaged_sha256": "b54bf46c0784b899a883531486d3ebc586ad4757a98d255f374bd6ce5f1004bb",
+      "bytes": 393048,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I2/0040.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I2/0040.png",
+      "source_sha256": "f02e274d3cef85c54be002c2673e749532f3092a05657c4b9fb412edead6a192",
+      "packaged_sha256": "f02e274d3cef85c54be002c2673e749532f3092a05657c4b9fb412edead6a192",
+      "bytes": 426263,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I2/0060.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I2/0060.png",
+      "source_sha256": "43c30335f04442f72aae6fc13cb04d40c76e5a26be4cada402584d1121904092",
+      "packaged_sha256": "43c30335f04442f72aae6fc13cb04d40c76e5a26be4cada402584d1121904092",
+      "bytes": 394604,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I2/0080.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I2/0080.png",
+      "source_sha256": "d2d639998a0ff2184996f27070f65c53eb0145780aa1b473b30acd38cdeb5be3",
+      "packaged_sha256": "d2d639998a0ff2184996f27070f65c53eb0145780aa1b473b30acd38cdeb5be3",
+      "bytes": 403068,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I2/0099.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I2/0099.png",
+      "source_sha256": "36e887a6907d9d46c6d4f471164dafba3d84aff47626df5b0e2497fccf5ecf9b",
+      "packaged_sha256": "36e887a6907d9d46c6d4f471164dafba3d84aff47626df5b0e2497fccf5ecf9b",
+      "bytes": 351378,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I2/0119.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I2/0119.png",
+      "source_sha256": "df8125a440b3900adb9711ef06d1ce2d0cc17bb188698db1845644744af7300d",
+      "packaged_sha256": "df8125a440b3900adb9711ef06d1ce2d0cc17bb188698db1845644744af7300d",
+      "bytes": 387088,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I2/0139.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I2/0139.png",
+      "source_sha256": "da45de0f1664c5f843504a0c8955d959e3db535ceddee35e5bcde317f0dd3ab8",
+      "packaged_sha256": "da45de0f1664c5f843504a0c8955d959e3db535ceddee35e5bcde317f0dd3ab8",
+      "bytes": 375375,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I2/0159.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I2/0159.png",
+      "source_sha256": "fce1d916bf608b5d66ce0c199b5d94f1805b0d5c252a9e5452d3f481345c951b",
+      "packaged_sha256": "fce1d916bf608b5d66ce0c199b5d94f1805b0d5c252a9e5452d3f481345c951b",
+      "bytes": 384264,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I2/0179.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I2/0179.png",
+      "source_sha256": "7b3a4a52ad25abaa8ce0c57a7a73f7e66e543f56f03f23b644769d030df494e9",
+      "packaged_sha256": "7b3a4a52ad25abaa8ce0c57a7a73f7e66e543f56f03f23b644769d030df494e9",
+      "bytes": 384526,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I3/0000.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I3/0000.png",
+      "source_sha256": "2dcd3bbdbc657d85dbdebdfb09fa599e30e900e2f359a0ad2e90fc8a9e4182cc",
+      "packaged_sha256": "2dcd3bbdbc657d85dbdebdfb09fa599e30e900e2f359a0ad2e90fc8a9e4182cc",
+      "bytes": 438395,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I3/0020.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I3/0020.png",
+      "source_sha256": "a47a2f24acee77efeb441d090b903cc92eb378f85672f0b594acabb5adda7485",
+      "packaged_sha256": "a47a2f24acee77efeb441d090b903cc92eb378f85672f0b594acabb5adda7485",
+      "bytes": 409178,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I3/0040.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I3/0040.png",
+      "source_sha256": "9343c39631fa3e0515eddbe5f3767aa02ba6b31ace3e27601c48b8ffbdffb5cc",
+      "packaged_sha256": "9343c39631fa3e0515eddbe5f3767aa02ba6b31ace3e27601c48b8ffbdffb5cc",
+      "bytes": 435353,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I3/0060.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I3/0060.png",
+      "source_sha256": "ac729a8449acdb08cf26073ef56490aa0873db33222caada1ab9eaf0b2867852",
+      "packaged_sha256": "ac729a8449acdb08cf26073ef56490aa0873db33222caada1ab9eaf0b2867852",
+      "bytes": 389347,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I3/0080.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I3/0080.png",
+      "source_sha256": "a493112fe4403cfa2679be8a7145d8e2481a039eb8db5be7b73d603aca1cdd0b",
+      "packaged_sha256": "a493112fe4403cfa2679be8a7145d8e2481a039eb8db5be7b73d603aca1cdd0b",
+      "bytes": 441267,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I3/0099.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I3/0099.png",
+      "source_sha256": "4961e3aa80b5e561878d9a3e487555dc983633cc13747c219fa958e09864313c",
+      "packaged_sha256": "4961e3aa80b5e561878d9a3e487555dc983633cc13747c219fa958e09864313c",
+      "bytes": 442546,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I3/0119.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I3/0119.png",
+      "source_sha256": "4f67d515e6393f386f9791b99f4ec6e1feb6920b48139e7f5278df35d85156cc",
+      "packaged_sha256": "4f67d515e6393f386f9791b99f4ec6e1feb6920b48139e7f5278df35d85156cc",
+      "bytes": 418735,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I3/0139.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I3/0139.png",
+      "source_sha256": "46ba4f3452ecd3ca938ce0a92a28263b81838a7c20dc69a64ba56162988c28dd",
+      "packaged_sha256": "46ba4f3452ecd3ca938ce0a92a28263b81838a7c20dc69a64ba56162988c28dd",
+      "bytes": 422133,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I3/0159.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I3/0159.png",
+      "source_sha256": "8e20d608f954d195b279e5d2dffd90505d94965f2a1c657e31d0144e3108a663",
+      "packaged_sha256": "8e20d608f954d195b279e5d2dffd90505d94965f2a1c657e31d0144e3108a663",
+      "bytes": 415468,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/I3/0179.png",
+      "original_archive_relative_path": "tests/ground_truth/reference/I3/0179.png",
+      "source_sha256": "7c53953b9cff2ebc57b27d3e5990a7d72303c4d8dad38da3d91b93a3719ccc01",
+      "packaged_sha256": "7c53953b9cff2ebc57b27d3e5990a7d72303c4d8dad38da3d91b93a3719ccc01",
+      "bytes": 415608,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/T1/0000.png",
+      "original_archive_relative_path": "multiview_animation_and_foley/private/target/T1/0000.png",
+      "source_sha256": "9fdc7025b3ad7c2a454fa8801382cfa3885e7100bfd52894871c8716686f94c6",
+      "packaged_sha256": "9fdc7025b3ad7c2a454fa8801382cfa3885e7100bfd52894871c8716686f94c6",
+      "bytes": 380127,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/T1/0020.png",
+      "original_archive_relative_path": "multiview_animation_and_foley/private/target/T1/0020.png",
+      "source_sha256": "02c00329213b6e60497536e596493fb3bd1f44cafde9d3c4d10f6f16bc7d7875",
+      "packaged_sha256": "02c00329213b6e60497536e596493fb3bd1f44cafde9d3c4d10f6f16bc7d7875",
+      "bytes": 389780,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/T1/0040.png",
+      "original_archive_relative_path": "multiview_animation_and_foley/private/target/T1/0040.png",
+      "source_sha256": "be4ec15447b5c3911b3d84a793a3066c1abf15e4be246b7ace8b90970bcfd279",
+      "packaged_sha256": "be4ec15447b5c3911b3d84a793a3066c1abf15e4be246b7ace8b90970bcfd279",
+      "bytes": 378715,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/T1/0060.png",
+      "original_archive_relative_path": "multiview_animation_and_foley/private/target/T1/0060.png",
+      "source_sha256": "0d30bc80181261e77a61c5dff8af616ee3118e5d8cee2a23cc00d1e8ad1c9f1b",
+      "packaged_sha256": "0d30bc80181261e77a61c5dff8af616ee3118e5d8cee2a23cc00d1e8ad1c9f1b",
+      "bytes": 386758,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/T1/0080.png",
+      "original_archive_relative_path": "multiview_animation_and_foley/private/target/T1/0080.png",
+      "source_sha256": "039e5c681a9615ad9a8a0b8dfd8fdf258b3b08a45c40b447697e4a2f93e63bcc",
+      "packaged_sha256": "039e5c681a9615ad9a8a0b8dfd8fdf258b3b08a45c40b447697e4a2f93e63bcc",
+      "bytes": 375045,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/T1/0099.png",
+      "original_archive_relative_path": "multiview_animation_and_foley/private/target/T1/0099.png",
+      "source_sha256": "ba288b9cf0452093ebb9e99e2dd524a5503a95c270b4bea827cf2889d4b9ae24",
+      "packaged_sha256": "ba288b9cf0452093ebb9e99e2dd524a5503a95c270b4bea827cf2889d4b9ae24",
+      "bytes": 329949,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/T1/0119.png",
+      "original_archive_relative_path": "multiview_animation_and_foley/private/target/T1/0119.png",
+      "source_sha256": "da92f5e7b442fa02b4926f82c8ec1285eaf24c69746dea63945dafc89d9e16ec",
+      "packaged_sha256": "da92f5e7b442fa02b4926f82c8ec1285eaf24c69746dea63945dafc89d9e16ec",
+      "bytes": 315832,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/T1/0139.png",
+      "original_archive_relative_path": "multiview_animation_and_foley/private/target/T1/0139.png",
+      "source_sha256": "8c803d1e0d1bcb8d601413137820eeb1df7fa4b52e2855a9781b139d4f6cc4db",
+      "packaged_sha256": "8c803d1e0d1bcb8d601413137820eeb1df7fa4b52e2855a9781b139d4f6cc4db",
+      "bytes": 327129,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/T1/0159.png",
+      "original_archive_relative_path": "multiview_animation_and_foley/private/target/T1/0159.png",
+      "source_sha256": "16065f324451fa533a6fafcc9e0b2e40c37f6210458d4d3ea60fd0f123eab397",
+      "packaged_sha256": "16065f324451fa533a6fafcc9e0b2e40c37f6210458d4d3ea60fd0f123eab397",
+      "bytes": 318992,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/images/T1/0179.png",
+      "original_archive_relative_path": "multiview_animation_and_foley/private/target/T1/0179.png",
+      "source_sha256": "b8817090d86619f0124a6497c5bd3787b82a7a6837df5df25767caad766432a6",
+      "packaged_sha256": "b8817090d86619f0124a6497c5bd3787b82a7a6837df5df25767caad766432a6",
+      "bytes": 318783,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/surfaces/mesh-0000.npz",
+      "original_archive_relative_path": "tests/reference/mesh-0000.npz",
+      "source_sha256": "36d7ab9411c88e89f2e59a45c8e9691f8f541ab84bf7701469f8b2f7f823773f",
+      "packaged_sha256": "36d7ab9411c88e89f2e59a45c8e9691f8f541ab84bf7701469f8b2f7f823773f",
+      "bytes": 763780,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/surfaces/mesh-0020.npz",
+      "original_archive_relative_path": "tests/reference/mesh-0020.npz",
+      "source_sha256": "067a6674c4dd0199e8312943918dab840477b162311ad11366ae4f9eb0cb0cc5",
+      "packaged_sha256": "067a6674c4dd0199e8312943918dab840477b162311ad11366ae4f9eb0cb0cc5",
+      "bytes": 759640,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/surfaces/mesh-0040.npz",
+      "original_archive_relative_path": "tests/reference/mesh-0040.npz",
+      "source_sha256": "c7464aea9ec58521e5e507859221d28f8799640a22e30bcae67b2c659645b0b2",
+      "packaged_sha256": "c7464aea9ec58521e5e507859221d28f8799640a22e30bcae67b2c659645b0b2",
+      "bytes": 763908,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/surfaces/mesh-0060.npz",
+      "original_archive_relative_path": "tests/reference/mesh-0060.npz",
+      "source_sha256": "f5d96657397591c54852c5b0028115c9815edc7cdb00e1767d08f036f577d78b",
+      "packaged_sha256": "f5d96657397591c54852c5b0028115c9815edc7cdb00e1767d08f036f577d78b",
+      "bytes": 760206,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/surfaces/mesh-0080.npz",
+      "original_archive_relative_path": "tests/reference/mesh-0080.npz",
+      "source_sha256": "b084abd6f3b7956b79434ebca2c95f13e3d851f065c24b1d598893fe839a9ce5",
+      "packaged_sha256": "b084abd6f3b7956b79434ebca2c95f13e3d851f065c24b1d598893fe839a9ce5",
+      "bytes": 761826,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/surfaces/mesh-0099.npz",
+      "original_archive_relative_path": "tests/reference/mesh-0099.npz",
+      "source_sha256": "a67e61f6d9514c5b17fe3736dd1ccc3d2983ba21a69522679d4734c895fb8821",
+      "packaged_sha256": "a67e61f6d9514c5b17fe3736dd1ccc3d2983ba21a69522679d4734c895fb8821",
+      "bytes": 761602,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/surfaces/mesh-0119.npz",
+      "original_archive_relative_path": "tests/reference/mesh-0119.npz",
+      "source_sha256": "50b772f571ddfe6a5dd26eb9a0a2212422f4d6b1ec56176c7f4293bce8482339",
+      "packaged_sha256": "50b772f571ddfe6a5dd26eb9a0a2212422f4d6b1ec56176c7f4293bce8482339",
+      "bytes": 762075,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/surfaces/mesh-0139.npz",
+      "original_archive_relative_path": "tests/reference/mesh-0139.npz",
+      "source_sha256": "94020c0880990ef333761ba2a691f4bb12c342ab018c858c2f4b8e8cd2d97847",
+      "packaged_sha256": "94020c0880990ef333761ba2a691f4bb12c342ab018c858c2f4b8e8cd2d97847",
+      "bytes": 761862,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/surfaces/mesh-0159.npz",
+      "original_archive_relative_path": "tests/reference/mesh-0159.npz",
+      "source_sha256": "db614b0d24c6ecc3c792642322f158babf17a3202fbaca92c197001c1d2b3dcb",
+      "packaged_sha256": "db614b0d24c6ecc3c792642322f158babf17a3202fbaca92c197001c1d2b3dcb",
+      "bytes": 761696,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    },
+    {
+      "file": "ground_truth/surfaces/mesh-0179.npz",
+      "original_archive_relative_path": "tests/reference/mesh-0179.npz",
+      "source_sha256": "db614b0d24c6ecc3c792642322f158babf17a3202fbaca92c197001c1d2b3dcb",
+      "packaged_sha256": "db614b0d24c6ecc3c792642322f158babf17a3202fbaca92c197001c1d2b3dcb",
+      "bytes": 761696,
+      "operation": "byte-for-byte copy; no reconstruction, annotation, re-render or resampling"
+    }
+  ],
+  "scripts": [
+    {
+      "file": "scripts/capture_geometry.py",
+      "original_archive_relative_path": "tests/capture_geometry.py",
+      "source_sha256": "5ea9e0de710b98207a13a3e31c494c00b2c4178ed310f976e70988398e67f14f",
+      "packaged_sha256": "5ea9e0de710b98207a13a3e31c494c00b2c4178ed310f976e70988398e67f14f",
+      "adaptation": "Byte-for-byte original implementation; no formula or sampling edits"
+    },
+    {
+      "file": "scripts/measure_geometry.py",
+      "original_archive_relative_path": "tests/measure_geometry.py",
+      "source_sha256": "b8893eafcbdd0abcdd098d30872517c96002f6bcc5ad749da1a7cdf5c99d37bc",
+      "packaged_sha256": "b8893eafcbdd0abcdd098d30872517c96002f6bcc5ad749da1a7cdf5c99d37bc",
+      "adaptation": "Byte-for-byte original implementation; no formula or sampling edits"
+    },
+    {
+      "file": "scripts/audit_submission.py",
+      "original_archive_relative_path": "tests/audit_submission.py",
+      "source_sha256": "e2cdedcf7a6515169b3e2d41b0820aa7a5f8632547dd19facbcb3b102df09794",
+      "packaged_sha256": "e2cdedcf7a6515169b3e2d41b0820aa7a5f8632547dd19facbcb3b102df09794",
+      "adaptation": "Byte-for-byte original implementation; no formula or sampling edits"
+    },
+    {
+      "file": "scripts/measure_images.py",
+      "original_archive_relative_path": "tests/measure_images.py",
+      "source_sha256": "da2fb4641eb276b6121dac30d8135580ef1693bc2b2f292a9730515998be0740",
+      "packaged_sha256": "1dc41516d544dc248e4aed63255f8fb2dceed2dcad38095fe92d05f657a14c85",
+      "adaptation": "Path argument renamed to --reference-root and packaged image layout, no numerical changes"
+    }
+  ],
+  "annotations": "Existing task time axis, camera matrices, scene settings and ten-frame selection only. No new action event annotations were created. Audio timestamps must describe each new submitted video, not change reference labels.",
+  "new_product_support": true,
+  "historical_results_included": false,
+  "immutable_LLM_judge_prompt": {
+    "file": "prompts/AUDIO_JUDGE.md",
+    "source": "tests/judge_prompts/prompt.md",
+    "source_sha256": "0a942e9232b8fc44b5a68a1622bc2d0ccf67dc8a7c5527e1d7d2128a8161af8d",
+    "packaged_sha256": "0a942e9232b8fc44b5a68a1622bc2d0ccf67dc8a7c5527e1d7d2128a8161af8d",
+    "operation": "Direct byte copy; zero wording/condition/path/output-instruction changes.",
+    "original_scale": {
+      "items": 10,
+      "points_per_item": [
+        0,
+        1
+      ],
+      "maximum": 10
+    },
+    "score_weighting": "External report aggregation multiplies raw score by 2 to obtain 20 points. Original judge report preserved."
+  }
+}

@@ -1,0 +1,23 @@
+task_id = "quintet_score_reconstruction"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = false
+author = "OmniALE Contributors"
+wall_time_limit_sec = 18000
+domain = "audio_post_and_sound_engineering"
+source_license = "CC0 1.0"
+title = "Visually Grounded Five-Part Ensemble Rehearsal Score Reconstruction"
+revision = "1.2.0"
+scoring_revision = "quintet-1.2.0"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "Estimate pitches and performance times from the ensemble mix."
+visual_necessity = "Attribute notes to five fixed screen seats using performer movements. Human review reported complete."
+
+[input_delivery]
+mode = "preloaded_local_materials"
+organizer_only_directory = "organizer"
+preflight = "python3 organizer/verify_materials.py --probe"
+model_source_downloads = false
+preparation_outside_time_budget = true

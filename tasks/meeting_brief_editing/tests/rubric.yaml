@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "task_id": "meeting_brief_editing",
+  "status": "scoring",
+  "rubric_version": "resolve-cli-v5-semantic-fallback-420s-full-windows",
+  "layer_0": {
+    "checks": [
+      "final.mp4",
+      "subtitles.srt",
+      "mix.wav",
+      "edit_map.json",
+      "claims.json",
+      "speaker_map.json",
+      "README.md",
+      "answers.json"
+    ],
+    "case_specific": "Independent CLI timeline replay and extractable subtitles. Correct facts, speaker attribution, audio-source IoU, camera-source verification, and edit/caption time overlap are scored as separate continuous or binary components; no shared all-or-nothing gate."
+  },
+  "delivery": {
+    "required": [
+      "final.mp4",
+      "subtitles.srt",
+      "mix.wav",
+      "edit_map.json",
+      "claims.json",
+      "speaker_map.json",
+      "README.md",
+      "answers.json"
+    ],
+    "mode": "generic",
+    "json_keys": {
+      "claims.json": [
+        "claims"
+      ],
+      "speaker_map.json": [
+        "speakers"
+      ],
+      "edit_map.json": [
+        "version",
+        "timeline",
+        "clips"
+      ]
+    },
+    "media": {
+      "mix.wav": {
+        "audio": {
+          "sample_rate": 48000
+        },
+        "audio_codec_prefix": "pcm_"
+      },
+      "final.mp4": {
+        "seconds": [
+          300,
+          420
+        ],
+        "video": {
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "25/1"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "sample_rate": 48000
+        }
+      }
+    }
+  },
+  "metrics": {
+    "deterministic_points": 100,
+    "judge_dependent_points": 0,
+    "objective": {
+      "facts_correctness": 52.94117647058823,
+      "speaker_and_source_audio": 27.058823529411764,
+      "verified_visual_and_alignment": 20.0
+    },
+    "checklist": {},
+    "objective_points": 100,
+    "objective_definition": "Fixed references and weights. Semantic equivalence can only recover an existing checkpoint. The legacy deterministic_points field reports objective points for compatibility.",
+    "semantic_scope": [
+      "facts",
+      "labelled fact captions"
+    ]
+  },
+  "pass_criteria": {
+    "status": "score_only",
+    "summary": "Independent CLI timeline replay and extractable subtitles are required. Fact correctness, speaker attribution, source-audio overlap, camera-source verification, and edit/caption timing are scored independently; partial temporal overlap receives proportional credit.",
+    "rationale": "A complete submission is required to assess task quality. The score is reported without a separate pass threshold.",
+    "frozen_before_eval": false
+  },
+  "verifier": {
+    "packaged_requires": [
+      "oracle.json",
+      "meeting-metadata.json"
+    ],
+    "default_materials": "case-root/public",
+    "materials_require": [
+      "media/",
+      "MEDIA_MANIFEST.json"
+    ],
+    "requires": [],
+    "score_field": "code_points",
+    "steps": [
+      {
+        "argv": [
+          "{python}",
+          "tools/check_timeline_replay.py",
+          "{submission}",
+          "{materials}"
+        ],
+        "report": "timeline-replay.json",
+        "stdout": true,
+        "stop_if_false": "engineering_gate"
+      },
+      {
+        "argv": [
+          "{python}",
+          "tools/measure_resolve.py",
+          "{reference}/oracle.json",
+          "{submission}/answers.json",
+          "{submission}/final.mp4",
+          "{materials}/media",
+          "--meeting-metadata",
+          "{reference}/meeting-metadata.json",
+          "--timeline-replay-report",
+          "{out}/timeline-replay.json"
+        ],
+        "report": "measured.json",
+        "stdout": true
+      },
+      {
+        "argv": [
+          "{python}",
+          "tools/score_structured.py",
+          "{reference}/oracle.json",
+          "{submission}/answers.json",
+          "{out}/measured.json"
+        ],
+        "report": "scoring.json",
+        "stdout": true
+      }
+    ],
+    "failed_if_false": [
+      "engineering_gate"
+    ],
+    "scale": 1.1764705882352942,
+    "semantic_equivalence": true
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "task_id": "kitchen_utensil_sound_detection",
+  "status": "frozen",
+  "rubric_version": "kitchen_utensil_sound_detection-v1.0",
+  "layer_0": {
+    "checks": [
+      "detect.py",
+      "src/",
+      "requirements.lock",
+      "README.md",
+      "models.json",
+      "results/",
+      "CREDITS.txt",
+      "design-notes.md"
+    ],
+    "case_specific": "Frozen CLI works on hidden queries and clips can be checked. Match class and coarse time one-to-one. Recall gates negative and boundary credit."
+  },
+  "delivery": {
+    "required": [
+      "detect.py",
+      "src/",
+      "requirements.lock",
+      "README.md",
+      "models.json",
+      "results/",
+      "CREDITS.txt",
+      "design-notes.md"
+    ],
+    "mode": "generic",
+    "json_keys": {},
+    "media": {}
+  },
+  "metrics": {
+    "deterministic_points": 100,
+    "judge_dependent_points": 0,
+    "objective": {
+      "matched_events": 70,
+      "hard_negatives": 20,
+      "boundary_iou": 10
+    },
+    "checklist": {}
+  },
+  "pass_criteria": {
+    "status": "score_only",
+    "summary": "Frozen CLI works on hidden queries and clips can be checked. Match class and coarse time one-to-one. Recall gates negative and boundary credit.",
+    "rationale": "A complete submission is required to assess task quality. The score is reported without a separate pass threshold.",
+    "frozen_before_eval": false
+  },
+  "verifier": {
+    "packaged_requires": [
+      "events-reference.json"
+    ],
+    "requires": [
+      "verified-predictions/",
+      "engineering-gate.json",
+      "submission-sha256.json"
+    ],
+    "score_field": "formal_total",
+    "steps": [
+      {
+        "argv": [
+          "{python}",
+          "tools/score_object.py",
+          "--reference",
+          "{reference}/events-reference.json",
+          "--predictions",
+          "{inputs}/verified-predictions",
+          "--engineering-gate",
+          "{inputs}/engineering-gate.json",
+          "--output",
+          "{out}/scoring.json"
+        ],
+        "report": "scoring.json",
+        "stdout": false
+      }
+    ],
+    "failed_if_false": [
+      "engineering_gate"
+    ],
+    "failure_gate": "engineering-gate.json",
+    "prepare": "object",
+    "default_materials": "materials",
+    "diagnostic_score_field": "diagnostic_total",
+    "scale": 1.0
+  }
+}

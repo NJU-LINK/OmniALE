@@ -1,0 +1,361 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "drum_performance_audio_repair independent review envelope",
+  "type": "object",
+  "required": [
+    "task_id",
+    "requested_model",
+    "reviewer_identity",
+    "submission_files_sha256",
+    "payload",
+    "judge_run"
+  ],
+  "properties": {
+    "task_id": {
+      "const": "drum_performance_audio_repair"
+    },
+    "requested_model": {
+      "const": "gemini-helium"
+    },
+    "reviewer_identity": {
+      "type": "string",
+      "minLength": 1
+    },
+    "submission_files_sha256": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    },
+    "payload": {
+      "type": "object",
+      "description": "Task-specific observations described in rubric-notes.md; never historical scores."
+    },
+    "judge_run": {
+      "type": "object",
+      "required": [
+        "protocol_version",
+        "thinking_level",
+        "rounds",
+        "aggregation",
+        "units"
+      ],
+      "properties": {
+        "protocol_version": {
+          "const": "helium-single-round-v1"
+        },
+        "thinking_level": {
+          "const": "HIGH"
+        },
+        "rounds": {
+          "type": "integer",
+          "const": 1
+        },
+        "aggregation": {
+          "const": "single_round"
+        },
+        "units": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 15,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "round",
+              "request_config",
+              "reported_model_version",
+              "request_sha256",
+              "response_sha256"
+            ],
+            "properties": {
+              "id": {
+                "enum": [
+                  "E1_hits",
+                  "E1_blend",
+                  "E1_quality",
+                  "E2_hits",
+                  "E2_blend",
+                  "E2_quality",
+                  "E3_hits",
+                  "E3_blend",
+                  "E3_quality",
+                  "E4_hits",
+                  "E4_blend",
+                  "E4_quality",
+                  "E5_hits",
+                  "E5_blend",
+                  "E5_quality"
+                ]
+              },
+              "round": {
+                "type": "integer",
+                "const": 1
+              },
+              "request_config": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "thinkingConfig",
+                  "candidateCount",
+                  "responseMimeType"
+                ],
+                "properties": {
+                  "thinkingConfig": {
+                    "const": {
+                      "thinkingLevel": "HIGH"
+                    }
+                  },
+                  "candidateCount": {
+                    "type": "integer",
+                    "const": 1
+                  },
+                  "responseMimeType": {
+                    "const": "application/json"
+                  },
+                  "maxOutputTokens": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              },
+              "reported_model_version": {
+                "const": "gemini-helium"
+              },
+              "request_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "response_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            }
+          },
+          "allOf": [
+            {
+              "contains": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "const": "E1_quality"
+                  }
+                },
+                "required": [
+                  "id"
+                ]
+              }
+            },
+            {
+              "contains": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "const": "E2_quality"
+                  }
+                },
+                "required": [
+                  "id"
+                ]
+              }
+            },
+            {
+              "contains": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "const": "E3_quality"
+                  }
+                },
+                "required": [
+                  "id"
+                ]
+              }
+            },
+            {
+              "contains": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "const": "E4_quality"
+                  }
+                },
+                "required": [
+                  "id"
+                ]
+              }
+            },
+            {
+              "contains": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "const": "E5_quality"
+                  }
+                },
+                "required": [
+                  "id"
+                ]
+              }
+            }
+          ],
+          "oneOf": [
+            {
+              "maxItems": 5
+            },
+            {
+              "minItems": 10,
+              "maxItems": 10,
+              "$ref": "#/$defs/blendUnits"
+            },
+            {
+              "minItems": 15,
+              "allOf": [
+                {
+                  "$ref": "#/$defs/blendUnits"
+                },
+                {
+                  "contains": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "const": "E1_hits"
+                      }
+                    },
+                    "required": [
+                      "id"
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "const": "E2_hits"
+                      }
+                    },
+                    "required": [
+                      "id"
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "const": "E3_hits"
+                      }
+                    },
+                    "required": [
+                      "id"
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "const": "E4_hits"
+                      }
+                    },
+                    "required": [
+                      "id"
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "const": "E5_hits"
+                      }
+                    },
+                    "required": [
+                      "id"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "$defs": {
+    "blendUnits": {
+      "allOf": [
+        {
+          "contains": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "const": "E1_blend"
+              }
+            },
+            "required": [
+              "id"
+            ]
+          }
+        },
+        {
+          "contains": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "const": "E2_blend"
+              }
+            },
+            "required": [
+              "id"
+            ]
+          }
+        },
+        {
+          "contains": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "const": "E3_blend"
+              }
+            },
+            "required": [
+              "id"
+            ]
+          }
+        },
+        {
+          "contains": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "const": "E4_blend"
+              }
+            },
+            "required": [
+              "id"
+            ]
+          }
+        },
+        {
+          "contains": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "const": "E5_blend"
+              }
+            },
+            "required": [
+              "id"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

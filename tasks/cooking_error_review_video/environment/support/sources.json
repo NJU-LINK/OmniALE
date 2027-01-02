@@ -1,0 +1,36 @@
+{
+  "task_id": "cooking_error_review_video",
+  "audience": "dataset_user_or_evaluation_organizer_only",
+  "model_visible": false,
+  "source_groups": {
+    "recording": {
+      "author": "Peddi et al., CaptainCook4D project",
+      "url": "https://captaincook4d.github.io/captain-cook/",
+      "license": "Apache-2.0 for dataset",
+      "transform": "Select three recordings, neutral aliases, recipe excerpts and linked official error annotations.",
+      "distribution": "retain notices, license and modifications"
+    },
+    "team": {
+      "author": "OmniALE task authors / upstream tool authors where identified in file notices",
+      "url": null,
+      "license": "team-authored task layer or adapted tooling; public grant not recorded",
+      "transform": "Task redaction, packaging, editorial aids, contracts and benchmark-specific reference processing. Preserve file-level upstream notices.",
+      "distribution": "team release decision and upstream terms for incorporated work"
+    },
+    "code": {
+      "author": "Error-Dataset (2023)",
+      "url": "https://captaincook4d.github.io/captain-cook/",
+      "license": "MIT as supplied in environment/materials/LICENSE",
+      "transform": "Software notice supplied with release; dataset and software have distinct licenses.",
+      "distribution": "retain MIT copyright and permission text"
+    }
+  },
+  "source_urls": [
+    "https://captaincook4d.github.io/captain-cook/",
+    "https://opensource.org/license/mit",
+    "https://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "source_documents": [],
+  "preparation_notes": "Prepare the exact task-specific files listed in materials.lock.json. The source attribution and transformations are in THIRD_PARTY_LICENSES.md. Preserve the current audiovisual content and all published timing/format contracts.",
+  "source_version_details": "../../../THIRD_PARTY_LICENSES.md"
+}

@@ -1,0 +1,7 @@
+{
+  "code": "03A",
+  "host_revision": "03A-sampled-v2-371a77b645123140",
+  "host_checklist_size": 87,
+  "host_checklist_sha256": "5935d71c2527137d4eb866236a8809ef35621831ce159b826b788662a5ae77b5",
+  "evaluator_assets": "organizer-only overlay"
+}

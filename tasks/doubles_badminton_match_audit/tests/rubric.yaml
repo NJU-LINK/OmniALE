@@ -1,0 +1,102 @@
+{
+  "review_transport": "sports-batched-v1",
+  "status": "reviewed",
+  "task_id": "doubles_badminton_match_audit",
+  "required_outputs": [
+    "match_report.pdf",
+    "audio_events.json"
+  ],
+  "known_false_penalties": "按成片校时，位置允许真实出界。R10、R60 的失分原因缺失，不计该项。",
+  "score_weights_frozen": true,
+  "calibration": [
+    "reference",
+    "shifted_or_incomplete",
+    "single_modality_or_empty",
+    "human_judge_agreement_if_used"
+  ],
+  "case_number": "03A",
+  "scoring_family": "03",
+  "timeline_policy": "Start credit requires source time within one frame of the submitted start. Reconstruction shot credit uses the longest strictly increasing subsequence of unique matched IDs. No other component is affected by ordering.",
+  "admission_state": "reviewed",
+  "version": "sports-sampled-v2-03a",
+  "media_contracts": {},
+  "layers": {
+    "L0": {
+      "required_files": [
+        "match_report.pdf",
+        "audio_events.json"
+      ],
+      "published_media_contract": {}
+    },
+    "L1": {
+      "target": "Shot coverage, duplicate rows, temporal error and count/POS consistency",
+      "source": "tests/rubric.yaml",
+      "maximum": 82,
+      "points": {
+        "reconstruction": 25,
+        "time": 12,
+        "attributes": 20,
+        "positions": 20,
+        "loss_reason": 5
+      },
+      "audio_events": {
+        "match_point_s": 0.75,
+        "timing_point_s": 0.3,
+        "match_interval_iou": 0.25,
+        "timing_interval_iou": 0.5,
+        "points": {
+          "detection_f1": 5,
+          "timing": 2,
+          "attribution": 3
+        },
+        "window_s": [
+          2520,
+          2580
+        ],
+        "source": "match.mp4",
+        "status": "human_reviewed_source_bound_vlm_per_event",
+        "reference": "tests/ground_truth/audio_events.reviewed.json",
+        "attribution": "Match reviewed source name or its curated equivalents. An unresolved reference source accepts unknown.",
+        "semantic_review": "13 frozen references including S01 and separate B09 crowd and concurrent speech, plus unmatched candidate audit. Existing deterministic time tolerances, F1 and validated same-source decisions."
+      }
+    },
+    "L2": {
+      "judge_protocol": "One blind verdict per ID across disjoint batches, no voting, at most 3 simultaneous requests on one host",
+      "model_version": "gemini-helium",
+      "answer_type": "yes_no",
+      "checklist_path": "tests/judge_prompts/checklist.json",
+      "item_count": 87,
+      "maximum": 18,
+      "report": {
+        "source_frame": 3,
+        "position_diagram": 3,
+        "counts": 2,
+        "tactical_evidence": 2
+      },
+      "review_record": "Host-only batch receipts and combined manifest",
+      "visual_contact": 8,
+      "thinking_level": "HIGH",
+      "temperature": 0,
+      "visual_decisions": 72,
+      "tactical_decisions": 2,
+      "audio_reference_decisions": 13,
+      "votes": 1,
+      "sample": "24 strikes: 12 per game, four per rally tertile; full-match coverage caps screenshot and diagram fractions"
+    }
+  },
+  "remaining_evidence": [
+    "The reference was human-reviewed. Live judge calibration is outside this signoff."
+  ],
+  "implementation_status": "Single blind sampled audiovisual scoring. Frozen sample is visually screened; human approval confirmed; live calibration is not certified.",
+  "binary_review_version": "sports-sampled-v2-03a",
+  "binary_checklist_path": "tests/judge_prompts/checklist.json",
+  "binary_score_binding": "Host-signed objective measurements where existing scorer has no metric, evaluated from fixed checklists. Checklist digest is mandatory.",
+  "score_formula": "0.9 * (shot_appendix_82 + visual_contact_8 + report_10) + audio_events_10",
+  "source_media_status": "bound",
+  "pass_policy": "not_defined_per_specification",
+  "legacy_implementation": "tests/evaluator_legacy.py",
+  "legacy_rubric": "tests/legacy_rubric.json",
+  "policy_note": "Continuous scoring and technical gates are retained. Legacy pass diagnostics are non-authoritative. Human and clean-container evidence remain as recorded.",
+  "audio_event_matching": "同类一对一匹配。点 0.75/0.30 秒，区间 IoU 0.25/0.50。检测取 F1，定位与归因按提交数和参考数较大者归一化。",
+  "judge_protocol": "One blind verdict per ID across disjoint batches, no voting, at most 3 simultaneous requests on one host"
+}

@@ -1,0 +1,18 @@
+{
+ "read_by": "human reading of the PUBLIC camera clips at 0.1 s steps (dev sheets pa_*/pb_*/pc_*), no GT used",
+ "cameras": {
+  "cam_a": [
+   {"label": "A 2nd visit: handle pulled, door unlatches (gap appears 156.6)", "t_cam": 156.5, "band": "broad"},
+   {"label": "A 2nd visit: door swings shut (flush at 161.7)", "t_cam": 161.65, "band": "low"}
+  ],
+  "cam_b": [
+   {"label": "B: door unlatches (gap appears 48.4)", "t_cam": 48.35, "band": "broad"},
+   {"label": "B: hand reaches into the door bin", "t_cam": 54.35, "band": "high"},
+   {"label": "B: door swings shut (flush at 55.9)", "t_cam": 55.8, "band": "low"}
+  ],
+  "cam_c": [
+   {"label": "C: door unlatches (gap appears 23.7)", "t_cam": 23.62, "band": "broad"},
+   {"label": "C: door swings shut (flush at 31.1)", "t_cam": 31.05, "band": "low"}
+  ]
+ }
+}

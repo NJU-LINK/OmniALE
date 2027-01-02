@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "task_id": "locked_picture_music_editing",
+  "status": "scoring",
+  "rubric_version": "locked_picture_music_editing-v1.0",
+  "layer_0": {
+    "checks": [
+      "film.mp4",
+      "film-music.wav",
+      "project/film.RPP",
+      "assembly.json",
+      "edit-notes.md",
+      "CREDITS.txt",
+      "story-turns.json"
+    ],
+    "case_specific": "Check native replay and frame identity on the complete locked film. Code awards all 100 points for plot turns, musical roles, deliberate gaps, and audible changes aligned by IoU."
+  },
+  "delivery": {
+    "required": [
+      "film.mp4",
+      "film-music.wav",
+      "project/film.RPP",
+      "assembly.json",
+      "edit-notes.md",
+      "CREDITS.txt",
+      "story-turns.json"
+    ],
+    "mode": "generic",
+    "json_keys": {
+      "story-turns.json": [
+        "film"
+      ]
+    },
+    "media": {
+      "film-music.wav": {
+        "audio": {
+          "sample_rate": 48000,
+          "channels": 2,
+          "codec_name": "pcm_s24le"
+        }
+      },
+      "film.mp4": {
+        "video": {},
+        "audio": {}
+      }
+    }
+  },
+  "metrics": {
+    "deterministic_points": 100,
+    "judge_dependent_points": 0,
+    "objective": {
+      "story_turns": 29.41176470588235,
+      "music_fit": 28.235294117647058,
+      "contextual_silence": 7.0588235294117645,
+      "edit_timing": 35.294117647058826
+    },
+    "checklist": {}
+  },
+  "pass_criteria": {
+    "status": "score_only",
+    "summary": "Check native replay and frame identity on the complete locked film. Code awards all 100 points for plot turns, musical roles, deliberate gaps, and audible changes aligned by IoU.",
+    "rationale": "A complete submission is required to assess task quality. The score is reported without a separate pass threshold.",
+    "frozen_before_eval": false
+  },
+  "verifier": {
+    "packaged_requires": [
+      "annotations/full-film.json",
+      "annotations/music.json"
+    ],
+    "requires": [
+      "native-replay.json",
+      "submission-sha256.json"
+    ],
+    "score_field": "formal_total",
+    "steps": [
+      {
+        "argv": [
+          "{python}",
+          "tools/score.py",
+          "{materials}",
+          "{reference}/annotations",
+          "{submission}",
+          "{inputs}/native-replay.json",
+          "{out}/scoring.json",
+          "--spectral-fallback"
+        ],
+        "report": "scoring.json",
+        "stdout": false
+      }
+    ],
+    "failed_if_false": [
+      "engineering_gate"
+    ],
+    "default_materials": "materials",
+    "materials_require": [
+      "input/film-lock.mp4",
+      "input/pool-index.json",
+      "input/audio-pool/"
+    ],
+    "prepare": "music"
+  }
+}

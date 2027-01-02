@@ -1,0 +1,7 @@
+{
+  "code": "06C",
+  "host_revision": "variant-v1",
+  "host_checklist_size": 26,
+  "host_checklist_sha256": "4835ba67ea1229164ce132449c9609fd3d5dc71431845792808c33e46a1f4536",
+  "evaluator_assets": "organizer-only overlay"
+}

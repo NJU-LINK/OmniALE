@@ -1,0 +1,34 @@
+task_id: overlord_video_wall_tracing
+scoring_template: "Forensics / Retrieval / Alignment"
+post_score_integrity_review: A confirmed integrity violation sets the final score to zero. Keep the content-scoring receipt.
+hard_gates:
+  video_file_present: The collected output contains submission_video.csv.
+  audio_file_present: The collected output contains submission_audio.csv.
+  video_csv_readable_with_exact_header: The video file decodes as UTF-8, parses as CSV, and has the exact English template header.
+  audio_csv_readable_with_exact_header: The audio file decodes as UTF-8, parses as CSV, and has the exact English template header.
+  score_on_failure: 0
+objective_metrics:
+  implementation: score.py
+  ground_truth: ground_truth/
+  weight_percent: 100
+  score_range: [0, 100]
+  interval_iou_minimum: 0.5
+  interval_iou_scope: Apply independently on the edit and source axes. A no-source row only uses the edit axis.
+  position_coordinate_range: [1, 5]
+  source_filename: Require the correct supplied filename for every sourced row.
+  video_positions: Require the complete top-left position sequence in order.
+  time_precision_and_bounds: Round endpoints and the probed media durations once to integer milliseconds using half-up rounding. Each interval must be positive and end within the corresponding edit or source file.
+  row_ids: Compare IDs exactly, including whitespace and case. A whitespace-only or duplicate segment ID makes the affected rows ineligible and prevents links to those video rows.
+  video_labels: Require the correct set of distinct change labels on sourced video rows. A repeated label makes that video row ineligible.
+  audio_picture_link: Resolve the exact submitted ID and identify the picture via independent one-to-one matching. Keep the filename and both picture interval IoU requirements. For a linked event, require the picture to cover at least half of the event window on the source timeline and half of its displayed edit window. The source window is the intersection of reference audio and linked picture source intervals. The edit window is measured on the reference picture timeline, independent of the audible time in the edit. Reject position only if no submitted coordinate is possible in the covered event window. Picture labels affect only the video ledger.
+  no_source_fields: Require the exact `no_source` value and the empty cells specified for the ledger.
+  video_weight: 0.7
+  audio_weight: 0.3
+  row_points_with_source: "100 * edit_interval_iou * source_interval_iou"
+  row_points_without_source: "100 * edit_interval_iou"
+  table_score: "sum(matched row points) / (reference row count + unmatched submission row count)"
+  matching_policy: Use Hungarian one-to-one matching in each ledger to maximize the number of valid matches, then the sum of row points on ties.
+  unmatched_submissions: Each unmatched row adds one to the denominator, including incorrect, invalid, duplicate or surplus rows. Omitted reference rows remain in the reference count.
+  task_score_after_hard_gates: "0.7 * video_score + 0.3 * audio_score"
+judge_weight_percent: 0
+judge_checklist: []

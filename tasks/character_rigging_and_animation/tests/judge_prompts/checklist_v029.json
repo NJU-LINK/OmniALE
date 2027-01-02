@@ -1,0 +1,325 @@
+{
+  "version": "visual-events-v029",
+  "semantic_revision": "r009-head-orientation-cues",
+  "fps": 24,
+  "frame_count": 180,
+  "sampling_stride_frames": 3,
+  "shot_frame_ranges": [
+    [
+      0,
+      28
+    ],
+    [
+      28,
+      104
+    ],
+    [
+      104,
+      180
+    ]
+  ],
+  "boundary_basis": "Direct inspection of decoded source frames: cuts between 27/28 and 103/104. Legacy 31/107 annotations are not used for judge windows.",
+  "repeats": 1,
+  "presentation_orders": [
+    "reference_left",
+    "candidate_left",
+    "temporal_rows"
+  ],
+  "aggregation_policy": "One ballot per window. Use met or unmet directly. Unjudgeable or missing evidence remains null. No adaptive semantic retries.",
+  "maximum_attempts": 2,
+  "render_timeout_seconds": 1800,
+  "labels": {
+    "met": 1.0,
+    "unmet": 0.0,
+    "unjudgeable": null
+  },
+  "exclusions": [
+    {
+      "window": 0,
+      "actor": "Oti",
+      "criterion": "face",
+      "reason": "Face is out of view or too small/blurred for a temporal eye-performance judgment."
+    },
+    {
+      "window": 1,
+      "actor": "Koro",
+      "criterion": "action",
+      "reason": "Only the near muzzle occupies the foreground; no complete head/neck action is visible."
+    },
+    {
+      "window": 1,
+      "actor": "Koro",
+      "criterion": "face",
+      "reason": "The eyes are outside the reference framing."
+    },
+    {
+      "window": 2,
+      "actor": "Oti",
+      "criterion": "face",
+      "reason": "Back of head then exits; no usable eye-performance sequence."
+    }
+  ],
+  "checks": [
+    {
+      "id": "w0_koro_turn",
+      "window": 0,
+      "actor": "Koro",
+      "criterion": "action",
+      "frames": [
+        0,
+        9,
+        18,
+        27
+      ],
+      "requirement": "Require the reference's turn TOWARD THE CAMERA: the initially side-on muzzle at 0/9 becomes more frontal at 18/27, changing facial side visibility (the far-eye region is exposed and the muzzle is less side-on). Compare this change within each character, allowing different anatomy. Raising the neck or pitching the chin down while the face remains in essentially the same side profile is NOT this turn and must be unmet. Both the early side profile and later more frontal head orientation must be demonstrated.",
+      "critical": false
+    },
+    {
+      "id": "w0_oti_limbs",
+      "window": 0,
+      "actor": "Oti",
+      "criterion": "action",
+      "frames": [
+        0,
+        3,
+        6,
+        9,
+        15,
+        21,
+        27
+      ],
+      "requirement": "Visible wings/feet change pose relative to the torso during the passage through the foreground. At least one visible up/down or forward/back limb excursion must occur; constant spread wings translated across the screen do not count. Judge only portions visible in the reference.",
+      "critical": false
+    },
+    {
+      "id": "w0_koro_blink",
+      "window": 0,
+      "actor": "Koro",
+      "criterion": "face",
+      "frames": [
+        9,
+        12,
+        15,
+        18
+      ],
+      "requirement": "Visible eye transitions open to shut/near-shut and reopens into a lowered-lid pose, in that order. Grade the temporal transition, not exact opening ratio or an inferred emotion.",
+      "critical": false
+    },
+    {
+      "id": "w0_koro_shape",
+      "window": 0,
+      "actor": "Koro",
+      "criterion": "shape",
+      "frames": [
+        0,
+        9,
+        18,
+        27
+      ],
+      "requirement": "Visible head, neck and torso remain recognisable and joined, without detached patches, local collapse or explosive volume changes. Stylised proportions, simplified fur and different surface colour are allowed.",
+      "critical": true
+    },
+    {
+      "id": "w0_oti_shape",
+      "window": 0,
+      "actor": "Oti",
+      "criterion": "shape",
+      "frames": [
+        0,
+        6,
+        15,
+        27
+      ],
+      "requirement": "The visible penguin body and appendages retain a coherent silhouette and attachment while crossing the foreground. Do not penalise reference cropping, motion blur or a naturally hidden part.",
+      "critical": false
+    },
+    {
+      "id": "w1_oti_tumble",
+      "window": 1,
+      "actor": "Oti",
+      "criterion": "action",
+      "frames": [
+        40,
+        49,
+        58,
+        64,
+        73
+      ],
+      "requirement": "Penguin pitches from face-forward into a head-down rotation, shows back/underside during the tumble, then recovers with the face visible. A static upside-down pose, simple translation or reversed order fails this event.",
+      "critical": true
+    },
+    {
+      "id": "w1_oti_recover",
+      "window": 1,
+      "actor": "Oti",
+      "criterion": "action",
+      "frames": [
+        70,
+        76,
+        79,
+        82,
+        85,
+        88,
+        91
+      ],
+      "requirement": "After the tumble, the penguin is head-up and performs a wing flap: the reference wings visibly lower (76 to 79/82) and lift again (85/88). Require this down-then-up reversal relative to the torso within the interval; either wing may establish it. Wings held in one raised/spread pose while the whole torso rolls or translates fail, even if their screen angles change. Exact wing angles and identical materials are not required.",
+      "critical": false
+    },
+    {
+      "id": "w1_oti_eyes",
+      "window": 1,
+      "actor": "Oti",
+      "criterion": "face",
+      "frames": [
+        43,
+        49,
+        52,
+        55,
+        70,
+        73,
+        79
+      ],
+      "requirement": "The visible eyes narrow/close during the downward tumble and reopen when the face is visible again after recovery. A constant eye pose fails; do not score exact eye area, emotion words or gaze coordinates.",
+      "critical": false
+    },
+    {
+      "id": "w1_oti_shape",
+      "window": 1,
+      "actor": "Oti",
+      "criterion": "shape",
+      "frames": [
+        31,
+        49,
+        58,
+        70,
+        85,
+        103
+      ],
+      "requirement": "Visible head, torso and wings remain recognisable, connected and volumetric throughout the sampled tumble; do not mistake foreshortening or natural squash/stretch for collapse.",
+      "critical": true
+    },
+    {
+      "id": "w1_koro_shape",
+      "window": 1,
+      "actor": "Koro",
+      "criterion": "shape",
+      "frames": [
+        31,
+        49,
+        70,
+        91,
+        103
+      ],
+      "requirement": "Judge ONLY the visible foreground muzzle: its surfaces remain joined and recognisable without tearing or collapse. No requirement for the eyes or full body to be visible.",
+      "critical": false
+    },
+    {
+      "id": "w2_oti_depart",
+      "window": 2,
+      "actor": "Oti",
+      "criterion": "action",
+      "frames": [
+        104,
+        110,
+        113,
+        116,
+        119,
+        122
+      ],
+      "requirement": "During the visible departure, wing pose changes relative to the back-facing body before leaving the view. Static wings carried out by whole-body translation do not meet it. Do not grade exit coordinates or occlusion ratios.",
+      "critical": false
+    },
+    {
+      "id": "w2_koro_first_lift",
+      "window": 2,
+      "actor": "Koro",
+      "criterion": "action",
+      "frames": [
+        128,
+        134,
+        137,
+        140,
+        143,
+        149
+      ],
+      "requirement": "The head/neck rises from the lower pose at 128 to a raised/extended pose around 134-140, then lowers again by 143-149. Require both rise and lowering relative to the torso within this interval. Smaller but clearly visible articulation is allowed; moving the whole rigid character or merely changing eyelids is insufficient.",
+      "critical": false
+    },
+    {
+      "id": "w2_koro_second_lift",
+      "window": 2,
+      "actor": "Koro",
+      "criterion": "action",
+      "frames": [
+        149,
+        155,
+        158,
+        164,
+        170
+      ],
+      "requirement": "After the first cycle, the lower head pose at 149/155 changes to a raised, more outward-pointing muzzle at 158-170. Track the direction from eye/forehead to nose RELATIVE TO THE TORSO: in the reference the long muzzle initially hangs mostly downward and then tilts more outward as the neck extends. Require a corresponding visible change in head orientation within the candidate, not identical anatomy or coordinates. A head and neck carried upward with the torso while retaining the same muzzle-to-torso angle fails, even if the head's screen position rises. Do not require a return to the earlier low pose by 170.",
+      "critical": false
+    },
+    {
+      "id": "w2_koro_alert",
+      "window": 2,
+      "actor": "Koro",
+      "criterion": "face",
+      "frames": [
+        119,
+        122,
+        125,
+        128
+      ],
+      "requirement": "The visible eyelid changes from lowered to clearly open across this interval. A constant lowered or constant wide-open eye fails the transition; do not use emotion labels or exact ratios.",
+      "critical": false
+    },
+    {
+      "id": "w2_koro_blinks",
+      "window": 2,
+      "actor": "Koro",
+      "criterion": "face",
+      "frames": [
+        131,
+        134,
+        137,
+        152,
+        155,
+        158
+      ],
+      "requirement": "Two separate visible narrowing/closing then reopening events accompany the two head cycles. One blink only, constant eyelids or reversed open/closed phases fails this two-event requirement.",
+      "critical": false
+    },
+    {
+      "id": "w2_koro_shape",
+      "window": 2,
+      "actor": "Koro",
+      "criterion": "shape",
+      "frames": [
+        104,
+        125,
+        137,
+        155,
+        170,
+        179
+      ],
+      "requirement": "The visible head, neck and torso remain joined and recognisable through the motion; reject visible tears, detached patches, local collapse or explosive volume changes, while allowing stylised anatomy.",
+      "critical": false
+    },
+    {
+      "id": "w2_oti_shape",
+      "window": 2,
+      "actor": "Oti",
+      "criterion": "shape",
+      "frames": [
+        104,
+        107,
+        110,
+        113,
+        116
+      ],
+      "requirement": "Judge the penguin only while reference body parts are visible before departure. The visible body and wings must remain coherently connected; natural exit from frame is not a defect.",
+      "critical": false
+    }
+  ]
+}

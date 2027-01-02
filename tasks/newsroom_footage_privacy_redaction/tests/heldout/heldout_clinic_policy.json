@@ -1,0 +1,47 @@
+{
+  "scene_id": "heldout_clinic",
+  "video": "heldout_clinic.mp4",
+  "version": "newsroom_footage_privacy_redaction",
+  "duration": 57.0,
+  "resolution": [
+    1280,
+    720
+  ],
+  "fps": 25.0,
+  "audio_channels": 1,
+  "audio_sample_rate": 48000,
+  "consent_policy": {
+    "rule": "Use the speaker's last explicit personal decision in this recording for every appearance, including earlier ones. They must be uniquely identifiable speaking on camera during at least part of the decision, directly, in a live feed or in reflection. First-person permission or a direct request to film them grants consent. Refusal, withdrawal or a request to blur them revokes it. Questions, quotations, reported speech and off-camera remarks do not decide consent. Disregard ambiguous statements and unresolved speaker attributions. Preserve consenting faces. Protect every other identifiable face.",
+    "preserve_consented_overlapping_speech": true
+  },
+  "protect_text_categories": [
+    "person_name",
+    "phone_number",
+    "home_address",
+    "id_number",
+    "email",
+    "confidential_term",
+    "license_plate"
+  ],
+  "public_whitelist": [
+    "12 Willow Street",
+    "213-555-0138",
+    "52638",
+    "Nola Beck",
+    "fern@mint.test"
+  ],
+  "public_whitelist_plates": [
+    "H2Q763"
+  ],
+  "protect_audio_pii_rules": {
+    "categories": [
+      "person_name",
+      "phone_number",
+      "home_address",
+      "id_number",
+      "email",
+      "confidential_term"
+    ],
+    "handling": "Remove private values even within statements about filming. Preserve all other words on each voice."
+  }
+}

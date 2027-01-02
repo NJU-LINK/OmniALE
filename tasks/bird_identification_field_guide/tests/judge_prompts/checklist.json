@@ -1,0 +1,283 @@
+{
+  "version": "atomic-yes-no-v1",
+  "mode": "blind",
+  "temperature": 0,
+  "votes": 1,
+  "judge_model": "gemini-helium",
+  "items": [
+    {
+      "id": "08-audio-1",
+      "question": "Audio in this segment supports the narration's attribution of a call to the focal bird.",
+      "modality": "audio",
+      "answer_type": "yes_no",
+      "critical": true,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object. In Chapter 3, the opening contains ambient sound and the middle includes calls from the focal bird. In Chapter 5, 144–153 s contains both foreground juvenile calls and background sounds. See the host references for both chapters.",
+      "gate": "08-audio"
+    },
+    {
+      "id": "08-visual-1",
+      "question": "The behavior described is visible in this chapter of the source footage.",
+      "modality": "visual",
+      "answer_type": "yes_no",
+      "critical": true,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "gate": "08-visual"
+    },
+    {
+      "id": "08-chapter-1-I",
+      "criterion": "Chapter 1. The audible Mandarin narration gives the correct species or one defensible tentative identification against the chapter reference.",
+      "score_group": "I1",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-1-F",
+      "criterion": "Chapter 1. The chapter narration is factually accurate and avoids unsupported claims.",
+      "score_group": "F1",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-1-E",
+      "criterion": "Chapter 1. The chapter narration grounds its claims in actual visible or audible evidence, with appropriate uncertainty.",
+      "score_group": "E1",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-1-H",
+      "criterion": "Chapter 1. The chapter narration is clear, intelligible and naturally paced.",
+      "score_group": "H1",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-1-A",
+      "criterion": "Chapter 1. Source audio remains audible and appropriately balanced alongside the narration.",
+      "score_group": "A1",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-1-D",
+      "criterion": "Chapter 1. Picture and burned subtitles are readable, complete and synchronized with the narration.",
+      "score_group": "D1",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-2-I",
+      "criterion": "Chapter 2. The audible Mandarin narration gives the correct species or one defensible tentative identification against the chapter reference.",
+      "score_group": "I2",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-2-F",
+      "criterion": "Chapter 2. The chapter narration is factually accurate and avoids unsupported claims.",
+      "score_group": "F2",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-2-E",
+      "criterion": "Chapter 2. The chapter narration grounds its claims in actual visible or audible evidence, with appropriate uncertainty.",
+      "score_group": "E2",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-2-H",
+      "criterion": "Chapter 2. The chapter narration is clear, intelligible and naturally paced.",
+      "score_group": "H2",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-2-A",
+      "criterion": "Chapter 2. Source audio remains audible and appropriately balanced alongside the narration.",
+      "score_group": "A2",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-2-D",
+      "criterion": "Chapter 2. Picture and burned subtitles are readable, complete and synchronized with the narration.",
+      "score_group": "D2",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-3-I",
+      "criterion": "Chapter 3. The audible Mandarin narration gives the correct species or one defensible tentative identification against the chapter reference.",
+      "score_group": "I3",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-3-F",
+      "criterion": "Chapter 3. The chapter narration is factually accurate and avoids unsupported claims.",
+      "score_group": "F3",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-3-E",
+      "criterion": "Chapter 3. The chapter narration grounds its claims in actual visible or audible evidence, with appropriate uncertainty.",
+      "score_group": "E3",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-3-H",
+      "criterion": "Chapter 3. The chapter narration is clear, intelligible and naturally paced.",
+      "score_group": "H3",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-3-A",
+      "criterion": "Chapter 3. Source audio remains audible and appropriately balanced alongside the narration.",
+      "score_group": "A3",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-3-D",
+      "criterion": "Chapter 3. Picture and burned subtitles are readable, complete and synchronized with the narration.",
+      "score_group": "D3",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-4-I",
+      "criterion": "Chapter 4. The audible Mandarin narration gives the correct species or one defensible tentative identification against the chapter reference.",
+      "score_group": "I4",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-4-F",
+      "criterion": "Chapter 4. The chapter narration is factually accurate and avoids unsupported claims.",
+      "score_group": "F4",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-4-E",
+      "criterion": "Chapter 4. The chapter narration grounds its claims in actual visible or audible evidence, with appropriate uncertainty.",
+      "score_group": "E4",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-4-H",
+      "criterion": "Chapter 4. The chapter narration is clear, intelligible and naturally paced.",
+      "score_group": "H4",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-4-A",
+      "criterion": "Chapter 4. Source audio remains audible and appropriately balanced alongside the narration.",
+      "score_group": "A4",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-4-D",
+      "criterion": "Chapter 4. Picture and burned subtitles are readable, complete and synchronized with the narration.",
+      "score_group": "D4",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-5-I",
+      "criterion": "Chapter 5. The audible Mandarin narration gives the correct species or one defensible tentative identification against the chapter reference.",
+      "score_group": "I5",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-5-F",
+      "criterion": "Chapter 5. The chapter narration is factually accurate and avoids unsupported claims. Final human adjudication: 144–153 s contains both foreground juvenile calls and background sounds. Do not attribute every sound in this interval to the juvenile.",
+      "score_group": "F5",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-5-E",
+      "criterion": "Chapter 5. The chapter narration grounds its claims in actual visible or audible evidence, with appropriate uncertainty.",
+      "score_group": "E5",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-5-H",
+      "criterion": "Chapter 5. The chapter narration is clear, intelligible and naturally paced.",
+      "score_group": "H5",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-5-A",
+      "criterion": "Chapter 5. Source audio remains audible and appropriately balanced alongside the narration.",
+      "score_group": "A5",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-5-D",
+      "criterion": "Chapter 5. Picture and burned subtitles are readable, complete and synchronized with the narration.",
+      "score_group": "D5",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-6-I",
+      "criterion": "Chapter 6. The audible Mandarin narration gives the correct species or one defensible tentative identification against the chapter reference.",
+      "score_group": "I6",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-6-F",
+      "criterion": "Chapter 6. The chapter narration is factually accurate and avoids unsupported claims.",
+      "score_group": "F6",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-6-E",
+      "criterion": "Chapter 6. The chapter narration grounds its claims in actual visible or audible evidence, with appropriate uncertainty.",
+      "score_group": "E6",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-6-H",
+      "criterion": "Chapter 6. The chapter narration is clear, intelligible and naturally paced.",
+      "score_group": "H6",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-6-A",
+      "criterion": "Chapter 6. Source audio remains audible and appropriately balanced alongside the narration.",
+      "score_group": "A6",
+      "weight": 1,
+      "critical": false
+    },
+    {
+      "id": "08-chapter-6-D",
+      "criterion": "Chapter 6. Picture and burned subtitles are readable, complete and synchronized with the narration.",
+      "score_group": "D6",
+      "weight": 1,
+      "critical": false
+    }
+  ],
+  "decision": "Each individual observation is boolean with an evidence citation. Omitted observations are pending. The evaluator computes fixed-weight subtotals; critical failure and technical checks are recorded separately.",
+  "answer_type": "yes_no",
+  "thinking_level": "HIGH",
+  "gt_freeze_id": "omniale-gt-v1.0"
+}

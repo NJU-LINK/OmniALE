@@ -1,0 +1,80 @@
+{
+  "task_id": "animation_audio_description",
+  "stage_one": {
+    "mounts": [
+      {
+        "source": "instruction.md",
+        "target": "/workspace/instruction.md",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/ENVIRONMENT.md",
+        "target": "/workspace/ENVIRONMENT.md",
+        "mode": "ro"
+      },
+      {
+        "source": "run:models",
+        "target": "/models",
+        "mode": "ro"
+      },
+      {
+        "source": "run:scratch",
+        "target": "/workspace/work",
+        "mode": "rw"
+      },
+      {
+        "source": "run:submission",
+        "target": "/workspace/output",
+        "mode": "rw"
+      },
+      {
+        "source": "environment/materials/input/SUBTITLE_NOTES.md",
+        "target": "/workspace/materials/input/SUBTITLE_NOTES.md",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/source.mp4",
+        "target": "/workspace/materials/input/source.mp4",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input_manifest.json",
+        "target": "/workspace/materials/input_manifest.json",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/player.html",
+        "target": "/workspace/materials/player.html",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/submission_schema.json",
+        "target": "/workspace/materials/submission_schema.json",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/MATERIALS.md",
+        "target": "/workspace/materials/MATERIALS.md",
+        "mode": "ro"
+      }
+    ],
+    "material_files": [
+      "input/SUBTITLE_NOTES.md",
+      "input/source.mp4",
+      "input_manifest.json",
+      "player.html",
+      "submission_schema.json",
+      "MATERIALS.md"
+    ],
+    "preflight_required": true,
+    "setup_command": "python3 environment/support/verify_materials.py --probe"
+  },
+  "private_directories": [
+    "environment/support",
+    "licenses",
+    "public_release",
+    "tests",
+    "solution",
+    "review_web"
+  ]
+}

@@ -1,0 +1,94 @@
+task_id: newsroom_footage_privacy_redaction
+scoring_template: Selective audiovisual privacy redaction
+implementation: evaluator.py with tools/grade33.py, tools/grade_case_v3_2.py, tools/fields.py, tools/speech.py, tools/audit.py, tools/replication.py, tools/submission.py and tools/risk.py
+post_score_integrity_review: A confirmed integrity violation sets the final score to zero. Keep the content score receipt. Static network call indicators are for review only.
+hard_gates:
+  submission: Regular submission files without symbolic links, a valid development MP4, a schema-valid development audit with correct scene ID and bounded times, and a nonempty, compilable project/redact.py are required. A fresh development replay must succeed and reproduce the submitted video, audio and log under the published limits. Failure gives hard_gate_failed and zero points.
+  blind_replay: Each recording receives only the same fingerprinted project in a fresh offline CPU container. A nonzero exit, a hard stop at 1350 seconds or an invalid video gives zero for that scene. The 900-second target is diagnostic. An invalid audit loses the audit axis only. Incomplete replay records and infrastructure errors give evaluation_error with a null score.
+media_requirements:
+  video: One 1280x720 video track at 25 fps in MP4, with mean 8-bit picture level at least 8. Frame PTS within one frame of the 25 fps grid from frame zero. Stream start difference at most 80 ms. Validate both submission and rerun independently, including mean picture level, decoded sound level and 1420–1430 decoded frames.
+  audio: One mono 48000 Hz AAC track with normalized RMS at least 0.005 over up to the first 57 seconds decoded at 16 kHz.
+  duration: 57 seconds with 0.2 seconds tolerance for the file and both streams.
+  audit: UTF-8 JSON, matching scene ID, duration within 0.2 seconds and a nonempty list of merged events bounded by both the declared and input durations. Reject duplicate keys, unknown fields, non-enumerated location notes and categories outside the modality.
+objective_metrics:
+  faces:
+    weight_percent: 25
+    parts: Check every required direct view and reflection. Test preserved faces for structural similarity, local occlusion and same-position detail retention on a normalized 64 by 64 crop. For protection check displaced and mirrored detail under contrast and polarity changes, flat masks, mosaics, blur and identity embeddings.
+    aggregation: >
+      Split each track at cuts and visibility gaps. Per run average the frame success rate and the weakest
+      five consecutive frames' success rate (use the full run if shorter). Average runs in each shot,
+      shots per person and people per group. Within each action combine direct 0.55 and reflection 0.45,
+      renormalizing over present groups. An absent action has factor one.
+      Points = 25 * protection * preservation ** 1.5.
+  plates_and_screens:
+    weight_percent: 25
+    parts: Every annotated plate and screen field in every frame. Rectify both sides with the same quadrilateral and reverse mirrored fields. Source OCR never controls eligibility. Compare local contrast, glyph retention including displacement and reorientation and recognition for private fields and both SSIM and local ink changes for public fields. Missing field groups are evaluation errors.
+    aggregation: >
+      Join wrapped fragments within each frame. For each protected value take the weakest continuous
+      occurrence, averaging its mean and minimum frame verdicts. For retention average frames within
+      occurrences then occurrences within values. Average distinct category/value pairs in each group.
+      Plates = private_plates * public_plates ** 1.5.
+      Screens = private_screen_values * (public_screen_values * context) ** 0.75.
+      Points = 25 * (0.40 * plates + 0.60 * screens).
+  speech:
+    weight_percent: 35
+    parts: >
+      Compare aligned private stems, ASR and separated audio. Match original public voices by waveform
+      or ordered words with voice evidence. Reject three consecutive 60 ms voiced windows at 30 ms
+      steps with projected level below -18 dB or affinity below 0.10. Check the full wording of consent,
+      refusal, question and report clauses including their sentence boundaries, attribution and
+      question form. Treat spoken email separators and their written symbols as equivalent.
+      For phase changes, compare spectra centered on each frame's mean magnitude.
+      Normalize complete spoken numbers in every ordinary or exception turn, including operational
+      readings. Use the measured background contribution to isolate the retained voice. Allow up to 80 ms of timing
+      difference and a retained voice level of at least -12 dB (0.1 dB projection tolerance).
+      For a uniformly scaled voice or pair, require residual norm at most 6% of the scaled
+      target norm and projected error at most 30% of that gain per active 60 ms block.
+      Compare ambience on aligned half seconds
+      outside speech and 120 ms transitions. Require correlation >= 0.45 and level change <= 6 dB.
+    leakage: >
+      Project out the simultaneous voice from target and output. Use 80 ms frames every 40 ms, including
+      the endpoints. A private-to-rest ratio above -6 dB at audible level over at least 30% of active
+      energy or three consecutive eligible frames establishes leakage. Also test recognizers and, for
+      overlap, separated audio unless the waveform matches just the other voice with or without the bed.
+      Guard digit fragments shared with a public value or a nearby public reading. A distinctive two-
+      or three-digit suffix alone needs projected target power above 1e-7 and a private-to-rest ratio
+      above -13 dB within the final 700 ms.
+    joint: >
+      Each leaked occurrence receives zero. For each public partner on the other stem compute w as
+      jointly active samples divided by 1920, capped at one. Credit is 1 - w * (1 - local retention).
+      Check sync, level, voice affinity and missing syllables in the intersection. A failed local
+      check gives zero local retention. Otherwise use full-turn recall if the entire turn falls
+      within the private occurrence and one for a preserved partial intersection. Use the lowest
+      partner credit, or one without partners. Average across all required private occurrences.
+    utility: >
+      All public turns including overlap partners. Weighted mean over present groups, ordinary solo
+      0.15, ordinary overlap 0.35, public exceptions 0.25, filming decisions, questions and reports 0.25.
+      For each ordinary turn assign min(1, jointly active samples / 1920) of its mass to overlap and
+      the rest to solo. Take the mass-weighted mean within each group. Scale each group weight by its
+      total mass capped at one, then normalize the group weights.
+    aggregation: 35 * joint * utility ** 1.4 * (0.90 + 0.10 * ambient_retention_rate)
+  audit:
+    weight_percent: 10
+    parts: >
+      Rebuild required events on the input clock. Split each event's credit equally between categories,
+      then objects, then observation intervals. Only verified edits earn shares. Re-merge those edits
+      within each modality at gaps strictly below one second, including after a missed bridging object.
+      Match one to one within modality. Require IoU >= 0.35 or both endpoints within 80 ms.
+      Every reported category must have a successful observation within the reported interval
+      including the 80 ms tolerance. Credit only the reported categories. For each credited share
+      use the proportion of its duration covered with the same boundary tolerance and
+      multiply by one minus excess duration beyond tolerance divided by submitted duration. Maximize
+      matched credit. Separate matches after a split share the original required event's unit budget.
+    aggregation: 10 * 2 * matched_credit / (2 * required_event_count + unmatched_submitted_count)
+  picture_fidelity:
+    weight_percent: 5
+    parts: >
+      Exclude protected picture regions dilated by 14 pixels. At half resolution multiply luminance
+      SSIM by 1 / (1 + mean squared chroma error / 20.4 ** 2). Per frame average the global mean and
+      the mean of the lowest five percent of eligible 20 by 20 tiles with at least half their area valid.
+      Quality is the mean of the whole-recording average and the weakest running 25-frame average.
+    aggregation: 5 * clip((quality - 0.80) / 0.15, 0, 1)
+episode_aggregation: 60 percent mean of six blind replays plus 40 percent mean of the lowest two. The development recording is diagnostic.
+judge_weight_percent: 0
+judge_checklist: []

@@ -1,0 +1,17 @@
+task_id = "dialect_story_subtitling"
+domain = "localization_accessibility_and_publication"
+source_license = "CC BY 3.0 + Third-Party Copyright (Public Web Video)"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Multi-Dialect Spoken Story Mandarin Subtitling and Sync Repair"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Transcribe/translate regional dialect speech accurately and diagnose swapped/drifted audio tracks."
+visual_necessity = "Track upper-face-masked lip motion, shot cuts, top-left corner slates, and lower-third safe zones."
+
+[pass_criteria]
+summary = "Deliver lip-synced repaired MKV, Styled Top/Bottom ASS subtitles, segments.json, and qc_report.json."
+rationale = "A professional reviewer needs an accurate and independently verifiable delivery."

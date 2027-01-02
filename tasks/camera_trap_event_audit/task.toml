@@ -1,0 +1,14 @@
+task_id = "camera_trap_event_audit"
+domain = "archive_retrieval_and_evidence_research"
+source_license = "CC BY-NC 4.0"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Wildlife Camera-Trap Event Ledger and Multimodal Evidence Retrieval"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "Hear recorded deer bellows, including calls from outside the frame, and distinguish shared calls from separate calls across recordings."
+visual_necessity = "Distinguish individual animals across recordings and camera views, determine when each is visible, and locate the actions and animals required as evidence."

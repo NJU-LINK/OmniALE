@@ -1,0 +1,40 @@
+{
+  "task_id": "community_sign_language_dubbing",
+  "material_root": "/workspace/materials",
+  "files": [
+    {
+      "path": "input/source.mkv",
+      "package_path": "environment/materials/input/source.mkv",
+      "bytes": 24436218,
+      "sha256": "75505c2d086854e835228ee819e0fab76c802b360a954c43107ae3180997706d",
+      "phase": 1,
+      "source": "authorized-cache"
+    },
+    {
+      "path": "output_schema.json",
+      "package_path": "environment/materials/output_schema.json",
+      "bytes": 906,
+      "sha256": "a34c253f47aac52ae2027bd3d0ed39474e8ad8a4fcf404279a85aedf2e5688d2",
+      "phase": 1,
+      "source": "repository"
+    },
+    {
+      "path": "segments.json",
+      "package_path": "environment/materials/segments.json",
+      "bytes": 4234,
+      "sha256": "c24ea238756e7ae7dbb8fbf79e264c217cda3e60bffd782a7b0acfde6b684ffe",
+      "phase": 1,
+      "source": "repository"
+    },
+    {
+      "path": "MATERIALS.md",
+      "package_path": "environment/materials/MATERIALS.md",
+      "bytes": 288,
+      "sha256": "bbd91390443de3707bf0636eed70784bc139d845289419bcdf040fe58f1f717a",
+      "phase": 1,
+      "source": "repository"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

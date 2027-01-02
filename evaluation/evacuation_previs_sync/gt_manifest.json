@@ -1,0 +1,17 @@
+{
+  "task_id": "evacuation_previs_sync",
+  "binary_assets": [
+    {
+      "path": "gt/gt_audio_44_5s.wav",
+      "bytes": 8544078,
+      "sha256": "a554c02cadb6390e46abab5f27052715c1965a65ed770cf3357664b9a299c7f4",
+      "note": "Fallback: evaluate_previs.py also uses staged task input/reference.mp4 if gt reference.mp4 is omitted."
+    },
+    {
+      "path": "gt/vpb_data/tasks/B250_207/media/reference.mp4",
+      "bytes": 52139498,
+      "sha256": "edeebcba107910c9a175932a8b080e45ef4e6f4b7de823b8794673e89341cd44",
+      "note": "Fallback: evaluate_previs.py also uses staged task input/reference.mp4 if gt reference.mp4 is omitted."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "task_id": "doubles_badminton_match_audit",
+  "delivery_phases": 1,
+  "material_root": "/workspace/materials",
+  "files": [
+    {
+      "path": "audio_events.schema.json",
+      "bytes": 1973,
+      "sha256": "874efc55c24d6d3d1ee6a14c82891f565e439decea8c66ad209cb4075cec0b98",
+      "source": "repository",
+      "release_phase": 1
+    },
+    {
+      "path": "format.md",
+      "bytes": 1963,
+      "sha256": "758c76fdd8c85422fcd7182f93d10ddd31bc7849c6dd09e17f1ffb50a70901fa",
+      "source": "repository",
+      "release_phase": 1
+    },
+    {
+      "path": "match.mp4",
+      "bytes": 10204938786,
+      "sha256": "13d7efe028bfb621ca30332221c50881064ea050f78863ed679b46201383d7d0",
+      "source": "authorized-cache",
+      "release_phase": 1
+    },
+    {
+      "path": "MATERIALS.md",
+      "bytes": 377,
+      "sha256": "03975ceba7847f37438f180ee38b6d66ba9ea589702fd0bbba64842f7701f484",
+      "source": "repository",
+      "release_phase": 1
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

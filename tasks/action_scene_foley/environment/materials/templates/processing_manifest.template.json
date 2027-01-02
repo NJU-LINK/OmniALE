@@ -1,0 +1,15 @@
+{
+  "reaper_project": "reaper/session.rpp",
+  "shotcut_project": "shotcut/project.mlt",
+  "mix": "mix.wav",
+  "stems": [
+    "stems/AMB.wav",
+    "stems/FOLEY_HUMAN.wav",
+    "stems/FOLEY_PROPS.wav",
+    "stems/MECH.wav",
+    "stems/SFX.wav"
+  ],
+  "bus_processing": [],
+  "external_plugins": [],
+  "render_jobs": []
+}

@@ -1,0 +1,37 @@
+{
+  "task_id": "visual_speech_dub_verification",
+  "delivery_phases": 1,
+  "material_root": "/workspace/materials",
+  "files": [
+    {
+      "path": "input/dubbed_review.mp4",
+      "bytes": 3610108,
+      "sha256": "5534a3e8e2135d6f068af604c4409d7d62f0789a0c82c98228a9497ec9084985",
+      "source": "authorized-cache",
+      "release_phase": 1
+    },
+    {
+      "path": "segments.json",
+      "bytes": 1755,
+      "sha256": "435aed04c67a0e3f83cf06db3485d51930b3fa366caf26032e60b1005af69127",
+      "source": "repository",
+      "release_phase": 1
+    },
+    {
+      "path": "submission.schema.json",
+      "bytes": 5028,
+      "sha256": "984857cca1f33b046649763a384b7a22d49de0c5c112f403bd57ae0985f3c3da",
+      "source": "repository",
+      "release_phase": 1
+    },
+    {
+      "path": "MATERIALS.md",
+      "bytes": 299,
+      "sha256": "cb12088ddbfeeb7ebd275e888026ce98e31ae8146bbf2aaa5b99bf8df0feb6d7",
+      "source": "repository",
+      "release_phase": 1
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

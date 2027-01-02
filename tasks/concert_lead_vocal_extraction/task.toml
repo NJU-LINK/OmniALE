@@ -1,0 +1,29 @@
+task_id = "concert_lead_vocal_extraction"
+title = "Live Concert Lead Vocal Audiovisual Source Extraction"
+domain = "audio_post_and_sound_engineering"
+source_license = "CC BY-SA (Unversioned; Link & Fetch)"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE"
+revision = "2.0.0"
+scoring_revision = "lead-reference-min-v2"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "The recording contains the actual lead vocal, including off-camera singing, and is required to preserve its words, timing and dynamics."
+visual_necessity = "A listener cannot reliably attribute some ambiguous calls to the lead singer or the crowd. The visible microphone, mouth movement and performance gestures are needed to resolve these cases."
+
+[input_delivery]
+mode = "preloaded_local_materials"
+organizer_only_directory = "organizer"
+preflight = "python3 organizer/verify_materials.py --probe"
+model_source_downloads = false
+preparation_outside_time_budget = true
+
+[limits]
+command_seconds = 900
+evaluator_seconds = 900
+max_attempts = 3
+workspace_disk_gib = 16

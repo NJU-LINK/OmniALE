@@ -1,0 +1,29 @@
+{
+  "freeze_id": "concert_four_stem_separation-v1.0",
+  "task_id": "concert_four_stem_separation",
+  "revision": "1.1.1",
+  "files": {
+    "tests/ground_truth/acoustic_guitar.wav": {
+      "bytes": 5313410,
+      "sha256": "5df9b69b1dc1242b55182e5f15f0858e22432f1c2ef8a5ace28073e6eccd61bd"
+    },
+    "tests/ground_truth/cymbals.wav": {
+      "bytes": 5313410,
+      "sha256": "b8bc828f0a331c5af4a1eb7c3f082dd862c670ca494a992a3d16d9234fe196ab"
+    },
+    "tests/ground_truth/electric_guitar.wav": {
+      "bytes": 5313410,
+      "sha256": "255f5223b6d2bfd881a413c80498647a52a044f93c018f7a6ea73c661fc18224"
+    },
+    "tests/ground_truth/lead_vocal.wav": {
+      "bytes": 5313410,
+      "sha256": "9a7cc196e470dec632bbee687ba608d4eab94b48a1d1c6b8e545081c48286842"
+    },
+    "tests/ground_truth/provenance.json": {
+      "bytes": 3155,
+      "sha256": "78444ad5585f959a62ea241b3f16e5923793da92d83a6138553a60c478ad38db"
+    }
+  },
+  "schema_version": 1,
+  "status": "reviewed"
+}

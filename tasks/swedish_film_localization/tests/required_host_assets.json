@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "files": [
+    "tests/evaluator_legacy.py",
+    "tests/ground_truth/swedish_wer_reference.json",
+    "tests/ground_truth/technical/source_dialogue.json",
+    "tests/ground_truth/technical/truth.json",
+    "tests/ground_truth/voice_fidelity_references.json",
+    "tests/ground_truth/voice_fidelity_review_receipt.json",
+    "tests/judge_prompts/checklist.json",
+    "tests/legacy_rubric.json",
+    "tests/rubric.yaml",
+    "tests/judge_prompts/precision_groups.json",
+    "tests/judge_prompts/voice_policy.json",
+    "tests/dub16_scoring.py"
+  ]
+}

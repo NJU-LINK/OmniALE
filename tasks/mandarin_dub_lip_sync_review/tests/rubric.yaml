@@ -1,0 +1,59 @@
+{
+  "task_id": "mandarin_dub_lip_sync_review",
+  "revision": "v3-mandarin-context-contract",
+  "state": "reviewed",
+  "required_outputs": [
+    "answers.json",
+    "report.md"
+  ],
+  "hard_gates": [
+    "Valid JSON and nonempty UTF-8 Chinese Markdown, ten distinct passage IDs, ranges on the supplied timeline.",
+    "Formal review requires independently confirmed Mandarin dub meaning and independently observed visual-only speech evidence."
+  ],
+  "metrics": {
+    "verdict_accuracy_25": "25 × mean correct segment verdict.",
+    "meaning_change_macro_35": "35 × mean one-to-one semantic F1. For each segment, D is the sum of submitted and reference change counts. F1 = 2 × matched changes / D. Both visible and heard meaning must match.",
+    "temporal_agreement_10": "10 × mean segment agreement. For matched changes, count visual and audio window IoU ≥ 0.20 separately (visual frame indices / 30), then divide the total hits by D. For D = 0, both F1 and agreement equal the verdict correctness indicator.",
+    "visual_evidence_12_5": "12.5 × fraction of segments with verified visual evidence.",
+    "audio_evidence_12_5": "12.5 × fraction of segments with verified audio evidence.",
+    "discrepancy_5": "5 × fraction of segments with verified discrepancy judgments. Each of the ten segments has equal weight in every component."
+  },
+  "pattern_note": "Canonical meanings are diagnostic. Signed semantic change mappings accept equivalent spoken paraphrases for the final score.",
+  "binary_review_version": "atomic-yes-no-v1",
+  "binary_checklist_path": "tests/judge_prompts/checklist.json",
+  "layers": {
+    "L0": {
+      "required_files": [
+        "answers.json",
+        "report.md"
+      ]
+    },
+    "L1": {
+      "metrics": {
+        "verdict_accuracy_25": "25 × mean correct segment verdict.",
+        "meaning_change_macro_35": "35 × mean one-to-one semantic F1. For each segment, D is the sum of submitted and reference change counts. F1 = 2 × matched changes / D. Both visible and heard meaning must match.",
+        "temporal_agreement_10": "10 × mean segment agreement. For matched changes, count visual and audio window IoU ≥ 0.20 separately (visual frame indices / 30), then divide the total hits by D. For D = 0, both F1 and agreement equal the verdict correctness indicator.",
+        "visual_evidence_12_5": "12.5 × fraction of segments with verified visual evidence.",
+        "audio_evidence_12_5": "12.5 × fraction of segments with verified audio evidence.",
+        "discrepancy_5": "5 × fraction of segments with verified discrepancy judgments. Each of the ten segments has equal weight in every component."
+      }
+    },
+    "L2": {
+      "answer_type": "yes_no",
+      "checklist_path": "tests/judge_prompts/checklist.json",
+      "item_count": 30,
+      "model_version": "gemini-helium",
+      "votes": 1,
+      "thinking_level": "HIGH",
+      "judge_protocol": "Single Gemini review with evidence; no voting aggregation."
+    }
+  },
+  "binary_score_binding": "answers_sha256, media_sha256, reference_sha256 and checklist_sha256",
+  "calibration_note": "Source audio windows were initialized by offline speech recognition. Use the reviewed comparison key for scoring; source labels are for provenance only.",
+  "pass_policy": "not_defined_per_specification",
+  "legacy_implementation": "tests/evaluator_legacy.py",
+  "legacy_rubric": "tests/legacy_rubric.json",
+  "policy_note": "Continuous scoring and technical gates are retained. Legacy pass diagnostics are non-authoritative. Human and clean-container evidence remain as recorded.",
+  "delivery_contract_revision": "v3-mandarin-context-contract",
+  "score_weights_frozen": true
+}

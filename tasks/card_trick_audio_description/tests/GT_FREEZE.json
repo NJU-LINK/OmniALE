@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "freeze_id": "card_trick_audio_description-v1.0",
+  "task_id": "card_trick_audio_description",
+  "revision": "v1",
+  "status": "reviewed",
+  "files": [
+    {
+      "path": "tests/ground_truth/freeze.json",
+      "bytes": 900,
+      "sha256": "619f1c7ee97a53087a6f59fab5ed335737b062fa3619081a3fabcc30456a8251"
+    },
+    {
+      "path": "tests/ground_truth/provisional_reference.json",
+      "bytes": 75251,
+      "sha256": "fa83d16d080d200925ea5fcb4ef4e87af525a08784c14f77e168ef78475e3383"
+    },
+    {
+      "path": "tests/ground_truth/reference.reviewed.json",
+      "bytes": 39999,
+      "sha256": "56c365a6768bc461e893164592c36ae04ab43ff5a1ef309ae2346f34aaca66ff"
+    }
+  ]
+}

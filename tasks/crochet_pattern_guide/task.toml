@@ -1,0 +1,18 @@
+task_id = "crochet_pattern_guide"
+domain = "enterprise_collaboration_and_digital_work"
+source_license = "Third-Party Copyright (Link & Fetch)"
+sensory_tag = "asr_signal_solvable"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Crochet Stitch Pattern Video Parsing and Continuation Guide"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Recover stitch sequences, repeat counts and exceptions from narration"
+visual_necessity = "Use the demonstration and photos to identify insertion points and stages"
+
+[pass_criteria]
+status = "score_only"
+summary = "All required gates and case-specific evidence checks must pass. Verify round checks and continuation answers on the PDF page and episode."
+rationale = "A complete submission is required to assess task quality. The score is reported without a separate pass threshold."

@@ -1,0 +1,44 @@
+{
+  "task_id": "multiview_animation_and_foley",
+  "files": [
+    {
+      "path": "reference/I1.mp4",
+      "source": "authorized-cache",
+      "bytes": 1863434,
+      "sha256": "33ac7af73d4adeba7192a6beb7fc00048bc1c3ea43a264103de2de1dc648d716"
+    },
+    {
+      "path": "reference/I2.mp4",
+      "source": "authorized-cache",
+      "bytes": 1983179,
+      "sha256": "bccddf9f65b281cc29cdd84fac79fc7c7c5b7972f6225f4e44556575835881dc"
+    },
+    {
+      "path": "reference/I3.mp4",
+      "source": "authorized-cache",
+      "bytes": 2057800,
+      "sha256": "e72b98a352c28f60aaa4d22545b23e814d6ac6747f847af369748a7410ea5fc9"
+    },
+    {
+      "path": "cameras.json",
+      "source": "repository",
+      "bytes": 6081,
+      "sha256": "1e6f10f68b402753fd52d861e12b75a4c9278d0a66f367a9fbfadeaa60338599"
+    },
+    {
+      "path": "scene_setup.json",
+      "source": "repository",
+      "bytes": 1801,
+      "sha256": "3eb22edaeae385418e05776f409112c776624aa4b58fc87863f19d80a5d20325"
+    },
+    {
+      "path": "timeline.json",
+      "source": "repository",
+      "bytes": 17313,
+      "sha256": "e4f24a0d4ee4f6aad73bee05481804d5a6fe89550baff3391b812fd7ebf41ab5"
+    }
+  ],
+  "material_root": "/workspace/materials",
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

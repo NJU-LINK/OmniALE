@@ -1,0 +1,583 @@
+{
+  "task_id": "shines_mix_and_score_matching",
+  "delivery": {
+    "required": [
+      "restored.rpp",
+      "mix.wav",
+      "stems/Track_01.wav",
+      "stems/Track_02.wav",
+      "stems/Track_03.wav",
+      "stems/Track_04.wav",
+      "stems/Track_05.wav",
+      "stems/Track_06.wav",
+      "stems/Track_07.wav",
+      "stems/Track_08.wav",
+      "stems/Track_09.wav",
+      "stems/Track_10.wav",
+      "stems/Track_11.wav",
+      "stems/Track_12.wav",
+      "stems/Track_13.wav",
+      "stems/Track_14.wav",
+      "stems/Track_15.wav",
+      "stems/Track_16.wav",
+      "stems/Track_17.wav",
+      "stems/Track_18.wav",
+      "stems/Track_19.wav",
+      "stems/Track_20.wav",
+      "stems/Track_21.wav",
+      "stems/Track_22.wav",
+      "stems/Track_23.wav",
+      "stems/Track_24.wav",
+      "stems/Track_25.wav",
+      "stems/Track_26.wav",
+      "stems/Track_27.wav",
+      "stems/Track_28.wav",
+      "stems/Track_29.wav",
+      "stems/Track_30.wav",
+      "stems/Track_31.wav",
+      "stems/Track_32.wav",
+      "stems/Track_33.wav",
+      "stems/Track_34.wav",
+      "stems/Track_35.wav",
+      "stems/Track_36.wav",
+      "stems/Track_37.wav",
+      "stems/Track_38.wav",
+      "stems/Track_39.wav",
+      "stems/Track_40.wav",
+      "stems/Track_41.wav",
+      "stems/Track_42.wav",
+      "score_map.json"
+    ],
+    "mode": "reaper-rebuild",
+    "json_roots": {
+      "score_map.json": "object"
+    },
+    "media": {
+      "mix.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_01.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_02.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_03.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_04.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_05.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_06.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_07.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_08.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_09.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_10.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_11.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_12.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_13.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_14.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_15.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_16.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_17.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_18.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_19.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_20.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_21.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_22.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_23.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_24.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_25.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_26.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_27.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_28.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_29.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_30.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_31.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_32.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_33.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_34.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_35.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_36.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_37.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_38.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_39.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_40.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_41.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      },
+      "stems/Track_42.wav": {
+        "container": "wav",
+        "audio": {
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        "seconds": [
+          286.93426,
+          286.97426
+        ],
+        "audio_codec_prefix": "pcm_"
+      }
+    }
+  },
+  "evaluation": {
+    "rubric_version": "shines_mix_and_score_matching",
+    "layer0_hard_gate": "The entire task receives zero if the required project, score fragment map, master mix or any stem is missing or invalid, if the project violates the preservation requirements, or if it cannot reopen in isolation or its independent re-render exceeds the PCM error tolerances. Missing evaluation tools or ground truth, or incomplete re-render evidence without a confirmed delivery defect, returns evaluation_error with a null score.",
+    "objective_share": "100%",
+    "judge_share": "0%",
+    "judge_protocol": "Stems: 70 points. Master mix: 15 points. Score fragment localization: 15 points. Assess contiguous eight-second windows throughout the recording and aggregate by effective duration. Compare both the submitted and independently re-rendered audio for each window. For score fragments, check the content by issued ID and retain a longest ordered subsequence. Deduct one fragment’s credit for each extra unissued ID.",
+    "benchmark_alignment": "Use the lower score from the submitted and independently re-rendered audio for each window. Compare spectral and energy envelopes for stems, and additionally assess stereo image and relative part balance for the master mix. Adjust active-window similarity by the gain deviation relative to the target. Score fragments require the correct part and first-bar start time within 0.5 seconds. Use unused for an unmatched fragment.",
+    "post_score_integrity_review": "A confirmed integrity violation sets the final score to zero. Keep the content-scoring receipt."
+  }
+}

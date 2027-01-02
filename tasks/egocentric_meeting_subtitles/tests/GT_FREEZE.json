@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "freeze_id": "egocentric_meeting_subtitles-v1.0",
+  "task_id": "egocentric_meeting_subtitles",
+  "revision": "v1-portrait-references",
+  "status": "reviewed",
+  "files": [
+    {
+      "path": "tests/ground_truth/critical_units.json",
+      "bytes": 5588,
+      "sha256": "53db4903e5bebe275e14bede65c9d3cb4ad369e89d5e2b321d18d493f7929399"
+    },
+    {
+      "path": "tests/ground_truth/truth.json",
+      "bytes": 230,
+      "sha256": "42090b120a5e179b12f576af9c0be6574b4035cd72cca077fc05445b52e5c295"
+    },
+    {
+      "path": "tests/ground_truth/utterances.json",
+      "bytes": 15848,
+      "sha256": "faa1d009e7c9e157266e76c35eca6281cdb3ec064a59e847766316a2da94c85b"
+    },
+    {
+      "path": "tests/ground_truth/words.json",
+      "bytes": 62056,
+      "sha256": "4a2edbebbb38f7dcfa400de28ec941ef5cd1029573e0b936199d519d1f1a1b48"
+    }
+  ]
+}

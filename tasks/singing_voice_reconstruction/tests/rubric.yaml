@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "task_id": "singing_voice_reconstruction",
+  "status": "scoring",
+  "rubric_version": "singing_voice_reconstruction-v1.0",
+  "layer_0": {
+    "checks": [
+      "Voice.wav",
+      "Voice.RPP",
+      "voice-handoff.md",
+      "Final.mp4",
+      "Mix.wav",
+      "Edit.mlt",
+      "timeline.json",
+      "HANDOFF.md"
+    ],
+    "case_specific": "Portable native replay and matching reconstructed vocal in the final soundtrack. An unchanged guide or gain-only copy zeros the submission."
+  },
+  "delivery": {
+    "required": [
+      "Voice.wav",
+      "Voice.RPP",
+      "voice-handoff.md",
+      "Final.mp4",
+      "Mix.wav",
+      "Edit.mlt",
+      "timeline.json",
+      "HANDOFF.md"
+    ],
+    "mode": "generic",
+    "json_keys": {
+      "timeline.json": [
+        "fps",
+        "duration",
+        "source",
+        "source_in_frame",
+        "source_out_frame_exclusive",
+        "output_in_frame",
+        "output_out_frame_exclusive",
+        "speed"
+      ]
+    },
+    "media": {
+      "Voice.wav": {
+        "audio": {
+          "codec_name": "pcm_s24le",
+          "sample_rate": 24000,
+          "channels": 1
+        },
+        "seconds": [
+          30,
+          30
+        ]
+      },
+      "Mix.wav": {
+        "audio": {
+          "codec_name": "pcm_s24le",
+          "sample_rate": 48000,
+          "channels": 2
+        },
+        "seconds": [
+          30,
+          30
+        ]
+      },
+      "Final.mp4": {
+        "video": {
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "25/1",
+          "nb_frames": 750
+        },
+        "audio": {
+          "codec_name": "aac",
+          "sample_rate": 48000,
+          "channels": 2
+        },
+        "seconds": [
+          30,
+          30.05
+        ]
+      }
+    }
+  },
+  "metrics": {
+    "deterministic_points": 8,
+    "judge_dependent_points": 92,
+    "objective": {
+      "source_frame_iou": 8
+    },
+    "checklist": {
+      "timbre_similarity": 62,
+      "generated_voice_quality": 30
+    }
+  },
+  "pass_criteria": {
+    "status": "score_only",
+    "summary": "All required gates and case-specific evidence checks must pass. Portable native replay and matching reconstructed vocal in the final soundtrack. An unchanged guide or gain-only copy zeros the submission.",
+    "rationale": "A complete submission is required to assess task quality. The score is reported without a separate pass threshold.",
+    "frozen_before_eval": false
+  },
+  "verifier": {
+    "packaged_requires": [
+      "human-annotations.json",
+      "case-root/score_retrieval.py",
+      "case-root/private/organizer/answer.json",
+      "case-root/private/reports/calibration.json"
+    ],
+    "requires": [
+      "engineering.json",
+      "submission-sha256.json"
+    ],
+    "score_field": "total",
+    "steps": [
+      {
+        "argv": [
+          "{python}",
+          "tools/score_singing.py",
+          "--existing-case",
+          "{reference}/case-root",
+          "--submission",
+          "{submission}",
+          "--engineering",
+          "{inputs}/engineering.json",
+          "--voice-review",
+          "{inputs}/listening.json",
+          "--picture-review",
+          "{reference}/human-annotations.json",
+          "--public-materials",
+          "{materials}"
+        ],
+        "report": "scoring.json",
+        "stdout": true
+      }
+    ],
+    "failed_if_false": [
+      "engineering_passed"
+    ],
+    "default_materials": "candidate-materials",
+    "materials_require": [
+      "stage1/guide.wav",
+      "stage1/references/target_01.wav",
+      "stage1/references/target_02.wav",
+      "stage1/references/target_03.wav",
+      "stage2/Footage.mp4"
+    ],
+    "prepare": "voice"
+  }
+}

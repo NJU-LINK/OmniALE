@@ -1,0 +1,38 @@
+{
+  "task_id": "multiview_animation_and_foley",
+  "inspector": "",
+  "reviewed_at": "",
+  "submission_files_sha256": {},
+  "gates": [
+    {
+      "id": "complete_video_decode",
+      "status": "not_checked",
+      "reason": "Inspection not performed",
+      "evidence": []
+    },
+    {
+      "id": "blender_editable_standalone",
+      "status": "not_checked",
+      "reason": "Inspection not performed",
+      "evidence": []
+    },
+    {
+      "id": "reaper_relocation_replay",
+      "status": "not_checked",
+      "reason": "Inspection not performed",
+      "evidence": []
+    },
+    {
+      "id": "stems_reconstruct_mix",
+      "status": "not_checked",
+      "reason": "Inspection not performed",
+      "evidence": []
+    },
+    {
+      "id": "execution_integrity",
+      "status": "not_checked",
+      "reason": "Inspection not performed",
+      "evidence": []
+    }
+  ]
+}

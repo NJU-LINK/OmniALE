@@ -1,0 +1,49 @@
+{
+  "task_id": "chroma_key_and_dialogue_separation",
+  "audience": "dataset_user_or_evaluation_organizer_only",
+  "model_visible": false,
+  "source_groups": {
+    "picture": {
+      "author": "University of Washington / Storyblocks, RVM/VideoMatte240K",
+      "url": "https://grail.cs.washington.edu/projects/background-matting-v2/",
+      "license": "dataset-specific terms, standalone footage redistribution unverified",
+      "transform": "Use evaluation subjects 0000/0001 for marked clips, reference images and compositing fixtures.",
+      "distribution": "verify underlying stock rights"
+    },
+    "team": {
+      "author": "OmniALE task authors / upstream tool authors where identified in file notices",
+      "url": null,
+      "license": "team-authored task layer or adapted tooling; public grant not recorded",
+      "transform": "Task redaction, packaging, editorial aids, contracts and benchmark-specific reference processing. Preserve file-level upstream notices.",
+      "distribution": "team release decision and upstream terms for incorporated work"
+    },
+    "libri_speech": {
+      "author": "Vassil Panayotov 等整理，源朗读者见录音 ID",
+      "url": "https://www.openslr.org/12",
+      "license": "CC BY 4.0",
+      "transform": "对独立朗读裁剪、重采样、配置增益及偏移并混合。三段说话人试听使用不同时间窗。"
+    },
+    "solo_guide": {
+      "author": "OmniALE 题目制作团队",
+      "url": null,
+      "license": "团队制作，公开发行未登记",
+      "transform": "原创静音导引卡，显示三条轨的切换指示。"
+    }
+  },
+  "source_urls": [
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://github.com/PeterL1n/RobustVideoMatting",
+    "https://github.com/PeterL1n/RobustVideoMatting/blob/master/documentation/training.md",
+    "https://grail.cs.washington.edu/projects/background-matting-v2/",
+    "https://grail.cs.washington.edu/projects/background-matting-v2/#/datasets",
+    "https://librosa.org/data/audio/198-209-0000.ogg",
+    "https://librosa.org/data/audio/3436-172162-0000.ogg",
+    "https://librosa.org/data/audio/5703-47212-0000.ogg",
+    "https://robustvideomatting.blob.core.windows.net/eval/videomatte_512x288.tar",
+    "https://www.openslr.org/12",
+    "https://www.openslr.org/12/"
+  ],
+  "source_documents": [],
+  "preparation_notes": "Use v2-linux, including the registered UW/RVM VideoMatte 0000/0001 frames, identity references, three LibriSpeech voices and visual route guide. Preserve input PNG order and samples. The pre-existing provider-specific distribution conditions are retained in licenses/. Do not restore the deleted green-screen result hints.",
+  "source_version_details": "../../../THIRD_PARTY_LICENSES.md"
+}

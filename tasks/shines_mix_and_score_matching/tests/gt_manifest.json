@@ -1,0 +1,220 @@
+{
+  "task_id": "shines_mix_and_score_matching",
+  "binary_assets": [
+    {
+      "path": "tests/ground_truth/reference_mix.flac",
+      "bytes": 54172588,
+      "sha256": "d38e45d39be63f41fca97d0b5711efba75c978cbcbcf23065c4c98e882bacf1f"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_01.flac",
+      "bytes": 1059111,
+      "sha256": "784a8792102ad773334b964c7a7824ee36aa812c04727889b0c6ee83ae10aca7"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_02.flac",
+      "bytes": 1050182,
+      "sha256": "957b3792faa64551a2328bd12db024bd1aa8bf3659a7208b3874b9dae2a6b5f5"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_03.flac",
+      "bytes": 1050379,
+      "sha256": "f300c2e50a8b0a7b3eb36c365c704085a0e2465932936f0e988e2557b37b6651"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_04.flac",
+      "bytes": 8149124,
+      "sha256": "3a4c7ab0c74b59b6769d43d39d66163d5ec31716f1aee8d5683e5e08b8eaf8eb"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_05.flac",
+      "bytes": 1082160,
+      "sha256": "cd7c705f9f239df5f7c069bc4c8267ae9e38a576cd102d06f8d889e43751c4e7"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_06.flac",
+      "bytes": 6543853,
+      "sha256": "621118982c62e31044d405b3d0590ad9e800d2943d29d950feea70d5307be958"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_07.flac",
+      "bytes": 718937,
+      "sha256": "8f806c45a2fb2f3a0bd3c17aefd25864c9fbe1d052d9d360f64a0e8e587b26b9"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_08.flac",
+      "bytes": 1237029,
+      "sha256": "4f5c72c74f6b85de64d4719841a2f0d378bde7508cc4dbbc0c3fb59fa062f3c0"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_09.flac",
+      "bytes": 1247027,
+      "sha256": "9f57b2e3cd1bb283eed5749959b563a18ad60a6558af5ad71a19d168e15f97ab"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_10.flac",
+      "bytes": 1462306,
+      "sha256": "26d8f73b5d19f3a5d31bd4bfc6999719cd784fe031cb7d178391719fa8a3a04f"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_11.flac",
+      "bytes": 4531894,
+      "sha256": "f6f3773e541b78987c5e52e8f782be42a89a1d4a60cb4589ac5c639e73d82331"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_12.flac",
+      "bytes": 4452367,
+      "sha256": "2e0210c2a703b17d8aa8675b14b7f307acd4c66694991308d008ecebe12beaeb"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_13.flac",
+      "bytes": 210002,
+      "sha256": "f66015f8495a596ac3c53bbc2c98bf7d50525eca92cd93dbfef0803a72a196bf"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_14.flac",
+      "bytes": 208203,
+      "sha256": "78fec333af0a3969d1e48c4db5906a7089a017312bb5e5f6cc3f16475c32a0ce"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_15.flac",
+      "bytes": 980837,
+      "sha256": "ff69aee78b575b8adab9c60955c263c3f1b61cf540057708cf8004fe8100a38d"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_16.flac",
+      "bytes": 1339005,
+      "sha256": "2626adde027f0e66716e64a61b37126305c308428f595be0db9672b4ddb96eff"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_17.flac",
+      "bytes": 11494802,
+      "sha256": "a47f1212cab657d0db0c52e2981df11b37d2b909d77f2d02dcd61607cd83e037"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_18.flac",
+      "bytes": 1746420,
+      "sha256": "36e9876c1a948210ea04fbef0e7f92e812d36decba547681048e2bdfb1606b53"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_19.flac",
+      "bytes": 1763809,
+      "sha256": "ba658374ddc886277f0f0c1a252409fcf379d5e4fc5d1aea617cdf0601cea981"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_20.flac",
+      "bytes": 404957,
+      "sha256": "7cccc58ebcc9468523b9e67939d7f14289e181718f3f5ca3d1884d44e4263ec6"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_21.flac",
+      "bytes": 407834,
+      "sha256": "9a610e6dc93dc5d7a56e9e31759cc32251633237b82aba0ccd9d7c3128b00b32"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_22.flac",
+      "bytes": 94242,
+      "sha256": "ad0fc7bba0ccb77b2a61f3f5086e8727c6671928050830ba58688092def1cc26"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_23.flac",
+      "bytes": 5026056,
+      "sha256": "5818a3ccb975bb8999cb83bd526484c590158239592bed4cf2b36ff515aa678e"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_24.flac",
+      "bytes": 1194740,
+      "sha256": "1d4cb8141807dadf5b8b8266ad6c3f947134fac58587ba3ac1ba2fce6e68cdc4"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_25.flac",
+      "bytes": 1218729,
+      "sha256": "ad5f0e07a91931142e5a86724034814a0530b96360b0e38d0e3922a0fb01999b"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_26.flac",
+      "bytes": 2145266,
+      "sha256": "a0ae4183e89f7f22024fbfd585bbeb86c85439b4e2a99bf4b5bf8aff6aeae973"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_27.flac",
+      "bytes": 3230490,
+      "sha256": "bc778f55474efb01422e064661fbf9264e121fa4de4e5122e6310473ccb2e5c5"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_28.flac",
+      "bytes": 944774,
+      "sha256": "0d843f9e5b1018b231ab9b686bf4495174a3d4b9339a741f8dcf42eae2649465"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_29.flac",
+      "bytes": 860698,
+      "sha256": "24815367db3d9adcc29ea4d269e93bc197a0a1b75d4c28904a0e6aca08ea53e3"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_30.flac",
+      "bytes": 229504,
+      "sha256": "4f67d2dbb07a078e85ab68c2bb1459829c4e0a4939b6b9c25d2c71c755a0e335"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_31.flac",
+      "bytes": 219616,
+      "sha256": "c20434fb91fa9e45dbacb11a60033c4ce4710e04f9dbff0afb63df21a8344b9b"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_32.flac",
+      "bytes": 2074717,
+      "sha256": "1995d1a55de4a5db26937725f865863fd58e01d62521fde5ad28f236d29e920f"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_33.flac",
+      "bytes": 2284570,
+      "sha256": "884c1d9328a397d0c85a318ea58d425b8686d4d3086bb44a81a8548e98cd508b"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_34.flac",
+      "bytes": 204652,
+      "sha256": "f213a37498b1e59d61f9e19371d1f5a931caa61d3ffe3590ede458dbbaf8ad41"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_35.flac",
+      "bytes": 403539,
+      "sha256": "f7b0cc25b1948904f8913cf01144ded5e3ee40538f4107925760d14069adea63"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_36.flac",
+      "bytes": 2821825,
+      "sha256": "64b4f3e19848a6d1db1c1749c6a91abd9ffd1e4ebf8b87662473b23dfdbafc62"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_37.flac",
+      "bytes": 2250362,
+      "sha256": "d8e0319afc63fd42a4fc2d5327c18d68eb7616a8fb741e673be90c9c8f24053c"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_38.flac",
+      "bytes": 2300884,
+      "sha256": "0085d5b748f98403775ad8cd5a29aeacfe719697e3457c10fca6855385a01044"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_39.flac",
+      "bytes": 536662,
+      "sha256": "fc74f2cc810bc764dc47eba8daa1736db2cd3f43ff7f95be19198174512b9844"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_40.flac",
+      "bytes": 154826,
+      "sha256": "fe2d0d86f7bdedb8fe3f34e88e713645084f4f1fab467837fa24d8f1244be339"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_41.flac",
+      "bytes": 164339,
+      "sha256": "b797a076024cbbfdc7d31c6799f7f9d50e76180da72dc07ca44638fe6475f7c5"
+    },
+    {
+      "path": "tests/ground_truth/stems/Track_42.flac",
+      "bytes": 453362,
+      "sha256": "b4184644e3696a578d169f73c1d562fc31ce17aa1c108619233cc9de4d8c01ca"
+    }
+  ]
+}

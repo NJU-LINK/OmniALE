@@ -1,0 +1,14 @@
+{
+  "files": [
+    "tests/GT_FREEZE.json",
+    "tests/rubric.yaml",
+    "tests/engine.py",
+    "tests/judge.py",
+    "tests/legacy.py",
+    "tests/notation.py",
+    "tests/paper.py",
+    "tests/timeline.py",
+    "tests/judge_prompts/checklist.json",
+    "tests/judge_prompts/prompt.md"
+  ]
+}

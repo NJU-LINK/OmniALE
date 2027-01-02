@@ -1,0 +1,180 @@
+{
+  "status": "reviewed",
+  "task_id": "egocentric_meeting_subtitles",
+  "required_outputs": [
+    "interview.ass",
+    "interview.srt",
+    "preview.mp4",
+    "alignment.json",
+    "rebuild.json",
+    "README.md"
+  ],
+  "known_false_penalties": "Check corpus utterance times against actual speech boundaries, reordered cuts, camera rotation and off-screen identities. Document word timing generation; do not treat interpolation as millisecond-resolution human ground truth.",
+  "score_weights_frozen": true,
+  "calibration": [
+    "reference",
+    "shifted_or_incomplete",
+    "single_modality_or_empty",
+    "human_judge_agreement_if_used"
+  ],
+  "case_number": "19",
+  "admission_state": "reviewed",
+  "version": "round1-final",
+  "pass_criteria": {
+    "summary": "Total ≥80; token recall ≥97%, precision ≥99%, per-role recall ≥95%, overlap-pair retention ≥90%, duration-weighted overlap ≥85%, timing ≥0.75, format ≥95%, agreement/mapping ≥98%, audio correlation ≥0.98, source picture and rebuilt preview verified.",
+    "rationale": "An editor must be able to reuse the subtitles on this recording's own time base.",
+    "frozen": true,
+    "scope": "Historical diagnostic only. The released continuous score defines no binary pass threshold.",
+    "authoritative": false
+  },
+  "historical": {
+    "source": "tests/source_contract/rules.json",
+    "rule": "80 plus EasyCom-specific truth and published meeting thresholds"
+  },
+  "media_contracts": {
+    "preview.mp4": {
+      "audio": true,
+      "duration": 150.2,
+      "tolerance": 0.08,
+      "width": 1280,
+      "height": 652,
+      "frames": 3755
+    }
+  },
+  "layers": {
+    "L0": {
+      "required_files": [
+        "interview.ass",
+        "interview.srt",
+        "preview.mp4",
+        "alignment.json",
+        "rebuild.json",
+        "README.md"
+      ],
+      "published_media_contract": {
+        "preview.mp4": {
+          "audio": true,
+          "duration": 150.2,
+          "tolerance": 0.08,
+          "width": 1280,
+          "height": 652,
+          "frames": 3755
+        }
+      }
+    },
+    "L1": {
+      "target": "EasyCom word, role, overlap and alignment scoring with local source timeline",
+      "source": "tests/source_contract/rules.json"
+    },
+    "L2": {
+      "judge_protocol": "blind, single review, no voting aggregation, temperature 0",
+      "model_version": "gemini-helium",
+      "answer_type": "yes_no",
+      "checklist_path": "tests/judge_prompts/checklist.json",
+      "item_count": 7,
+      "votes": 1,
+      "thinking_level": "HIGH"
+    }
+  },
+  "remaining_evidence": [
+    "An editor must be able to reuse the subtitles on this recording's own time base.",
+    "Independent audiovisual review with bound observations",
+    "Reference, degraded and single-modality calibration in the formal runtime",
+    "A/B threshold sign-off"
+  ],
+  "decision_conditions": [
+    {
+      "id": "19-audio",
+      "op": "verified",
+      "meaning": "The caption matches the audible speaker across the splice."
+    },
+    {
+      "id": "19-visual",
+      "op": "verified",
+      "meaning": "The visible caption identifies the intended moving-viewpoint speaker."
+    },
+    {
+      "id": "task_specific_acceptance",
+      "op": "verified",
+      "meaning": "Total ≥80; token recall ≥97%, precision ≥99%, per-role recall ≥95%, overlap-pair retention ≥90%, duration-weighted overlap ≥85%, timing ≥0.75, format ≥95%, agreement/mapping ≥98%, audio correlation ≥0.98, source picture and rebuilt preview verified."
+    },
+    {
+      "id": "offline_integrity",
+      "op": "verified",
+      "meaning": "All required isolated rebuild and runtime integrity checks completed according to the task."
+    },
+    {
+      "id": "calibration",
+      "op": "verified",
+      "meaning": "The frozen objective and perceptual thresholds passed the documented reference, negative and independent-review calibration."
+    },
+    {
+      "id": "total_score",
+      "op": "ge",
+      "minimum": 80
+    },
+    {
+      "id": "token_recall",
+      "op": "ge",
+      "minimum": 0.97
+    },
+    {
+      "id": "token_precision",
+      "op": "ge",
+      "minimum": 0.99
+    },
+    {
+      "id": "min_role_recall",
+      "op": "ge",
+      "minimum": 0.95
+    },
+    {
+      "id": "overlap_pair_retention",
+      "op": "ge",
+      "minimum": 0.9
+    },
+    {
+      "id": "duration_weighted_overlap",
+      "op": "ge",
+      "minimum": 0.85
+    },
+    {
+      "id": "timing",
+      "op": "ge",
+      "minimum": 0.75
+    },
+    {
+      "id": "format_compliance",
+      "op": "ge",
+      "minimum": 0.95
+    },
+    {
+      "id": "format_equivalence",
+      "op": "ge",
+      "minimum": 0.98
+    },
+    {
+      "id": "mapping_validity",
+      "op": "ge",
+      "minimum": 0.98
+    },
+    {
+      "id": "audio_correlation",
+      "op": "ge",
+      "minimum": 0.98
+    }
+  ],
+  "implementation_status": "Run word, speaker, overlap, timeline and equivalence metrics for both formats. Check against this edition's EasyCom media specifications.",
+  "binary_review_version": "atomic-yes-no-v1",
+  "binary_checklist_path": "tests/judge_prompts/checklist.json",
+  "binary_score_binding": "Host-signed objective measurements where existing scorer has no metric, evaluated from fixed checklists. Checklist digest is mandatory.",
+  "delivery_contract": {
+    "summary": "Alignment events record speech times. Link SRT slices to the corresponding ASS display times, allowing valid reading lead-in and tail time.",
+    "published_rule": "In alignment.json, start/end are the utterance's speech interval. ASS times are its display intervals and may include readability lead-in or tail time while obeying the existing timing, duration and edit-boundary rules. Every linked ASS event must overlap the speech interval and use the same speaker. Each linked SRT cue must display that speaker and overlap at least one ASS event linked to the same utterance; an SRT slice may lie wholly within that ASS event's display lead-in or tail. Optional display_start/display_end record the earliest/latest linked ASS display boundaries (within 11 ms for centisecond rounding). Do not use display extensions to change speech timestamps or link unrelated cues. Timing quality is still measured against the source speech.",
+    "scoring_weights_changed": false,
+    "infrastructure_failure": {
+      "status": "infrastructure_error",
+      "score": null
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "task_id": "ensemble_dialogue_animation",
+  "files": [
+    {
+      "path": "assets/ellie.blend",
+      "bytes": 22795840,
+      "sha256": "d972f3d67227e2a7d452bf329f2594e64ffa874aaa0a001e23c6a017f6bc173d",
+      "source": "repository"
+    },
+    {
+      "path": "assets/jay.blend",
+      "bytes": 14833210,
+      "sha256": "65ca41de3392b2ac0ab89ab608ecdf419c58637e64b4aa28be8086e049d1ed59",
+      "source": "repository"
+    },
+    {
+      "path": "assets/phil.blend",
+      "bytes": 15334432,
+      "sha256": "b5f65830fedf61c388637513f74a06647cad1bf2413321b22b709cd99f06367e",
+      "source": "repository"
+    },
+    {
+      "path": "assets/rex.blend",
+      "bytes": 15279930,
+      "sha256": "8fe49b55cd48ed5c763f73b795064732ecb9bbbf7ea6b708b11ee1438c3f7c07",
+      "source": "repository"
+    },
+    {
+      "path": "assets/victoria.blend",
+      "bytes": 11390836,
+      "sha256": "60418115a7d832c4094d246f9fc6c905175d7f258c392d210ea89893f89585ec",
+      "source": "repository"
+    },
+    {
+      "path": "fonts/DejaVuSans.ttf",
+      "bytes": 759720,
+      "sha256": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+      "source": "repository"
+    },
+    {
+      "path": "fonts/LICENSE.txt",
+      "bytes": 3859,
+      "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+      "source": "repository"
+    },
+    {
+      "path": "media/long_audio.wav",
+      "bytes": 23040078,
+      "sha256": "84526d8a35f24cb3cfe3dafd6d1796c9797783900c1eb56cd87ca53ed0d2c953",
+      "source": "repository"
+    },
+    {
+      "path": "media/reference_silent.mp4",
+      "bytes": 2822005,
+      "sha256": "3a171710535bb7078228063dcb11c8d87fb3fb24e7862575c9cbbf6f10cb7af6",
+      "source": "repository"
+    },
+    {
+      "path": "subtitle_spec.json",
+      "bytes": 1693,
+      "sha256": "2d2246b5e6dc73fd63db26369e44c428491343458f819e3fa40d574e38a2d25e",
+      "source": "repository"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

@@ -1,0 +1,46 @@
+{
+  "task_id": "brand_ident_animation",
+  "audience": "dataset_user_or_evaluation_organizer_only",
+  "model_visible": false,
+  "source_groups": {
+    "picture": {
+      "author": "BUCK × Adobe, Creative Cloud Ident",
+      "url": "https://buck.co/work/adobe-creative-cloud-ident",
+      "license": "commercial work; open grant unverified",
+      "transform": "Preserve 239 decoded frames, duplicate last frame once and remove audio.",
+      "distribution": "obtain permission or replace"
+    },
+    "music": {
+      "author": "harrisonlace, Freesound 828231",
+      "url": "https://freesound.org/people/harrisonlace/sounds/828231/",
+      "license": "CC0 1.0 per frozen source manifest",
+      "transform": "Cut public MP3 preview to 10 s, reduce gain 4 dB, fade 0.2 s, export stereo PCM24 at 48 kHz.",
+      "distribution": "retain attribution in source record"
+    },
+    "team": {
+      "author": "OmniALE task authors / upstream tool authors where identified in file notices",
+      "url": null,
+      "license": "team-authored task layer or adapted tooling; public grant not recorded",
+      "transform": "Task redaction, packaging, editorial aids, contracts and benchmark-specific reference processing. Preserve file-level upstream notices.",
+      "distribution": "team release decision and upstream terms for incorporated work"
+    },
+    "red_deer": {
+      "author": "Valentin Gabeff, Haozhe Qi, Brendan Flaherty, Gencer Sümbül, Alexander Mathis, Devis Tuia",
+      "url": "https://zenodo.org/records/15588220",
+      "license": "CC BY-NC 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "transform": "MammAlps v3. Full camera frame. Extract zero-based frames 335–724 inclusive (390 frames at 30 fps), omit audio, encode H.264/yuv420p. No spatial crop, rescaling or precomputed matte.",
+      "distribution": "Noncommercial adaptation and redistribution with attribution, source, license link and indication of changes."
+    }
+  },
+  "source_urls": [
+    "https://buck.co/work/adobe-creative-cloud-ident",
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://creativecommons.org/publicdomain/zero/1.0/",
+    "https://freesound.org/people/harrisonlace/sounds/828231/",
+    "https://zenodo.org/records/15588220"
+  ],
+  "source_documents": [],
+  "preparation_notes": "Preserve the 239 decoded reference frames at 24 fps, duplicate the last frame once, and remove audio. For MammAlps v3 use the full camera frame and source frames 335–724 inclusive, 390 frames at 30 fps, without audio. Provide the verified brand_B_10s.wav at task start. Keep source documents on the organizer host.",
+  "source_version_details": "../../../THIRD_PARTY_LICENSES.md"
+}

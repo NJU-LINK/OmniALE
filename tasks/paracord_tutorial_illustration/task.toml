@@ -1,0 +1,18 @@
+task_id = "paracord_tutorial_illustration"
+domain = "enterprise_collaboration_and_digital_work"
+source_license = "CC BY (YouTube Creative Commons)"
+sensory_tag = "asr_signal_solvable"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Paracord Weaving Video Step Extraction and Illustrated Manual"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Use the spoken explanation to recover operation order and repetition"
+visual_necessity = "Track strand ends, crossing order and the current state in each photo"
+
+[pass_criteria]
+status = "score_only"
+summary = "All required gates and case-specific evidence checks must pass. Verify visible numbered answers in the PDF text layer and their source intervals."
+rationale = "A complete submission is required to assess task quality. The score is reported without a separate pass threshold."

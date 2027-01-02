@@ -1,0 +1,24 @@
+{
+  "task_id": "bilingual_sdh_film_subtitling",
+  "noncommercial": true,
+  "files": [
+    {
+      "path": "reel1.mp4",
+      "bytes": 73579040,
+      "sha256": "bc11ec99e8c5b38930be5ff93451f16301cc7674d0d341f8a254f7322008aecd",
+      "license": "CC BY 3.0 Unported (Wikimedia Commons verified 2024-10-16; original video not redistributed in public repo, fetched by host recipe)",
+      "source": "authorized-cache",
+      "excerpt": "source 4.99 s - 376.03 s (371.04 s), re-encoded H.264 1280x720 25 fps + AAC 48 kHz stereo, metadata stripped"
+    },
+    {
+      "path": "reel2.mp4",
+      "bytes": 45212816,
+      "sha256": "589d1e8024763b2e25ee2b45130cc863a8895d1c748d90ccf713756ca84f3f79",
+      "license": "Wikimedia Commons page lists CC BY-SA 3.0 Unported alongside CC BY-NC-ND 4.0 ('License review needed (video)')",
+      "source": "authorized-cache",
+      "excerpt": "source 57.99 s - 472.63 s (414.64 s), re-encoded H.264 1280x720 25 fps + AAC 48 kHz stereo, metadata stripped"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

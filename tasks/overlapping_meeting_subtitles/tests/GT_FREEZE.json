@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "freeze_id": "overlapping_meeting_subtitles-v1.0",
+  "task_id": "overlapping_meeting_subtitles",
+  "revision": "v1-portrait-references",
+  "status": "reviewed",
+  "files": [
+    {
+      "path": "tests/ground_truth/critical_units.json",
+      "bytes": 2932,
+      "sha256": "925b59a31c22b82fc362b11be6685a4b8f760d981bcd4ac8a75fa2422fd7f830"
+    },
+    {
+      "path": "tests/ground_truth/truth.json",
+      "bytes": 284,
+      "sha256": "f691eda905e2b669e82fb35c363f99c56046574b1ede3620bbbff158ccf11129"
+    },
+    {
+      "path": "tests/ground_truth/utterances.json",
+      "bytes": 27223,
+      "sha256": "bae120a20bb2d28b75fd813ceddb74beacf1e7bb1c0bebb906523f92aedffbe6"
+    },
+    {
+      "path": "tests/ground_truth/words.json",
+      "bytes": 202539,
+      "sha256": "67f523b3ce0913e5644066a2aebcc2d1c9f4b1ec2dd533b1346daca63c0dc58f"
+    }
+  ]
+}

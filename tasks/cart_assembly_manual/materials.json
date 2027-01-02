@@ -1,0 +1,32 @@
+{
+  "task_id": "cart_assembly_manual",
+  "files": [
+    {
+      "path": "recording.mp4",
+      "source": "authorized-cache",
+      "bytes": 505851191,
+      "sha256": "2f8f8cd7b19491279f4b224d860a97ee43a025a29aa5b6eaa4df9a561740aad3"
+    },
+    {
+      "path": "questions.md",
+      "source": "repository",
+      "bytes": 3062,
+      "sha256": "550e6ceacdec9243861dee8f1bc96c268210345fb57b8c67542868603e401e5a"
+    },
+    {
+      "path": "answers-template.md",
+      "source": "repository",
+      "bytes": 9863,
+      "sha256": "b9b8af7672cd503a2bfaecfe680c1e34e2e3fe1e1dfd4ee86635c4bc95bfccc6"
+    },
+    {
+      "path": "answers.schema.json",
+      "source": "repository",
+      "bytes": 19010,
+      "sha256": "2bbc942c7d1f17ef89e011f8bba60ec138ed0a72c8302cbe7f14bda034d89094"
+    }
+  ],
+  "material_root": "/workspace/materials",
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

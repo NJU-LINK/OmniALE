@@ -1,0 +1,7 @@
+# Local organizer cache and excluded review/solution content.
+/solution/
+/review_web/
+__pycache__/
+*.py[cod]
+/environment/materials/match.mp4
+/tests/ground_truth/bwf_42m00_43m00.mp4

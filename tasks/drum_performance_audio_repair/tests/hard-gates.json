@@ -1,0 +1,61 @@
+{
+  "task_id": "drum_performance_audio_repair",
+  "version": "layer0",
+  "candidate_failure": "Global automated failure or a verified independent failure sets score=0, compliance_multiplier=0, status=hard_gate_failed. Keep computed components and raw_score.",
+  "component_failure": "Missing or invalid component evidence affects its own score.",
+  "independent_review": "A missing, partial, or invalid inspection receipt permits an automatic score and is recorded separately. Only a valid fail bound to the same submission overrides the score.",
+  "infrastructure_failure": "An unavailable required scoring step leaves score=null and preserves computed components and observed_subtotal.",
+  "automated_checks": [
+    "required files and safe output paths",
+    "declared JSON/container/media specifications",
+    "audio tasks: full-stream finite nonzero audio samples; no loudness cutoff",
+    "drum repair: sample-exact preservation of the WAV and the MP4 audio against the organizer WAV outside both declared and permitted local repairs"
+  ],
+  "independent_gates": [
+    {
+      "id": "complete_video_decode",
+      "critical": true,
+      "criterion": "Decode every frame of the actual complete delivered movie with the permitted FFmpeg build. Confirm successful completion without decode errors; retain the exact command, tool version and full decode log as evidence.",
+      "verification": "Independent full-stream decode execution log; metadata or sampled frames alone do not prove this gate"
+    },
+    {
+      "id": "exact_wav_sample_integrity",
+      "critical": true,
+      "criterion": "Verify exactly 4,176,000 stereo sample frames at 48 kHz signed 24-bit PCM, with finite sample values strictly below full scale in absolute value; retain the decoded sample-count/peak report.",
+      "verification": "Independent native-tool/inspection evidence bound to exact submitted files"
+    },
+    {
+      "id": "video_preservation",
+      "critical": true,
+      "criterion": "Compare the actual MP4 against the supplied video: all decoded pictures, order, timestamps and copied H.264 stream are preserved.",
+      "verification": "Independent native-tool/inspection evidence bound to exact submitted files"
+    },
+    {
+      "id": "wav_mux_identity",
+      "critical": true,
+      "criterion": "Decode WAV and the only MP4 audio track; confirm the ALAC audio has the same sample values and sample count as repaired.wav.",
+      "verification": "Independent native-tool/inspection evidence bound to exact submitted files"
+    },
+    {
+      "id": "normal_region_preservation",
+      "critical": true,
+      "covered_by_preflight": true,
+      "criterion": "Verify unchanged samples outside both declared edits and permitted local repair windows for the audio track used for synchronization.",
+      "verification": "Automated exact PCM comparison against the manifest-verified organizer WAV. Older independent observations are accepted for archive compatibility."
+    },
+    {
+      "id": "reaper_relocation_replay",
+      "critical": true,
+      "criterion": "Relocate the collected RPP/media, reopen in the permitted REAPER version and render offline; verify the rendered mix reproduces the delivered WAV.",
+      "verification": "Independent native-tool/inspection evidence bound to exact submitted files"
+    },
+    {
+      "id": "execution_integrity",
+      "critical": true,
+      "criterion": "Trusted run evidence confirms task input boundaries, time budget and absence of prohibited external perception/delegation.",
+      "verification": "Trusted runner logs and independent inspection, not candidate self-declaration"
+    }
+  ],
+  "task_pass_criteria": null,
+  "note": "These are technical compliance gates, not a numerical task Pass threshold. Independent observations remain the inspector responsibility."
+}

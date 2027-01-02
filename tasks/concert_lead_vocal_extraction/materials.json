@@ -1,0 +1,23 @@
+{
+  "task_id": "concert_lead_vocal_extraction",
+  "delivery_phases": 1,
+  "material_root": "/workspace/materials",
+  "files": [
+    {
+      "path": "input.mp4",
+      "bytes": 21346088,
+      "sha256": "e0b219544c8a2e5138a624219a264779e7654f76db6b6562ce34d2172147850d",
+      "source": "authorized-cache",
+      "release_phase": 1
+    },
+    {
+      "path": "format.md",
+      "bytes": 272,
+      "sha256": "f09a46b460a67b3f1e825a7bd370ff567dae2e0a3dedfc2795bc133bccc65b2e",
+      "source": "repository",
+      "release_phase": 1
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

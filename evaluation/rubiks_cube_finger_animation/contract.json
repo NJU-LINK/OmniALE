@@ -1,0 +1,26 @@
+{
+  "task_id": "rubiks_cube_finger_animation",
+  "delivery": {
+    "required": [
+      "scene.blend",
+      "tutorial.mp4",
+      "post/tutorial.mlt",
+      "post/media/",
+      "delivery.json"
+    ],
+    "mode": "rubiks_cube_finger_animation",
+    "media": {
+      "tutorial.mp4": {
+        "video": {
+          "width": 1280,
+          "height": 720
+        }
+      }
+    },
+    "json_keys": {
+      "delivery.json": [
+        "postproduction"
+      ]
+    }
+  }
+}

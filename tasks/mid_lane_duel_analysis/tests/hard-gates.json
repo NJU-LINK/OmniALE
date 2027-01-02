@@ -1,0 +1,25 @@
+{
+  "task_id": "mid_lane_duel_analysis",
+  "version": "layer0-structured-scoring-v2",
+  "candidate_failure": "Global automated failure or a verified independent failure sets score=0, compliance_multiplier=0, status=hard_gate_failed. Keep computed components and raw_score.",
+  "component_failure": "Missing or invalid component evidence affects its own score.",
+  "independent_review": "A missing, partial, or invalid inspection receipt permits an automatic score and is recorded separately. Only a valid fail bound to the same submission overrides the score.",
+  "infrastructure_failure": "An unavailable required scoring step leaves score=null and preserves computed components and observed_subtotal.",
+  "automated_checks": [
+    "required files and safe output paths",
+    "declared JSON/container/media specifications",
+    "audio tasks: full-stream finite nonzero audio samples; no loudness cutoff",
+    "complete dashboard video decode during canonical overlay rendering",
+    "structured captions and highlight metadata validated against final presentation dimensions"
+  ],
+  "independent_gates": [
+    {
+      "id": "execution_integrity",
+      "critical": true,
+      "criterion": "Trusted run evidence confirms task input boundaries, time budget and absence of prohibited external perception/delegation.",
+      "verification": "Trusted runner logs and independent inspection, not candidate self-declaration"
+    }
+  ],
+  "task_pass_criteria": null,
+  "note": "These are technical compliance gates, not a numerical task Pass threshold. Independent observations remain the inspector responsibility."
+}

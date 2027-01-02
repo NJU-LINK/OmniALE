@@ -1,0 +1,22 @@
+title = "Badminton Doubles Final Rally Reconstruction and Sound Audit"
+task_id = "doubles_badminton_match_audit"
+author = "OmniALE Contributors"
+revision = "one-minute-audio-v1"
+domain = "education_training_and_learning"
+source_license = "Third-Party Copyright (Link & Fetch) + CC BY-NC-SA 4.0"
+sensory_tag = "non_speech_omni_native"
+wall_time_limit_sec = 18000
+requires_gui = false
+docker_image = "omniale:v1.0"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "Original broadcast sound is required to identify audible events and their sources in seconds 2520 to 2580, including off-camera sounds."
+visual_necessity = "Picture establishes court positions, hitter identity, shot type and replay boundaries."
+
+[input_delivery]
+mode = "preloaded_local_materials"
+organizer_only_directory = "organizer"
+preflight = "python3 organizer/verify_materials.py --probe"
+model_source_downloads = false
+preparation_outside_time_budget = true

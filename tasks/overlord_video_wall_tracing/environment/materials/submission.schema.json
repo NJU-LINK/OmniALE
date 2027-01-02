@@ -1,0 +1,212 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Video and audio source ledgers",
+  "description": "Each property holds the rows from the named UTF-8 CSV as objects keyed by the exact template headers. Data rows may appear in any order. Decode JSON cells and preserve empty cells as empty strings. See format.md for CSV column order, interval endpoints, and cross-table references.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "submission_video.csv",
+    "submission_audio.csv"
+  ],
+  "properties": {
+    "submission_video.csv": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/videoRow"
+      }
+    },
+    "submission_audio.csv": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/audioRow"
+      }
+    }
+  },
+  "$defs": {
+    "segmentId": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "interval": {
+      "type": "array",
+      "minItems": 2,
+      "prefixItems": [
+        {
+          "type": "number",
+          "minimum": 0
+        },
+        {
+          "type": "number",
+          "minimum": 0
+        }
+      ],
+      "items": false,
+      "description": "Start and exclusive end in seconds. See format.md for millisecond rounding, endpoint order, and the duration limit of the corresponding media file."
+    },
+    "sourceFilm": {
+      "enum": [
+        "source-01.mp4",
+        "source-02.mp4",
+        "source-03.mp4",
+        "source-04.mp4",
+        "source-05.mp4",
+        "source-06.mp4",
+        "source-07.mp4",
+        "source-08.mp4"
+      ]
+    },
+    "positionSequence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "array",
+        "minItems": 2,
+        "prefixItems": [
+          {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5
+          },
+          {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5
+          }
+        ],
+        "items": false
+      },
+      "description": "Top-left positions in order of appearance. Consecutive positions must differ."
+    },
+    "changeLabels": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "none",
+          "rotation",
+          "nonuniform_scale",
+          "horizontal_flip",
+          "vertical_flip",
+          "speed_change",
+          "reverse",
+          "window_translation"
+        ]
+      },
+      "if": {
+        "contains": {
+          "const": "none"
+        }
+      },
+      "then": {
+        "items": {
+          "const": "none"
+        }
+      }
+    },
+    "videoRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "video_segment_id",
+        "edit_interval",
+        "source_file",
+        "source_interval",
+        "change_labels",
+        "position_sequence"
+      ],
+      "properties": {
+        "video_segment_id": {
+          "$ref": "#/$defs/segmentId"
+        },
+        "edit_interval": {
+          "$ref": "#/$defs/interval"
+        },
+        "source_file": true,
+        "source_interval": true,
+        "change_labels": true,
+        "position_sequence": {
+          "$ref": "#/$defs/positionSequence"
+        }
+      },
+      "oneOf": [
+        {
+          "properties": {
+            "source_file": {
+              "$ref": "#/$defs/sourceFilm"
+            },
+            "source_interval": {
+              "$ref": "#/$defs/interval"
+            },
+            "change_labels": {
+              "$ref": "#/$defs/changeLabels"
+            }
+          }
+        },
+        {
+          "properties": {
+            "source_file": {
+              "const": "no_source"
+            },
+            "source_interval": {
+              "const": ""
+            },
+            "change_labels": {
+              "const": ""
+            }
+          }
+        }
+      ]
+    },
+    "audioRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "audio_segment_id",
+        "edit_interval",
+        "source_file",
+        "source_interval",
+        "linked_video_segment_id"
+      ],
+      "properties": {
+        "audio_segment_id": {
+          "$ref": "#/$defs/segmentId"
+        },
+        "edit_interval": {
+          "$ref": "#/$defs/interval"
+        },
+        "source_file": true,
+        "source_interval": true,
+        "linked_video_segment_id": true
+      },
+      "oneOf": [
+        {
+          "properties": {
+            "source_file": {
+              "$ref": "#/$defs/sourceFilm"
+            },
+            "source_interval": {
+              "$ref": "#/$defs/interval"
+            },
+            "linked_video_segment_id": {
+              "$ref": "#/$defs/segmentId"
+            }
+          }
+        },
+        {
+          "properties": {
+            "source_file": {
+              "const": "no_source"
+            },
+            "source_interval": {
+              "const": ""
+            },
+            "linked_video_segment_id": {
+              "const": ""
+            }
+          }
+        }
+      ]
+    }
+  }
+}

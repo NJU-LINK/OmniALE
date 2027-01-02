@@ -1,0 +1,20 @@
+{
+  "task_id": "code_driven_vocal_music_video",
+  "binary_assets": [
+    {
+      "path": "gt/ref_accompaniment.wav",
+      "bytes": 25920044,
+      "sha256": "8f6db4a0f6ea072a6f1cc8f13c0e7a49004290f6c4bc4f9f7120f27c91f82965"
+    },
+    {
+      "path": "gt/ref_mix.wav",
+      "bytes": 25920044,
+      "sha256": "305231b02e67acc8fc7ddbee60cbef912e1ce382a9fd40676661a52cf507e5ed"
+    },
+    {
+      "path": "gt/ref_vocals.wav",
+      "bytes": 25920044,
+      "sha256": "b216dd7a8ee62298fed20321502e343452d3d2a2f0a50f56661a81b44649e5c8"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+task_id = "community_sign_language_dubbing"
+revision = "csl-mandarin-context-v5-kokoro"
+title = "Community and Cultural Chinese Sign Language Mandarin Dubbing"
+author = "OmniALE Contributors"
+domain = "localization_accessibility_and_distribution"
+source_license = "Restricted Academic (Link & Fetch) + Apache-2.0"
+sensory_tag = "cross_software_production"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "The 20 scene terms are spoken only in the source audio lead-ins. The visible signing gives the signed message, but cannot supply those terms or their spoken timing."
+visual_necessity = "A scene label does not identify any signed proposition. Persons, actions, circumstances and polarity come from the visible CSL turn."
+
+
+[input_delivery]
+mode = "preloaded_local_materials"
+organizer_only_directory = "environment/support"
+preflight = "python3 environment/support/verify_materials.py --probe"
+model_source_downloads = false
+preparation_outside_time_budget = true

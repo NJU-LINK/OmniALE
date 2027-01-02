@@ -1,0 +1,17 @@
+{
+  "score": {
+    "score_readable": "Notation symbols are legible and not materially clipped or occluded.",
+    "score_interpretable": "Tempo, meter and part organization allow continuous performance."
+  },
+  "hands_b": {
+    "contact_and_separation": "Inspect side-oblique, 3/4, and top views at every listed pressed-key instant. Fail if any active key is depressed without credible fingertip contact (visible air gap/hovering), if any finger/palm visibly penetrates a key or piano body, or if fingers or hands interpenetrate each other.",
+    "piano_hand_anatomy": "Compare against the natural arched posture reference (do not require identical fingering). Fail if any finger bends backward into a hook, folds sideways at an impossible hinge angle, shows a collapsed/buckled/rubber-like wrist, or holds conspicuously stiff straight stick/splayed claw poses lacking natural piano arch.",
+    "active_finger_articulation": "When note attacks occur in the window, playing fingers must visibly articulate independently at knuckle/finger joints to depress and release keys. Fail if an entire rigid hand translates vertically like a solid block/stamp with frozen joints, or if non-playing fingers remain unnaturally locked/splayed straight up.",
+    "natural_transition_and_phrasing": "Across the 8 ordered instants, hand shifts, wrist travel, and lifts over black keys must be smooth and physically plausible for the listed key activity. Fail on abrupt jumps/teleports, repeated mechanical snapping/twitching, dragging flat/buried hands horizontally across keys, or stiff unmotivated poses inconsistent with the active presses."
+  },
+  "presentation_a": {
+    "key_action_legibility": "Camera angle, framing, and lighting allow an intermediate learner to clearly tell which specific keys are physically depressed and released (fail on distant tiny keyboard, severe darkness/glare, flat angle with unreadable key depression and unclear touch, or opaque UI clutter blocking active keys/hands).",
+    "hand_fingering_visibility": "Both hands and all active playing fingers remain clearly framed and distinguishable throughout the window without active fingers leaving frame or severe self-occlusion hiding which finger strikes.",
+    "coherent_tutorial_presentation": "Clean, coherent tutorial video presentation without major render artifacts, lighting flicker, confusing camera cuts, or overlays that contradict the visible playing."
+  }
+}

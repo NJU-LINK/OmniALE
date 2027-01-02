@@ -1,0 +1,86 @@
+[
+  {
+    "id": "Q1",
+    "window_s": [
+      0.45,
+      2.2
+    ],
+    "options": {
+      "A": "Footsteps on wooden planks",
+      "B": "Footsteps on a steel plate",
+      "C": "Footsteps on concrete",
+      "D": "Footsteps on gravel"
+    },
+    "target": "B"
+  },
+  {
+    "id": "Q2",
+    "window_s": [
+      2.7,
+      3.65
+    ],
+    "options": {
+      "A": "Footsteps on a steel plate",
+      "B": "Dragging through dry sand",
+      "C": "Footsteps on wet gravel",
+      "D": "Footsteps on fallen leaves"
+    },
+    "target": "C"
+  },
+  {
+    "id": "Q3",
+    "window_s": [
+      4.1,
+      4.45
+    ],
+    "options": {
+      "A": "A metal latch engaging",
+      "B": "A wooden box lid closing",
+      "C": "A light clink of glass",
+      "D": "Rubber being pressed"
+    },
+    "target": "A"
+  },
+  {
+    "id": "Q4",
+    "window_s": [
+      4.45,
+      5.2
+    ],
+    "options": {
+      "A": "An idling engine rumbling",
+      "B": "A chain dragging",
+      "C": "A mechanical servo running",
+      "D": "Air whistling past"
+    },
+    "target": "C"
+  },
+  {
+    "id": "Q5",
+    "window_s": [
+      5.32,
+      6.15
+    ],
+    "options": {
+      "A": "Footsteps on wet gravel",
+      "B": "A heavy object slamming down and bouncing",
+      "C": "A metal door slamming shut",
+      "D": "A muffled explosion"
+    },
+    "target": "B"
+  },
+  {
+    "id": "Q6",
+    "window_s": [
+      6.45,
+      7.0
+    ],
+    "options": {
+      "A": "Continuous footsteps",
+      "B": "Repeated metal impacts",
+      "C": "Machinery running at high speed",
+      "D": "Ambient sound fading to silence"
+    },
+    "target": "D"
+  }
+]

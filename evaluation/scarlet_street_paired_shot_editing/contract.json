@@ -1,0 +1,32 @@
+{
+  "task_id": "scarlet_street_paired_shot_editing",
+  "delivery": {
+    "required": [
+      "commentary.mp4",
+      "subtitles.srt",
+      "source_map.json",
+      "script.md",
+      "README.md"
+    ],
+    "mode": "commentary",
+    "media": {
+      "commentary.mp4": {
+        "seconds": [
+          360,
+          720
+        ],
+        "video": {},
+        "audio": {}
+      }
+    }
+  },
+  "evaluation": {
+    "rubric_version": "commentary-v3-obj80-bin20-dualiou-gemini4",
+    "pass_rate_reported": false,
+    "layer0_hard_gate": "同 NCP：完整性门控 C × 确定性校验乘子 V（画面诚实度 NCC + ASR 原声窗口 + 语速/字幕/响度）",
+    "objective_share": "80%",
+    "judge_share": "20%",
+    "judge_protocol": "10% 3-in-1 二元窗口核查 + 10% 10项 Yes/No 原子制作项 B01–B10（1项1分，gemini-helium thinkingLevel=HIGH + B04/B05 确定性下限）",
+    "benchmark_alignment": "AgentDirector + ActivityNet 双阈值严格 IoU（R@0.5 / R@0.7）"
+  }
+}

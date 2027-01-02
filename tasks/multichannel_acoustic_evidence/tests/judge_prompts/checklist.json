@@ -1,0 +1,345 @@
+{
+  "version": "atomic-single-v2",
+  "mode": "blind",
+  "temperature": 0,
+  "votes": 1,
+  "judge_model": "gemini-helium",
+  "items": [
+    {
+      "id": "06-audio-1",
+      "question": "报告所引的多通道音频提供所称声学事件的证据。",
+      "modality": "audio",
+      "answer_type": "yes_no",
+      "critical": true,
+      "evidence": "指出可回查的原片、成片、谱页或交付位置，提供具体时间、帧号或对象。",
+      "gate": "06-audio"
+    },
+    {
+      "id": "06-visual-1",
+      "question": "画面中的相机朝向支持报告采用的相机相对方向。",
+      "modality": "visual",
+      "answer_type": "yes_no",
+      "critical": true,
+      "evidence": "指出可回查的原片、成片、谱页或交付位置，提供具体时间、帧号或对象。",
+      "gate": "06-visual"
+    },
+    {
+      "id": "06-review-1",
+      "question": "所引用的实验结果能区分报告中的两种竞争解释。",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "指出可回查的原片、成片、谱页或交付位置，提供具体时间、帧号或对象。"
+    },
+    {
+      "id": "06-support-F01",
+      "question": "提交的证据支持这条指定事实。",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "指出可回查的原片、成片、谱页或交付位置，提供具体时间、帧号或对象。",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F01",
+        "record_id": "C01"
+      }
+    },
+    {
+      "id": "06-support-F02",
+      "question": "提交的证据支持这条指定事实。",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "指出可回查的原片、成片、谱页或交付位置，提供具体时间、帧号或对象。",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F02",
+        "record_id": "C02"
+      }
+    },
+    {
+      "id": "06-support-F03",
+      "question": "提交的证据支持这条指定事实。",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "指出可回查的原片、成片、谱页或交付位置，提供具体时间、帧号或对象。",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F03",
+        "record_id": "C03"
+      }
+    },
+    {
+      "id": "06-support-F04",
+      "question": "提交的证据支持这条指定事实。",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "指出可回查的原片、成片、谱页或交付位置，提供具体时间、帧号或对象。",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F04",
+        "record_id": "C04"
+      }
+    },
+    {
+      "id": "06-support-F05",
+      "question": "提交的证据支持这条指定事实。",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "指出可回查的原片、成片、谱页或交付位置，提供具体时间、帧号或对象。",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F05",
+        "record_id": "C05"
+      }
+    },
+    {
+      "id": "06-support-F06",
+      "question": "提交的证据支持这条指定事实。",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "指出可回查的原片、成片、谱页或交付位置，提供具体时间、帧号或对象。",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F06",
+        "record_id": "C06"
+      }
+    },
+    {
+      "id": "06-support-F07",
+      "question": "提交的证据支持这条指定事实。",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "指出可回查的原片、成片、谱页或交付位置，提供具体时间、帧号或对象。",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F07",
+        "record_id": "C03"
+      }
+    },
+    {
+      "id": "06-support-F08",
+      "question": "提交的证据支持这条指定事实。",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "指出可回查的原片、成片、谱页或交付位置，提供具体时间、帧号或对象。",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F08",
+        "record_id": "C07"
+      }
+    },
+    {
+      "id": "06-support-F09",
+      "question": "提交的证据支持这条指定事实。",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "指出可回查的原片、成片、谱页或交付位置，提供具体时间、帧号或对象。",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F09",
+        "record_id": "C08"
+      }
+    },
+    {
+      "id": "06-support-F10",
+      "question": "提交的证据支持这条指定事实。",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "指出可回查的原片、成片、谱页或交付位置，提供具体时间、帧号或对象。",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F10",
+        "record_id": "C09"
+      }
+    },
+    {
+      "id": "06-support-F11",
+      "question": "提交的证据支持这条指定事实。",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "指出可回查的原片、成片、谱页或交付位置，提供具体时间、帧号或对象。",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F11",
+        "record_id": "C10"
+      }
+    },
+    {
+      "id": "06-support-F12",
+      "question": "提交的证据支持这条指定事实。",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "指出可回查的原片、成片、谱页或交付位置，提供具体时间、帧号或对象。",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F12",
+        "record_id": "C11"
+      }
+    },
+    {
+      "id": "06-support-F13",
+      "question": "提交的证据支持这条指定事实。",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "指出可回查的原片、成片、谱页或交付位置，提供具体时间、帧号或对象。",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F13",
+        "record_id": "C12"
+      }
+    },
+    {
+      "id": "06-support-F14",
+      "question": "提交的证据支持这条指定事实。",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "指出可回查的原片、成片、谱页或交付位置，提供具体时间、帧号或对象。",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F14",
+        "record_id": "C13"
+      }
+    },
+    {
+      "id": "06-support-F15",
+      "question": "提交的证据支持这条指定事实。",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "指出可回查的原片、成片、谱页或交付位置，提供具体时间、帧号或对象。",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F15",
+        "record_id": "C14"
+      }
+    },
+    {
+      "id": "06-support-F16",
+      "question": "提交的证据支持这条指定事实。",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "指出可回查的原片、成片、谱页或交付位置，提供具体时间、帧号或对象。",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F16",
+        "record_id": "C15"
+      }
+    },
+    {
+      "id": "06-support-F17",
+      "question": "提交的证据支持这条指定事实。",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "指出可回查的原片、成片、谱页或交付位置，提供具体时间、帧号或对象。",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F17",
+        "record_id": "C16"
+      }
+    },
+    {
+      "id": "06-support-F18",
+      "question": "提交的证据支持这条指定事实。",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "指出可回查的原片、成片、谱页或交付位置，提供具体时间、帧号或对象。",
+      "score_group": "grounding",
+      "weight": 1,
+      "scope": {
+        "atom_id": "F18",
+        "record_id": "C17"
+      }
+    },
+    {
+      "id": "06-process-reproducible",
+      "question": "报告中的关键分析能从同一原文件复算。",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "指出可回查的原片、成片、谱页或交付位置，提供具体时间、帧号或对象。",
+      "score_group": "process",
+      "weight": 1
+    },
+    {
+      "id": "06-browser-offline_open",
+      "question": "报告可在断网环境打开。",
+      "modality": "technical",
+      "answer_type": "yes_no",
+      "critical": false,
+      "executor": "objective",
+      "score_group": "browser",
+      "weight": 1,
+      "evidence": "引用隔离浏览器运行日志，注明检验的页面、记录或媒体。"
+    },
+    {
+      "id": "06-browser-all_record_navigation",
+      "question": "报告导航可定位每条指定记录。",
+      "modality": "technical",
+      "answer_type": "yes_no",
+      "critical": false,
+      "executor": "objective",
+      "score_group": "browser",
+      "weight": 1,
+      "evidence": "引用隔离浏览器运行日志，注明检验的页面、记录或媒体。"
+    },
+    {
+      "id": "06-browser-video_playback",
+      "question": "从报告导航进入后可以播放对应的证据视频。",
+      "modality": "technical",
+      "answer_type": "yes_no",
+      "critical": false,
+      "executor": "objective",
+      "score_group": "browser",
+      "weight": 1,
+      "evidence": "引用隔离浏览器运行日志，注明检验的页面、记录或媒体。"
+    },
+    {
+      "id": "06-browser-visible_json_consistency",
+      "question": "报告显示的结论与提交 JSON 对应字段一致。",
+      "modality": "technical",
+      "answer_type": "yes_no",
+      "critical": false,
+      "executor": "objective",
+      "score_group": "browser",
+      "weight": 1,
+      "evidence": "引用隔离浏览器运行日志，注明检验的页面、记录或媒体。"
+    }
+  ],
+  "decision": "One complete boolean checklist with evidence in one judgment per submission. Incomplete responses are unscored.",
+  "answer_type": "yes_no",
+  "thinking": "HIGH",
+  "max_concurrency": 3
+}

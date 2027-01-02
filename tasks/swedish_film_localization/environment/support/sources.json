@@ -1,0 +1,28 @@
+{
+  "task_id": "swedish_film_localization",
+  "audience": "dataset_user_or_evaluation_organizer_only",
+  "model_visible": false,
+  "source_groups": {
+    "recording": {
+      "author": "Hanna Sköld / Tangram Film, Nasty Old People",
+      "url": "https://archive.org/details/nasty-old-people",
+      "license": "CC BY-NC-SA 2.5 Sweden",
+      "transform": "Select 38:00–50:00, extract dialogue exemplars, estimate non-dialogue bed using HTDemucs.",
+      "distribution": "noncommercial, attribution, share-alike and changes"
+    },
+    "team": {
+      "author": "OmniALE task authors / upstream tool authors where identified in file notices",
+      "url": null,
+      "license": "team-authored task layer or adapted tooling; public grant not recorded",
+      "transform": "Task redaction, packaging, editorial aids, contracts and benchmark-specific reference processing. Preserve file-level upstream notices.",
+      "distribution": "team release decision and upstream terms for incorporated work"
+    }
+  },
+  "source_urls": [
+    "https://archive.org/details/nasty-old-people",
+    "https://creativecommons.org/licenses/by-nc-sa/2.5/se/"
+  ],
+  "source_documents": [],
+  "preparation_notes": "Prepare the exact task-specific files listed in materials.lock.json. The source attribution and transformations are in THIRD_PARTY_LICENSES.md. Preserve the current audiovisual content and all published timing/format contracts.",
+  "source_version_details": "../../../THIRD_PARTY_LICENSES.md"
+}

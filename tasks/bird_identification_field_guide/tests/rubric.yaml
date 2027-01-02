@@ -1,0 +1,85 @@
+{
+  "status": "reviewed",
+  "task_id": "bird_identification_field_guide",
+  "required_outputs": [
+    "final.mp4",
+    "segments.json",
+    "narration.wav",
+    "subtitles.srt"
+  ],
+  "known_false_penalties": "A misidentification can cost a whole chapter. Check attribution of focal birds, background birds and insects in the recording. Accept valid aliases. Resolve ASR homophone errors by listening to the Mandarin narration.",
+  "score_weights_frozen": true,
+  "calibration": [
+    "reference",
+    "shifted_or_incomplete",
+    "single_modality_or_empty",
+    "human_judge_agreement_if_used"
+  ],
+  "case_number": "08",
+  "admission_state": "reviewed",
+  "version": "round1-final",
+  "media_contracts": {
+    "final.mp4": {
+      "duration": 185.504,
+      "audio": true,
+      "tolerance": 0.5
+    }
+  },
+  "layers": {
+    "L0": {
+      "required_files": [
+        "final.mp4",
+        "segments.json",
+        "narration.wav",
+        "subtitles.srt"
+      ],
+      "published_media_contract": {
+        "final.mp4": {
+          "duration": 185.504,
+          "audio": true,
+          "tolerance": 0.5
+        }
+      }
+    },
+    "L1": {
+      "target": "Six chapter boundaries, source duration within 0.5 s, voice/stems and evidence records",
+      "source": "tests/rubric.yaml"
+    },
+    "L2": {
+      "judge_protocol": "blind, single review, no voting aggregation, temperature 0",
+      "model_version": "gemini-helium",
+      "answer_type": "yes_no",
+      "checklist_path": "tests/judge_prompts/checklist.json",
+      "item_count": 38,
+      "votes": 1,
+      "thinking_level": "HIGH"
+    }
+  },
+  "remaining_evidence": [
+    "A usable field guide must show what is described while preserving its sound.",
+    "Independent audiovisual review with bound observations",
+    "Reference, degraded and single-modality calibration in the formal runtime",
+    "A/B threshold sign-off"
+  ],
+  "implementation_status": "Check six chapters, declared original audio windows, written species matches, timing and voice delivery. Verify spoken names and homophones by listening.",
+  "binary_review_version": "atomic-yes-no-v1",
+  "binary_checklist_path": "tests/judge_prompts/checklist.json",
+  "binary_score_binding": "Host-signed objective measurements where existing scorer has no metric, evaluated from fixed checklists. Checklist digest is mandatory.",
+  "pass_policy": "not_defined_per_specification",
+  "legacy_implementation": "tests/evaluator_legacy.py",
+  "legacy_rubric": "tests/legacy_rubric.json",
+  "policy_note": "Continuous scoring and technical gates are retained. Legacy pass diagnostics are non-authoritative. Human and clean-container evidence remain as recorded.",
+  "identification": "Check I against audible narration, registered species and aliases. When identification cues are weak, accept supported tentative genus or family identifications. Listen again if ASR is uncertain. Subtitle errors affect only D. Source music and insects do not reduce A for audio preservation; incorrectly attributing them to an on-screen bird affects the relevant E.",
+  "delivery_contract_revision": "-v4",
+  "delivery_contract": {
+    "summary": "Audiovisual evidence may extend up to 0.5 seconds on either side of a chapter boundary. Narration and original audio windows must stay within the chapter.",
+    "published_rule": "Out-of-bounds, reversed or non-overlapping visual or audio evidence intervals forfeit only the affected chapter’s E component (28% of that chapter), once per chapter. Required records, chapter structure and narration remain mandatory. JSON chapter start/end must match chapters.json within one output frame (1/30 s). Narration and original_sound_windows must stay within their own chapter (1 ms rounding tolerance). For a visible or audible event at a chapter transition, visual_evidence and audio_evidence may extend at most 0.5 s into an adjacent chapter, but must overlap their assigned chapter and remain within the full source timeline. Describe the transition context in the evidence entry. This allowance does not move chapter boundaries, narration or original-sound windows. A chapter without a qualifying original-sound window loses its source-audio credit. Every declared window must stay within the chapter and contain digital silence on narration.wav. At least one window must last two seconds or longer, have zero-lag waveform correlation of at least 0.80 to the source and have normalized RMS of at least 0.00001. Keep original_sound_windows in every chapter and use an empty list when no window is available.",
+    "scoring_weights_changed": false,
+    "infrastructure_failure": {
+      "status": "infrastructure_error",
+      "score": null
+    },
+    "frame_rate": "30 fps, including nominal 30 fps retaining the signed source frame count and presentation timeline within one frame at every picture."
+  },
+  "scoring_revision": "source-cadence-v3"
+}

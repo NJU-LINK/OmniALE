@@ -1,0 +1,38 @@
+{
+  "task_id": "drum_performance_audio_repair",
+  "files": [
+    {
+      "path": "test_corrupted.mp4",
+      "source": "authorized-cache",
+      "bytes": 16062473,
+      "sha256": "8f7c15167ae9f20fd09b7fdeebdf4edf0773371a3010e0dbdb172fb31e7cf1f2"
+    },
+    {
+      "path": "test_corrupted.wav",
+      "source": "authorized-cache",
+      "bytes": 16704044,
+      "sha256": "4b9df36ffd105b4d5645ccb1c872410d4d293b4054d49b819e7b5ba28ade8ae2"
+    },
+    {
+      "path": "format.md",
+      "source": "repository",
+      "bytes": 3758,
+      "sha256": "58ed932012f50a48dedaf598bbb0ff624c14fd6d35b5009a5ae15375b0f4b72b"
+    },
+    {
+      "path": "changes.schema.json",
+      "source": "repository",
+      "bytes": 3226,
+      "sha256": "286f8904a56e3c801dabb14da14f82a4a2686287e9274f4e8d75cce2022a3fa3"
+    },
+    {
+      "path": "repair-windows.json",
+      "source": "repository",
+      "bytes": 180,
+      "sha256": "63a38f6b9de8d39ec8b5cd07ab0d13e69f9a8404a879627c832b176e5e52b5cb"
+    }
+  ],
+  "material_root": "/workspace/materials",
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

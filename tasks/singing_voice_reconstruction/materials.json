@@ -1,0 +1,46 @@
+{
+  "task_id": "singing_voice_reconstruction",
+  "noncommercial": true,
+  "mount_path": "/workspace/materials",
+  "files": [
+    {
+      "path": "format.md",
+      "bytes": 1279,
+      "sha256": "6ba04db08b1e4874e1b78bb03b944a09dd351aa22105733ba684faf9e0d15e70",
+      "source": "repository"
+    },
+    {
+      "path": "stage1/guide.wav",
+      "source": "authorized-cache",
+      "sha256": "3d8975169467920755e6c57b277a16a3b6f0baf3e816b169b58afb55f628cee2",
+      "bytes": 2160044
+    },
+    {
+      "path": "stage1/references/target_01.wav",
+      "source": "authorized-cache",
+      "sha256": "4dfb2227ce09c6ec56c42e623977b10439c21da2e9401ab4b6dd17406b67ad9b",
+      "bytes": 1728140
+    },
+    {
+      "path": "stage1/references/target_02.wav",
+      "source": "authorized-cache",
+      "sha256": "e3401fd476d216c2767d175bfcf819f83cc1a071a0379c2d2c7262a9ba15a1f5",
+      "bytes": 1728140
+    },
+    {
+      "path": "stage1/references/target_03.wav",
+      "source": "authorized-cache",
+      "sha256": "9905954b69e979df1ee2c027ced9c45363f233c42c0c877dc98737ad6c29f505",
+      "bytes": 1728140
+    },
+    {
+      "path": "stage2/Footage.mp4",
+      "source": "authorized-cache",
+      "sha256": "9498c36a4d9aeebcaad45d6c7484c56cd27d5dee0eb8ca6f5786f7f5eeaa9c39",
+      "bytes": 14028862
+    }
+  ],
+  "delivery_phases": 1,
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

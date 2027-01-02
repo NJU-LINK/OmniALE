@@ -1,0 +1,14 @@
+task_id = "mixed_ensemble_concert_qc"
+domain = "music_production_and_performance"
+source_license = "CC0 1.0 + CC BY 4.0 + MIT"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Quartet and Quintet Chamber Concert Audiovisual Quality Review"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "Establish what is audible in the stereo mix and whether it corresponds to the visible performance. Muted viewing cannot establish the presence, characteristics or timing of the sound."
+visual_necessity = "Identify the instrument and seat of each performer named in the report and relate visible actions to the reported anomalies. Stereo sound alone cannot establish these visual facts, particularly when several performers play the same instrument."

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "freeze_id": "spatial_audio_forensics-v1.0",
+  "task_id": "spatial_audio_forensics",
+  "revision": "v1",
+  "status": "reviewed",
+  "files": [
+    {
+      "path": "tests/ground_truth/reference_atoms.json",
+      "bytes": 21633,
+      "sha256": "6a93a8a183e91cebb98dac9bfae2e1e1518db5c43403a70605040afd4c66511a"
+    },
+    {
+      "path": "tests/ground_truth/reference_provenance.json",
+      "bytes": 839,
+      "sha256": "c63b094b90285143d6cdd11f14c39675f11ffa7c7c0f35e74b6046f6bcf69665"
+    },
+    {
+      "path": "tests/ground_truth/source_labels/case1_gold.json",
+      "bytes": 21633,
+      "sha256": "6a93a8a183e91cebb98dac9bfae2e1e1518db5c43403a70605040afd4c66511a"
+    },
+    {
+      "path": "tests/ground_truth/source_labels/label_certification.json",
+      "bytes": 5414,
+      "sha256": "74b31ebabbd6924a851c60cc755b9b6ec7939fac35c39ca196331d5ac1a98ede"
+    }
+  ]
+}

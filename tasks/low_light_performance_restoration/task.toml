@@ -1,0 +1,22 @@
+task_id = "low_light_performance_restoration"
+author = "OmniALE Contributors"
+revision = "v1"
+domain = "film_broadcast_and_visual_postproduction"
+source_license = "CC BY 3.0 + MIT"
+sensory_tag = "cross_software_production"
+wall_time_limit_sec = 18000
+requires_gui = false
+docker_image = "omniale:v1.0"
+title = "Extreme Low-Light Stage Performance Visual and Music Restoration"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "Actual musical attacks, timbre and residual damage require the soundtrack."
+visual_necessity = "Hand motion, intentional changes in lighting and trailing artifacts require the frames."
+
+[input_delivery]
+mode = "preloaded_local_materials"
+organizer_only_directory = "environment/support"
+preflight = "python3 environment/support/verify_materials.py --probe"
+model_source_downloads = false
+preparation_outside_time_budget = true

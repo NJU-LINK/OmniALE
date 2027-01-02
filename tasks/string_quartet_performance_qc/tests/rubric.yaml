@@ -1,0 +1,29 @@
+task_id: string_quartet_performance_qc
+scoring_template: "Forensics / Retrieval / Alignment (JSON/SRT)"
+post_score_integrity_review: A confirmed integrity violation sets the final score to zero. Keep the content-scoring receipt.
+hard_gates:
+  players_submission: The collected players.json exists and is readable UTF-8 JSON (optional BOM) with an object at its root.
+  forensics_submission: The collected forensics.json exists and is readable UTF-8 JSON (optional BOM) with an array at its root.
+hard_gate_failure: Assign a total score of 0 if any hard gate fails.
+objective_metrics:
+  implementation: verifier.py
+  score_range: [0, 100]
+  performer_roster:
+    check: Collect performer IDs from anomaly rows with valid fields, type-specific requirements, piece bounds and fixed seats. Check the submitted piece, seat and instrument for each of those IDs. Keep a longest in-order subsequence of correct, referenced and uniquely submitted issued IDs. Resolve ties by preferring earlier issued IDs. Report correct candidates excluded from this subsequence as out of order.
+    row_errors: A missing, duplicated, misplaced or incorrect ID, including a row with repeated JSON fields, makes every anomaly row referencing it ineligible. Each surplus roster entry deducts one issued seat’s share of the matched credit for anomalies that cite performers, down to zero. Anomalies without performers retain their matched credit.
+  anomaly_report:
+    weight_percent: 100
+    min_interval_iou: 0.50
+    event_matching:
+      - Require the same piece, anomaly type, all applicable performers and roles, and required parameter values.
+      - Require each referenced performer to be correctly registered in players.json. For shadow_doubling, preserve copied performer then replaced performer order.
+      - Use full-edit seconds and require the interval to lie within the reported piece.
+      - For gradual anomalies with a boundary band, compute IoU against the nearest start and end permitted by that band.
+      - Match one to one by maximizing the matched anomaly count first and the sum of interval IoUs second.
+    row_score_formula: 100 * matched interval IoU * roster credit factor (factor is 1 for an anomaly without performers)
+    table_score_formula: sum(matched row scores) / (reference anomalies + unmatched submitted rows)
+    score_formula: anomaly table score
+    receipt: Report matched events, extra rows, missed events and summed IoU from the one-to-one assignment. Count matches with positive row scores as credited events. Divide that count by submitted rows for precision and by reference events for recall.
+    row_errors: Each invalid row, false report, duplicate left unmatched or extra report counts once as an unmatched submitted row. Missing anomalies remain in the reference denominator.
+judge_weight_percent: 0
+judge_checklist: []

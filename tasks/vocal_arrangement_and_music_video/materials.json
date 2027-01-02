@@ -1,0 +1,32 @@
+{
+  "task_id": "vocal_arrangement_and_music_video",
+  "noncommercial": false,
+  "files": [
+    {
+      "path": "input/lyrics.txt",
+      "bytes": 546,
+      "sha256": "e7b11b7883b949c7f8ded6a48fc66a42d455da8cf6a25ba254e9487c8d7c762b",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "input/runtime/audio/FluidR3_GM.sf2",
+      "bytes": 148358590,
+      "sha256": "eebdac4b1f95625bf2902b77838769111cb478fb9d2c66aa8e9a8ae80fe7d0c0",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "input/runtime/audio/UprightPianoKW-20220221.sf2",
+      "bytes": 57377848,
+      "sha256": "d9f5157720963671906727ca2e12b3293fd822c831bb0de477dd1c5f3ad37108",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "input/vocals.wav",
+      "bytes": 25920044,
+      "sha256": "98bd57b03ade3ee343aec9424b34675cd84766a1435bc0868d02bb8beba60c68",
+      "source": "authorized-cache"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

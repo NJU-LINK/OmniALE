@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "files": [
+    "tests/evaluator_impl.py",
+    "tests/evaluator_legacy.py",
+    "tests/legacy_rubric.json",
+    "tests/rubric.yaml"
+  ]
+}

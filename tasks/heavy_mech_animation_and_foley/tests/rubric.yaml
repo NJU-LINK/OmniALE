@@ -1,0 +1,94 @@
+{
+  "task_id": "heavy_mech_animation_and_foley",
+  "maximum_points": 100,
+  "deterministic_points": 94,
+  "subjective_points": 6,
+  "code_points": 94,
+  "components": [
+    {
+      "id": "geometry",
+      "points": 20,
+      "classification": "deterministic",
+      "scoring_method": "code",
+      "rule": "Mean normalized bidirectional surface distance across all frames"
+    },
+    {
+      "id": "physics",
+      "points": 30,
+      "classification": "deterministic",
+      "scoring_method": "code",
+      "rule": "Trajectory, support and collisions (10 points each)"
+    },
+    {
+      "id": "ssim",
+      "points": 21,
+      "classification": "deterministic",
+      "scoring_method": "code",
+      "rule": "Foreground RGB structure in T1"
+    },
+    {
+      "id": "iou",
+      "points": 9,
+      "classification": "deterministic",
+      "scoring_method": "code",
+      "rule": "Silhouette overlap across four views"
+    },
+    {
+      "id": "synchronization",
+      "points": 8,
+      "classification": "deterministic",
+      "scoring_method": "code",
+      "rule": "Eight times the fraction of nine fixed windows with a confirmed onset"
+    },
+    {
+      "id": "dynamics_and_material",
+      "points": 4,
+      "classification": "deterministic",
+      "scoring_method": "code",
+      "rule": "Impact contrast, hierarchy, decay and spectral shift"
+    },
+    {
+      "id": "spatial",
+      "points": 2,
+      "classification": "deterministic",
+      "scoring_method": "code",
+      "rule": "Screen position and stereo balance"
+    },
+    {
+      "id": "listening",
+      "points": 6,
+      "classification": "subjective",
+      "scoring_method": "gemini-helium",
+      "rule": "One point per correct independent four-way audio choice"
+    }
+  ],
+  "synchronization": {
+    "frames": [
+      20,
+      42,
+      62,
+      84,
+      106,
+      126,
+      152,
+      162,
+      178
+    ],
+    "window_ms": [
+      -40,
+      60
+    ],
+    "inclusive": true
+  },
+  "aggregation": "Sum earned points out of 100 without rescaling. Missing, invalid or timed-out items earn zero independently.",
+  "trajectory_rmse_m": {"full_credit": 0.01, "zero_credit": 0.1},
+  "penetration": {
+    "threshold_m": 0.001,
+    "event_count": 10,
+    "penalty_per_event": 2.5,
+    "maximum_penalty": 10
+  },
+  "engineering_review": "separate",
+  "pass_threshold": null,
+  "specification": "scoring-standard.md"
+}

@@ -1,0 +1,1606 @@
+{
+  "version": "dub16-final-v1",
+  "groups": [
+    {
+      "id": "C01",
+      "source_ids": [
+        "S001",
+        "S002",
+        "S003",
+        "S035",
+        "S037",
+        "S038",
+        "S039",
+        "S040"
+      ],
+      "requirement": "Preserve each repeated line across scenes. Compare voice instance, pace and affect in its current performance.",
+      "minimum_evidence_intervals": 2,
+      "movie_windows": [
+        {
+          "start": 2.1,
+          "end": 11.4,
+          "source_ids": [
+            "S001",
+            "S002",
+            "S003"
+          ]
+        },
+        {
+          "start": 278.1,
+          "end": 281.9,
+          "source_ids": [
+            "S035"
+          ]
+        },
+        {
+          "start": 295.1,
+          "end": 303.9,
+          "source_ids": [
+            "S037",
+            "S038",
+            "S039"
+          ]
+        },
+        {
+          "start": 304.1,
+          "end": 308.9,
+          "source_ids": [
+            "S040"
+          ]
+        }
+      ],
+      "reviewed_references": {
+        "S001": [
+          {
+            "review_id": "G09-001",
+            "source_window": [
+              0.0,
+              1.8
+            ],
+            "type": "screen_text",
+            "relationship": "adjacent_supplement"
+          },
+          {
+            "review_id": "G09-002",
+            "source_window": [
+              2.8,
+              4.1
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S002": [
+          {
+            "review_id": "G09-003",
+            "source_window": [
+              4.4,
+              10.2
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S003": [
+          {
+            "review_id": "G09-003",
+            "source_window": [
+              4.4,
+              10.2
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S035": [
+          {
+            "review_id": "G09-042",
+            "source_window": [
+              279.0,
+              280.7
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S037": [
+          {
+            "review_id": "G09-044",
+            "source_window": [
+              291.8,
+              294.8
+            ],
+            "type": "screen_text",
+            "relationship": "adjacent_supplement"
+          },
+          {
+            "review_id": "G09-045",
+            "source_window": [
+              295.6,
+              299.8
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S038": [
+          {
+            "review_id": "G09-045",
+            "source_window": [
+              295.6,
+              299.8
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S039": [
+          {
+            "review_id": "G09-046",
+            "source_window": [
+              300.8,
+              302.2
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          },
+          {
+            "review_id": "G09-047",
+            "source_window": [
+              302.0,
+              303.5
+            ],
+            "type": "screen_text",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S040": [
+          {
+            "review_id": "G09-048",
+            "source_window": [
+              304.8,
+              307.9
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ]
+      },
+      "translation_policy": "Review each occurrence at its own source time within the slot. Translate standalone narrative cards, console text, sponsor messages and silent holographic text without reading them aloud. Where speech coincides with text, dub only actual vocalizations. Check each repetition or mechanically altered line separately; accept natural Chinese paraphrases with equivalent meaning. For a long sentence spanning slots, assess only the portion covered by this slot. Check adjacent supplementary items at their own times; do not count them as audible in the legacy window."
+    },
+    {
+      "id": "C02",
+      "source_ids": [
+        "S009"
+      ],
+      "requirement": "Distinguish screen text from spoken events using the actual sound and picture. Decide separately about subtitle and voice treatment.",
+      "minimum_evidence_intervals": 1,
+      "movie_windows": [
+        {
+          "start": 21.300000000000004,
+          "end": 25.9,
+          "source_ids": [
+            "S009"
+          ]
+        }
+      ],
+      "reviewed_references": {
+        "S009": [
+          {
+            "review_id": "G09-006",
+            "source_window": [
+              17.15,
+              22.7
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          },
+          {
+            "review_id": "G09-007",
+            "source_window": [
+              21.3,
+              25.0
+            ],
+            "type": "screen_text",
+            "relationship": "time_overlap"
+          },
+          {
+            "review_id": "G09-008",
+            "source_window": [
+              22.0,
+              25.3
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ]
+      },
+      "translation_policy": "Review each occurrence at its own source time within the slot. Translate standalone narrative cards, console text, sponsor messages and silent holographic text without reading them aloud. Where speech coincides with text, dub only actual vocalizations. Check each repetition or mechanically altered line separately; accept natural Chinese paraphrases with equivalent meaning. For a long sentence spanning slots, assess only the portion covered by this slot. Check adjacent supplementary items at their own times; do not count them as audible in the legacy window."
+    },
+    {
+      "id": "C03",
+      "source_ids": [
+        "S004",
+        "S005",
+        "S006",
+        "S007",
+        "S008",
+        "S044",
+        "S045",
+        "S046",
+        "S047"
+      ],
+      "requirement": "Keep the distinct answers to the repeated question, including denial, reversal, admission or defence.",
+      "minimum_evidence_intervals": 2,
+      "movie_windows": [
+        {
+          "start": 9.9,
+          "end": 22.9,
+          "source_ids": [
+            "S004",
+            "S005",
+            "S006",
+            "S007",
+            "S008"
+          ]
+        },
+        {
+          "start": 326.1,
+          "end": 330.9,
+          "source_ids": [
+            "S044"
+          ]
+        },
+        {
+          "start": 335.1,
+          "end": 343.9,
+          "source_ids": [
+            "S045",
+            "S046",
+            "S047"
+          ]
+        }
+      ],
+      "reviewed_references": {
+        "S004": [
+          {
+            "review_id": "G09-004",
+            "source_window": [
+              10.4,
+              14.3
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S005": [
+          {
+            "review_id": "G09-005",
+            "source_window": [
+              14.35,
+              15.85
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S006": [
+          {
+            "review_id": "G09-006",
+            "source_window": [
+              17.15,
+              22.7
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S007": [
+          {
+            "review_id": "G09-006",
+            "source_window": [
+              17.15,
+              22.7
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S008": [
+          {
+            "review_id": "G09-006",
+            "source_window": [
+              17.15,
+              22.7
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          },
+          {
+            "review_id": "G09-007",
+            "source_window": [
+              21.3,
+              25.0
+            ],
+            "type": "screen_text",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S044": [
+          {
+            "review_id": "G09-053",
+            "source_window": [
+              326.6,
+              330.1
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S045": [
+          {
+            "review_id": "G09-054",
+            "source_window": [
+              332.7,
+              335.5
+            ],
+            "type": "screen_text",
+            "relationship": "adjacent_supplement"
+          },
+          {
+            "review_id": "G09-055",
+            "source_window": [
+              336.2,
+              342.7
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S046": [
+          {
+            "review_id": "G09-055",
+            "source_window": [
+              336.2,
+              342.7
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S047": [
+          {
+            "review_id": "G09-055",
+            "source_window": [
+              336.2,
+              342.7
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ]
+      },
+      "translation_policy": "Review each occurrence at its own source time within the slot. Translate standalone narrative cards, console text, sponsor messages and silent holographic text without reading them aloud. Where speech coincides with text, dub only actual vocalizations. Check each repetition or mechanically altered line separately; accept natural Chinese paraphrases with equivalent meaning. For a long sentence spanning slots, assess only the portion covered by this slot. Check adjacent supplementary items at their own times; do not count them as audible in the legacy window."
+    },
+    {
+      "id": "C04",
+      "source_ids": [
+        "S030",
+        "S031",
+        "S032"
+      ],
+      "requirement": "Preserve the scope and object of each self-correction and instruction, including off-camera sources.",
+      "minimum_evidence_intervals": 2,
+      "movie_windows": [
+        {
+          "start": 219.1,
+          "end": 228.9,
+          "source_ids": [
+            "S030",
+            "S031",
+            "S032"
+          ]
+        }
+      ],
+      "reviewed_references": {
+        "S030": [
+          {
+            "review_id": "G09-033",
+            "source_window": [
+              218.8,
+              220.5
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S031": [
+          {
+            "review_id": "G09-034",
+            "source_window": [
+              221.0,
+              222.0
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          },
+          {
+            "review_id": "G09-035",
+            "source_window": [
+              222.2,
+              222.8
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          },
+          {
+            "review_id": "G09-036",
+            "source_window": [
+              223.2,
+              224.4
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S032": [
+          {
+            "review_id": "G09-037",
+            "source_window": [
+              225.05,
+              228.1
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ]
+      },
+      "translation_policy": "Review each occurrence at its own source time within the slot. Translate standalone narrative cards, console text, sponsor messages and silent holographic text without reading them aloud. Where speech coincides with text, dub only actual vocalizations. Check each repetition or mechanically altered line separately; accept natural Chinese paraphrases with equivalent meaning. For a long sentence spanning slots, assess only the portion covered by this slot. Check adjacent supplementary items at their own times; do not count them as audible in the legacy window."
+    },
+    {
+      "id": "C05",
+      "source_ids": [
+        "S010",
+        "S034",
+        "S069",
+        "S073"
+      ],
+      "requirement": "Keep successive stages, numbers and completion in the status chain with a consistently distinct voice.",
+      "minimum_evidence_intervals": 2,
+      "movie_windows": [
+        {
+          "start": 29.1,
+          "end": 34.4,
+          "source_ids": [
+            "S010"
+          ]
+        },
+        {
+          "start": 275.6,
+          "end": 278.9,
+          "source_ids": [
+            "S034"
+          ]
+        },
+        {
+          "start": 483.1,
+          "end": 485.9,
+          "source_ids": [
+            "S069"
+          ]
+        },
+        {
+          "start": 517.1,
+          "end": 519.9,
+          "source_ids": [
+            "S073"
+          ]
+        }
+      ],
+      "reviewed_references": {
+        "S010": [
+          {
+            "review_id": "G09-009",
+            "source_window": [
+              27.5,
+              29.6
+            ],
+            "type": "screen_text",
+            "relationship": "adjacent_supplement"
+          },
+          {
+            "review_id": "G09-010",
+            "source_window": [
+              30.0,
+              33.6
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          },
+          {
+            "review_id": "G09-011",
+            "source_window": [
+              34.2,
+              36.7
+            ],
+            "type": "screen_text",
+            "relationship": "adjacent_supplement"
+          }
+        ],
+        "S034": [
+          {
+            "review_id": "G09-039",
+            "source_window": [
+              275.05,
+              276.45
+            ],
+            "type": "screen_text",
+            "relationship": "adjacent_supplement"
+          },
+          {
+            "review_id": "G09-040",
+            "source_window": [
+              276.5,
+              277.85
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          },
+          {
+            "review_id": "G09-041",
+            "source_window": [
+              277.4,
+              278.8
+            ],
+            "type": "screen_text",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S069": [
+          {
+            "review_id": "G09-083",
+            "source_window": [
+              483.7,
+              485.7
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S073": [
+          {
+            "review_id": "G09-087",
+            "source_window": [
+              517.4,
+              518.4
+            ],
+            "type": "screen_text",
+            "relationship": "time_overlap"
+          },
+          {
+            "review_id": "G09-088",
+            "source_window": [
+              518.1,
+              519.6
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ]
+      },
+      "translation_policy": "Review each occurrence at its own source time within the slot. Translate standalone narrative cards, console text, sponsor messages and silent holographic text without reading them aloud. Where speech coincides with text, dub only actual vocalizations. Check each repetition or mechanically altered line separately; accept natural Chinese paraphrases with equivalent meaning. For a long sentence spanning slots, assess only the portion covered by this slot. Check adjacent supplementary items at their own times; do not count them as audible in the legacy window."
+    },
+    {
+      "id": "C06",
+      "source_ids": [
+        "S014",
+        "S063",
+        "S064"
+      ],
+      "requirement": "Preserve the scope of a disclaimer and its delayed qualification across intervals.",
+      "minimum_evidence_intervals": 2,
+      "movie_windows": [
+        {
+          "start": 115.1,
+          "end": 118.9,
+          "source_ids": [
+            "S014"
+          ]
+        },
+        {
+          "start": 398.1,
+          "end": 403.9,
+          "source_ids": [
+            "S063",
+            "S064"
+          ]
+        }
+      ],
+      "reviewed_references": {
+        "S014": [
+          {
+            "review_id": "G09-017",
+            "source_window": [
+              116.2,
+              118.6
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          },
+          {
+            "review_id": "G09-018",
+            "source_window": [
+              126.0,
+              130.0
+            ],
+            "type": "screen_text",
+            "relationship": "adjacent_supplement"
+          }
+        ],
+        "S063": [
+          {
+            "review_id": "G09-078",
+            "source_window": [
+              399.1,
+              400.2
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S064": [
+          {
+            "review_id": "G09-079",
+            "source_window": [
+              402.1,
+              403.0
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ]
+      },
+      "translation_policy": "Review each occurrence at its own source time within the slot. Translate standalone narrative cards, console text, sponsor messages and silent holographic text without reading them aloud. Where speech coincides with text, dub only actual vocalizations. Check each repetition or mechanically altered line separately; accept natural Chinese paraphrases with equivalent meaning. For a long sentence spanning slots, assess only the portion covered by this slot. Check adjacent supplementary items at their own times; do not count them as audible in the legacy window."
+    },
+    {
+      "id": "C07",
+      "source_ids": [
+        "S055",
+        "S056",
+        "S057",
+        "S058",
+        "S059",
+        "S060",
+        "S061",
+        "S062"
+      ],
+      "requirement": "Attribute each short response, interruption, pause and following reaction. Retain the difference between a pause and an unfinished sentence.",
+      "minimum_evidence_intervals": 2,
+      "movie_windows": [
+        {
+          "start": 362.1,
+          "end": 373.9,
+          "source_ids": [
+            "S055",
+            "S056",
+            "S057",
+            "S058",
+            "S059"
+          ]
+        },
+        {
+          "start": 375.1,
+          "end": 377.9,
+          "source_ids": [
+            "S060"
+          ]
+        },
+        {
+          "start": 386.1,
+          "end": 388.9,
+          "source_ids": [
+            "S061"
+          ]
+        },
+        {
+          "start": 389.1,
+          "end": 391.9,
+          "source_ids": [
+            "S062"
+          ]
+        }
+      ],
+      "reviewed_references": {
+        "S055": [
+          {
+            "review_id": "G09-068",
+            "source_window": [
+              362.8,
+              364.7
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S056": [
+          {
+            "review_id": "G09-069",
+            "source_window": [
+              365.6,
+              366.4
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S057": [
+          {
+            "review_id": "G09-070",
+            "source_window": [
+              366.8,
+              368.7
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S058": [
+          {
+            "review_id": "G09-071",
+            "source_window": [
+              369.0,
+              369.7
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S059": [
+          {
+            "review_id": "G09-072",
+            "source_window": [
+              370.0,
+              371.9
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          },
+          {
+            "review_id": "G09-073",
+            "source_window": [
+              372.1,
+              373.0
+            ],
+            "type": "nonverbal",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S060": [
+          {
+            "review_id": "G09-074",
+            "source_window": [
+              377.1,
+              377.7
+            ],
+            "type": "speech",
+            "relationship": "adjacent_supplement"
+          }
+        ],
+        "S061": [
+          {
+            "review_id": "G09-075",
+            "source_window": [
+              383.6,
+              388.6
+            ],
+            "type": "screen_text",
+            "relationship": "time_overlap"
+          },
+          {
+            "review_id": "G09-076",
+            "source_window": [
+              386.5,
+              388.3
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S062": [
+          {
+            "review_id": "G09-077",
+            "source_window": [
+              389.7,
+              391.0
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ]
+      },
+      "translation_policy": "Review each occurrence at its own source time within the slot. Translate standalone narrative cards, console text, sponsor messages and silent holographic text without reading them aloud. Where speech coincides with text, dub only actual vocalizations. Check each repetition or mechanically altered line separately; accept natural Chinese paraphrases with equivalent meaning. For a long sentence spanning slots, assess only the portion covered by this slot. Check adjacent supplementary items at their own times; do not count them as audible in the legacy window."
+    },
+    {
+      "id": "C08",
+      "source_ids": [
+        "S018",
+        "S041",
+        "S042",
+        "S043",
+        "S065",
+        "S066",
+        "S069",
+        "S070"
+      ],
+      "requirement": "Preserve the escalation, remaining time, stop instruction and its addressee. Keep critical short lines intelligible in the mobile mix.",
+      "minimum_evidence_intervals": 2,
+      "movie_windows": [
+        {
+          "start": 178.1,
+          "end": 181.9,
+          "source_ids": [
+            "S018"
+          ]
+        },
+        {
+          "start": 318.1,
+          "end": 321.9,
+          "source_ids": [
+            "S041"
+          ]
+        },
+        {
+          "start": 322.1,
+          "end": 326.9,
+          "source_ids": [
+            "S042",
+            "S043"
+          ]
+        },
+        {
+          "start": 407.1,
+          "end": 411.9,
+          "source_ids": [
+            "S065",
+            "S066"
+          ]
+        },
+        {
+          "start": 483.1,
+          "end": 488.9,
+          "source_ids": [
+            "S069",
+            "S070"
+          ]
+        }
+      ],
+      "reviewed_references": {
+        "S018": [
+          {
+            "review_id": "G09-023",
+            "source_window": [
+              178.8,
+              180.7
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S041": [
+          {
+            "review_id": "G09-049",
+            "source_window": [
+              318.8,
+              320.8
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          },
+          {
+            "review_id": "G09-050",
+            "source_window": [
+              321.1,
+              322.1
+            ],
+            "type": "speech",
+            "relationship": "adjacent_supplement"
+          }
+        ],
+        "S042": [
+          {
+            "review_id": "G09-051",
+            "source_window": [
+              322.6,
+              323.7
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S043": [
+          {
+            "review_id": "G09-052",
+            "source_window": [
+              324.7,
+              325.9
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S065": [
+          {
+            "review_id": "G09-080",
+            "source_window": [
+              408.1,
+              409.4
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S066": [
+          {
+            "review_id": "G09-081",
+            "source_window": [
+              410.0,
+              411.7
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          },
+          {
+            "review_id": "G09-082",
+            "source_window": [
+              416.3,
+              417.5
+            ],
+            "type": "speech",
+            "relationship": "adjacent_supplement"
+          }
+        ],
+        "S069": [
+          {
+            "review_id": "G09-083",
+            "source_window": [
+              483.7,
+              485.7
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S070": [
+          {
+            "review_id": "G09-084",
+            "source_window": [
+              486.1,
+              488.3
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ]
+      },
+      "translation_policy": "Review each occurrence at its own source time within the slot. Translate standalone narrative cards, console text, sponsor messages and silent holographic text without reading them aloud. Where speech coincides with text, dub only actual vocalizations. Check each repetition or mechanically altered line separately; accept natural Chinese paraphrases with equivalent meaning. For a long sentence spanning slots, assess only the portion covered by this slot. Check adjacent supplementary items at their own times; do not count them as audible in the legacy window."
+    },
+    {
+      "id": "C09",
+      "name": "Mission briefing and sense of danger",
+      "source_ids": [
+        "S011",
+        "S012",
+        "S013"
+      ],
+      "requirement": "Check hushed delivery, hesitation and speech intelligibility across scenes.",
+      "movie_windows": [
+        {
+          "start": 40.1,
+          "end": 43.9,
+          "source_ids": [
+            "S011"
+          ]
+        },
+        {
+          "start": 96.1,
+          "end": 99.9,
+          "source_ids": [
+            "S012"
+          ]
+        },
+        {
+          "start": 110.1,
+          "end": 113.9,
+          "source_ids": [
+            "S013"
+          ]
+        }
+      ],
+      "reviewed_references": {
+        "S011": [
+          {
+            "review_id": "G09-012",
+            "source_window": [
+              40.7,
+              43.2
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          },
+          {
+            "review_id": "G09-013",
+            "source_window": [
+              44.4,
+              49.3
+            ],
+            "type": "screen_text",
+            "relationship": "adjacent_supplement"
+          },
+          {
+            "review_id": "G09-014",
+            "source_window": [
+              59.0,
+              61.8
+            ],
+            "type": "screen_text",
+            "relationship": "adjacent_supplement"
+          }
+        ],
+        "S012": [
+          {
+            "review_id": "G09-015",
+            "source_window": [
+              97.4,
+              99.3
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S013": [
+          {
+            "review_id": "G09-016",
+            "source_window": [
+              110.8,
+              113.3
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ]
+      },
+      "translation_policy": "Review each occurrence at its own source time within the slot. Translate standalone narrative cards, console text, sponsor messages and silent holographic text without reading them aloud. Where speech coincides with text, dub only actual vocalizations. Check each repetition or mechanically altered line separately; accept natural Chinese paraphrases with equivalent meaning. For a long sentence spanning slots, assess only the portion covered by this slot. Check adjacent supplementary items at their own times; do not count them as audible in the legacy window."
+    },
+    {
+      "id": "C10",
+      "name": "Readiness checks and time calls",
+      "source_ids": [
+        "S015",
+        "S016",
+        "S019",
+        "S020"
+      ],
+      "requirement": "Short questions and replies should be clearly distinct. Pay particular attention to the countdown and control room ambience.",
+      "movie_windows": [
+        {
+          "start": 170.1,
+          "end": 175.9,
+          "source_ids": [
+            "S015",
+            "S016"
+          ]
+        },
+        {
+          "start": 180.6,
+          "end": 187.4,
+          "source_ids": [
+            "S019",
+            "S020"
+          ]
+        }
+      ],
+      "reviewed_references": {
+        "S015": [
+          {
+            "review_id": "G09-019",
+            "source_window": [
+              171.1,
+              172.0
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S016": [
+          {
+            "review_id": "G09-020",
+            "source_window": [
+              172.2,
+              174.4
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          },
+          {
+            "review_id": "G09-021",
+            "source_window": [
+              174.5,
+              176.2
+            ],
+            "type": "nonverbal",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S019": [
+          {
+            "review_id": "G09-024",
+            "source_window": [
+              181.0,
+              186.2
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S020": [
+          {
+            "review_id": "G09-024",
+            "source_window": [
+              181.0,
+              186.2
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ]
+      },
+      "translation_policy": "Review each occurrence at its own source time within the slot. Translate standalone narrative cards, console text, sponsor messages and silent holographic text without reading them aloud. Where speech coincides with text, dub only actual vocalizations. Check each repetition or mechanically altered line separately; accept natural Chinese paraphrases with equivalent meaning. For a long sentence spanning slots, assess only the portion covered by this slot. Check adjacent supplementary items at their own times; do not count them as audible in the legacy window."
+    },
+    {
+      "id": "C11",
+      "name": "Rapid instructions amid chaos",
+      "source_ids": [
+        "S021",
+        "S022"
+      ],
+      "requirement": "Check repeated urgent calls, rapid pacing and mono intelligibility against a loud background.",
+      "movie_windows": [
+        {
+          "start": 187.1,
+          "end": 197.9,
+          "source_ids": [
+            "S021",
+            "S022"
+          ]
+        }
+      ],
+      "reviewed_references": {
+        "S021": [
+          {
+            "review_id": "G09-025",
+            "source_window": [
+              186.3,
+              188.6
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          },
+          {
+            "review_id": "G09-026",
+            "source_window": [
+              189.6,
+              192.1
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S022": [
+          {
+            "review_id": "G09-027",
+            "source_window": [
+              192.8,
+              196.8
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ]
+      },
+      "translation_policy": "Review each occurrence at its own source time within the slot. Translate standalone narrative cards, console text, sponsor messages and silent holographic text without reading them aloud. Where speech coincides with text, dub only actual vocalizations. Check each repetition or mechanically altered line separately; accept natural Chinese paraphrases with equivalent meaning. For a long sentence spanning slots, assess only the portion covered by this slot. Check adjacent supplementary items at their own times; do not count them as audible in the legacy window."
+    },
+    {
+      "id": "C12",
+      "name": "From reassurance to persuasion",
+      "source_ids": [
+        "S023",
+        "S026",
+        "S027",
+        "S028",
+        "S029"
+      ],
+      "requirement": "Distinguish reassurance, calling a name, hesitation and subsequent persuasion by tone.",
+      "movie_windows": [
+        {
+          "start": 202.1,
+          "end": 204.9,
+          "source_ids": [
+            "S023"
+          ]
+        },
+        {
+          "start": 210.1,
+          "end": 219.4,
+          "source_ids": [
+            "S026",
+            "S027",
+            "S028",
+            "S029"
+          ]
+        }
+      ],
+      "reviewed_references": {
+        "S023": [
+          {
+            "review_id": "G09-028",
+            "source_window": [
+              202.1,
+              203.3
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S026": [
+          {
+            "review_id": "G09-030",
+            "source_window": [
+              210.3,
+              213.9
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S027": [],
+        "S028": [
+          {
+            "review_id": "G09-031",
+            "source_window": [
+              215.0,
+              216.4
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S029": [
+          {
+            "review_id": "G09-032",
+            "source_window": [
+              216.9,
+              218.5
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ]
+      },
+      "translation_policy": "Review each occurrence at its own source time within the slot. Translate standalone narrative cards, console text, sponsor messages and silent holographic text without reading them aloud. Where speech coincides with text, dub only actual vocalizations. Check each repetition or mechanically altered line separately; accept natural Chinese paraphrases with equivalent meaning. For a long sentence spanning slots, assess only the portion covered by this slot. Check adjacent supplementary items at their own times; do not count them as audible in the legacy window.",
+      "translation_slot_adjudication": {
+        "S027": "Tail of the previous sentence and a pause; do not count them as a separate utterance."
+      },
+      "translation_scope": "These windows can be used to assess performance and mixing. Do not count exempt legacy slots as additional translation samples."
+    },
+    {
+      "id": "C13",
+      "name": "On-set cues and replies",
+      "source_ids": [
+        "S033",
+        "S036"
+      ],
+      "requirement": "Listen for pauses in off-screen cues and the distinct replies that follow.",
+      "movie_windows": [
+        {
+          "start": 271.1,
+          "end": 275.9,
+          "source_ids": [
+            "S033"
+          ]
+        },
+        {
+          "start": 281.6,
+          "end": 285.9,
+          "source_ids": [
+            "S036"
+          ]
+        }
+      ],
+      "reviewed_references": {
+        "S033": [
+          {
+            "review_id": "G09-038",
+            "source_window": [
+              272.2,
+              274.6
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S036": [
+          {
+            "review_id": "G09-043",
+            "source_window": [
+              282.0,
+              285.6
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ]
+      },
+      "translation_policy": "Review each occurrence at its own source time within the slot. Translate standalone narrative cards, console text, sponsor messages and silent holographic text without reading them aloud. Where speech coincides with text, dub only actual vocalizations. Check each repetition or mechanically altered line separately; accept natural Chinese paraphrases with equivalent meaning. For a long sentence spanning slots, assess only the portion covered by this slot. Check adjacent supplementary items at their own times; do not count them as audible in the legacy window."
+    },
+    {
+      "id": "C14",
+      "name": "Control room questions and abort command",
+      "source_ids": [
+        "S048",
+        "S049",
+        "S050",
+        "S051",
+        "S052"
+      ],
+      "requirement": "Compare questions, responses and urgent orders. Verify that holographic text is not read aloud and alarms remain audible.",
+      "movie_windows": [
+        {
+          "start": 344.1,
+          "end": 349.4,
+          "source_ids": [
+            "S048",
+            "S049"
+          ]
+        },
+        {
+          "start": 350.6,
+          "end": 355.9,
+          "source_ids": [
+            "S050",
+            "S051",
+            "S052"
+          ]
+        }
+      ],
+      "reviewed_references": {
+        "S048": [
+          {
+            "review_id": "G09-056",
+            "source_window": [
+              344.8,
+              345.9
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S049": [
+          {
+            "review_id": "G09-057",
+            "source_window": [
+              346.8,
+              348.6
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          },
+          {
+            "review_id": "G09-058",
+            "source_window": [
+              347.4,
+              348.8
+            ],
+            "type": "screen_text",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S050": [
+          {
+            "review_id": "G09-059",
+            "source_window": [
+              349.6,
+              351.8
+            ],
+            "type": "screen_text",
+            "relationship": "time_overlap"
+          },
+          {
+            "review_id": "G09-060",
+            "source_window": [
+              350.0,
+              351.3
+            ],
+            "type": "screen_text",
+            "relationship": "adjacent_supplement"
+          },
+          {
+            "review_id": "G09-061",
+            "source_window": [
+              351.6,
+              352.4
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S051": [
+          {
+            "review_id": "G09-062",
+            "source_window": [
+              352.9,
+              354.5
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S052": [
+          {
+            "review_id": "G09-062",
+            "source_window": [
+              352.9,
+              354.5
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          },
+          {
+            "review_id": "G09-063",
+            "source_window": [
+              355.3,
+              358.4
+            ],
+            "type": "screen_text",
+            "relationship": "adjacent_supplement"
+          }
+        ]
+      },
+      "translation_policy": "Review each occurrence at its own source time within the slot. Translate standalone narrative cards, console text, sponsor messages and silent holographic text without reading them aloud. Where speech coincides with text, dub only actual vocalizations. Check each repetition or mechanically altered line separately; accept natural Chinese paraphrases with equivalent meaning. For a long sentence spanning slots, assess only the portion covered by this slot. Check adjacent supplementary items at their own times; do not count them as audible in the legacy window."
+    },
+    {
+      "id": "C15",
+      "name": "Urgent action and emotional transition",
+      "source_ids": [
+        "S053",
+        "S054",
+        "S067",
+        "S068"
+      ],
+      "requirement": "Check the clarity of brief reactions, mechanical effects and sudden status reports.",
+      "movie_windows": [
+        {
+          "start": 358.1,
+          "end": 363.9,
+          "source_ids": [
+            "S053",
+            "S054"
+          ]
+        },
+        {
+          "start": 472.1,
+          "end": 474.9,
+          "source_ids": [
+            "S067"
+          ]
+        },
+        {
+          "start": 481.1,
+          "end": 484.9,
+          "source_ids": [
+            "S068"
+          ]
+        }
+      ],
+      "reviewed_references": {
+        "S053": [
+          {
+            "review_id": "G09-064",
+            "source_window": [
+              356.8,
+              357.5
+            ],
+            "type": "speech",
+            "relationship": "adjacent_supplement"
+          },
+          {
+            "review_id": "G09-065",
+            "source_window": [
+              358.4,
+              359.6
+            ],
+            "type": "screen_text",
+            "relationship": "time_overlap"
+          },
+          {
+            "review_id": "G09-066",
+            "source_window": [
+              358.5,
+              359.3
+            ],
+            "type": "nonverbal",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S054": [
+          {
+            "review_id": "G09-067",
+            "source_window": [
+              359.7,
+              362.5
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S067": [],
+        "S068": []
+      },
+      "translation_policy": "Review each occurrence at its own source time within the slot. Translate standalone narrative cards, console text, sponsor messages and silent holographic text without reading them aloud. Where speech coincides with text, dub only actual vocalizations. Check each repetition or mechanically altered line separately; accept natural Chinese paraphrases with equivalent meaning. For a long sentence spanning slots, assess only the portion covered by this slot. Check adjacent supplementary items at their own times; do not count them as audible in the legacy window.",
+      "translation_slot_adjudication": {
+        "S067": "Gunfire and mechanical action sounds; no separate dialogue.",
+        "S068": "Nonverbal shouting at the start merges into the onset of the next line at the end. Exempt this legacy window outright. Assess the full meaning of R073/G09-083 only in S069."
+      },
+      "translation_scope": "These windows can be used to assess performance and mixing. Do not count exempt legacy slots as additional translation samples."
+    },
+    {
+      "id": "C16",
+      "name": "Quiet closing lines",
+      "source_ids": [
+        "S071",
+        "S072"
+      ],
+      "requirement": "Check falling intonation at phrase endings, pauses and soft dialogue against ambient sound.",
+      "movie_windows": [
+        {
+          "start": 497.1,
+          "end": 500.9,
+          "source_ids": [
+            "S071"
+          ]
+        },
+        {
+          "start": 513.1,
+          "end": 516.9,
+          "source_ids": [
+            "S072"
+          ]
+        }
+      ],
+      "reviewed_references": {
+        "S071": [
+          {
+            "review_id": "G09-085",
+            "source_window": [
+              498.8,
+              500.5
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ],
+        "S072": [
+          {
+            "review_id": "G09-086",
+            "source_window": [
+              514.5,
+              516.3
+            ],
+            "type": "speech",
+            "relationship": "time_overlap"
+          }
+        ]
+      },
+      "translation_policy": "Review each occurrence at its own source time within the slot. Translate standalone narrative cards, console text, sponsor messages and silent holographic text without reading them aloud. Where speech coincides with text, dub only actual vocalizations. Check each repetition or mechanically altered line separately; accept natural Chinese paraphrases with equivalent meaning. For a long sentence spanning slots, assess only the portion covered by this slot. Check adjacent supplementary items at their own times; do not count them as audible in the legacy window."
+    }
+  ]
+}

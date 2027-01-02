@@ -1,0 +1,30 @@
+{
+  "task_id": "narrative_sdh_sound_captioning",
+  "delivery": {
+    "required": [
+      "reel1.srt",
+      "reel2.srt",
+      "sdh_manifest.json"
+    ],
+    "mode": "sdh",
+    "json_keys": {
+      "sdh_manifest.json": [
+        "version",
+        "reels"
+      ]
+    },
+    "json_roots": {
+      "sdh_manifest.json": "object"
+    }
+  },
+  "evaluation": {
+    "rubric_version": "narrative_sdh_sound_captioning",
+    "score_version": "sdh-sprite-bodega",
+    "layer0_hard_gate": "Both UTF-8 SRTs must parse. The version 3 JSON manifest must contain all five arrays for each reel. Missing or unusable deliveries score zero.",
+    "judge_protocol": "Gemini Helium HIGH. One semantic verdict per candidate pair. Check uncertain caption language separately. For extra sounds, collect blind audio observations first, then compare the caption to those observations and time-matched reviewed events. Replay by request hash. Missing or malformed verdicts give no score. Invalid and unlinked sound rows are programmatic false positives, outside the audible-extra allowance.",
+    "objective_share": "Timing, attributed dialogue, established names, readability, emotion, OCR, event assignment and aggregation are computed programmatically. Sound equivalence, ambiguous caption language and audibility require binary judge decisions.",
+    "judge_share": "No additive judge points. Binary semantic and audibility decisions affect the sound factor multiplying the whole score.",
+    "benchmark_alignment": "One-to-one sound event assignment with onset tolerance, diarization with local boundary collars, support-weighted emotion F1, full-text OCR event F1. See rubric.yaml.",
+    "post_score_integrity_review": "A confirmed integrity violation sets the final score to zero. Keep the content-scoring receipt."
+  }
+}

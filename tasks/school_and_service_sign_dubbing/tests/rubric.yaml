@@ -1,0 +1,74 @@
+{
+  "task_id": "school_and_service_sign_dubbing",
+  "version": "csl-mandarin-context-v5-kokoro",
+  "frozen": true,
+  "required_outputs": [
+    "dubbed.mkv",
+    "reply.wav",
+    "segments.json"
+  ],
+  "content_points": {
+    "sign": 70,
+    "context": 10,
+    "clarity": 10,
+    "audio": 5,
+    "endpoints": 5
+  },
+  "quality_coefficients": {
+    "Q_clear": "Fraction of 20 replies verified as intelligible Mandarin.",
+    "Q_timing": "Diagnostic fraction meeting all audio and endpoint targets. Does not gate content or multiply the score.",
+    "Q_context": "Fraction of 20 audible replies conveying the correct named context heard before the signing."
+  },
+  "formula": "Sum over 20 turns: weighted_signed_fact_fraction * (3.5 + 0.5*context + 0.5*intelligibility + 0.25*audio_ok + 0.25*endpoint_fraction). No signal in the reply window means zero credit for that turn.",
+  "fact_aggregation": "Equal weight per segment; existing upstream slot weights normalized within each signed segment.",
+  "L0": [
+    "regular nonempty dubbed.mkv and reply.wav; no symlinks or special files",
+    "source picture and timestamps",
+    "48 kHz mono and exact sample count",
+    "dubbed audio matches reply PCM exactly",
+    "at least one reply window with nonconstant signal above -55 dBFS"
+  ],
+  "L1": {
+    "audio_ok": "Within the turn: active duration >=120 ms, peak >= -32 dBFS, standard deviation >= -45 dBFS, clipping <= 0.1%, no samples above -55 dBFS outside the reply window.",
+    "endpoint_fraction": "Maximum absolute endpoint error in samples at 48 kHz: <=7200: 1, <=14400: 0.75, <=24000: 0.5, <=48000: 0.25, else 0. Compare with first and one past last absolute PCM16 sample >=328 in the reply window.",
+    "annotations": "Match unique turn IDs independent of order. Missing, invalid, duplicate or out-of-window declarations, empty spoken_zh or no active span lose only the affected annotation credit. Missing or unreadable JSON syntax loses only annotation credit."
+  },
+  "L2": {
+    "sign_points": 70,
+    "checks_per_segment": {
+      "S01": 3,
+      "S02": 3,
+      "S03": 3,
+      "S04": 3,
+      "S05": 3,
+      "S06": 3,
+      "S07": 3,
+      "S08": 3,
+      "S09": 3,
+      "S10": 3,
+      "S11": 3,
+      "S12": 3,
+      "S13": 3,
+      "S14": 3,
+      "S15": 3,
+      "S16": 3,
+      "S17": 3,
+      "S18": 3,
+      "S19": 3,
+      "S20": 3
+    },
+    "judging": "Submission-bound binary listening evidence per fact and per reply.",
+    "model_version": "gemini-helium",
+    "votes": 1,
+    "thinking_level": "HIGH",
+    "judge_protocol": "Single Gemini review with evidence; no voting aggregation.",
+    "checks_definition": "Signed fact slots per segment, plus separate context and intelligibility checks."
+  },
+  "pass_policy": "not_defined_per_specification",
+  "legacy_implementation": "tests/evaluator_legacy.py",
+  "legacy_rubric": "tests/legacy_rubric.json",
+  "policy_note": "Quality diagnostics and historical development pass criteria do not gate benchmark scores.",
+  "scoring_revision": "per-turn-components-v3",
+  "status": "reviewed",
+  "score_weights_frozen": true
+}

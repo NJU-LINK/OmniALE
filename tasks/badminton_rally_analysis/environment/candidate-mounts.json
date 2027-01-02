@@ -1,0 +1,68 @@
+{
+  "task_id": "badminton_rally_analysis",
+  "stage_one": {
+    "mounts": [
+      {
+        "source": "instruction.md",
+        "target": "/workspace/instruction.md",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/ENVIRONMENT.md",
+        "target": "/workspace/ENVIRONMENT.md",
+        "mode": "ro"
+      },
+      {
+        "source": "run:models",
+        "target": "/models",
+        "mode": "ro"
+      },
+      {
+        "source": "run:scratch",
+        "target": "/workspace/work",
+        "mode": "rw"
+      },
+      {
+        "source": "run:submission",
+        "target": "/workspace/output",
+        "mode": "rw"
+      },
+      {
+        "source": "environment/materials/audio_events.schema.json",
+        "target": "/workspace/materials/audio_events.schema.json",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/format.md",
+        "target": "/workspace/materials/format.md",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/match.mp4",
+        "target": "/workspace/materials/match.mp4",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/MATERIALS.md",
+        "target": "/workspace/materials/MATERIALS.md",
+        "mode": "ro"
+      }
+    ],
+    "material_files": [
+      "audio_events.schema.json",
+      "format.md",
+      "match.mp4",
+      "MATERIALS.md"
+    ],
+    "preflight_required": true,
+    "setup_command": "python3 environment/support/verify_materials.py --probe"
+  },
+  "private_directories": [
+    "environment/support",
+    "licenses",
+    "public_release",
+    "tests",
+    "solution",
+    "review_web"
+  ]
+}

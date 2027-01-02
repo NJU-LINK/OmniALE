@@ -1,0 +1,44 @@
+{
+  "task_id": "selective_av_privacy_redaction",
+  "distribution": "direct",
+  "delivery": {
+    "required": [
+      "dev_field_redacted.mp4",
+      "dev_field_audit.json",
+      "project/redact.py"
+    ],
+    "mode": "privacy-redaction",
+    "json_keys": {
+      "dev_field_audit.json": [
+        "scene_id",
+        "duration",
+        "events"
+      ]
+    },
+    "media": {
+      "dev_field_redacted.mp4": {
+        "video": {
+          "width": 1280,
+          "height": 720
+        },
+        "audio": {
+          "channels": 1,
+          "sample_rate": "48000"
+        },
+        "seconds": [
+          43.8,
+          44.2
+        ]
+      }
+    }
+  },
+  "evaluation": {
+    "rubric_version": "field-privacy-v3.3",
+    "pass_rate_reported": false,
+    "layer0_hard_gate": "开发片缺失/损坏或静态审计检出禁令/网络外调 -> review_required (不计有效分)；盲测单段非零退出或超时(>1350s硬停) -> 该段 0 分",
+    "objective_share": "100%（全部程序化盲测回放 + 人脸识别/OCR/声学残余+双ASR/时间审计F1/SSIM）",
+    "judge_share": "0%（无 LLM 裁判）",
+    "judge_protocol": "none",
+    "benchmark_alignment": "单段 100 分：人脸选择性脱敏与授权保留 25（YuNet+SFace+Laplacian，对齐 EgoBlur / Face-Anonymization）+ 车牌与屏幕文本选择性脱敏 25（OCR/反演对比，对齐 PII-OCR）+ 双人重叠语音隐私消除与可用性保留 35（干声残余 PIR/SNR + Whisper/Vosk/Demucs 抗重建 + 非敏感语音词召回，对齐 VoicePrivacy 2024 / BSS Eval）+ 时间审计 F1 10（IoU>=0.3）+ 非敏感区 SSIM 保真 5；跨 6 段盲测采用 60% 均值 + 40% 最低两段均值（CVaR 风格最差段加权）"
+  }
+}

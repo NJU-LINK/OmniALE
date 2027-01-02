@@ -1,0 +1,905 @@
+{
+  "schema_version": "omniale-agent-models-extra-v2",
+  "note": "Additional specialized open-source perception & synthesis models mounted read-only under /models (TORCH_HOME=/models/torch, HF_HOME=/models/huggingface): 6 original extras + 16 domain-specific additions = 22 extra models alongside asr-model.json & tts-model.json (24 models total). Excludes general Omni LLMs / VLMs / Audio-LLMs per proxy-brain rules.",
+  "torch_checkpoints": [
+    {
+      "name": "htdemucs",
+      "upstream": "facebookresearch/demucs",
+      "container_path": "/models/torch/hub/checkpoints/955717e8-8726e21a.th",
+      "size": 84141911,
+      "hash_type": "sha256",
+      "digest": "8726e21a993978c7ba086d3872e7608d7d5bfca646ca4aca459ffda844faa8b4",
+      "purpose": "4-stem music source separation (vocals/drums/bass/other)"
+    }
+  ],
+  "huggingface_models": [
+    {
+      "repo": "laion/clap-htsat-unfused",
+      "revision": "8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a",
+      "extra_revisions": [
+        "79b58ed25fc00386262a2bea4b19fd21dc4310a0"
+      ],
+      "container_path": "/models/huggingface/hub/models--laion--clap-htsat-unfused",
+      "purpose": "General audio-text semantic similarity / audio event retrieval (CLAP general)",
+      "total_bytes": 1232327263,
+      "extra_files": [
+        {
+          "path": "snapshots/79b58ed25fc00386262a2bea4b19fd21dc4310a0/model.safetensors",
+          "size": 614431440,
+          "hash_type": "sha256",
+          "digest": "abba8294f0c63d00eb3f8d998dacd16177cc5860cad3a11618e7f361a75587fe"
+        }
+      ],
+      "files": [
+        {
+          "path": "config.json",
+          "size": 5390,
+          "hash_type": "sha256",
+          "digest": "9efb9557bc804f2ca6e394486af2e45dfed0b18554909735a99c6220b84e4288"
+        },
+        {
+          "path": "merges.txt",
+          "size": 456356,
+          "hash_type": "sha256",
+          "digest": "fe36cab26d4f4421ed725e10a2e9ddb7f799449c603a96e7f29b5a3c82a95862"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 541,
+          "hash_type": "sha256",
+          "digest": "9739f58296aa6f9ac18008fd0150fb2649bc554985fbde86d0a4041c882ac753"
+        },
+        {
+          "path": "pytorch_model.bin",
+          "size": 614525833,
+          "hash_type": "sha256",
+          "digest": "1cd3c601bc4afe0fa87be3de4c13dd2cfadd249fac1e29acf74a9b296c3219bb"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 280,
+          "hash_type": "sha256",
+          "digest": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 2108746,
+          "hash_type": "sha256",
+          "digest": "77ef92283d67f0d97e1454909a964afcbfa2019f0fb9f18f8e88d5c25c3ba729"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 384,
+          "hash_type": "sha256",
+          "digest": "377f91458f7729a4574a84c77bdce67dbc3c58c1a345a29bbf8c4eb1307948a3"
+        },
+        {
+          "path": "vocab.json",
+          "size": 798293,
+          "hash_type": "sha256",
+          "digest": "ed19656ea1707df69134c4af35c8ceda2cc9860bf2c3495026153a133670ab5e"
+        }
+      ]
+    },
+    {
+      "repo": "laion/larger_clap_music",
+      "revision": "a0b4534a14f58e20944452dff00a22a06ce629d1",
+      "extra_revisions": [
+        "4189a948e5e2aaa5df3e69da506e54513e977191"
+      ],
+      "container_path": "/models/huggingface/hub/models--laion--larger_clap_music",
+      "purpose": "Music-domain audio-text semantic similarity & timbre matching (CLAP music)",
+      "total_bytes": 1556138286,
+      "extra_files": [
+        {
+          "path": "snapshots/4189a948e5e2aaa5df3e69da506e54513e977191/model.safetensors",
+          "size": 776327440,
+          "hash_type": "sha256",
+          "digest": "013f1d40b8981b5dd741c0ccc444ae6cf8485d7cd4333892bcb2c6e8c3047064"
+        }
+      ],
+      "files": [
+        {
+          "path": "config.json",
+          "size": 613,
+          "hash_type": "sha256",
+          "digest": "44bd54acd9c8dce496485ef895ca1f94b2d2d81ec728d7e5c399023ffc086bdc"
+        },
+        {
+          "path": "merges.txt",
+          "size": 456318,
+          "hash_type": "sha256",
+          "digest": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 541,
+          "hash_type": "sha256",
+          "digest": "9739f58296aa6f9ac18008fd0150fb2649bc554985fbde86d0a4041c882ac753"
+        },
+        {
+          "path": "pytorch_model.bin",
+          "size": 776444665,
+          "hash_type": "sha256",
+          "digest": "5c289311f4a030d768af7ffbfdecd01b008aa64824211899a4e59f4f9d154fd1"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 280,
+          "hash_type": "sha256",
+          "digest": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 2108774,
+          "hash_type": "sha256",
+          "digest": "dc239041d98de27ffc3975473a1a23e3db4c937b23c138c38bbc66588bd247e5"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 1362,
+          "hash_type": "sha256",
+          "digest": "e2eb445cfdbf4711de620cbdf10478b0423950799e85652d9f28da47066ab86d"
+        },
+        {
+          "path": "vocab.json",
+          "size": 798293,
+          "hash_type": "sha256",
+          "digest": "ed19656ea1707df69134c4af35c8ceda2cc9860bf2c3495026153a133670ab5e"
+        }
+      ]
+    },
+    {
+      "repo": "MIT/ast-finetuned-audioset-10-10-0.4593",
+      "revision": "f826b80d28226b62986cc218e5cec390b1096902",
+      "extra_revisions": [],
+      "container_path": "/models/huggingface/hub/models--MIT--ast-finetuned-audioset-10-10-0.4593",
+      "purpose": "AudioSet 527-class sound event recognition (Audio Spectrogram Transformer)",
+      "total_bytes": 346432008,
+      "files": [
+        {
+          "path": "config.json",
+          "size": 26763,
+          "hash_type": "sha256",
+          "digest": "a93d525511d77e8ecc933d09674b85099815bbbb417c228a4edd655e252fb9ff"
+        },
+        {
+          "path": "model.safetensors",
+          "size": 346404948,
+          "hash_type": "sha256",
+          "digest": "ae0c1e2ad4e1381d851fa9bf298ba13ebc9c5a914cdee2dbe427a6583869924d"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 297,
+          "hash_type": "sha256",
+          "digest": "8d04ba5a9c6fca5d39d0de2b1fd05ecf79deb589fbba279728bbebac39934231"
+        }
+      ]
+    },
+    {
+      "repo": "speechbrain/sepformer-wsj03mix",
+      "revision": "21e78b44a378092c34fff32ba8e788a73584f474",
+      "extra_revisions": [],
+      "container_path": "/models/huggingface/hub/models--speechbrain--sepformer-wsj03mix",
+      "purpose": "Speech-from-speech multi-speaker cocktail separation (SpeechBrain SepFormer)",
+      "total_bytes": 319664193,
+      "files": [
+        {
+          "path": "CKPT.yaml",
+          "size": 92,
+          "hash_type": "sha256",
+          "digest": "3c10fbff3cf2536411a9ab32558bf1377673c2c6e29af9a048d1a4e47868d2f9"
+        },
+        {
+          "path": "README.md",
+          "size": 4086,
+          "hash_type": "sha256",
+          "digest": "b111eac3a36e135171a2166c866ede921b3fc9e52127e346a8cc32bfe22a7aaf"
+        },
+        {
+          "path": "brain.ckpt",
+          "size": 28,
+          "hash_type": "sha256",
+          "digest": "d9e24193f36931b7f57932532efbdcf64971f42732383ba6808825f77db258f6"
+        },
+        {
+          "path": "config.json",
+          "size": 52,
+          "hash_type": "sha256",
+          "digest": "4f3d456087b16fd7d6a343547ace1d05ad2b0ae77de9df95620874f9076b0eff"
+        },
+        {
+          "path": "counter.ckpt",
+          "size": 3,
+          "hash_type": "sha256",
+          "digest": "8bcbb4c131df56f7c79066016241cc4bdf4e58db55c4f674e88b22365bd2e2ad"
+        },
+        {
+          "path": "decoder.ckpt",
+          "size": 17202,
+          "hash_type": "sha256",
+          "digest": "4744290ae39cee1c011bbb33e437ccf7b5b94c6c3b70fef595b6b7d53c32b0b7"
+        },
+        {
+          "path": "encoder.ckpt",
+          "size": 17267,
+          "hash_type": "sha256",
+          "digest": "afdabc2f213c6391002088c0faade7253f62c1ad910c58b3c42a3147f3421451"
+        },
+        {
+          "path": "hyperparams.yaml",
+          "size": 1516,
+          "hash_type": "sha256",
+          "digest": "1cef976e5e365e2c473b21a1feac33d0b027e940cee01c8b2978881c89c9fb50"
+        },
+        {
+          "path": "hyperparams_train.yaml",
+          "size": 4143,
+          "hash_type": "sha256",
+          "digest": "2b95f57e874b6dd8821b51dee0cb2479b843e0456f949737e97ae9918cda9569"
+        },
+        {
+          "path": "lr_scheduler.ckpt",
+          "size": 2223,
+          "hash_type": "sha256",
+          "digest": "4b399abc1f483ba137f394dc2ce4757f642de66584e0f3bb53602ab9af07ed17"
+        },
+        {
+          "path": "masknet.ckpt",
+          "size": 113371626,
+          "hash_type": "sha256",
+          "digest": "7c11786f74723c8e7021f6c9769057724c5e6833d1ed0f09fc935adfcb8a0078"
+        },
+        {
+          "path": "optimizer.ckpt",
+          "size": 206212823,
+          "hash_type": "sha256",
+          "digest": "9f94ab3d414ef043530ddb2d55baf995ac55297b82f70538cf11e3e40e5fae9e"
+        },
+        {
+          "path": "test_mixture_3spks.wav",
+          "size": 33132,
+          "hash_type": "sha256",
+          "digest": "594e82a7f6427d58def22d6e3d39e05d6ddec35a7a1e745e2752e821c6ebd097"
+        }
+      ]
+    },
+    {
+      "repo": "facebook/wav2vec2-base-960h",
+      "revision": "22aad52d435eb6dbaf354bdad9b0da84ce7d6156",
+      "extra_revisions": [],
+      "container_path": "/models/huggingface/hub/models--facebook--wav2vec2-base-960h",
+      "purpose": "Self-supervised speech/phoneme representation & forced alignment (Wav2Vec2 Base 960h)",
+      "total_bytes": 377614784,
+      "files": [
+        {
+          "path": "README.md",
+          "size": 4431,
+          "hash_type": "sha256",
+          "digest": "fc52a0adfa64e446800f9944c6cf9b90da3127aba548860ea5714516ec8c18c7"
+        },
+        {
+          "path": "config.json",
+          "size": 1596,
+          "hash_type": "sha256",
+          "digest": "d3ec255c063d9f95057b553b19c20135b259875834a4fe9deb218a6be25b4cf3"
+        },
+        {
+          "path": "feature_extractor_config.json",
+          "size": 158,
+          "hash_type": "sha256",
+          "digest": "d3de0c797bf9b65f90bc65c30cb7b303ebeda341f6fc80af33628c4b26b95632"
+        },
+        {
+          "path": "model.safetensors",
+          "size": 377607901,
+          "hash_type": "sha256",
+          "digest": "8aa76ab2243c81747a1f832954586bc566090c83a0ac167df6f31f0fa917d74a"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 159,
+          "hash_type": "sha256",
+          "digest": "b225d617c025463b9e157e06afea8b90dc7078fc70b013c533328423e0486b4a"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 85,
+          "hash_type": "sha256",
+          "digest": "bb7068de1150661a10b55f9e4b12a0e77af8bf91f5e45e1b58afaf1d0e17f675"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 163,
+          "hash_type": "sha256",
+          "digest": "dc790594f5bc351a4311c6624f40acd95850d4aaf2a5cb3c656c9b610720b608"
+        },
+        {
+          "path": "vocab.json",
+          "size": 291,
+          "hash_type": "sha256",
+          "digest": "19727f8944fe6459fc3f240ae2c198395b740f6a029bd23e06656266b83bcf64"
+        }
+      ]
+    }
+  ],
+  "tts_models": [
+    {
+      "repo": "FunAudioLLM/CosyVoice2-0.5B",
+      "revision": "eec1ae6c79877dbd9379285cf8789c9e0879293d",
+      "container_path": "/models/tts/CosyVoice2-0.5B",
+      "purpose": "Zero-shot voice cloning & expressive Mandarin/English TTS alongside Kokoro v1.1",
+      "total_bytes": 4856503088,
+      "files": [
+        {
+          "path": "asset/dingding.png",
+          "size": 122824,
+          "hash_type": "sha256",
+          "digest": "7f04815e2e676d31b089af6fa270135f3214f2193d5e0ad98b491d007d48f1c6"
+        },
+        {
+          "path": "campplus.onnx",
+          "size": 28303423,
+          "hash_type": "sha256",
+          "digest": "a6ac6a63997761ae2997373e2ee1c47040854b4b759ea41ec48e4e42df0f4d73"
+        },
+        {
+          "path": "config.json",
+          "size": 2,
+          "hash_type": "sha256",
+          "digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+        },
+        {
+          "path": "configuration.json",
+          "size": 47,
+          "hash_type": "sha256",
+          "digest": "c502b6328c67638b401df8dd05de89e9e8d1cff9cd0ada10dfbdbe13556c20de"
+        },
+        {
+          "path": "CosyVoice-BlankEN/config.json",
+          "size": 659,
+          "hash_type": "sha256",
+          "digest": "168aa1bd401abc3bc262ba15ba4e499627a8b4e006e9d050b47c22de20660185"
+        },
+        {
+          "path": "CosyVoice-BlankEN/generation_config.json",
+          "size": 242,
+          "hash_type": "sha256",
+          "digest": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6"
+        },
+        {
+          "path": "CosyVoice-BlankEN/merges.txt",
+          "size": 1402109,
+          "hash_type": "sha256",
+          "digest": "ac8ff86a72bee70828fbc1119bc4398c6f3a9a6e490d7b0dbe917be025478bd0"
+        },
+        {
+          "path": "CosyVoice-BlankEN/model.safetensors",
+          "size": 988097824,
+          "hash_type": "sha256",
+          "digest": "130282af0dfa9fe5840737cc49a0d339d06075f83c5a315c3372c9a0740d0b96"
+        },
+        {
+          "path": "CosyVoice-BlankEN/tokenizer_config.json",
+          "size": 1287,
+          "hash_type": "sha256",
+          "digest": "482bd979881423375ca5414e4e0d94cd7c5349dbb17fffd46b4d36d71e62a1bc"
+        },
+        {
+          "path": "CosyVoice-BlankEN/vocab.json",
+          "size": 2776833,
+          "hash_type": "sha256",
+          "digest": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        {
+          "path": "cosyvoice2.yaml",
+          "size": 7330,
+          "hash_type": "sha256",
+          "digest": "0af2c0d010c477187c39f3e8fd5f1ae2e4e6f90ad03ba37c10ed6c6a87b05959"
+        },
+        {
+          "path": "flow.decoder.estimator.fp32.onnx",
+          "size": 286317026,
+          "hash_type": "sha256",
+          "digest": "cd54e4281701e6630730da64502d77b7e8b6e5c057cca65128bffb50f85cbf98"
+        },
+        {
+          "path": "flow.pt",
+          "size": 450575567,
+          "hash_type": "sha256",
+          "digest": "ff4c2f867674411e0a08cee702996df13fa67c1cd864c06108da88d16d088541"
+        },
+        {
+          "path": "hift.pt",
+          "size": 83390254,
+          "hash_type": "sha256",
+          "digest": "3386cc880324d4e98e05987b99107f49e40ed925b8ecc87c1f4939432d429879"
+        },
+        {
+          "path": "llm.pt",
+          "size": 2023316821,
+          "hash_type": "sha256",
+          "digest": "b144ef55b51ce8cfb79a73c90dbba0bdaba4e451c0ebcfab20f769264f84a608"
+        },
+        {
+          "path": "README.md",
+          "size": 12073,
+          "hash_type": "sha256",
+          "digest": "7b00725016d3fe143fc13cef1df27615df6ba9cd98c6716c5b98bbc54aefd525"
+        },
+        {
+          "path": "speech_tokenizer_v2.batch.onnx",
+          "size": 496095794,
+          "hash_type": "sha256",
+          "digest": "5b45a98572ed21e3a3ebf50201f3020567f7db40e9a57509b790b2982f5c07b7"
+        },
+        {
+          "path": "speech_tokenizer_v2.onnx",
+          "size": 496082973,
+          "hash_type": "sha256",
+          "digest": "d43342aa12163a80bf07bffb94c9de2e120a8df2f9917cd2f642e7f4219c6f71"
+        }
+      ]
+    }
+  ],
+  "video_models": [
+    {
+      "repo": "sn4kehead/TransNetV2",
+      "revision": "db6ceabeb692ec71ecc6beb6d00db67ad1412d7f",
+      "container_path": "/models/video/transnetv2",
+      "purpose": "Shot boundary / scene-cut detection (PyTorch weights)",
+      "total_bytes": 30508335,
+      "files": [
+        {
+          "path": "README.md",
+          "size": 152,
+          "hash_type": "sha256",
+          "digest": "624de75dbf726983fc315b548e08308576119b5ab35641126b4062829bb92add"
+        },
+        {
+          "path": "transnetv2-pytorch-weights.pth",
+          "size": 30508183,
+          "hash_type": "sha256",
+          "digest": "834b10f25ae9e1b4e4f2652fe2843bd2b1388057a435d68b7c52635578fcc04d"
+        }
+      ]
+    }
+  ],
+  "asr_models": [
+    {
+      "repo": "Systran/faster-whisper-small",
+      "revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "container_path": "/models/asr/whisper-small",
+      "purpose": "Lightweight CTranslate2 Whisper Small ASR (CPU/low-VRAM fast fallback)",
+      "total_bytes": 486214370,
+      "files": [
+        {
+          "path": "README.md",
+          "size": 1998,
+          "hash_type": "sha256",
+          "digest": "329373481008c7c38654aff8ecdcf0163c211557cc7ba8e2ef6f2f84b4f75ec8"
+        },
+        {
+          "path": "config.json",
+          "size": 2370,
+          "hash_type": "sha256",
+          "digest": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828"
+        },
+        {
+          "path": "model.bin",
+          "size": 483546902,
+          "hash_type": "sha256",
+          "digest": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 2203239,
+          "hash_type": "sha256",
+          "digest": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab"
+        },
+        {
+          "path": "vocabulary.txt",
+          "size": 459861,
+          "hash_type": "sha256",
+          "digest": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913"
+        }
+      ]
+    },
+    {
+      "repo": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+      "revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+      "container_path": "/models/asr/whisper-large-v3-turbo",
+      "purpose": "High-speed CTranslate2 Whisper Large-v3-Turbo ASR",
+      "total_bytes": 1621667428,
+      "files": [
+        {
+          "path": "README.md",
+          "size": 1445,
+          "hash_type": "sha256",
+          "digest": "b3068692728faed23580cce5cd569fc47ff76c690c032b2641ffd5554ea64d8f"
+        },
+        {
+          "path": "config.json",
+          "size": 2263,
+          "hash_type": "sha256",
+          "digest": "b0253ea6c0d3bea6b1e19e91a02acfd3b53f4467362efcb5a3e6b16c9b3a9b7e"
+        },
+        {
+          "path": "model.bin",
+          "size": 1617884929,
+          "hash_type": "sha256",
+          "digest": "e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 340,
+          "hash_type": "sha256",
+          "digest": "7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 2710337,
+          "hash_type": "sha256",
+          "digest": "297b13372ac43916285644fb9687add3cc62ee2a1adb60da3dc25cc94c1871fd"
+        },
+        {
+          "path": "vocabulary.json",
+          "size": 1068114,
+          "hash_type": "sha256",
+          "digest": "c69260f2ab26d659b7c398f9a2b2b48ed0df16c3b47d7326782fd9cba71690c1"
+        }
+      ]
+    },
+    {
+      "repo": "csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17",
+      "revision": "2365baeacb507f821a0c8120fcee3d484dba7a07",
+      "container_path": "/models/asr/sherpa-onnx-sense-voice-int8",
+      "purpose": "Multilingual Zh/En/Ja/Ko/Yue speech recognition with punctuation & emotion tags (sherpa-onnx INT8)",
+      "total_bytes": 239549910,
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 71,
+          "hash_type": "sha256",
+          "digest": "221c6df10b0931a5629adad671ea48fb7747e034c414b6d2bfa275bc3dd4ea17"
+        },
+        {
+          "path": "README.md",
+          "size": 104,
+          "hash_type": "sha256",
+          "digest": "763991a00edaea534ab36bf1b7cf89e61e911666dcfabbba71f91f9f7c593a63"
+        },
+        {
+          "path": "model.int8.onnx",
+          "size": 239233841,
+          "hash_type": "sha256",
+          "digest": "c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51"
+        },
+        {
+          "path": "tokens.txt",
+          "size": 315894,
+          "hash_type": "sha256",
+          "digest": "f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc"
+        }
+      ]
+    }
+  ],
+  "onnx_models": [
+    {
+      "repo": "Xenova/clap-htsat-unfused",
+      "revision": "c28f2883575e590e04d3146ff0713c2448d691ba",
+      "container_path": "/models/onnx/clap-htsat-unfused",
+      "purpose": "Quantized ONNX audio-text semantic similarity (CLAP without PyTorch/Transformers dependency conflict)",
+      "total_bytes": 325301319,
+      "files": [
+        {
+          "path": "README.md",
+          "size": 2963,
+          "hash_type": "sha256",
+          "digest": "70e3f41aa233307522430cc73f19d4e0e982a7fd7c7799aaf7c1f0dface8388b"
+        },
+        {
+          "path": "config.json",
+          "size": 699,
+          "hash_type": "sha256",
+          "digest": "39c6d90fe29cf2cce650dd5c92c38a1e35b130d9ce0bb98585222ad687ad979b"
+        },
+        {
+          "path": "merges.txt",
+          "size": 456318,
+          "hash_type": "sha256",
+          "digest": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+        },
+        {
+          "path": "onnx/audio_model_quantized.onnx",
+          "size": 34301667,
+          "hash_type": "sha256",
+          "digest": "3fcff2c8824e7bcb83a983f2a49edab3b60cbcf4872ac70efee517355173bd1f"
+        },
+        {
+          "path": "onnx/model_quantized.onnx",
+          "size": 161024085,
+          "hash_type": "sha256",
+          "digest": "3f559313ec268518193101007fc0569ee4b2cfac03e369091c50adb4795f5c5d"
+        },
+        {
+          "path": "onnx/text_model_quantized.onnx",
+          "size": 126603263,
+          "hash_type": "sha256",
+          "digest": "1a3df8b197e249816e08415fd040434c44762b2eea7eb7bf8a48a0f0bf3c14e5"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 541,
+          "hash_type": "sha256",
+          "digest": "9739f58296aa6f9ac18008fd0150fb2649bc554985fbde86d0a4041c882ac753"
+        },
+        {
+          "path": "quantize_config.json",
+          "size": 3044,
+          "hash_type": "sha256",
+          "digest": "eebd395475982b1153edbdee6ef3a19531159d9c04f424423a76026a053027aa"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 280,
+          "hash_type": "sha256",
+          "digest": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 2108774,
+          "hash_type": "sha256",
+          "digest": "dc239041d98de27ffc3975473a1a23e3db4c937b23c138c38bbc66588bd247e5"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 1392,
+          "hash_type": "sha256",
+          "digest": "2c964a338683aec3695ea37687271e75b40905233f5d2a5bbb9be8cb40c4d0a0"
+        },
+        {
+          "path": "vocab.json",
+          "size": 798293,
+          "hash_type": "sha256",
+          "digest": "ed19656ea1707df69134c4af35c8ceda2cc9860bf2c3495026153a133670ab5e"
+        }
+      ]
+    }
+  ],
+  "vad_models": [
+    {
+      "repo": "snakers4/silero-vad (via deepghs/silero-vad-onnx & onnx-community/silero-vad)",
+      "revision": "193243f7d961b15e6de789d3f90cb0ee867e7b62",
+      "container_path": "/models/vad/silero-vad",
+      "purpose": "Voice activity detection ONNX",
+      "total_bytes": 2328599,
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 1075,
+          "hash_type": "sha256",
+          "digest": "2e63e9a38b6e8fc0c7bc37ce174caca1862870856c6daf5697cfb785e925520b"
+        },
+        {
+          "path": "silero_vad.onnx",
+          "size": 2327524,
+          "hash_type": "sha256",
+          "digest": "2623a2953f6ff3d2c1e61740c6cdb7168133479b267dfef114a4a3cc5bdd788f"
+        }
+      ],
+      "extra_revisions": {
+        "onnx-community/silero-vad": "e71cae966052b992a7eca6b17738916ce0eca4ec"
+      }
+    }
+  ],
+  "vision_models": [
+    {
+      "repo": "opencv/opencv_zoo (face_detection_yunet & face_recognition_sface)",
+      "revision": "3cc26e7f1014a5ee5d74a42acee58bafc9d0a310",
+      "container_path": "/models/vision/opencv_zoo",
+      "purpose": "YuNet face detection & SFace face recognition ONNX (CPU-ready via cv2)",
+      "total_bytes": 38941385,
+      "files": [
+        {
+          "path": "LICENSE-sface",
+          "size": 11358,
+          "hash_type": "sha256",
+          "digest": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "LICENSE-yunet",
+          "size": 1085,
+          "hash_type": "sha256",
+          "digest": "c83b8120c50ccbd4c4f96edf53141bdd566ebb8f8e9227e415326aa1b1aba958"
+        },
+        {
+          "path": "face_detection_yunet_2023mar.onnx",
+          "size": 232589,
+          "hash_type": "sha256",
+          "digest": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4"
+        },
+        {
+          "path": "face_recognition_sface_2021dec.onnx",
+          "size": 38696353,
+          "hash_type": "sha256",
+          "digest": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79"
+        }
+      ],
+      "extra_revisions": {
+        "opencv/face_recognition_sface": "3d7082438a6e4551e840c9b2bb60b71e8da4b524"
+      }
+    },
+    {
+      "repo": "Ultralytics/YOLOv8",
+      "revision": "27f858f2dc238503a66ce10248cf7ec71a3ded5d",
+      "container_path": "/models/vision/yolov8n",
+      "purpose": "YOLOv8n object/person detection checkpoint",
+      "total_bytes": 6534387,
+      "files": [
+        {
+          "path": "yolov8n.pt",
+          "size": 6534387,
+          "hash_type": "sha256",
+          "digest": "31e20dde3def09e2cf938c7be6fe23d9150bbbe503982af13345706515f2ef95"
+        }
+      ]
+    },
+    {
+      "repo": "google/mediapipe (face_landmarker/float16/1)",
+      "revision": "float16/1",
+      "container_path": "/models/vision/mediapipe",
+      "purpose": "MediaPipe 478-point face mesh & blendshape landmarker task bundle",
+      "total_bytes": 3758596,
+      "files": [
+        {
+          "path": "face_landmarker.task",
+          "size": 3758596,
+          "hash_type": "sha256",
+          "digest": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff"
+        }
+      ]
+    }
+  ],
+  "av_models": [
+    {
+      "repo": "joonson/syncnet_trainer (via nawta/syncnet mirror, exact Oxford VGG byte sizes)",
+      "revision": "578864b01530e0b5096c2435d27d5588d7029c44",
+      "container_path": "/models/av/syncnet_v2",
+      "purpose": "Audio-visual lip-sync offset detection (SyncNet v2 + S3FD face detector)",
+      "total_bytes": 144419438,
+      "files": [
+        {
+          "path": "README.md",
+          "size": 1943,
+          "hash_type": "sha256",
+          "digest": "f2d7664c97865c8bf527efb500e75a1addb7a7ab0eee11ffec61be4db06b7b06"
+        },
+        {
+          "path": "sfd_face.pth",
+          "size": 89844381,
+          "hash_type": "sha256",
+          "digest": "d54a87c2b7543b64729c9a25eafd188da15fd3f6e02f0ecec76ae1b30d86c491"
+        },
+        {
+          "path": "syncnet_v2.model",
+          "size": 54573114,
+          "hash_type": "sha256",
+          "digest": "961e8696f888fce4f3f3a6c3d5b3267cf5b343100b238e79b2659bff2c605442"
+        }
+      ]
+    }
+  ],
+  "music_models": [
+    {
+      "repo": "spotify/basic-pitch (via AEmotionStudio/basic-pitch-onnx-models)",
+      "revision": "327fd8ccd2f0bb84cbe56b4a0e9d318398ddf763",
+      "container_path": "/models/music/basic-pitch",
+      "purpose": "Polyphonic instrument/pitch-to-MIDI ONNX (no TensorFlow required)",
+      "total_bytes": 232110,
+      "files": [
+        {
+          "path": "README.md",
+          "size": 1666,
+          "hash_type": "sha256",
+          "digest": "4c45bcfcb17e9d5514c686eb8fe412032f67d86628b9a5ceffbfbf435042de8e"
+        },
+        {
+          "path": "nmp.onnx",
+          "size": 230444,
+          "hash_type": "sha256",
+          "digest": "2c3c1d144bfa61ad236e92e169c13535c880469a12a047d4e73451f2c059a0ec"
+        }
+      ]
+    },
+    {
+      "repo": "bytedance/piano_transcription (asigalov61 PTH + felixliao617 ONNX)",
+      "revision": "858d1691b55e32b25bd20f5b4bc30821e8827e76",
+      "container_path": "/models/music/piano-transcription-crnn",
+      "purpose": "High-precision piano note & sustain-pedal AMT (PyTorch checkpoint + FP32 ONNX)",
+      "total_bytes": 326180813,
+      "files": [
+        {
+          "path": "CRNN_note_F1=0.9677_pedal_F1=0.9186.pth",
+          "size": 171966578,
+          "hash_type": "sha256",
+          "digest": "c3fa9730725bf4a762f1c14bc80cd5986eacda01b026f5a4a2525cd607876141"
+        },
+        {
+          "path": "README.md",
+          "size": 28,
+          "hash_type": "sha256",
+          "digest": "98b45ea81164d1e1a1dd82255207053b15cd6c69d922a1c5cf3387ce604d4b74"
+        },
+        {
+          "path": "bytedance_fp32.onnx",
+          "size": 154214207,
+          "hash_type": "sha256",
+          "digest": "db9d83e1cc1bfc5dacd8ceea325150bb8dd83ace7674040e4cd2f3376c116144"
+        }
+      ],
+      "extra_revisions": {
+        "felixliao617/piano-transcription-onnx": "30f5e4a605cbd6ad01fd43df3dac7b61fba7488c"
+      }
+    }
+  ],
+  "speaker_models": [
+    {
+      "repo": "Wespeaker/wespeaker-voxceleb-resnet34-LM",
+      "revision": "f0c48c298fd835726c27956a5d617bad7115627e",
+      "container_path": "/models/speaker/wespeaker-voxceleb-resnet34-lm",
+      "purpose": "VoxCeleb ResNet34-LM speaker verification & embedding ONNX",
+      "total_bytes": 26535134,
+      "files": [
+        {
+          "path": "README.md",
+          "size": 3152,
+          "hash_type": "sha256",
+          "digest": "af2f6592a73d1333b872f75c6047f24bd1bb53346c0597edc1544140aa9c7e73"
+        },
+        {
+          "path": "config.yaml",
+          "size": 1673,
+          "hash_type": "sha256",
+          "digest": "3cf7d3243464cd939083e29d2be65c2abcdd954c1a64559bad73b74ffdb0db3e"
+        },
+        {
+          "path": "voxceleb_resnet34_LM.onnx",
+          "size": 26530309,
+          "hash_type": "sha256",
+          "digest": "7bb2f06e9df17cdf1ef14ee8a15ab08ed28e8d0ef5054ee135741560df2ec068"
+        }
+      ]
+    }
+  ],
+  "ocr_models": [
+    {
+      "repo": "SWHL/RapidOCR (PP-OCRv4 det/rec + mobile cls)",
+      "revision": "1cfba2e90fc938db55889873735088de210cc173",
+      "container_path": "/models/ocr/rapidocr-ppocr",
+      "purpose": "Lightweight Chinese/English video & UI frame OCR ONNX weights",
+      "total_bytes": 16189007,
+      "files": [
+        {
+          "path": "ch_PP-OCRv4_det_infer.onnx",
+          "size": 4745517,
+          "hash_type": "sha256",
+          "digest": "d2a7720d45a54257208b1e13e36a8479894cb74155a5efe29462512d42f49da9"
+        },
+        {
+          "path": "ch_PP-OCRv4_rec_infer.onnx",
+          "size": 10857958,
+          "hash_type": "sha256",
+          "digest": "48fc40f24f6d2a207a2b1091d3437eb3cc3eb6b676dc3ef9c37384005483683b"
+        },
+        {
+          "path": "ch_ppocr_mobile_v2.0_cls_infer.onnx",
+          "size": 585532,
+          "hash_type": "sha256",
+          "digest": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "mount": "/models:ro",
+  "checkpoint": "hdemucs_high_trained.pt",
+  "sha256": "a004b2790d73ffeaa535db458a1a79b539dfdbafbccc31f275d07e632ebd7816",
+  "source": "https://download.pytorch.org/torchaudio/models/hdemucs_high_trained.pt",
+  "torchaudio_pipeline": "HDEMUCS_HIGH_MUSDB_PLUS",
+  "packages": {
+    "torch": "2.10.0",
+    "torchaudio": "2.10.0",
+    "numpy": "2.5.1",
+    "scipy": "1.17.1",
+    "requests": "2.34.2"
+  },
+  "python": "3.12.13",
+  "ffmpeg": "ffmpeg version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2000-2021 the FFmpeg developers"
+}

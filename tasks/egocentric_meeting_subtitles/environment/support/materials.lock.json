@@ -1,0 +1,140 @@
+{
+  "task_id": "egocentric_meeting_subtitles",
+  "case_number": "19",
+  "source_acquisition_by": "environment/support",
+  "files": [
+    {
+      "path": "README.md",
+      "package_path": "environment/materials/README.md",
+      "bytes": 250,
+      "sha256": "4230ffba84acf583594cff229fd6db8d42e65bbce79c9795dd50f5389efd693f",
+      "phase": 1
+    },
+    {
+      "path": "input/edit_boundaries.json",
+      "package_path": "environment/materials/input/edit_boundaries.json",
+      "bytes": 124,
+      "sha256": "508b933b636b4829f4f65d112fd482f7ebe96a3241537c81931024118eef0bad",
+      "phase": 1
+    },
+    {
+      "path": "input/original.wav",
+      "package_path": "environment/materials/input/original.wav",
+      "bytes": 28856398,
+      "sha256": "953625282988b7cfaac10a3486262037dd865b28cd9cd62e7f2e2ee6574d268a",
+      "phase": 1,
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "pcm_s16le",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "avg_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "duration": "150.293333",
+          "filename": "environment/materials/input/original.wav"
+        }
+      }
+    },
+    {
+      "path": "input/source.mp4",
+      "package_path": "environment/materials/input/source.mp4",
+      "bytes": 76771582,
+      "sha256": "3bfd5d66aedd3fad66f2b6b8bb509cfb60f3579a6135eafc4fa664e5cba9bcfe",
+      "phase": 1,
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 652,
+            "avg_frame_rate": "25/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "avg_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "duration": "150.222000",
+          "filename": "environment/materials/input/source.mp4"
+        }
+      }
+    },
+    {
+      "path": "input/speaker_A.jpg",
+      "package_path": "environment/materials/input/speaker_A.jpg",
+      "bytes": 10050,
+      "sha256": "6b4f44b401ee839643d392651de6e5669d534a107567c509d3025da336585481",
+      "phase": 1
+    },
+    {
+      "path": "input/speaker_B.jpg",
+      "package_path": "environment/materials/input/speaker_B.jpg",
+      "bytes": 9741,
+      "sha256": "cb9714fa790991c40e31e03368ce70e935a74a04c338ef96d17eccfb4d2a644c",
+      "phase": 1
+    },
+    {
+      "path": "input/speaker_C.jpg",
+      "package_path": "environment/materials/input/speaker_C.jpg",
+      "bytes": 9092,
+      "sha256": "d4ff57de1e2acedfbd92eb1543726561074ff14daa0c08079008d0752c1eb555",
+      "phase": 1
+    },
+    {
+      "path": "input/speaker_D.jpg",
+      "package_path": "environment/materials/input/speaker_D.jpg",
+      "bytes": 4785,
+      "sha256": "62099c921be11cbfbadb8dfd73e892f9e21fad7f5c1c7c1ba08acf31d24176aa",
+      "phase": 1
+    },
+    {
+      "path": "input/speakers.json",
+      "package_path": "environment/materials/input/speakers.json",
+      "bytes": 875,
+      "sha256": "7baf74642e62084707e72b8efbd65d7041440a41044f07c9ea850b5f2e9d0a2b",
+      "phase": 1
+    },
+    {
+      "path": "input/transcript.txt",
+      "package_path": "environment/materials/input/transcript.txt",
+      "bytes": 2607,
+      "sha256": "7e068804c025854d2c9b7a7736c818a1f497618b2e7ede97a850a75b56dc9de0",
+      "phase": 1
+    },
+    {
+      "path": "input_manifest.json",
+      "package_path": "environment/materials/input_manifest.json",
+      "bytes": 1726,
+      "sha256": "a3c18ba7217bb74dc524813b5fce7e1a61cc3a00bc730bdb767a8f98fc09bb3b",
+      "phase": 1
+    },
+    {
+      "path": "submission_schema.json",
+      "package_path": "environment/materials/submission_schema.json",
+      "bytes": 1807,
+      "sha256": "d3ede3bc5fe48d7b79c2c20ff86b3b16089635dc07ff56b7e9b1a824839ab957",
+      "phase": 1
+    },
+    {
+      "path": "MATERIALS.md",
+      "package_path": "environment/materials/MATERIALS.md",
+      "bytes": 682,
+      "sha256": "8f56a3c17fd2c80c45564296442bd9adbe1d9c946159adf0a5ee301b2a4d27c1",
+      "phase": 1
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Local organizer cache and excluded review/solution content.
+/solution/
+/review_web/
+__pycache__/
+*.py[cod]
+/environment/materials/input/dubbed_review.mp4
+
+# Restored external media; keep out of Git.
+/tests/calibration_samples/ablation_inputs/black.mp4
+/tests/calibration_samples/ablation_inputs/silent.mp4

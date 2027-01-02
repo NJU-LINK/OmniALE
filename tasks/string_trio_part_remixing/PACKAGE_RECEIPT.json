@@ -1,0 +1,149 @@
+{
+  "task_id": "string_trio_part_remixing",
+  "score_weights_frozen": true,
+  "files": [
+    {
+      "path": "environment/Dockerfile",
+      "bytes": 44,
+      "sha256": "c7a73c578c7301fdcb8aacb391e6dfa08f80cb812d9352b361a70c040cee65c6"
+    },
+    {
+      "path": "environment/ENVIRONMENT.md",
+      "bytes": 3557,
+      "sha256": "71666793fbaf901012c08490f03bc6ff1784b5c9b82c8568785d31f507ae60e9"
+    },
+    {
+      "path": "environment/materials/format.md",
+      "bytes": 707,
+      "sha256": "c75ea7b934f17971f6b03591a4f31e269c44ae1ff02fef42d84ffc83eacf8a63"
+    },
+    {
+      "path": "environment/materials-manifest.json",
+      "bytes": 276,
+      "sha256": "44dac66ffb70c0b6578aaa1aa57707955050f60dd9bbee08c20913afca665332"
+    },
+    {
+      "path": "environment/toolchain.lock.json",
+      "bytes": 226,
+      "sha256": "82bca0a27913159da392d8b7474c196c4421bc99b18157427abc766568981223"
+    },
+    {
+      "path": "instruction.md",
+      "bytes": 2057,
+      "sha256": "c26723b23ab83f8007449dccb4ebcc6fd9a8fa63687ae59620b8bb3f67cca17e"
+    },
+    {
+      "path": "materials.json",
+      "bytes": 606,
+      "sha256": "f1cfc381d58f4ee771527b63bf9d3d95ac33fede5818c20fad954b73379f0036"
+    },
+    {
+      "path": "organizer/materials.lock.json",
+      "bytes": 546,
+      "sha256": "25d03367972b8fad643841fd15995ed97873f9277c8d54d59acfd0a30cf23e3e"
+    },
+    {
+      "path": "organizer/materials_tool.py",
+      "bytes": 5024,
+      "sha256": "e81d0dd1d0751cb13d99cb7cb7bcf6cbc2d4e2d0b2523f07287472107ab27d48"
+    },
+    {
+      "path": "organizer/verify_materials.py",
+      "bytes": 132,
+      "sha256": "1bc1b6040d2f4262f8a8ff3a2ffa412cb6a12da471c8e37de688fa976df2aa31"
+    },
+    {
+      "path": "task.toml",
+      "bytes": 955,
+      "sha256": "9ef57c296e72887424187742cd6ef6bd06933d5324ef14d37fc6295ba17dd01c"
+    },
+    {
+      "path": "tests/GT_FREEZE.json",
+      "bytes": 1153,
+      "sha256": "3746003796f4ebb3bf93dd0097cce42ebdae6e9e5c7434a39bc5671206462212"
+    },
+    {
+      "path": "tests/evaluator.py",
+      "bytes": 7715,
+      "sha256": "3cfa41d8a446f7c73c36d1f557622eecae12fa76408e36285ca07c1d051da58a"
+    },
+    {
+      "path": "tests/evaluator_impl.py",
+      "bytes": 6878,
+      "sha256": "c95bb6b16baf0984e6f550932036ab74b96f7fddbca8bb971fab45d978934671"
+    },
+    {
+      "path": "tests/host_preflight.py",
+      "bytes": 2246,
+      "sha256": "51b6a264d017657872196971c3c98977aeb7ab7d340e6d330efc3387a5907837"
+    },
+    {
+      "path": "tests/required_host_assets.json",
+      "bytes": 424,
+      "sha256": "87b4eeb421884d6e65fe58481d2c9f9be1ef22f802906380f4703008da8a7e73"
+    },
+    {
+      "path": "tests/rubric.yaml",
+      "bytes": 1325,
+      "sha256": "49df11783a11e57c6af05df02b744c2d9ec32c131c7f447842e227539fc46b92"
+    },
+    {
+      "path": "tests/test_wrapper_output_boundary.py",
+      "bytes": 8117,
+      "sha256": "217d7861d5e4e393c17007777ff6bf9bad786c3c0088790f545f89be1b1b65f0"
+    },
+    {
+      "path": "environment/materials/source.mp4",
+      "bytes": 276328224,
+      "sha256": "a8841d0fe2d63107566c97adb056616d445f44262d0515660838c7e944619a74",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/AuSep_1_vn_12_Spring.wav",
+      "bytes": 18854078,
+      "sha256": "1e5a34a0fe2a5f146edce73505b2812b420493042b0cf110893e473e4f8bc37e",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/AuSep_2_vn_12_Spring.wav",
+      "bytes": 18854078,
+      "sha256": "8d8afaeb63745217b2f338e46b0ef0a64575ae904b7648f3896376253a6e5b83",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/AuSep_3_vc_12_Spring.wav",
+      "bytes": 18854078,
+      "sha256": "8d0af3c7b7f7978db2ee7a73e4a32a79ed9d01bb05df6f1fa78ee1613778a509",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/candidate_prelabel.json",
+      "bytes": 14093,
+      "sha256": "614c954caa71c9b0a62e0c1a9e84f4950103b8727c39e9c2af82a9e1f7601f6a",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/source_media.json",
+      "bytes": 216,
+      "sha256": "2e2eb33305a79e2fe30227a41c937bdb67d1b290947536463f74b6a8da6090d6",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/spec.json",
+      "bytes": 469,
+      "sha256": "245c2ea7edd1602badad97c4a713fa91dff2ab85e04e0d660945ae18369fbc76",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/judge_prompts/checklist.json",
+      "bytes": 47,
+      "sha256": "65e73ee50b2bb1c9b1024bc2e28e2480a2aa87202d8ee696becff3b73d1d17e3",
+      "storage": "git"
+    },
+    {
+      "path": "tests/test_gain_credit.py",
+      "bytes": 2218,
+      "sha256": "dc15cdbb68da23e91f57d3101e84de0be7ccf4d7c03f1a5af04e47fd89fadc77"
+    }
+  ]
+}

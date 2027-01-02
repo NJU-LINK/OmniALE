@@ -1,0 +1,29 @@
+{
+  "task_id": "selective_av_privacy_redaction",
+  "noncommercial": true,
+  "files": [
+    {
+      "path": "audit_schema.json",
+      "bytes": 950,
+      "sha256": "14929feaa3ef9dec662caa39ae755f87d96141c0675933c23235a97643bf864d",
+      "license": "Original (task author)",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "dev_field.mp4",
+      "bytes": 15574971,
+      "sha256": "ef09633f3c8c0c3a1758f913d444394e0ca7f45a3d0174e6808198dcaaacd6bf",
+      "license": "Composite: AMI Meeting Corpus CC BY 4.0; Mixkit Free License; ESC-50 CC BY-NC 3.0; edge-tts synthetic speech; fictitious PII",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "dev_field_policy.json",
+      "bytes": 1519,
+      "sha256": "0927ce650e10be868d96499fafd7f6f121c03ba502612de0a2592016bdc13ddd",
+      "license": "Original (task author)",
+      "source": "authorized-cache"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

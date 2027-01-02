@@ -1,0 +1,20 @@
+{
+  "task_id": "lazy_song_music_video_qc",
+  "delivery": {
+    "required": [
+      "review.json",
+      "report.md"
+    ],
+    "mode": "mv-review",
+    "source_id": "mv_lazy"
+  },
+  "evaluation": {
+    "rubric_version": "music2mv-v10.2-hungarian-bin-rp-gemini4",
+    "pass_rate_reported": false,
+    "layer0_hard_gate": "Layer 0：review.json 合法 schema、非空 checks、有效时间窗与依据",
+    "objective_share": "匈牙利 1-to-1 二分分配（±2.0s 容差门控）",
+    "judge_share": "纯文本二元语义核对（搭配 GT 固化声画事实）",
+    "judge_protocol": "gemini-helium (thinkingLevel=HIGH) 纯文本二元核对 + 匈牙利 1-to-1 + R_bin × P_bin",
+    "benchmark_alignment": "匈牙利最优二分分配标准 + R_bin × P_bin（单模态满分上限 visual=40 / audio=25）"
+  }
+}

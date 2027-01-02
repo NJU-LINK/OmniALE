@@ -1,0 +1,27 @@
+{
+  "task_id": "spatial_audio_annotation_player",
+  "delivery": {
+    "required": [
+      "index.html",
+      "events.json",
+      "reviews.json",
+      "evidence.md"
+    ],
+    "mode": "roomsound",
+    "json_keys": {
+      "events.json": [
+        "version",
+        "events"
+      ]
+    }
+  },
+  "evaluation": {
+    "rubric_version": "roomsound-v5-seld-primary-gemini4",
+    "pass_rate_reported": false,
+    "layer0_hard_gate": "Layer 0 + 乘法工程门控：Impl_Gate = impl_score / 48.0（播放器加载、循环、Seek 与 FOA 解码低于 24/48 计零分，否则乘以 impl_score / 48.0）",
+    "objective_share": "75%（空间 SELD）",
+    "judge_share": "25%（20% SELD 语义核查 + 5% 证据可用性）",
+    "judge_protocol": "4 类瞬态音（bell/clapping/laughter/speech）+ DOA@25° + episode + IDF1 + 10 题因果推断 + gemini-helium (HIGH) 4 项二值可用性（5%）",
+    "benchmark_alignment": "DCASE STARSS23 空间声事件检测与定位（SELD）：15%瞬态时间宏F1 + 25%联合方位F1@25° + 15%Episode F1 + 20%人物IDF1 + 20%因果语义 + 5%可用性"
+  }
+}

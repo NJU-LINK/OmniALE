@@ -1,0 +1,35 @@
+{
+  "task_id": "drum_performance_audio_repair",
+  "version": "submission-draft",
+  "delivery": {
+    "mode": "drum",
+    "required": [
+      "repaired.wav",
+      "repaired.mp4",
+      "repair.rpp",
+      "changes.json",
+      "assets/"
+    ],
+    "media": {
+      "repaired.wav": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "duration_s": 87,
+        "duration_tolerance_s": 3e-05
+      },
+      "repaired.mp4": {
+        "width": 852,
+        "height": 480,
+        "fps": 25,
+        "frames": 2175,
+        "audio_codec": "alac",
+        "audio_required": true,
+        "sample_rate": 48000,
+        "channels": 2,
+        "duration_s": 87,
+        "duration_tolerance_s": 0.05
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+Listen to the repaired WAV labeled inside. Use the two intact recordings before and after as listening references. Assess audio production only. Score 1 for a pass, 0 for a clearly audible defect and null if you cannot decide.
+
+M1_freq_balance: Is the overall tonal balance and fullness consistent with the intact recordings?
+M2_spatial_reverb: Are room character, microphone distance and reverb tails consistent with the references?
+M3_no_machine_gun: Are repeated hits free of obvious mechanical sample repetition?
+M4_no_stack_dsp_artifact: Is the repair free of obvious muddiness from layering, phase issues or processing artifacts?
+
+Return {"status":"scored","items":{...}}. Use the four IDs above as keys in items. Example entry: {"score":1,"evidence":[{"local_start_s":0.1,"local_end_s":0.3,"heard":"specific audible evidence"}]}. Measure evidence times from the start of inside. Separate criteria cover abrupt boundary cuts and missed hits. For unreadable attachments return {"status":"media_unreadable","items":{}}.

@@ -1,0 +1,10 @@
+{
+  "baseline": {"pi_version": "1.8.0", "entry": null},
+  "pure-visual-v1": {"pi_version": "1.8.0", "entry": "pure-visual/v1/index.ts"},
+  "pure-visual-v2": {"pi_version": "1.8.0", "entry": "pure-visual/v2/index.ts"},
+  "pure-visual-v3": {"pi_version": "1.8.0", "entry": "pure-visual/v3/index.ts"},
+  "pure-visual-v4": {"pi_version": "1.8.0", "entry": "pure-visual/v4/index.ts"},
+  "pure-visual-v5": {"pi_version": "1.8.0", "entry": "pure-visual/v5/index.ts"},
+  "pure-visual-v6": {"pi_version": "1.8.0", "entry": "pure-visual/v6/index.ts"},
+  "visual-audio-v1": {"pi_version": "1.8.0", "entry": "visual-audio/v1/index.ts", "requires_api": "google-generative-ai"}
+}

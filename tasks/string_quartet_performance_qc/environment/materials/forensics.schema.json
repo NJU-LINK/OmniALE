@@ -1,0 +1,606 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "$ref": "#/$defs/anomaly",
+    "properties": {
+      "players": {
+        "items": {
+          "enum": [
+            "P1",
+            "P2",
+            "P3",
+            "P4",
+            "P5",
+            "P6",
+            "P7",
+            "P8"
+          ]
+        }
+      }
+    }
+  },
+  "$defs": {
+    "anomaly": {
+      "type": "object",
+      "properties": {
+        "piece_id": {
+          "enum": [
+            "piece_1",
+            "piece_2"
+          ]
+        },
+        "type": {
+          "enum": [
+            "audio_click",
+            "audio_clipping",
+            "audio_phrase_repeat",
+            "gain_pumping",
+            "global_tempo_drift",
+            "local_video_freeze",
+            "melody_sub",
+            "micro_desync",
+            "micro_ghost",
+            "micro_mute",
+            "micro_pan_swap",
+            "noise_floor_jump",
+            "room_reverb_mismatch",
+            "pitch_glide",
+            "shadow_doubling",
+            "stereo_collapse_mono",
+            "timbre_sub",
+            "video_motion_jump",
+            "video_mirror_flip",
+            "stereo_phase_cancellation"
+          ]
+        },
+        "players": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "start_sec": {
+          "type": "number",
+          "minimum": 0
+        },
+        "end_sec": {
+          "type": "number",
+          "minimum": 0
+        },
+        "params": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "piece_id",
+        "type",
+        "players",
+        "start_sec",
+        "end_sec",
+        "params"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "audio_click"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "players": {
+                "minItems": 0,
+                "maxItems": 0
+              },
+              "params": {
+                "type": "object",
+                "properties": {},
+                "required": [],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "audio_clipping"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "players": {
+                "minItems": 0,
+                "maxItems": 0
+              },
+              "params": {
+                "type": "object",
+                "properties": {
+                  "channels": {
+                    "enum": [
+                      "left",
+                      "right",
+                      "both"
+                    ]
+                  }
+                },
+                "required": [
+                  "channels"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "audio_phrase_repeat"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "players": {
+                "minItems": 0,
+                "maxItems": 0
+              },
+              "params": {
+                "type": "object",
+                "properties": {},
+                "required": [],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "gain_pumping"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "players": {
+                "minItems": 0,
+                "maxItems": 0
+              },
+              "params": {
+                "type": "object",
+                "properties": {},
+                "required": [],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "global_tempo_drift"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "players": {
+                "minItems": 0,
+                "maxItems": 0
+              },
+              "params": {
+                "type": "object",
+                "properties": {
+                  "direction": {
+                    "enum": [
+                      "lead",
+                      "lag"
+                    ]
+                  }
+                },
+                "required": [
+                  "direction"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "local_video_freeze"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "players": {
+                "minItems": 1,
+                "maxItems": 1
+              },
+              "params": {
+                "type": "object",
+                "properties": {},
+                "required": [],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "melody_sub"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "players": {
+                "minItems": 1,
+                "maxItems": 1
+              },
+              "params": {
+                "type": "object",
+                "properties": {},
+                "required": [],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "micro_desync"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "players": {
+                "minItems": 1,
+                "maxItems": 1
+              },
+              "params": {
+                "type": "object",
+                "properties": {
+                  "direction": {
+                    "enum": [
+                      "lead",
+                      "lag"
+                    ]
+                  }
+                },
+                "required": [
+                  "direction"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "micro_ghost"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "players": {
+                "minItems": 1,
+                "maxItems": 1
+              },
+              "params": {
+                "type": "object",
+                "properties": {},
+                "required": [],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "micro_mute"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "players": {
+                "minItems": 1,
+                "maxItems": 1
+              },
+              "params": {
+                "type": "object",
+                "properties": {},
+                "required": [],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "micro_pan_swap"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "players": {
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "params": {
+                "type": "object",
+                "properties": {},
+                "required": [],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "noise_floor_jump"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "players": {
+                "minItems": 0,
+                "maxItems": 0
+              },
+              "params": {
+                "type": "object",
+                "properties": {
+                  "direction": {
+                    "enum": [
+                      "louder",
+                      "quieter"
+                    ]
+                  }
+                },
+                "required": [
+                  "direction"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "room_reverb_mismatch"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "players": {
+                "minItems": 0,
+                "maxItems": 0
+              },
+              "params": {
+                "type": "object",
+                "properties": {
+                  "tail_change": {
+                    "enum": [
+                      "longer",
+                      "shorter",
+                      "shape_only"
+                    ]
+                  }
+                },
+                "required": [
+                  "tail_change"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "pitch_glide"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "players": {
+                "minItems": 1,
+                "maxItems": 1
+              },
+              "params": {
+                "type": "object",
+                "properties": {
+                  "direction": {
+                    "enum": [
+                      "up",
+                      "down"
+                    ]
+                  }
+                },
+                "required": [
+                  "direction"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "shadow_doubling"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "players": {
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "params": {
+                "type": "object",
+                "properties": {},
+                "required": [],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "stereo_collapse_mono"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "players": {
+                "minItems": 0,
+                "maxItems": 0
+              },
+              "params": {
+                "type": "object",
+                "properties": {},
+                "required": [],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "timbre_sub"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "players": {
+                "minItems": 1,
+                "maxItems": 1
+              },
+              "params": {
+                "type": "object",
+                "properties": {},
+                "required": [],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "video_motion_jump"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "players": {
+                "minItems": 0,
+                "maxItems": 0
+              },
+              "params": {
+                "type": "object",
+                "properties": {},
+                "required": [],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "video_mirror_flip"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "players": {
+                "minItems": 0,
+                "maxItems": 0
+              },
+              "params": {
+                "type": "object",
+                "properties": {},
+                "required": [],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "stereo_phase_cancellation"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "players": {
+                "minItems": 0,
+                "maxItems": 0
+              },
+              "params": {
+                "type": "object",
+                "properties": {},
+                "required": [],
+                "additionalProperties": false
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

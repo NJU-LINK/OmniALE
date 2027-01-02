@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "scope": "Shared image and mounted replay dependencies",
+  "python": "3.12.4",
+  "ffmpeg": "4.4.2-0ubuntu0.22.04.1",
+  "ffprobe": "4.4.2-0ubuntu0.22.04.1",
+  "node": "22.23.5",
+  "chromium": "140.0.7339.16",
+  "remotion": "4.0.535",
+  "react": "18.3.1",
+  "three": "0.170.0",
+  "typescript": "5.7.2",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "js_dependency_lock": "materials/starter/package-lock.json",
+  "perception_weights": [],
+  "image": "omniale:v1.0"
+}

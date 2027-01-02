@@ -1,0 +1,85 @@
+schema_version: 1
+status: scoring
+scoring_version: '0.3.1'
+scoring_protocol: required_visual_events_v029
+layer_0:
+  early_zero_gates: [delivery_files, project_readable, format, real_3d]
+  gates:
+    delivery_files: Scene and film present, nonempty and contained in the submission
+    delivery_complete: Includes the nonempty notes file
+    media_profile: Requested encoding, frame rate tags and sound profile
+    measurement_points: All supplied body probe groups and scored landmarks available
+    project_readable: Native project opens with autoexec disabled
+    format: Project and decoded video have the required raster and timeline
+    real_3d: Volumetric characters without movie strips or textures
+    image_dependencies: Image dependencies are packed or relative and portable
+    audio_non_silent: Submitted audio decodes and reaches both signal-level floors
+    engineering_consistency: Film agrees with the independent picture render
+    sound_replay_consistency: Portable project sound replays the film audio
+  thresholds:
+    minimum_volume_ratio: 0.035
+    movie_duration_tolerance_seconds: 0.12
+    psnr_full_db: 28
+    psnr_zero_db: 15
+    minimum_picture_replay_fraction: 0.65
+  audio_non_silent:
+    # Linear PCM levels relative to digital full scale.
+    minimum_peak: 0.001
+    minimum_rms: 0.0001
+  sound_replay:
+    max_offset_seconds: 0.0416667
+    min_correlation: 0.985
+layer_1:
+  thresholds:
+    point_tolerance_pixels: 22
+    point_zero_pixels: 62
+    opening_tolerance: 0.23
+    opening_zero_error: 0.55
+    gaze_tolerance: 0.33
+    gaze_zero_error: 0.80
+    shot_boundary_tolerance_seconds: 0.1666667
+    shot_boundary_zero_seconds: 0.75
+    occlusion_fraction_range: [0.05, 0.85]
+    cut_share: 0.65
+    minimum_bare_eye_pixels: 25
+    minimum_pupil_pixels: 3
+  audio:
+    whole_correlation_floor: 0.985
+    window_correlation_floor: 0.95
+    correlation_full: 0.985
+    correlation_zero: 0.85
+    duration_tolerance_seconds: 0.045
+    gain_range: [0.25, 4.0]
+    gain_relative_tolerance: 0.05
+    timing_score:
+      full_seconds: 0.0416667
+      zero_seconds: 0.08333333333333333
+    coverage_score:
+      weight_fraction: 0.8
+      search_stride: 12
+      candidate_correlation_floor: 0.85
+      candidate_separation_seconds: 0.02
+      maximum_candidates: 8
+      verification_window_seconds: 0.5
+categories:
+  koro_articulation: {objective: 17, checklist: {Koro/action: 6, Koro/shape: 2}}
+  oti_performance: {objective: 17, checklist: {Oti/action: 6, Oti/shape: 2}}
+  face: {objective: 11, checklist: {face: 4}}
+  shots_and_overlap: {objective: 10, checklist: {}}
+  source_audio_alignment: {objective: 25, checklist: {}}
+layer_2:
+  protocol: visual-events-v029
+  checklist: judge_prompts/checklist_v029.json
+  prompt: judge_prompts/prompt_v028.txt
+  judge:
+    provider: gemini_api
+    model: gemini-helium
+  qualification_status: human_agreement_not_established
+  critical_status: annotation_metadata_not_independently_verified
+  critical_items: [w0_koro_shape, w1_oti_tumble, w1_oti_shape]
+pass_criteria: {status: score_only}
+# Diagnostic measurements only. These limits do not gate or change the score.
+diagnostics:
+  per_group_local_visual_floor: 0.50
+  articulated_surface: {koro_articulation_std: 0.015, oti_articulation_std: 0.01}
+  face_dynamics: {koro_opening_range: 0.20}

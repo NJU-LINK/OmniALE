@@ -1,0 +1,27 @@
+task_id: bughouse_game_reconstruction
+policy: scoring-policy.md
+post_score_integrity_review: A confirmed integrity violation sets the final score to zero. Keep the content-scoring receipt.
+hard_gates:
+  rules_readable: The collected submission contains readable UTF-8 rules.md.
+  game_readable: The collected submission contains readable UTF-8 game.bpgn.
+  two_board_structure: The parser can identify both board sections in game.bpgn.
+  archive_format: The archive follows the prescribed global structure, fixed headers, unique operation IDs and consistent result markers.
+  failure_score: 0
+objective_metrics:
+  reconstruction:
+    implementation: score.py
+    reference: ground_truth/reference.json
+    rules_of_play_check: replay.py
+    criteria: Match record lines one to one within a single accepted explanation, preserving board order and evidenced causal links. Exclude actions with proven replay conflicts and their established dependents. Maximize valid matches first, then total matched line points. Apply the table score in scoring-policy.md.
+  result:
+    implementation: score.py
+    criteria: Award the result points when the result markers report the correct team outcome.
+semantic_review:
+  implementation: rule_review.py
+  model: gemini-helium
+  thinking_level: HIGH
+  temperature: 0
+  votes: 1
+  checklist: judge_prompts/judge-checklist.md
+  response_schema: judge_prompts/rule-verdicts.schema.json
+  method: The judge maps each claim to a target rule or to no target, and checks the correctness of matched claims. The evaluator awards correct targets and applies the existing deduction for each extra claim in the single verdict. The verdict is bound to rules.md and stored with the result.

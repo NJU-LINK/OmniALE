@@ -1,0 +1,679 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "questions"
+  ],
+  "title": "装配录像结构化问答",
+  "description": "题目编号及数据字段见 answers-template.md。",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "questions": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "Q01": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "facts": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "prior_pick": {
+                  "$ref": "#/$defs/rework_cause_pick",
+                  "description": "返工所追溯的那次选件"
+                },
+                "neighbor_reminder": {
+                  "$ref": "#/$defs/part",
+                  "description": "附近另一次拿取所对应的确认对象"
+                },
+                "removal_target": {
+                  "$ref": "#/$defs/part",
+                  "description": "指导者要求撤离的已装或未装对象"
+                },
+                "recovery_order": {
+                  "$ref": "#/$defs/action_list",
+                  "description": "返工操作顺序"
+                }
+              }
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "explanation_zh": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "Q02": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "facts": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "readjustment_order": {
+                  "$ref": "#/$defs/action_list",
+                  "description": "从最初调整到再次处理的关键动作顺序"
+                },
+                "later_target": {
+                  "$ref": "#/$defs/part",
+                  "description": "再次指导针对的部件"
+                },
+                "crossbar_location": {
+                  "$ref": "#/$defs/position",
+                  "description": "横杆在部件上的位置要求"
+                },
+                "crossbar_relation": {
+                  "$ref": "#/$defs/position",
+                  "description": "两件侧框横杆之间的目标关系"
+                }
+              }
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "explanation_zh": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "Q03": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "facts": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "earlier_stage": {
+                  "$ref": "#/$defs/stage",
+                  "description": "较早要求所属阶段"
+                },
+                "earlier_requirement": {
+                  "$ref": "#/$defs/action",
+                  "description": "较早要求的连接动作"
+                },
+                "later_stage": {
+                  "$ref": "#/$defs/stage",
+                  "description": "后来要求所属阶段"
+                },
+                "later_requirement": {
+                  "$ref": "#/$defs/action",
+                  "description": "后来要求的连接动作"
+                },
+                "held_item": {
+                  "$ref": "#/$defs/part",
+                  "description": "后来要求发出时手中物件"
+                },
+                "put_down_item": {
+                  "$ref": "#/$defs/part",
+                  "description": "之后放下的物件"
+                },
+                "picked_up_item": {
+                  "$ref": "#/$defs/part",
+                  "description": "之后改拿的物件"
+                }
+              }
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "explanation_zh": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "Q04": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "facts": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "frame_problem": {
+                  "$ref": "#/$defs/problem",
+                  "description": "框架处的紧固问题"
+                },
+                "frame_fastener": {
+                  "$ref": "#/$defs/part",
+                  "description": "框架处建议使用的紧固件"
+                },
+                "first_tray_prerequisite": {
+                  "$ref": "#/$defs/part",
+                  "description": "首盘安装时的必要先备部件"
+                },
+                "first_tray_premature_step": {
+                  "$ref": "#/$defs/action",
+                  "description": "首盘处发生得太早的动作"
+                },
+                "tool": {
+                  "$ref": "#/$defs/part",
+                  "description": "紧固工具"
+                },
+                "recovery_item": {
+                  "$ref": "#/$defs/part",
+                  "description": "首盘纠正操作所用的部件"
+                },
+                "recovery_order": {
+                  "$ref": "#/$defs/action_list",
+                  "description": "该纠正的操作顺序"
+                }
+              }
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "explanation_zh": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "Q05": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "facts": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "selected_tray_size": {
+                  "$ref": "#/$defs/size",
+                  "description": "选件要求的尺寸"
+                },
+                "placement_item": {
+                  "$ref": "#/$defs/part",
+                  "description": "放入要求涉及的物件"
+                },
+                "placement_count": {
+                  "$ref": "#/$defs/count",
+                  "description": "放入要求涉及的数量"
+                },
+                "placement_depth": {
+                  "$ref": "#/$defs/depth",
+                  "description": "推入深度要求"
+                },
+                "fasten_first": {
+                  "$ref": "#/$defs/part",
+                  "description": "优先固定的物件"
+                }
+              }
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "explanation_zh": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "Q06": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "facts": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "first_handled_item": {
+                  "$ref": "#/$defs/part",
+                  "description": "第一次提醒前实际处理的物件"
+                },
+                "next_handled_item": {
+                  "$ref": "#/$defs/part",
+                  "description": "再次提醒前实际处理的物件"
+                },
+                "movement_target": {
+                  "$ref": "#/$defs/part",
+                  "description": "姿态提醒的操作对象"
+                },
+                "support_position": {
+                  "$ref": "#/$defs/position",
+                  "description": "补充指导要求的接触面"
+                }
+              }
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "explanation_zh": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "Q07": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "facts": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "relationship": {
+                  "$ref": "#/$defs/relation",
+                  "description": "两次安装实例的时间及归属关系"
+                },
+                "shared_prerequisite": {
+                  "$ref": "#/$defs/part",
+                  "description": "共同问题涉及的先备部件"
+                },
+                "shared_premature_step": {
+                  "$ref": "#/$defs/action",
+                  "description": "两处发生得太早的动作"
+                },
+                "first_recovery_item": {
+                  "$ref": "#/$defs/part",
+                  "description": "前一实例的纠正部件"
+                },
+                "first_recovery_order": {
+                  "$ref": "#/$defs/action_list",
+                  "description": "前一实例的纠正操作顺序"
+                },
+                "later_trial_relationship": {
+                  "$ref": "#/$defs/relation",
+                  "description": "后一实例中相邻动作之间的关系"
+                }
+              }
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "explanation_zh": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "Q08": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "facts": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "event_chain": {
+                  "$ref": "#/$defs/event_chain",
+                  "description": "中断与恢复期间的可见操作链，逐动作按顺序填写。"
+                }
+              }
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "explanation_zh": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "Q09": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "facts": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "tool_already_used": {
+                  "$ref": "#/$defs/part",
+                  "description": "追加提醒前已实际使用的工具"
+                },
+                "previous_tool_action": {
+                  "$ref": "#/$defs/action",
+                  "description": "追加提醒前已完成的工具动作"
+                },
+                "required_tool": {
+                  "$ref": "#/$defs/part",
+                  "description": "追加要求涉及的工具"
+                },
+                "required_count": {
+                  "$ref": "#/$defs/count",
+                  "description": "追加要求指定的工具数量"
+                },
+                "later_selected_tool": {
+                  "$ref": "#/$defs/part",
+                  "description": "追加要求后实际拿取的工具"
+                },
+                "later_pick": {
+                  "$ref": "#/$defs/action",
+                  "description": "追加要求后的取件动作"
+                },
+                "later_placement": {
+                  "$ref": "#/$defs/action",
+                  "description": "新取工具的后续操作"
+                }
+              }
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "explanation_zh": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "Q10": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "facts": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "placement_item": {
+                  "$ref": "#/$defs/part",
+                  "description": "前次要求放入的物件"
+                },
+                "placement_count": {
+                  "$ref": "#/$defs/count",
+                  "description": "前次要求放入的数量"
+                },
+                "placement_depth": {
+                  "$ref": "#/$defs/depth",
+                  "description": "补充要求的放入深度"
+                },
+                "held_item": {
+                  "$ref": "#/$defs/part",
+                  "description": "重复提醒时手中物件"
+                },
+                "switched_to": {
+                  "$ref": "#/$defs/part",
+                  "description": "之后改拿的物件"
+                },
+                "response_order": {
+                  "$ref": "#/$defs/action_list",
+                  "description": "改拿后所见操作顺序"
+                }
+              }
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "explanation_zh": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "rework_cause_pick": {
+      "type": "string",
+      "enum": [
+        "earlier_pick",
+        "neighbor_pick",
+        "other"
+      ]
+    },
+    "part": {
+      "type": "string",
+      "enum": [
+        "tray",
+        "current_installed_tray",
+        "uninstalled_tray",
+        "bottom_tray",
+        "middle_tray",
+        "top_tray",
+        "side_frame",
+        "half_frame",
+        "upper_half_frame",
+        "lower_half_frame",
+        "base_frame",
+        "frame",
+        "crossbar",
+        "bracket",
+        "screw",
+        "small_screw",
+        "large_screw",
+        "bolt",
+        "nut",
+        "wheel",
+        "wrench",
+        "already_used_wrench",
+        "another_wrench",
+        "table",
+        "other"
+      ]
+    },
+    "action": {
+      "type": "string",
+      "enum": [
+        "pick",
+        "retrieve",
+        "put_down",
+        "rotate",
+        "align",
+        "insert",
+        "place",
+        "install",
+        "remove",
+        "loosen",
+        "tighten",
+        "connect",
+        "defer_connection",
+        "disassemble",
+        "check",
+        "drop",
+        "hold",
+        "move",
+        "pause",
+        "other"
+      ]
+    },
+    "position": {
+      "type": "string",
+      "enum": [
+        "at_end",
+        "at_center",
+        "opposite_vertical",
+        "both_up",
+        "both_down",
+        "same_vertical",
+        "left_right",
+        "long_side_on_table",
+        "short_side_on_table",
+        "upright",
+        "other"
+      ]
+    },
+    "stage": {
+      "type": "string",
+      "enum": [
+        "base_preassembly",
+        "side_to_base_connection",
+        "side_frame_assembly",
+        "tray_fitting",
+        "wheel_fitting",
+        "final_inspection",
+        "other"
+      ]
+    },
+    "problem": {
+      "type": "string",
+      "enum": [
+        "wrong_fastener",
+        "alignment",
+        "wrong_part",
+        "loose_joint",
+        "missing_tool",
+        "wrong_order",
+        "other"
+      ]
+    },
+    "size": {
+      "type": "string",
+      "enum": [
+        "small",
+        "medium",
+        "large",
+        "other"
+      ]
+    },
+    "depth": {
+      "type": "string",
+      "enum": [
+        "as_deep_as_possible",
+        "to_bottom",
+        "partway",
+        "at_edge",
+        "other"
+      ]
+    },
+    "relation": {
+      "type": "string",
+      "enum": [
+        "separate_occurrences",
+        "same_attempt",
+        "one_occurrence_only",
+        "unrelated",
+        "other"
+      ]
+    },
+    "state": {
+      "type": "string",
+      "enum": [
+        "observed",
+        "attempted",
+        "completed"
+      ]
+    },
+    "modality": {
+      "type": "string",
+      "enum": [
+        "audio",
+        "video"
+      ]
+    },
+    "role": {
+      "type": "string",
+      "enum": [
+        "pick",
+        "selection_prompt",
+        "rework_prompt",
+        "loosen",
+        "remove",
+        "rotation_prompt",
+        "rotate",
+        "adjustment_prompt",
+        "adjust",
+        "connection_prompt",
+        "relationship_prompt",
+        "connect",
+        "try_connect",
+        "hold",
+        "change_part",
+        "insert",
+        "fastener_prompt",
+        "approach",
+        "tool_prompt",
+        "use_tool",
+        "corrective_install",
+        "try_place",
+        "placement_prompt",
+        "place",
+        "depth_prompt",
+        "tighten",
+        "fastening_prompt",
+        "local_adjust",
+        "posture_prompt",
+        "support_prompt",
+        "align_insert",
+        "drop",
+        "retrieve",
+        "try_install",
+        "tool_response",
+        "part_response",
+        "other"
+      ]
+    },
+    "action_list": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/action"
+      }
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "event_chain": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "action",
+          "object",
+          "state"
+        ],
+        "properties": {
+          "action": {
+            "$ref": "#/$defs/action"
+          },
+          "object": {
+            "$ref": "#/$defs/part"
+          },
+          "state": {
+            "$ref": "#/$defs/state"
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "role",
+          "occurrence",
+          "modality",
+          "start_s",
+          "end_s"
+        ],
+        "properties": {
+          "role": {
+            "$ref": "#/$defs/role"
+          },
+          "occurrence": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "modality": {
+            "$ref": "#/$defs/modality"
+          },
+          "start_s": {
+            "type": "number",
+            "minimum": 0
+          },
+          "end_s": {
+            "type": "number",
+            "minimum": 0
+          },
+          "observation_zh": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

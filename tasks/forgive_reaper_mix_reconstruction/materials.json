@@ -1,0 +1,68 @@
+{
+  "task_id": "forgive_reaper_mix_reconstruction",
+  "noncommercial": false,
+  "files": [
+    {
+      "path": "format.md",
+      "bytes": 3062,
+      "sha256": "505953fdc328abb852f98b0baf62610f0ef4b257027d38ee293edd31ae8c6551",
+      "source": "repository"
+    },
+    {
+      "path": "handoff.rpp",
+      "bytes": 340591,
+      "sha256": "3eed1646e7703160cbd4ac9de1c6655bf7a8c6fa5dffdb173feb11c5c5746efd",
+      "source": "repository"
+    },
+    {
+      "path": "reference_mix.flac",
+      "bytes": 54065202,
+      "sha256": "3eb3807bba4422b1e80b60fb6004046b736580c037f06b0adcebceb00478b746",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "score/fragment-01.png",
+      "bytes": 38585,
+      "sha256": "12d72fd7b5a7ada99d28ec296d7634f702164eb86c008aeaf2407eebeeb4f528",
+      "source": "repository"
+    },
+    {
+      "path": "score/fragment-02.png",
+      "bytes": 25706,
+      "sha256": "936e8e677dc64bd6c695f8173d38c988a7f42b37211a02be222d0402362e25fd",
+      "source": "repository"
+    },
+    {
+      "path": "score/fragment-03.png",
+      "bytes": 27428,
+      "sha256": "3a76ab642b23b51bd5f4b98bcf9a9dc77e2064b037665b8a61fb31f5366849d2",
+      "source": "repository"
+    },
+    {
+      "path": "score/fragment-04.png",
+      "bytes": 29320,
+      "sha256": "6b8c34a2b495973a1c243e783744bebf0df7feac0dd6db37ae30309713a8a6bd",
+      "source": "repository"
+    },
+    {
+      "path": "score/fragment-05.png",
+      "bytes": 33845,
+      "sha256": "f0f8c8020715e183ecfafdd612c5ff7e0e8b4e9b6600186933840904b0ca7163",
+      "source": "repository"
+    },
+    {
+      "path": "score/fragment-06.png",
+      "bytes": 42583,
+      "sha256": "da5545957afcd3932b292d86e80cf18128d63e416274e77cf65aadd1554e359e",
+      "source": "repository"
+    },
+    {
+      "path": "score_map.schema.json",
+      "bytes": 2580,
+      "sha256": "04fbdbaf6e5b050ecba6a9d3bf4bce1ba4698e6366504714720e3d3154515af4",
+      "source": "repository"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

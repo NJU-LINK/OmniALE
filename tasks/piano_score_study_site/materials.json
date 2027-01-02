@@ -1,0 +1,87 @@
+{
+  "task_id": "piano_score_study_site",
+  "noncommercial": true,
+  "mount_path": "/workspace/materials",
+  "files": [
+    {
+      "path": "DELIVERY_FORMAT.md",
+      "bytes": 2256,
+      "sha256": "383df388cd0a12e64f8558c2bff6037a555b100ae8b4aba9e84e3b17b912a2f7",
+      "source": "repository"
+    },
+    {
+      "path": "QUESTIONS.zh-CN.md",
+      "bytes": 9041,
+      "sha256": "d7b507f4196ffe0f9694131db1a1d2e0b6ee6169e1fac1c5198e37d314e31b29",
+      "source": "repository"
+    },
+    {
+      "path": "answer-template.json",
+      "bytes": 2300,
+      "sha256": "facf7c89fe73964c580123f6ee7cfc853ab882e3864d8b87c2043dfe1e2a8d89",
+      "source": "repository"
+    },
+    {
+      "path": "evidence-template.json",
+      "bytes": 2218,
+      "sha256": "572526b551f7c7ecbb79fe152492b4db33594ce03f8c4f2b8451da6a8949f358",
+      "source": "repository"
+    },
+    {
+      "path": "format.md",
+      "bytes": 330,
+      "sha256": "154da209af50af81a67995ba3578f3f81115bd484ef688d40ea99f06b5219f9d",
+      "source": "repository"
+    },
+    {
+      "path": "input/A/performance.wav",
+      "source": "authorized-cache",
+      "bytes": 95290720,
+      "sha256": "244dedb160a8d106e899a727c1af11cec974b2183abd5cf344c40c8fc0a8b318"
+    },
+    {
+      "path": "input/A/score.pdf",
+      "source": "authorized-cache",
+      "bytes": 2379031,
+      "sha256": "115c469ddf454e5faa3a26c473774cb53dadfac07ba4bcd09a2eee447887537f"
+    },
+    {
+      "path": "input/B/performance.wav",
+      "source": "authorized-cache",
+      "bytes": 51169276,
+      "sha256": "fcf6b3ff118c9d8dbe466e97a2bf1959030146189373f18701add79b6feddba3"
+    },
+    {
+      "path": "input/B/score.pdf",
+      "source": "authorized-cache",
+      "bytes": 248172,
+      "sha256": "975b8966371ff92b7c982be1e686d2eb83f1653e00ac3322a844f4e7f364201f"
+    },
+    {
+      "path": "input/C/performance.wav",
+      "source": "authorized-cache",
+      "bytes": 124750760,
+      "sha256": "e2d51584220d6b4f386ee2fbe4560a506fa6850b197f0ebbc59a03d89d952850"
+    },
+    {
+      "path": "input/C/score.pdf",
+      "source": "authorized-cache",
+      "bytes": 3053639,
+      "sha256": "eb4bf9b721261e47e6039d1be74f8aeb88a4309034785ba0f1bf281fca5562d6"
+    },
+    {
+      "path": "input/manifest.json",
+      "bytes": 1140,
+      "sha256": "cbc7a37b8e9e78ebc23c408e83b79e3248af727e790c3b3122a551e5423db316",
+      "source": "repository"
+    },
+    {
+      "path": "questions.json",
+      "bytes": 11345,
+      "sha256": "3051dcaf2a5470cae816a953af1720b50417359947061a2c19ca92154c165115",
+      "source": "repository"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

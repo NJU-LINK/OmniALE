@@ -1,0 +1,105 @@
+{
+  "task_id": "paracord_tutorial_illustration",
+  "noncommercial": false,
+  "mount_path": "/workspace/materials",
+  "files": [
+    {
+      "path": "EVIDENCE_FORMAT.md",
+      "bytes": 2370,
+      "sha256": "7fcffcc09a70ec34ca736e16335904cddc844604a9e425486665f1cdaafeac09",
+      "source": "repository"
+    },
+    {
+      "path": "MATERIALS.md",
+      "bytes": 978,
+      "sha256": "1c6e8c5614f8d595c19a612bc358c07593a8f4c07bff89bdd42559688608c46f",
+      "source": "repository"
+    },
+    {
+      "path": "format.md",
+      "bytes": 1166,
+      "sha256": "335e63c6f280a5dd67c51802698bd19844401da2a388eabf191d9b5f498f322f",
+      "source": "repository"
+    },
+    {
+      "path": "input/learner_cards.json",
+      "bytes": 1933,
+      "sha256": "b8999954ef4d67f349896a383e70901cf3ef16265982127a878a820b412e6b47",
+      "source": "repository"
+    },
+    {
+      "path": "input/learner_cards/RC01_1.png",
+      "source": "authorized-cache",
+      "bytes": 218069,
+      "sha256": "2202804740698c9ca0bc77eaaa8142f07bbe1e8e64ae63c1fb88ec760dc56108"
+    },
+    {
+      "path": "input/learner_cards/RC02_1.png",
+      "source": "authorized-cache",
+      "bytes": 317151,
+      "sha256": "8d136f92beaa818a6d0af14d888bcdc644d518f891f3e2d96bd544fd1a3904c5"
+    },
+    {
+      "path": "input/learner_cards/RC02_2.png",
+      "source": "authorized-cache",
+      "bytes": 402463,
+      "sha256": "4808eaf0f995825cfa69e18e8c5e874385c2af2e0c733ae22fd5a046ab6c045b"
+    },
+    {
+      "path": "input/learner_cards/RC03_1.png",
+      "source": "authorized-cache",
+      "bytes": 292184,
+      "sha256": "c477b3532526e290f1db4c33f0b1db6c94a0460da4d188d91ba0d721a443459c"
+    },
+    {
+      "path": "input/learner_cards/RC03_2.png",
+      "source": "authorized-cache",
+      "bytes": 302315,
+      "sha256": "b312a27a5a3eb4ddd194878dfa53e592e11d88c81e064424b14ccadc535cf303"
+    },
+    {
+      "path": "input/learner_cards/RC04_1.png",
+      "source": "authorized-cache",
+      "bytes": 397493,
+      "sha256": "51a22152fc9af0a65a0e6cd507fc900666b95577c3f9bc1673990ab04a2b456d"
+    },
+    {
+      "path": "input/learner_cards/RC04_2.png",
+      "source": "authorized-cache",
+      "bytes": 298805,
+      "sha256": "3fb90d0e3a82b4d1d31db06535a3f3ff9024099bfbf8bbf7856e0c5a620c2991"
+    },
+    {
+      "path": "input/source.en.vtt",
+      "bytes": 85679,
+      "sha256": "787b592ad9917be3b7e5b8dcf8fe78ce65d023ee4199b2a020dbd86e1e216aa5",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "input/source_record.json",
+      "bytes": 850,
+      "sha256": "f9405de8c4bf51315ad40ca92d76081a4fc05b6a39840ddfd4d414b7e4f915dd",
+      "source": "repository"
+    },
+    {
+      "path": "input/tutorial.mp4",
+      "source": "authorized-cache",
+      "bytes": 185713849,
+      "sha256": "4cf1953b6a18b4ae77597b733d41e1a9b998d5b851d47091790cf331b0246b66"
+    },
+    {
+      "path": "public/answers-template.json",
+      "bytes": 9599,
+      "sha256": "cc6f85735136b3f4a245c5a623cdea256b099e5e2ac502e41e934be26897976d",
+      "source": "repository"
+    },
+    {
+      "path": "public/checklist.json",
+      "bytes": 19707,
+      "sha256": "452cc87cc95e7ca5356f8611a0f4218f452c249079d06ae3f3ec0375706fea9c",
+      "source": "repository"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

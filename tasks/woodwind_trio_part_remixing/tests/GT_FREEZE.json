@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "freeze_id": "woodwind_trio_part_remixing-v1.0",
+  "task_id": "woodwind_trio_part_remixing",
+  "revision": "1.0.0",
+  "status": "reviewed",
+  "files": [
+    {
+      "path": "tests/ground_truth/AuSep_1_fl_14_Waltz.wav",
+      "bytes": 13362194,
+      "sha256": "83b1a65ff89a4a3a355a509553164c4ea7dabcbd317ebe6ff8d2a7a1154ccbdc"
+    },
+    {
+      "path": "tests/ground_truth/AuSep_2_fl_14_Waltz.wav",
+      "bytes": 13362194,
+      "sha256": "3cebb5befe4217aca42b3bc00f47925aed8aad607b04ae0329e26f746af8a525"
+    },
+    {
+      "path": "tests/ground_truth/AuSep_3_cl_14_Waltz.wav",
+      "bytes": 13362194,
+      "sha256": "a637052d9d1acc7b16b835656afd07463b8f4bcd095179776eca5e448f4edd45"
+    },
+    {
+      "path": "tests/ground_truth/candidate_prelabel.json",
+      "bytes": 1921,
+      "sha256": "2edc0b8c866df3a73f7e228acd92ab0e0fdfc9eb47d566692f109299ac0cf363"
+    },
+    {
+      "path": "tests/ground_truth/source_media.json",
+      "bytes": 215,
+      "sha256": "3b5f0a6bb7a23beba08ef43ed7ccb6acb2a6d235fb760c6d25a7434acce1ffd3"
+    },
+    {
+      "path": "tests/ground_truth/spec.json",
+      "bytes": 466,
+      "sha256": "75673b9872dfcb473579ba1ebb900dcbdda6c679b026008c9bfe7d965ceb98d7"
+    }
+  ]
+}

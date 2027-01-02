@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Audio events in the original broadcast from 42:00 to 43:00 ([2520, 2580) seconds)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "events"
+  ],
+  "properties": {
+    "events": {
+      "type": "array",
+      "maxItems": 600,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "event_type",
+          "seconds",
+          "sound",
+          "source",
+          "certainty",
+          "evidence"
+        ],
+        "properties": {
+          "event_type": {
+            "type": "string",
+            "enum": [
+              "speech",
+              "music",
+              "impact",
+              "rubbing",
+              "movement",
+              "water",
+              "equipment",
+              "crowd",
+              "environment",
+              "other"
+            ],
+            "description": "Choose the dominant audible type. Use crowd for collective reaction, speech for discernible individual voice and impact for discrete contact."
+          },
+          "seconds": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 2,
+            "items": {
+              "type": "number",
+              "minimum": 2520,
+              "maximum": 2580
+            }
+          },
+          "sound": {
+            "type": "string",
+            "pattern": "\\S",
+            "maxLength": 300
+          },
+          "source": {
+            "type": "string",
+            "pattern": "\\S",
+            "maxLength": 120
+          },
+          "certainty": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "likely",
+              "unknown"
+            ]
+          },
+          "evidence": {
+            "type": "string",
+            "pattern": "\\S",
+            "maxLength": 500
+          }
+        }
+      }
+    }
+  }
+}

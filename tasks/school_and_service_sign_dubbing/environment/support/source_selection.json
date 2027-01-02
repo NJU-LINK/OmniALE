@@ -1,0 +1,393 @@
+{
+  "task_id": "school_and_service_sign_dubbing",
+  "audience": "organizer_only",
+  "fps": 30,
+  "sample_rate": 48000,
+  "frame_count": 6056,
+  "synthesizer": "hexgrad/Kokoro-82M-v1.1-zh zf_001",
+  "segments": [
+    {
+      "id": "S01",
+      "start_frame": 0,
+      "end_frame": 305,
+      "sign_start_frame": 91,
+      "sign_end_frame": 295,
+      "reply_start_frame": 91,
+      "reply_end_frame": 295,
+      "context_zh": "旅馆",
+      "cue_start_sample": 3200,
+      "cue_end_sample": 62044,
+      "upstream": {
+        "source_id": "test-00011",
+        "source_file": "sources/video/test-00011.mp4",
+        "source_sha256": "51cc52248dc5edbce8bd241f42d4b776e60695b4b1e46247581569feeec3f018",
+        "start": 0,
+        "end": 6.8
+      }
+    },
+    {
+      "id": "S02",
+      "start_frame": 305,
+      "end_frame": 626,
+      "sign_start_frame": 400,
+      "sign_end_frame": 616,
+      "reply_start_frame": 400,
+      "reply_end_frame": 616,
+      "context_zh": "电影院",
+      "cue_start_sample": 491200,
+      "cue_end_sample": 559814,
+      "upstream": {
+        "source_id": "test-00176",
+        "source_file": "sources/video/test-00176.mp4",
+        "source_sha256": "baf03eeba21864fd0ddce3b4a3141688743f75ad8b79e400a545ddc6f541e076",
+        "start": 7.3,
+        "end": 14.5
+      }
+    },
+    {
+      "id": "S03",
+      "start_frame": 626,
+      "end_frame": 944,
+      "sign_start_frame": 730,
+      "sign_end_frame": 934,
+      "reply_start_frame": 730,
+      "reply_end_frame": 934,
+      "context_zh": "申请表",
+      "cue_start_sample": 1004800,
+      "cue_end_sample": 1082254,
+      "upstream": {
+        "source_id": "test-00330",
+        "source_file": "sources/video/test-00330.mp4",
+        "source_sha256": "2f17de4d53b2982149c19ea81b13d558c87760b82e43c43b19f265685a4438bd",
+        "start": 15.0,
+        "end": 21.8
+      }
+    },
+    {
+      "id": "S04",
+      "start_frame": 944,
+      "end_frame": 1281,
+      "sign_start_frame": 1045,
+      "sign_end_frame": 1271,
+      "reply_start_frame": 1045,
+      "reply_end_frame": 1271,
+      "context_zh": "小学",
+      "cue_start_sample": 1513600,
+      "cue_end_sample": 1576400,
+      "upstream": {
+        "source_id": "test-00142",
+        "source_file": "sources/video/test-00142.mp4",
+        "source_sha256": "f102e1134ca942810e04cf9d5afd7440cbb18a6019560248e18d15f717e35ef2",
+        "start": 22.3,
+        "end": 29.834
+      }
+    },
+    {
+      "id": "S05",
+      "start_frame": 1281,
+      "end_frame": 1529,
+      "sign_start_frame": 1361,
+      "sign_end_frame": 1519,
+      "reply_start_frame": 1361,
+      "reply_end_frame": 1519,
+      "context_zh": "商场",
+      "cue_start_sample": 2052800,
+      "cue_end_sample": 2117324,
+      "upstream": {
+        "source_id": "test-00273",
+        "source_file": "sources/video/test-00273.mp4",
+        "source_sha256": "dca8add224899a90ca7551c0de7ce8d8a2cbf7d18be3c05038bf02907e188278",
+        "start": 30.334,
+        "end": 35.601
+      }
+    },
+    {
+      "id": "S06",
+      "start_frame": 1529,
+      "end_frame": 1835,
+      "sign_start_frame": 1640,
+      "sign_end_frame": 1825,
+      "reply_start_frame": 1640,
+      "reply_end_frame": 1825,
+      "context_zh": "文具店",
+      "cue_start_sample": 2449600,
+      "cue_end_sample": 2520638,
+      "upstream": {
+        "source_id": "test-00371",
+        "source_file": "sources/video/test-00371.mp4",
+        "source_sha256": "4a407f21c8a29fd1e248ca1e48e7d8fdba240b342f3cbeb82ca9ff5e58631dad",
+        "start": 36.101,
+        "end": 42.268
+      }
+    },
+    {
+      "id": "S07",
+      "start_frame": 1835,
+      "end_frame": 2114,
+      "sign_start_frame": 1927,
+      "sign_end_frame": 2104,
+      "reply_start_frame": 1927,
+      "reply_end_frame": 2104,
+      "context_zh": "咖啡馆",
+      "cue_start_sample": 2939200,
+      "cue_end_sample": 3009144,
+      "upstream": {
+        "source_id": "test-00040",
+        "source_file": "sources/video/test-00040.mp4",
+        "source_sha256": "105f5184e0088e1d98824ff1444c7d3244c46b90fd3ee123cb8586a1ab500112",
+        "start": 42.768,
+        "end": 48.668
+      }
+    },
+    {
+      "id": "S08",
+      "start_frame": 2114,
+      "end_frame": 2384,
+      "sign_start_frame": 2196,
+      "sign_end_frame": 2374,
+      "reply_start_frame": 2196,
+      "reply_end_frame": 2374,
+      "context_zh": "朋友家",
+      "cue_start_sample": 3385600,
+      "cue_end_sample": 3452756,
+      "upstream": {
+        "source_id": "test-00166",
+        "source_file": "sources/video/test-00166.mp4",
+        "source_sha256": "597691675ddd4f4eb85220a25fef3f69af4645c1fb2ada586adb1a2a9fafb9f1",
+        "start": 49.168,
+        "end": 55.102
+      }
+    },
+    {
+      "id": "S09",
+      "start_frame": 2384,
+      "end_frame": 2739,
+      "sign_start_frame": 2485,
+      "sign_end_frame": 2729,
+      "reply_start_frame": 2485,
+      "reply_end_frame": 2729,
+      "context_zh": "报名表",
+      "cue_start_sample": 3817600,
+      "cue_end_sample": 3888698,
+      "upstream": {
+        "source_id": "test-00369",
+        "source_file": "sources/video/test-00369.mp4",
+        "source_sha256": "a50cd46d0b8d7f0d241c76065525c0a8b6b982975f5dddade3e30e3e74d5b5b3",
+        "start": 55.602,
+        "end": 63.736
+      }
+    },
+    {
+      "id": "S10",
+      "start_frame": 2739,
+      "end_frame": 3048,
+      "sign_start_frame": 2829,
+      "sign_end_frame": 3038,
+      "reply_start_frame": 2829,
+      "reply_end_frame": 3038,
+      "context_zh": "玩具店",
+      "cue_start_sample": 4385600,
+      "cue_end_sample": 4456548,
+      "upstream": {
+        "source_id": "test-00472",
+        "source_file": "sources/video/test-00472.mp4",
+        "source_sha256": "f859e5e3e2e1e92785cf01d02a2d1fb83eabb4d67867d51164105063e44a8175",
+        "start": 64.236,
+        "end": 71.203
+      }
+    },
+    {
+      "id": "S11",
+      "start_frame": 3048,
+      "end_frame": 3330,
+      "sign_start_frame": 3125,
+      "sign_end_frame": 3320,
+      "reply_start_frame": 3125,
+      "reply_end_frame": 3320,
+      "context_zh": "停车场",
+      "cue_start_sample": 4880000,
+      "cue_end_sample": 4955546,
+      "upstream": {
+        "source_id": "test-00024",
+        "source_file": "sources/video/test-00024.mp4",
+        "source_sha256": "c00aa4ea79c7ff9af3376a6a1bfffc648593270642e40c1e1b5597fd6152b92a",
+        "start": 71.703,
+        "end": 78.203
+      }
+    },
+    {
+      "id": "S12",
+      "start_frame": 3330,
+      "end_frame": 3573,
+      "sign_start_frame": 3431,
+      "sign_end_frame": 3563,
+      "reply_start_frame": 3431,
+      "reply_end_frame": 3563,
+      "context_zh": "夏令营",
+      "cue_start_sample": 5331200,
+      "cue_end_sample": 5402436,
+      "upstream": {
+        "source_id": "test-00286",
+        "source_file": "sources/video/test-00286.mp4",
+        "source_sha256": "e5feaad8aa218c82981861fe8b85c4fff1b1ff9ee6cc57de4174078a85ef73ff",
+        "start": 78.703,
+        "end": 83.103
+      }
+    },
+    {
+      "id": "S13",
+      "start_frame": 3573,
+      "end_frame": 3869,
+      "sign_start_frame": 3677,
+      "sign_end_frame": 3859,
+      "reply_start_frame": 3677,
+      "reply_end_frame": 3859,
+      "context_zh": "车票",
+      "cue_start_sample": 5720000,
+      "cue_end_sample": 5781256,
+      "upstream": {
+        "source_id": "test-00372",
+        "source_file": "sources/video/test-00372.mp4",
+        "source_sha256": "7c22d212ba2d9ee3f0b2951d8f44d6e2503a5192954ddfda0eb8d9ceeec434ab",
+        "start": 83.603,
+        "end": 89.67
+      }
+    },
+    {
+      "id": "S14",
+      "start_frame": 3869,
+      "end_frame": 4177,
+      "sign_start_frame": 3962,
+      "sign_end_frame": 4167,
+      "reply_start_frame": 3962,
+      "reply_end_frame": 4167,
+      "context_zh": "公司",
+      "cue_start_sample": 6193600,
+      "cue_end_sample": 6255298,
+      "upstream": {
+        "source_id": "test-00173",
+        "source_file": "sources/video/test-00173.mp4",
+        "source_sha256": "1fbbc7eb8b20c0ab7234a1f7b553b98cd71475285f5b067b067f23d7ac2426e7",
+        "start": 90.17,
+        "end": 97.004
+      }
+    },
+    {
+      "id": "S15",
+      "start_frame": 4177,
+      "end_frame": 4485,
+      "sign_start_frame": 4267,
+      "sign_end_frame": 4475,
+      "reply_start_frame": 4267,
+      "reply_end_frame": 4475,
+      "context_zh": "中学",
+      "cue_start_sample": 6686400,
+      "cue_end_sample": 6745920,
+      "upstream": {
+        "source_id": "test-00143",
+        "source_file": "sources/video/test-00143.mp4",
+        "source_sha256": "9a632a3ff027130c1e466c128a028a46951be77403802ebc920c457c4a7bc8d3",
+        "start": 97.504,
+        "end": 104.438
+      }
+    },
+    {
+      "id": "S16",
+      "start_frame": 4485,
+      "end_frame": 4819,
+      "sign_start_frame": 4589,
+      "sign_end_frame": 4809,
+      "reply_start_frame": 4589,
+      "reply_end_frame": 4809,
+      "context_zh": "饭店",
+      "cue_start_sample": 7179200,
+      "cue_end_sample": 7241564,
+      "upstream": {
+        "source_id": "test-00337",
+        "source_file": "sources/video/test-00337.mp4",
+        "source_sha256": "b6958b2058ba550338f75bf3124f363b82fbd3f1fbba0ba45ba90cf79112a4bd",
+        "start": 104.938,
+        "end": 112.272
+      }
+    },
+    {
+      "id": "S17",
+      "start_frame": 4819,
+      "end_frame": 5194,
+      "sign_start_frame": 4932,
+      "sign_end_frame": 5184,
+      "reply_start_frame": 4932,
+      "reply_end_frame": 5184,
+      "context_zh": "书店",
+      "cue_start_sample": 7713600,
+      "cue_end_sample": 7774544,
+      "upstream": {
+        "source_id": "test-00460",
+        "source_file": "sources/video/test-00460.mp4",
+        "source_sha256": "d6773bd22c4f83bb51dce0157414bade4641b53304b8368ca9fe1632631f200b",
+        "start": 112.772,
+        "end": 121.172
+      }
+    },
+    {
+      "id": "S18",
+      "start_frame": 5194,
+      "end_frame": 5509,
+      "sign_start_frame": 5282,
+      "sign_end_frame": 5499,
+      "reply_start_frame": 5282,
+      "reply_end_frame": 5499,
+      "context_zh": "医院",
+      "cue_start_sample": 8313600,
+      "cue_end_sample": 8372252,
+      "upstream": {
+        "source_id": "test-00033",
+        "source_file": "sources/video/test-00033.mp4",
+        "source_sha256": "4d6d0956114ad2c6ff420e68e52dca6bd49f6906b0444812fcf0c207459bc0a1",
+        "start": 121.672,
+        "end": 128.906
+      }
+    },
+    {
+      "id": "S19",
+      "start_frame": 5509,
+      "end_frame": 5775,
+      "sign_start_frame": 5615,
+      "sign_end_frame": 5765,
+      "reply_start_frame": 5615,
+      "reply_end_frame": 5765,
+      "context_zh": "教室",
+      "cue_start_sample": 8817600,
+      "cue_end_sample": 8881262,
+      "upstream": {
+        "source_id": "test-00085",
+        "source_file": "sources/video/test-00085.mp4",
+        "source_sha256": "91850459fe414044bee7c4ea104afabaf7763c83e3704d3d95b47dad9e943fce",
+        "start": 129.406,
+        "end": 134.406
+      }
+    },
+    {
+      "id": "S20",
+      "start_frame": 5775,
+      "end_frame": 6056,
+      "sign_start_frame": 5864,
+      "sign_end_frame": 6046,
+      "reply_start_frame": 5864,
+      "reply_end_frame": 6046,
+      "context_zh": "学校",
+      "cue_start_sample": 9243200,
+      "cue_end_sample": 9304812,
+      "upstream": {
+        "source_id": "test-00164",
+        "source_file": "sources/video/test-00164.mp4",
+        "source_sha256": "7aeff0d1e7dd233d2045e681a70836463b2bda8231875bd3ba5fdde92ad84e21",
+        "start": 134.906,
+        "end": 140.973
+      }
+    }
+  ],
+  "model_sha256": "b1d8410fa44dfb5c15471fd6c4225ea6b4e9ac7fa03c98e8bea47a9928476e2b",
+  "voice_sha256": "9bdc9a87e13e9bb1ea3e7803259c2ecbfebaeeb2ff80b5d0c76df1a464c1c962",
+  "revision": "csl-mandarin-context-v5-kokoro"
+}

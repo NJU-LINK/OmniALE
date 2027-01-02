@@ -1,0 +1,33 @@
+{
+ "EYE_13041": {
+  "intervals": [
+   {
+    "t": [
+     11.848,
+     13.85
+    ],
+    "shot": "K05",
+    "why": "the whole shot is a comic panel of P01 peeking over the dumpster, speech bubble from 12.7 s"
+   },
+   {
+    "t": [
+     25.28,
+     28.198
+    ],
+    "shot": "K09",
+    "why": "P01 frozen mid-jump over the pipe as a comic panel to the end of the shot"
+   },
+   {
+    "t": [
+     33.16,
+     33.91
+    ],
+    "shot": "K11",
+    "why": "comic panel of P01 with a speech bubble"
+   }
+  ],
+  "whole_shots": [
+   "K05"
+  ]
+ }
+}

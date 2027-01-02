@@ -1,0 +1,17 @@
+{
+  "task_id": "show_jumping_previs_sync",
+  "binary_assets": [
+    {
+      "path": "gt/gt_audio_45s.wav",
+      "bytes": 8640078,
+      "sha256": "00aa26e4cebd4ba03ee41a5218d86a7d350a11231e69e502c43f781237665c4e",
+      "note": "Fallback: evaluate_previs.py also uses staged task input/reference.mp4 if gt reference.mp4 is omitted."
+    },
+    {
+      "path": "gt/vpb_data/tasks/B250_191/media/reference.mp4",
+      "bytes": 15865361,
+      "sha256": "965f8e43624d0effc68ba6c73f5c271a5784f88757b738cd41d1682c6e428d39",
+      "note": "Fallback: evaluate_previs.py also uses staged task input/reference.mp4 if gt reference.mp4 is omitted."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "task_id",
+    "status",
+    "score",
+    "max_score",
+    "passed",
+    "compliance_multiplier",
+    "raw_score",
+    "observed_subtotal",
+    "pending",
+    "components",
+    "hard_gates",
+    "error",
+    "points",
+    "audio_checks",
+    "listening_checks"
+  ],
+  "properties": {
+    "task_id": {
+      "const": "heavy_mech_animation_and_foley"
+    },
+    "status": {
+      "const": "score_complete"
+    },
+    "score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "max_score": {
+      "const": 100
+    },
+    "passed": {
+      "type": "null"
+    },
+    "compliance_multiplier": {
+      "type": "null"
+    },
+    "raw_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "observed_subtotal": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "pending": {
+      "const": []
+    },
+    "components": {
+      "type": "object",
+      "required": [
+        "geometry",
+        "physics",
+        "ssim",
+        "iou",
+        "audio"
+      ],
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 0
+      }
+    },
+    "hard_gates": {
+      "type": "object"
+    },
+    "error": {
+      "type": [
+        "string",
+        "object",
+        "null"
+      ]
+    },
+    "points": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 0
+      }
+    }
+  }
+}

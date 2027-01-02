@@ -1,0 +1,47 @@
+{
+  "task_id": "esports_team_replay_dashboard",
+  "version": "damage-taken-v2",
+  "maximum_points": 100,
+  "reporting_convention": "All 100 points come from deterministic measurements.",
+  "deterministic_points": 100,
+  "subjective_points": 0,
+  "components": [
+    {
+      "id": "damage_taken",
+      "points": 30,
+      "classification": "deterministic",
+      "scoring_method": "code",
+      "rule": "Award up to 15 points per player. Band the absolute relative error against the official end-of-match damage taken for Xuanran and Changsheng."
+    },
+    {
+      "id": "synchronization",
+      "points": 30,
+      "classification": "deterministic",
+      "scoring_method": "code",
+      "rule": "Ten checkpoints worth three points each. Verify the displayed player views and in-game clocks against source footage."
+    },
+    {
+      "id": "av_linkage",
+      "points": 40,
+      "classification": "deterministic",
+      "scoring_method": "code",
+      "rule": "On each of five nodes, require the correct highlighted players before awarding 8/3 points each for caption facts, visible action and highlight timing."
+    }
+  ],
+  "rules": "rubric-notes.md",
+  "evaluator": "evaluator.py",
+  "non_scored_delivery_checks": "delivery-contract.json",
+  "reference_data": "ground_truth/",
+  "evaluation_runtime": "Python >= 3.11 and FFmpeg/FFprobe with libass, libx264 and Noto Sans CJK SC",
+  "hard_gates": {
+    "rules": "hard-gates.json",
+    "review_schema": "gate-review.schema.json",
+    "failure_multiplier": 0,
+    "unknown_multiplier": null,
+    "quality_components_preserved": true,
+    "task_pass_criteria_defined": false
+  },
+  "result_schema": "eval-result.schema.json",
+  "code_points": 100,
+  "helium_points": 0
+}

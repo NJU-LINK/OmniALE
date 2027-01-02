@@ -1,0 +1,793 @@
+task,model,round,harness,span_seconds,agent_steps,tool_calls,prompt_tokens,completion_tokens,cached_tokens,record_status,file,slot_score
+valkaama_dialogue_assembly,gpt-6.3-astra,1,Codex,16985,88,91,8437762,38780,6767043,trajectory,gpt-6.3-astra/round-1/valkaama_dialogue_assembly.json,94.9961
+film_dialogue_reconstruction,gpt-6.3-astra,1,Codex,6840,142,170,18739954,64322,17813621,trajectory,gpt-6.3-astra/round-1/film_dialogue_reconstruction.json,76.9629
+adr_take_selection,gpt-6.3-astra,1,Codex,14266,169,276,22748492,107419,18784044,trajectory,gpt-6.3-astra/round-1/adr_take_selection.json,68.4527
+cart_assembly_manual,gpt-6.3-astra,1,Codex,11931,229,256,29904787,91765,28953815,trajectory,gpt-6.3-astra/round-1/cart_assembly_manual.json,63.12857142857143
+assembly_action_log,gpt-6.3-astra,1,Codex,16443,146,252,17621974,73302,16214834,trajectory,gpt-6.3-astra/round-1/assembly_action_log.json,49.7007
+animated_film_av_restoration,gpt-6.3-astra,1,Codex,15316,226,245,29330059,137244,28080332,trajectory,gpt-6.3-astra/round-1/animated_film_av_restoration.json,72.95139121885897
+race_scene_av_editing,gpt-6.3-astra,1,Codex,17219,164,177,18994741,128944,16186302,trajectory,gpt-6.3-astra/round-1/race_scene_av_editing.json,96.73
+character_rigging_and_animation,gpt-6.3-astra,1,Codex,17743,412,612,57160499,259952,54734084,trajectory,gpt-6.3-astra/round-1/character_rigging_and_animation.json,67.763
+bird_identification_field_guide,gpt-6.3-astra,1,Codex,14040,144,168,16645746,70557,15973982,trajectory,gpt-6.3-astra/round-1/bird_identification_field_guide.json,62.22222222222222
+bughouse_game_reconstruction,gpt-6.3-astra,1,Codex,13987,228,230,25113794,52870,24333716,trajectory,gpt-6.3-astra/round-1/bughouse_game_reconstruction.json,84.08045977011494
+waterhole_camera_trap_audit,gpt-6.3-astra,1,Codex,17037,113,128,11535959,21695,9291966,trajectory,gpt-6.3-astra/round-1/waterhole_camera_trap_audit.json,13.461538461538462
+camera_trap_event_audit,gpt-6.3-astra,1,Codex,17877,317,519,43568316,69557,42201657,trajectory,gpt-6.3-astra/round-1/camera_trap_event_audit.json,57.01923076923077
+cooking_error_review_video,gpt-6.3-astra,1,Codex,10806,210,230,28012880,95407,26855926,trajectory,gpt-6.3-astra/round-1/cooking_error_review_video.json,56.365196078431374
+card_trick_audio_description,gpt-6.3-astra,1,Codex,5737,201,256,26126581,115685,25310548,trajectory,gpt-6.3-astra/round-1/card_trick_audio_description.json,98.33333333333333
+string_quartet_performance_qc,gpt-6.3-astra,1,Codex,13819,216,301,30272169,128576,27916545,trajectory,gpt-6.3-astra/round-1/string_quartet_performance_qc.json,94.68361147920287
+mixed_ensemble_concert_qc,gpt-6.3-astra,1,Codex,17986,64,72,4587947,20627,3388437,trajectory,gpt-6.3-astra/round-1/mixed_ensemble_concert_qc.json,4.0
+action_scene_foley,gpt-6.3-astra,1,Codex,14636,309,449,41461419,215189,38620678,trajectory,gpt-6.3-astra/round-1/action_scene_foley.json,55.7248845155
+esports_team_replay_dashboard,gpt-6.3-astra,1,Codex,17820,195,427,25219043,99747,22669691,trajectory,gpt-6.3-astra/round-1/esports_team_replay_dashboard.json,41.0
+code_driven_vocal_music_video,gpt-6.3-astra,1,Codex,17224,126,169,15352024,170060,13040719,trajectory,gpt-6.3-astra/round-1/code_driven_vocal_music_video.json,47.4252
+vocal_arrangement_and_music_video,gpt-6.3-astra,1,Codex,7333,132,151,16532272,184220,15010671,trajectory,gpt-6.3-astra/round-1/vocal_arrangement_and_music_video.json,69.861
+brand_ident_animation,gpt-6.3-astra,1,Codex,17892,70,74,5390667,49841,3107322,trajectory,gpt-6.3-astra/round-1/brand_ident_animation.json,39.81846251639127
+concert_four_stem_separation,gpt-6.3-astra,1,Codex,17304,55,69,3786162,21726,2523296,trajectory,gpt-6.3-astra/round-1/concert_four_stem_separation.json,11.18
+regional_folktale_localization,gpt-6.3-astra,1,Codex,17418,142,173,17298638,93355,12679111,trajectory,gpt-6.3-astra/round-1/regional_folktale_localization.json,45.64
+dialect_story_subtitling,gpt-6.3-astra,1,Codex,17477,207,346,29469395,154933,25566764,trajectory,gpt-6.3-astra/round-1/dialect_story_subtitling.json,66.19
+drum_performance_audio_repair,gpt-6.3-astra,1,Codex,16996,98,107,13930572,38427,11550283,trajectory,gpt-6.3-astra/round-1/drum_performance_audio_repair.json,76.0
+listening_and_score_study_guide,gpt-6.3-astra,1,Codex,14678,116,260,15103726,136252,12650824,trajectory,gpt-6.3-astra/round-1/listening_and_score_study_guide.json,75.0
+newsroom_footage_privacy_redaction,gpt-6.3-astra,1,Codex,15999,164,275,22643763,142732,20300686,trajectory,gpt-6.3-astra/round-1/newsroom_footage_privacy_redaction.json,34.1099
+selective_av_privacy_redaction,gpt-6.3-astra,1,Codex,17343,46,67,2923849,29583,1965802,trajectory,gpt-6.3-astra/round-1/selective_av_privacy_redaction.json,67.4815
+swedish_film_localization,gpt-6.3-astra,1,Codex,16012,174,377,24058944,145137,19778806,trajectory,gpt-6.3-astra/round-1/swedish_film_localization.json,63.196345194540044
+dual_mix_mandarin_dubbing,gpt-6.3-astra,1,Codex,14973,213,285,32006296,147493,26703781,trajectory,gpt-6.3-astra/round-1/dual_mix_mandarin_dubbing.json,76.000031202698
+guitar_masked_note_recovery,gpt-6.3-astra,1,Codex,17818,85,90,8036934,27841,5265526,trajectory,gpt-6.3-astra/round-1/guitar_masked_note_recovery.json,52.10275244849713
+concert_lead_vocal_extraction,gpt-6.3-astra,1,Codex,17442,67,74,6441910,23188,5142804,trajectory,gpt-6.3-astra/round-1/concert_lead_vocal_extraction.json,20.4
+visual_speech_dub_verification,gpt-6.3-astra,1,Codex,16886,73,78,5913507,43709,3776869,trajectory,gpt-6.3-astra/round-1/visual_speech_dub_verification.json,75.0
+mandarin_dub_lip_sync_review,gpt-6.3-astra,1,Codex,15186,117,141,14097502,79862,10600867,trajectory,gpt-6.3-astra/round-1/mandarin_dub_lip_sync_review.json,69.75
+film_scene_retrieval_and_captioning,gpt-6.3-astra,1,Codex,17280,100,134,12603515,39173,9547458,trajectory,gpt-6.3-astra/round-1/film_scene_retrieval_and_captioning.json,64.3544
+trapped_commentary_editing,gpt-6.3-astra,1,Codex,17022,102,112,13486927,45348,10790662,trajectory,gpt-6.3-astra/round-1/trapped_commentary_editing.json,52.2709
+scarlet_street_paired_shot_editing,gpt-6.3-astra,1,Codex,8208,165,249,21968648,130419,19679325,trajectory,gpt-6.3-astra/round-1/scarlet_street_paired_shot_editing.json,48.3656
+low_light_performance_restoration,gpt-6.3-astra,1,Codex,13301,175,196,20747974,107879,19479093,trajectory,gpt-6.3-astra/round-1/low_light_performance_restoration.json,82.13891990684444
+heavy_mech_animation_and_foley,gpt-6.3-astra,1,Codex,17570,201,250,25484053,123848,21284961,trajectory,gpt-6.3-astra/round-1/heavy_mech_animation_and_foley.json,68.52083878769582
+egocentric_meeting_subtitles,gpt-6.3-astra,1,Codex,16378,166,229,22557730,92114,18226802,trajectory,gpt-6.3-astra/round-1/egocentric_meeting_subtitles.json,76.18721947956304
+overlapping_meeting_subtitles,gpt-6.3-astra,1,Codex,16549,126,199,17763848,83147,15507098,trajectory,gpt-6.3-astra/round-1/overlapping_meeting_subtitles.json,77.57631178626772
+mid_lane_duel_analysis,gpt-6.3-astra,1,Codex,16190,194,335,24231460,105180,21753684,trajectory,gpt-6.3-astra/round-1/mid_lane_duel_analysis.json,49.75
+locked_picture_music_editing,gpt-6.3-astra,1,Codex,13750,123,140,16520539,96564,14828968,trajectory,gpt-6.3-astra/round-1/locked_picture_music_editing.json,44.555123936366996
+lazy_song_music_video_qc,gpt-6.3-astra,1,Codex,16419,239,353,28470423,90668,26135211,trajectory,gpt-6.3-astra/round-1/lazy_song_music_video_qc.json,57.75
+uptown_funk_music_video_qc,gpt-6.3-astra,1,Codex,16615,196,414,25911729,89253,23276327,trajectory,gpt-6.3-astra/round-1/uptown_funk_music_video_qc.json,45.88
+piano_score_study_site,gpt-6.3-astra,1,Codex,6071,139,188,18917710,122928,17457918,trajectory,gpt-6.3-astra/round-1/piano_score_study_site.json,76.5
+kitchen_utensil_sound_detection,gpt-6.3-astra,1,Codex,11749,38,65,2714380,19381,1683551,trajectory,gpt-6.3-astra/round-1/kitchen_utensil_sound_detection.json,4.0423
+object_sound_event_detection,gpt-6.3-astra,1,Codex,12795,207,311,28757349,160480,27275481,trajectory,gpt-6.3-astra/round-1/object_sound_event_detection.json,1.9272
+training_kitchen_acoustic_timeline,gpt-6.3-astra,1,Codex,17890,54,87,5181246,25778,1964029,trajectory,gpt-6.3-astra/round-1/training_kitchen_acoustic_timeline.json,38.4297
+offscreen_multicam_forensics,gpt-6.3-astra,1,Codex,16865,167,217,23940367,131458,19377953,trajectory,gpt-6.3-astra/round-1/offscreen_multicam_forensics.json,58.9938
+screencast_guided_web_editing,gpt-6.3-astra,1,Codex,5495,122,135,16002369,45862,15389829,trajectory,gpt-6.3-astra/round-1/screencast_guided_web_editing.json,77.56000000000002
+multichannel_acoustic_evidence,gpt-6.3-astra,1,Codex,17289,86,94,11942103,67281,9963912,trajectory,gpt-6.3-astra/round-1/multichannel_acoustic_evidence.json,51.69753086419753
+spatial_audio_forensics,gpt-6.3-astra,1,Codex,8677,168,202,23906802,132139,22702224,trajectory,gpt-6.3-astra/round-1/spatial_audio_forensics.json,88.88888888888889
+multiview_animation_and_foley,gpt-6.3-astra,1,Codex,17699,302,355,39451906,181890,37061409,trajectory,gpt-6.3-astra/round-1/multiview_animation_and_foley.json,59.951956321928996
+chordal_piano_animation,gpt-6.3-astra,1,Codex,17457,163,220,23664119,137703,21221970,trajectory,gpt-6.3-astra/round-1/chordal_piano_animation.json,20.375878534917053
+piano_transcription_and_fingering,gpt-6.3-astra,1,Codex,13932,182,233,24699069,133881,23256402,trajectory,gpt-6.3-astra/round-1/piano_transcription_and_fingering.json,56.29725897599452
+piano_performance_feedback,gpt-6.3-astra,1,Codex,1441,56,61,4313566,50836,3973867,trajectory,gpt-6.3-astra/round-1/piano_performance_feedback.json,94.75
+evacuation_previs_sync,gpt-6.3-astra,1,Codex,17617,164,282,22585874,120389,20315986,trajectory,gpt-6.3-astra/round-1/evacuation_previs_sync.json,70.39
+show_jumping_previs_sync,gpt-6.3-astra,1,Codex,16516,169,282,21840995,139434,18863931,trajectory,gpt-6.3-astra/round-1/show_jumping_previs_sync.json,71.4907
+forgive_reaper_mix_reconstruction,gpt-6.3-astra,1,Codex,13473,476,660,72935155,344704,69916822,trajectory,gpt-6.3-astra/round-1/forgive_reaper_mix_reconstruction.json,78.85762839900032
+shines_mix_and_score_matching,gpt-6.3-astra,1,Codex,16715,226,307,34549861,161553,32011295,trajectory,gpt-6.3-astra/round-1/shines_mix_and_score_matching.json,65.2615058387184
+chroma_key_and_dialogue_separation,gpt-6.3-astra,1,Codex,17017,99,167,11282421,74176,9417983,trajectory,gpt-6.3-astra/round-1/chroma_key_and_dialogue_separation.json,67.3645
+design_review_brief_editing,gpt-6.3-astra,1,Codex,16463,64,76,6458200,40596,5011892,trajectory,gpt-6.3-astra/round-1/design_review_brief_editing.json,28.3916
+meeting_brief_editing,gpt-6.3-astra,1,Codex,6848,115,184,15192966,112225,12716754,trajectory,gpt-6.3-astra/round-1/meeting_brief_editing.json,64.4421
+panoramic_soundscape_workbench,gpt-6.3-astra,1,Codex,17791,101,148,11253006,100321,9418102,trajectory,gpt-6.3-astra/round-1/panoramic_soundscape_workbench.json,70.02
+spatial_audio_annotation_player,gpt-6.3-astra,1,Codex,15858,74,112,10179428,74071,9943425,trajectory,gpt-6.3-astra/round-1/spatial_audio_annotation_player.json,67.95
+rubiks_cube_finger_animation,gpt-6.3-astra,1,Codex,13726,144,160,20609945,96494,18937139,trajectory,gpt-6.3-astra/round-1/rubiks_cube_finger_animation.json,60.91048144030611
+narrative_sdh_sound_captioning,gpt-6.3-astra,1,Codex,17561,196,287,28220480,92778,25041062,trajectory,gpt-6.3-astra/round-1/narrative_sdh_sound_captioning.json,28.5459
+bilingual_sdh_film_subtitling,gpt-6.3-astra,1,Codex,17535,249,254,30985802,135489,28705653,trajectory,gpt-6.3-astra/round-1/bilingual_sdh_film_subtitling.json,41.9607
+mechanical_animation_and_foley,gpt-6.3-astra,1,Codex,16885,64,72,5200106,29511,3625542,trajectory,gpt-6.3-astra/round-1/mechanical_animation_and_foley.json,35.83063833596667
+school_and_service_sign_dubbing,gpt-6.3-astra,1,Codex,16818,147,200,19742714,74916,18553322,trajectory,gpt-6.3-astra/round-1/school_and_service_sign_dubbing.json,65.0
+community_sign_language_dubbing,gpt-6.3-astra,1,Codex,17954,128,164,15851837,58538,13881433,trajectory,gpt-6.3-astra/round-1/community_sign_language_dubbing.json,35.21429
+crochet_pattern_guide,gpt-6.3-astra,1,Codex,17719,103,110,11105606,78366,8743077,trajectory,gpt-6.3-astra/round-1/crochet_pattern_guide.json,30.14
+doubles_badminton_match_audit,gpt-6.3-astra,1,Codex,17904,141,145,16751621,61127,11589032,trajectory,gpt-6.3-astra/round-1/doubles_badminton_match_audit.json,62.24189695000957
+badminton_rally_analysis,gpt-6.3-astra,1,Codex,17758,123,135,14972629,56105,11682649,trajectory,gpt-6.3-astra/round-1/badminton_rally_analysis.json,67.37197514155099
+nature_scene_foley,gpt-6.3-astra,1,Codex,14330,119,132,14391206,90034,13527229,trajectory,gpt-6.3-astra/round-1/nature_scene_foley.json,58.5292175768
+group_banter_reconstruction,gpt-6.3-astra,1,Codex,17450,105,110,11100034,63615,8661881,trajectory,gpt-6.3-astra/round-1/group_banter_reconstruction.json,47.5
+ensemble_dialogue_animation,gpt-6.3-astra,1,Codex,17871,133,208,15435821,97693,13193283,trajectory,gpt-6.3-astra/round-1/ensemble_dialogue_animation.json,76.5
+animation_audio_description,gpt-6.3-astra,1,Codex,11670,148,175,16794198,75938,16100243,trajectory,gpt-6.3-astra/round-1/animation_audio_description.json,74.16666666666667
+multichannel_speaker_isolation,gpt-6.3-astra,1,Codex,17291,46,83,3854912,32363,1543957,trajectory,gpt-6.3-astra/round-1/multichannel_speaker_isolation.json,36.2963
+target_speaker_extraction,gpt-6.3-astra,1,Codex,17275,248,314,31840143,152399,30022346,trajectory,gpt-6.3-astra/round-1/target_speaker_extraction.json,40.7077
+string_trio_part_remixing,gpt-6.3-astra,1,Codex,17439,80,84,8491974,43845,5926923,trajectory,gpt-6.3-astra/round-1/string_trio_part_remixing.json,53.71
+woodwind_trio_part_remixing,gpt-6.3-astra,1,Codex,17396,74,79,6976309,46189,3776537,trajectory,gpt-6.3-astra/round-1/woodwind_trio_part_remixing.json,37.27
+quintet_score_reconstruction,gpt-6.3-astra,1,Codex,16427,106,115,12533425,49175,10207776,trajectory,gpt-6.3-astra/round-1/quintet_score_reconstruction.json,55.737180118619044
+singing_voice_reconstruction,gpt-6.3-astra,1,Codex,9570,161,184,22814441,81277,22022961,trajectory,gpt-6.3-astra/round-1/singing_voice_reconstruction.json,24.978695073235684
+joneses_video_wall_tracing,gpt-6.3-astra,1,Codex,17428,116,119,13094260,50852,11969701,trajectory,gpt-6.3-astra/round-1/joneses_video_wall_tracing.json,49.47892280869304
+overlord_video_wall_tracing,gpt-6.3-astra,1,Codex,17258,201,225,27851287,95649,26956709,trajectory,gpt-6.3-astra/round-1/overlord_video_wall_tracing.json,71.22417173166544
+paracord_tutorial_illustration,gpt-6.3-astra,1,Codex,17244,106,241,14992813,89443,12130290,trajectory,gpt-6.3-astra/round-1/paracord_tutorial_illustration.json,55.4969
+valkaama_dialogue_assembly,gpt-6.3-astra,2,Codex,13090,107,164,14689993,57642,13023936,trajectory,gpt-6.3-astra/round-2/valkaama_dialogue_assembly.json,93.0987
+film_dialogue_reconstruction,gpt-6.3-astra,2,Codex,5192,154,196,19172391,74155,18563021,trajectory,gpt-6.3-astra/round-2/film_dialogue_reconstruction.json,65.6034
+adr_take_selection,gpt-6.3-astra,2,Codex,16662,146,203,19725006,79418,16092654,trajectory,gpt-6.3-astra/round-2/adr_take_selection.json,57.7855
+cart_assembly_manual,gpt-6.3-astra,2,Codex,16712,213,313,27920714,98473,24429255,trajectory,gpt-6.3-astra/round-2/cart_assembly_manual.json,63.45
+assembly_action_log,gpt-6.3-astra,2,Codex,6561,142,253,18072194,90941,17116542,trajectory,gpt-6.3-astra/round-2/assembly_action_log.json,48.4398
+animated_film_av_restoration,gpt-6.3-astra,2,Codex,14468,228,264,32047215,148679,30928872,trajectory,gpt-6.3-astra/round-2/animated_film_av_restoration.json,71.11861496737075
+race_scene_av_editing,gpt-6.3-astra,2,Codex,17828,172,223,25003086,167423,18700272,trajectory,gpt-6.3-astra/round-2/race_scene_av_editing.json,86.67
+character_rigging_and_animation,gpt-6.3-astra,2,Codex,17123,395,627,53856185,236001,51074227,trajectory,gpt-6.3-astra/round-2/character_rigging_and_animation.json,82.729
+bird_identification_field_guide,gpt-6.3-astra,2,Codex,13149,161,241,21448141,99582,20037459,trajectory,gpt-6.3-astra/round-2/bird_identification_field_guide.json,62.22222222222222
+bughouse_game_reconstruction,gpt-6.3-astra,2,Codex,10947,204,279,25523423,46700,24409816,trajectory,gpt-6.3-astra/round-2/bughouse_game_reconstruction.json,84.08045977011494
+waterhole_camera_trap_audit,gpt-6.3-astra,2,Codex,17853,155,407,15524432,54738,10997818,trajectory,gpt-6.3-astra/round-2/waterhole_camera_trap_audit.json,25.28846153846154
+camera_trap_event_audit,gpt-6.3-astra,2,Codex,12753,295,622,36701255,79996,35242912,trajectory,gpt-6.3-astra/round-2/camera_trap_event_audit.json,70.96153846153845
+cooking_error_review_video,gpt-6.3-astra,2,Codex,10869,217,295,26117146,91194,24461996,trajectory,gpt-6.3-astra/round-2/cooking_error_review_video.json,56.20290802345052
+card_trick_audio_description,gpt-6.3-astra,2,Codex,11136,327,363,41215138,168427,39623148,trajectory,gpt-6.3-astra/round-2/card_trick_audio_description.json,98.33333333333333
+string_quartet_performance_qc,gpt-6.3-astra,2,Codex,16124,212,236,27404539,111398,24753839,trajectory,gpt-6.3-astra/round-2/string_quartet_performance_qc.json,61.1376735820762
+mixed_ensemble_concert_qc,gpt-6.3-astra,2,Codex,11865,301,378,41997461,147453,40123584,trajectory,gpt-6.3-astra/round-2/mixed_ensemble_concert_qc.json,94.06257326889893
+action_scene_foley,gpt-6.3-astra,2,Codex,7245,241,376,32149067,180117,30790947,trajectory,gpt-6.3-astra/round-2/action_scene_foley.json,61.7880349167
+esports_team_replay_dashboard,gpt-6.3-astra,2,Codex,17098,423,504,57408572,128226,52671792,trajectory,gpt-6.3-astra/round-2/esports_team_replay_dashboard.json,59.041666666666664
+code_driven_vocal_music_video,gpt-6.3-astra,2,Codex,12570,92,151,8907801,147189,7084609,trajectory,gpt-6.3-astra/round-2/code_driven_vocal_music_video.json,52.2357
+vocal_arrangement_and_music_video,gpt-6.3-astra,2,Codex,3816,107,126,11345216,137353,10626815,trajectory,gpt-6.3-astra/round-2/vocal_arrangement_and_music_video.json,66.6628
+brand_ident_animation,gpt-6.3-astra,2,Codex,15562,95,105,11096164,92531,8601085,trajectory,gpt-6.3-astra/round-2/brand_ident_animation.json,45.27034633983993
+concert_four_stem_separation,gpt-6.3-astra,2,Codex,15852,110,118,14939243,55159,12086325,trajectory,gpt-6.3-astra/round-2/concert_four_stem_separation.json,5.8
+regional_folktale_localization,gpt-6.3-astra,2,Codex,7995,138,215,16819800,129490,15068517,trajectory,gpt-6.3-astra/round-2/regional_folktale_localization.json,53.54
+dialect_story_subtitling,gpt-6.3-astra,2,Codex,9207,233,364,31289521,172385,28403190,trajectory,gpt-6.3-astra/round-2/dialect_story_subtitling.json,69.38
+drum_performance_audio_repair,gpt-6.3-astra,2,Codex,17508,109,115,12708141,46646,10521837,trajectory,gpt-6.3-astra/round-2/drum_performance_audio_repair.json,53.0
+listening_and_score_study_guide,gpt-6.3-astra,2,Codex,3662,137,298,18506058,150536,17402285,trajectory,gpt-6.3-astra/round-2/listening_and_score_study_guide.json,70
+newsroom_footage_privacy_redaction,gpt-6.3-astra,2,Codex,16842,183,308,25419908,148117,22068473,trajectory,gpt-6.3-astra/round-2/newsroom_footage_privacy_redaction.json,37.1401
+selective_av_privacy_redaction,gpt-6.3-astra,2,Codex,14448,277,489,37337784,219060,34893701,trajectory,gpt-6.3-astra/round-2/selective_av_privacy_redaction.json,79.4576
+swedish_film_localization,gpt-6.3-astra,2,Codex,12404,124,125,18066241,108389,13866295,trajectory,gpt-6.3-astra/round-2/swedish_film_localization.json,64.5758598390942
+dual_mix_mandarin_dubbing,gpt-6.3-astra,2,Codex,15635,174,229,21833700,102144,17501564,trajectory,gpt-6.3-astra/round-2/dual_mix_mandarin_dubbing.json,80.64682045677566
+guitar_masked_note_recovery,gpt-6.3-astra,2,Codex,17538,180,184,23712319,83240,19687022,trajectory,gpt-6.3-astra/round-2/guitar_masked_note_recovery.json,93.75
+concert_lead_vocal_extraction,gpt-6.3-astra,2,Codex,17079,72,91,8718248,33962,6406665,trajectory,gpt-6.3-astra/round-2/concert_lead_vocal_extraction.json,20.58
+visual_speech_dub_verification,gpt-6.3-astra,2,Codex,16348,132,137,16006325,87301,11752387,trajectory,gpt-6.3-astra/round-2/visual_speech_dub_verification.json,87.5
+mandarin_dub_lip_sync_review,gpt-6.3-astra,2,Codex,5272,148,174,16579148,107168,15589225,trajectory,gpt-6.3-astra/round-2/mandarin_dub_lip_sync_review.json,62.25
+film_scene_retrieval_and_captioning,gpt-6.3-astra,2,Codex,9884,255,460,34645819,117133,32655812,trajectory,gpt-6.3-astra/round-2/film_scene_retrieval_and_captioning.json,71.5579
+trapped_commentary_editing,gpt-6.3-astra,2,Codex,6080,191,349,25957995,137205,24174965,trajectory,gpt-6.3-astra/round-2/trapped_commentary_editing.json,52.756
+scarlet_street_paired_shot_editing,gpt-6.3-astra,2,Codex,5338,203,327,28115456,128487,26884317,trajectory,gpt-6.3-astra/round-2/scarlet_street_paired_shot_editing.json,55.1036
+low_light_performance_restoration,gpt-6.3-astra,2,Codex,13520,223,286,29605186,127481,26843640,trajectory,gpt-6.3-astra/round-2/low_light_performance_restoration.json,82.06800142232414
+heavy_mech_animation_and_foley,gpt-6.3-astra,2,Codex,12855,178,258,22647826,135132,19566276,trajectory,gpt-6.3-astra/round-2/heavy_mech_animation_and_foley.json,67.84023011768356
+egocentric_meeting_subtitles,gpt-6.3-astra,2,Codex,13928,191,210,24417813,89015,21511328,trajectory,gpt-6.3-astra/round-2/egocentric_meeting_subtitles.json,73.8742515437602
+overlapping_meeting_subtitles,gpt-6.3-astra,2,Codex,13341,160,272,22541039,139759,19093018,trajectory,gpt-6.3-astra/round-2/overlapping_meeting_subtitles.json,80.71193573362993
+mid_lane_duel_analysis,gpt-6.3-astra,2,Codex,17165,205,240,29723263,90979,28156730,trajectory,gpt-6.3-astra/round-2/mid_lane_duel_analysis.json,49.75
+locked_picture_music_editing,gpt-6.3-astra,2,Codex,12973,118,129,15867003,66019,13332309,trajectory,gpt-6.3-astra/round-2/locked_picture_music_editing.json,43.53866074731779
+lazy_song_music_video_qc,gpt-6.3-astra,2,Codex,13888,220,486,27617415,100851,24040701,trajectory,gpt-6.3-astra/round-2/lazy_song_music_video_qc.json,62.12
+uptown_funk_music_video_qc,gpt-6.3-astra,2,Codex,16803,274,547,38359870,95218,36113946,trajectory,gpt-6.3-astra/round-2/uptown_funk_music_video_qc.json,45.88
+piano_score_study_site,gpt-6.3-astra,2,Codex,4825,171,288,23013118,143252,21210917,trajectory,gpt-6.3-astra/round-2/piano_score_study_site.json,76
+kitchen_utensil_sound_detection,gpt-6.3-astra,2,Codex,17442,85,93,8914535,44666,4729070,trajectory,gpt-6.3-astra/round-2/kitchen_utensil_sound_detection.json,6.2841
+object_sound_event_detection,gpt-6.3-astra,2,Codex,8656,154,251,21210154,137973,19776663,trajectory,gpt-6.3-astra/round-2/object_sound_event_detection.json,5.0112
+training_kitchen_acoustic_timeline,gpt-6.3-astra,2,Codex,16327,102,106,11487180,29036,8804841,trajectory,gpt-6.3-astra/round-2/training_kitchen_acoustic_timeline.json,50.2623
+offscreen_multicam_forensics,gpt-6.3-astra,2,Codex,17261,146,238,20958410,127489,14784522,trajectory,gpt-6.3-astra/round-2/offscreen_multicam_forensics.json,65.0358
+screencast_guided_web_editing,gpt-6.3-astra,2,Codex,6174,84,193,9093236,74256,7051981,trajectory,gpt-6.3-astra/round-2/screencast_guided_web_editing.json,77.56000000000002
+multichannel_acoustic_evidence,gpt-6.3-astra,2,Codex,17009,82,88,10634494,52184,5604386,trajectory,gpt-6.3-astra/round-2/multichannel_acoustic_evidence.json,45.833333333333336
+spatial_audio_forensics,gpt-6.3-astra,2,Codex,11860,164,196,22489529,148024,20080239,trajectory,gpt-6.3-astra/round-2/spatial_audio_forensics.json,82.17592592592594
+multiview_animation_and_foley,gpt-6.3-astra,2,Codex,16320,480,598,67256317,264281,65419377,trajectory,gpt-6.3-astra/round-2/multiview_animation_and_foley.json,62.81239036786953
+chordal_piano_animation,gpt-6.3-astra,2,Codex,9155,234,314,33872450,146186,32044781,trajectory,gpt-6.3-astra/round-2/chordal_piano_animation.json,22.0873928636044
+piano_transcription_and_fingering,gpt-6.3-astra,2,Codex,12810,184,250,26117669,132783,23646141,trajectory,gpt-6.3-astra/round-2/piano_transcription_and_fingering.json,52.417688252011885
+piano_performance_feedback,gpt-6.3-astra,2,Codex,2131,64,75,7875053,63951,7110516,trajectory,gpt-6.3-astra/round-2/piano_performance_feedback.json,79.75
+evacuation_previs_sync,gpt-6.3-astra,2,Codex,14483,287,521,36225763,214372,33981434,trajectory,gpt-6.3-astra/round-2/evacuation_previs_sync.json,73.7247
+show_jumping_previs_sync,gpt-6.3-astra,2,Codex,16842,264,402,37438612,179926,34002753,trajectory,gpt-6.3-astra/round-2/show_jumping_previs_sync.json,68.6107
+forgive_reaper_mix_reconstruction,gpt-6.3-astra,2,Codex,7621,333,415,50549382,215223,48569112,trajectory,gpt-6.3-astra/round-2/forgive_reaper_mix_reconstruction.json,81.59552067055965
+shines_mix_and_score_matching,gpt-6.3-astra,2,Codex,10213,466,595,72973357,303938,69752403,trajectory,gpt-6.3-astra/round-2/shines_mix_and_score_matching.json,68.98398914230641
+chroma_key_and_dialogue_separation,gpt-6.3-astra,2,Codex,12964,225,362,30330724,165132,28855191,trajectory,gpt-6.3-astra/round-2/chroma_key_and_dialogue_separation.json,71.986
+design_review_brief_editing,gpt-6.3-astra,2,Codex,6565,132,167,15328419,85962,13784300,trajectory,gpt-6.3-astra/round-2/design_review_brief_editing.json,30.532
+meeting_brief_editing,gpt-6.3-astra,2,Codex,11650,116,148,14863830,105104,10838111,trajectory,gpt-6.3-astra/round-2/meeting_brief_editing.json,66.0814
+panoramic_soundscape_workbench,gpt-6.3-astra,2,Codex,17645,99,130,12722942,81478,8998925,trajectory,gpt-6.3-astra/round-2/panoramic_soundscape_workbench.json,74.86
+spatial_audio_annotation_player,gpt-6.3-astra,2,Codex,15118,172,205,23409806,146686,21404507,trajectory,gpt-6.3-astra/round-2/spatial_audio_annotation_player.json,75.91
+rubiks_cube_finger_animation,gpt-6.3-astra,2,Codex,7713,231,298,31913586,136543,30667534,trajectory,gpt-6.3-astra/round-2/rubiks_cube_finger_animation.json,74.92441638230402
+narrative_sdh_sound_captioning,gpt-6.3-astra,2,Codex,17645,174,200,20299042,61400,16370615,trajectory,gpt-6.3-astra/round-2/narrative_sdh_sound_captioning.json,31.5723
+bilingual_sdh_film_subtitling,gpt-6.3-astra,2,Codex,17527,139,198,18540656,53954,15789472,trajectory,gpt-6.3-astra/round-2/bilingual_sdh_film_subtitling.json,47.2626
+mechanical_animation_and_foley,gpt-6.3-astra,2,Codex,17566,151,174,18228627,74442,12815739,trajectory,gpt-6.3-astra/round-2/mechanical_animation_and_foley.json,11.166666666666666
+school_and_service_sign_dubbing,gpt-6.3-astra,2,Codex,9945,222,245,26859440,100936,25921360,trajectory,gpt-6.3-astra/round-2/school_and_service_sign_dubbing.json,58.33333
+community_sign_language_dubbing,gpt-6.3-astra,2,Codex,15991,215,234,24612867,113024,22727765,trajectory,gpt-6.3-astra/round-2/community_sign_language_dubbing.json,29.47619
+crochet_pattern_guide,gpt-6.3-astra,2,Codex,17300,115,194,15616832,108716,10380013,trajectory,gpt-6.3-astra/round-2/crochet_pattern_guide.json,27.673
+doubles_badminton_match_audit,gpt-6.3-astra,2,Codex,17773,163,171,18573720,64717,13997759,trajectory,gpt-6.3-astra/round-2/doubles_badminton_match_audit.json,67.937771404179
+badminton_rally_analysis,gpt-6.3-astra,2,Codex,17958,149,253,18873350,75688,16854047,trajectory,gpt-6.3-astra/round-2/badminton_rally_analysis.json,66.25698494202868
+nature_scene_foley,gpt-6.3-astra,2,Codex,8196,260,335,34903630,154935,33762881,trajectory,gpt-6.3-astra/round-2/nature_scene_foley.json,53.3055887192
+group_banter_reconstruction,gpt-6.3-astra,2,Codex,16083,443,480,62406608,202009,59165254,trajectory,gpt-6.3-astra/round-2/group_banter_reconstruction.json,71.4537037037037
+ensemble_dialogue_animation,gpt-6.3-astra,2,Codex,17074,367,531,55174091,223203,53072641,trajectory,gpt-6.3-astra/round-2/ensemble_dialogue_animation.json,78.0
+animation_audio_description,gpt-6.3-astra,2,Codex,6403,159,214,19469860,98892,18812245,trajectory,gpt-6.3-astra/round-2/animation_audio_description.json,75.0
+multichannel_speaker_isolation,gpt-6.3-astra,2,Codex,16052,204,271,26401804,128726,23606368,trajectory,gpt-6.3-astra/round-2/multichannel_speaker_isolation.json,36.2963
+target_speaker_extraction,gpt-6.3-astra,2,Codex,10316,278,374,38786996,180020,37551988,trajectory,gpt-6.3-astra/round-2/target_speaker_extraction.json,28.9511
+string_trio_part_remixing,gpt-6.3-astra,2,Codex,17852,98,109,13759539,64690,9697787,trajectory,gpt-6.3-astra/round-2/string_trio_part_remixing.json,63.91
+woodwind_trio_part_remixing,gpt-6.3-astra,2,Codex,17053,111,122,14459886,65294,11538949,trajectory,gpt-6.3-astra/round-2/woodwind_trio_part_remixing.json,41.49
+quintet_score_reconstruction,gpt-6.3-astra,2,Codex,17735,177,188,21179697,99965,17058729,trajectory,gpt-6.3-astra/round-2/quintet_score_reconstruction.json,79.75471098080163
+singing_voice_reconstruction,gpt-6.3-astra,2,Codex,12186,147,247,17515167,98315,16107036,trajectory,gpt-6.3-astra/round-2/singing_voice_reconstruction.json,35.31202840656902
+joneses_video_wall_tracing,gpt-6.3-astra,2,Codex,17098,284,369,40925113,151669,38898845,trajectory,gpt-6.3-astra/round-2/joneses_video_wall_tracing.json,84.26560852379417
+overlord_video_wall_tracing,gpt-6.3-astra,2,Codex,17606,576,626,81846436,298064,78268708,trajectory,gpt-6.3-astra/round-2/overlord_video_wall_tracing.json,82.96957917597393
+paracord_tutorial_illustration,gpt-6.3-astra,2,Codex,14636,116,158,13543030,69262,9447937,trajectory,gpt-6.3-astra/round-2/paracord_tutorial_illustration.json,55.6231
+valkaama_dialogue_assembly,gpt-6.3-astra,3,Codex,11909,103,155,13941075,58913,10834220,trajectory,gpt-6.3-astra/round-3/valkaama_dialogue_assembly.json,97.249
+film_dialogue_reconstruction,gpt-6.3-astra,3,Codex,10520,165,202,20251331,74562,18971371,trajectory,gpt-6.3-astra/round-3/film_dialogue_reconstruction.json,70.0088
+adr_take_selection,gpt-6.3-astra,3,Codex,16749,202,227,30641800,83795,28123828,trajectory,gpt-6.3-astra/round-3/adr_take_selection.json,67.5594
+cart_assembly_manual,gpt-6.3-astra,3,Codex,16873,174,298,23086912,76505,21339315,trajectory,gpt-6.3-astra/round-3/cart_assembly_manual.json,66.8
+assembly_action_log,gpt-6.3-astra,3,Codex,13085,214,255,25690187,83364,24402217,trajectory,gpt-6.3-astra/round-3/assembly_action_log.json,48.5926
+animated_film_av_restoration,gpt-6.3-astra,3,Codex,14815,247,271,32785812,160092,31822435,trajectory,gpt-6.3-astra/round-3/animated_film_av_restoration.json,72.41218956796911
+race_scene_av_editing,gpt-6.3-astra,3,Codex,16971,172,229,22898063,182999,18432943,trajectory,gpt-6.3-astra/round-3/race_scene_av_editing.json,99.59
+character_rigging_and_animation,gpt-6.3-astra,3,Codex,17899,392,666,56557215,289913,53682137,trajectory,gpt-6.3-astra/round-3/character_rigging_and_animation.json,71.49
+bird_identification_field_guide,gpt-6.3-astra,3,Codex,10787,169,246,22655887,113975,21858132,trajectory,gpt-6.3-astra/round-3/bird_identification_field_guide.json,77.77777777777779
+bughouse_game_reconstruction,gpt-6.3-astra,3,Codex,15682,244,252,28131694,50376,26967343,trajectory,gpt-6.3-astra/round-3/bughouse_game_reconstruction.json,84.08045977011494
+waterhole_camera_trap_audit,gpt-6.3-astra,3,Codex,17951,184,282,19463534,58701,14338255,trajectory,gpt-6.3-astra/round-3/waterhole_camera_trap_audit.json,22.596153846153847
+camera_trap_event_audit,gpt-6.3-astra,3,Codex,15850,258,524,31720907,72335,30278723,trajectory,gpt-6.3-astra/round-3/camera_trap_event_audit.json,60.76923076923076
+cooking_error_review_video,gpt-6.3-astra,3,Codex,15109,183,224,22847131,70310,20869220,trajectory,gpt-6.3-astra/round-3/cooking_error_review_video.json,56.5310067170681
+card_trick_audio_description,gpt-6.3-astra,3,Codex,13556,273,392,35952616,168074,33660587,trajectory,gpt-6.3-astra/round-3/card_trick_audio_description.json,91.66666666666666
+string_quartet_performance_qc,gpt-6.3-astra,3,Codex,16173,133,172,15019650,68830,13948986,trajectory,gpt-6.3-astra/round-3/string_quartet_performance_qc.json,77.90104860331321
+mixed_ensemble_concert_qc,gpt-6.3-astra,3,Codex,17939,95,100,10254844,33209,5953753,trajectory,gpt-6.3-astra/round-3/mixed_ensemble_concert_qc.json,27.552596311463446
+action_scene_foley,gpt-6.3-astra,3,Codex,10333,240,333,30721169,171631,29266325,trajectory,gpt-6.3-astra/round-3/action_scene_foley.json,55.7896475788
+esports_team_replay_dashboard,gpt-6.3-astra,3,Codex,16807,155,208,18014919,69359,13908247,trajectory,gpt-6.3-astra/round-3/esports_team_replay_dashboard.json,53.333333333333336
+code_driven_vocal_music_video,gpt-6.3-astra,3,Codex,13975,136,158,17484025,142435,12734171,trajectory,gpt-6.3-astra/round-3/code_driven_vocal_music_video.json,52.5105
+vocal_arrangement_and_music_video,gpt-6.3-astra,3,Codex,6263,116,132,16009567,147536,13989229,trajectory,gpt-6.3-astra/round-3/vocal_arrangement_and_music_video.json,64.7098
+brand_ident_animation,gpt-6.3-astra,3,Codex,15915,165,212,21231066,162767,18057108,trajectory,gpt-6.3-astra/round-3/brand_ident_animation.json,48.166612670931045
+concert_four_stem_separation,gpt-6.3-astra,3,Codex,16654,84,95,7025723,32468,4289792,trajectory,gpt-6.3-astra/round-3/concert_four_stem_separation.json,9.25
+regional_folktale_localization,gpt-6.3-astra,3,Codex,7475,189,301,25542893,165581,22909501,trajectory,gpt-6.3-astra/round-3/regional_folktale_localization.json,49.87
+dialect_story_subtitling,gpt-6.3-astra,3,Codex,17477,175,299,23098370,139160,20515602,trajectory,gpt-6.3-astra/round-3/dialect_story_subtitling.json,57.33
+drum_performance_audio_repair,gpt-6.3-astra,3,Codex,17320,74,75,6282601,28773,4284908,trajectory,gpt-6.3-astra/round-3/drum_performance_audio_repair.json,64.8
+listening_and_score_study_guide,gpt-6.3-astra,3,Codex,8516,132,335,18434892,213238,10909722,trajectory,gpt-6.3-astra/round-3/listening_and_score_study_guide.json,75.0
+newsroom_footage_privacy_redaction,gpt-6.3-astra,3,Codex,13800,400,497,60369053,297619,58099428,trajectory,gpt-6.3-astra/round-3/newsroom_footage_privacy_redaction.json,36.4563
+selective_av_privacy_redaction,gpt-6.3-astra,3,Codex,15499,295,354,42304259,179788,39378221,trajectory,gpt-6.3-astra/round-3/selective_av_privacy_redaction.json,83.721
+swedish_film_localization,gpt-6.3-astra,3,Codex,13050,335,459,51197593,220499,46544909,trajectory,gpt-6.3-astra/round-3/swedish_film_localization.json,59.53374082757418
+dual_mix_mandarin_dubbing,gpt-6.3-astra,3,Codex,10498,208,335,27576391,150196,24074266,trajectory,gpt-6.3-astra/round-3/dual_mix_mandarin_dubbing.json,80.88250323378603
+guitar_masked_note_recovery,gpt-6.3-astra,3,Codex,17188,214,215,25592285,98868,21574885,trajectory,gpt-6.3-astra/round-3/guitar_masked_note_recovery.json,93.75
+concert_lead_vocal_extraction,gpt-6.3-astra,3,Codex,15894,91,111,11793070,53951,7741967,trajectory,gpt-6.3-astra/round-3/concert_lead_vocal_extraction.json,21.59
+visual_speech_dub_verification,gpt-6.3-astra,3,Codex,17037,71,80,5664518,43431,2735328,trajectory,gpt-6.3-astra/round-3/visual_speech_dub_verification.json,75.0
+mandarin_dub_lip_sync_review,gpt-6.3-astra,3,Codex,17727,124,163,14473830,100146,12721553,trajectory,gpt-6.3-astra/round-3/mandarin_dub_lip_sync_review.json,65.0
+film_scene_retrieval_and_captioning,gpt-6.3-astra,3,Codex,16458,215,310,24882561,88525,21072804,trajectory,gpt-6.3-astra/round-3/film_scene_retrieval_and_captioning.json,61.2277
+trapped_commentary_editing,gpt-6.3-astra,3,Codex,6976,144,292,19999150,129358,18275396,trajectory,gpt-6.3-astra/round-3/trapped_commentary_editing.json,55.3562
+scarlet_street_paired_shot_editing,gpt-6.3-astra,3,Codex,10586,193,393,26916976,150537,21542805,trajectory,gpt-6.3-astra/round-3/scarlet_street_paired_shot_editing.json,53.874
+low_light_performance_restoration,gpt-6.3-astra,3,Codex,16296,178,200,22606616,111479,21652122,trajectory,gpt-6.3-astra/round-3/low_light_performance_restoration.json,87.45785799302698
+heavy_mech_animation_and_foley,gpt-6.3-astra,3,Codex,17340,108,111,12464768,61746,8493794,trajectory,gpt-6.3-astra/round-3/heavy_mech_animation_and_foley.json,67.84301655006986
+egocentric_meeting_subtitles,gpt-6.3-astra,3,Codex,15903,247,417,33275052,153526,30346232,trajectory,gpt-6.3-astra/round-3/egocentric_meeting_subtitles.json,75.36610756759043
+overlapping_meeting_subtitles,gpt-6.3-astra,3,Codex,5453,189,280,23590336,129599,22509754,trajectory,gpt-6.3-astra/round-3/overlapping_meeting_subtitles.json,82.58132651619682
+mid_lane_duel_analysis,gpt-6.3-astra,3,Codex,16474,128,202,13288263,68912,9081730,trajectory,gpt-6.3-astra/round-3/mid_lane_duel_analysis.json,52.875
+locked_picture_music_editing,gpt-6.3-astra,3,Codex,12022,129,146,14097844,68018,10064681,trajectory,gpt-6.3-astra/round-3/locked_picture_music_editing.json,46.46041435442101
+lazy_song_music_video_qc,gpt-6.3-astra,3,Codex,16386,162,244,21133732,78187,19262686,trajectory,gpt-6.3-astra/round-3/lazy_song_music_video_qc.json,62.12
+uptown_funk_music_video_qc,gpt-6.3-astra,3,Codex,17723,136,241,17594585,46662,13442390,trajectory,gpt-6.3-astra/round-3/uptown_funk_music_video_qc.json,36.35
+piano_score_study_site,gpt-6.3-astra,3,Codex,5398,126,312,17914304,150032,15443022,trajectory,gpt-6.3-astra/round-3/piano_score_study_site.json,76
+kitchen_utensil_sound_detection,gpt-6.3-astra,3,Codex,14299,76,111,9411424,58585,7131994,trajectory,gpt-6.3-astra/round-3/kitchen_utensil_sound_detection.json,8.6239
+object_sound_event_detection,gpt-6.3-astra,3,Codex,15429,120,134,15168089,74848,14508871,trajectory,gpt-6.3-astra/round-3/object_sound_event_detection.json,1.5816
+training_kitchen_acoustic_timeline,gpt-6.3-astra,3,Codex,17788,103,112,10935745,45557,7654604,trajectory,gpt-6.3-astra/round-3/training_kitchen_acoustic_timeline.json,44.0512
+offscreen_multicam_forensics,gpt-6.3-astra,3,Codex,13021,181,317,24068691,165011,21947923,trajectory,gpt-6.3-astra/round-3/offscreen_multicam_forensics.json,59.8311
+screencast_guided_web_editing,gpt-6.3-astra,3,Codex,8505,72,161,8291759,45319,6881543,trajectory,gpt-6.3-astra/round-3/screencast_guided_web_editing.json,77.56000000000002
+multichannel_acoustic_evidence,gpt-6.3-astra,3,Codex,16338,134,162,16834322,116433,10101391,trajectory,gpt-6.3-astra/round-3/multichannel_acoustic_evidence.json,50.15432098765432
+spatial_audio_forensics,gpt-6.3-astra,3,Codex,4842,168,182,22121117,131254,20964899,trajectory,gpt-6.3-astra/round-3/spatial_audio_forensics.json,67.46913580246913
+multiview_animation_and_foley,gpt-6.3-astra,3,Codex,17619,352,493,48137976,251856,43878990,trajectory,gpt-6.3-astra/round-3/multiview_animation_and_foley.json,69.41830338083327
+chordal_piano_animation,gpt-6.3-astra,3,Codex,8768,262,364,34999181,182067,33419817,trajectory,gpt-6.3-astra/round-3/chordal_piano_animation.json,20.86570713454931
+piano_transcription_and_fingering,gpt-6.3-astra,3,Codex,11408,241,388,34342873,202073,32166792,trajectory,gpt-6.3-astra/round-3/piano_transcription_and_fingering.json,42.88730238023868
+piano_performance_feedback,gpt-6.3-astra,3,Codex,3225,82,87,10150110,93913,8683009,trajectory,gpt-6.3-astra/round-3/piano_performance_feedback.json,92.0
+evacuation_previs_sync,gpt-6.3-astra,3,Codex,15818,394,610,52870262,228960,49720084,trajectory,gpt-6.3-astra/round-3/evacuation_previs_sync.json,76.5784
+show_jumping_previs_sync,gpt-6.3-astra,3,Codex,13944,345,790,50444212,289782,47894835,trajectory,gpt-6.3-astra/round-3/show_jumping_previs_sync.json,73.7367
+forgive_reaper_mix_reconstruction,gpt-6.3-astra,3,Codex,11034,480,550,71659342,330029,67544120,trajectory,gpt-6.3-astra/round-3/forgive_reaper_mix_reconstruction.json,80.46626280420107
+shines_mix_and_score_matching,gpt-6.3-astra,3,Codex,9811,233,290,35137406,145837,33854532,trajectory,gpt-6.3-astra/round-3/shines_mix_and_score_matching.json,65.69264074413462
+chroma_key_and_dialogue_separation,gpt-6.3-astra,3,Codex,15858,136,228,17301952,97176,16454721,trajectory,gpt-6.3-astra/round-3/chroma_key_and_dialogue_separation.json,69.0902
+design_review_brief_editing,gpt-6.3-astra,3,Codex,15780,92,99,11852694,65709,5992322,trajectory,gpt-6.3-astra/round-3/design_review_brief_editing.json,28.6803
+meeting_brief_editing,gpt-6.3-astra,3,Codex,8728,143,186,17257882,120452,13722132,trajectory,gpt-6.3-astra/round-3/meeting_brief_editing.json,65.0
+panoramic_soundscape_workbench,gpt-6.3-astra,3,Codex,17993,59,62,4937924,39672,2205302,trajectory,gpt-6.3-astra/round-3/panoramic_soundscape_workbench.json,63.54
+spatial_audio_annotation_player,gpt-6.3-astra,3,Codex,15778,175,239,24858177,148533,21328169,trajectory,gpt-6.3-astra/round-3/spatial_audio_annotation_player.json,67.39
+rubiks_cube_finger_animation,gpt-6.3-astra,3,Codex,7097,215,324,27773491,138376,26928781,trajectory,gpt-6.3-astra/round-3/rubiks_cube_finger_animation.json,64.05995564217417
+narrative_sdh_sound_captioning,gpt-6.3-astra,3,Codex,17825,176,326,20578210,91816,17343309,trajectory,gpt-6.3-astra/round-3/narrative_sdh_sound_captioning.json,34.9393
+bilingual_sdh_film_subtitling,gpt-6.3-astra,3,Codex,17383,113,131,14788171,48912,9663229,trajectory,gpt-6.3-astra/round-3/bilingual_sdh_film_subtitling.json,46.2366
+mechanical_animation_and_foley,gpt-6.3-astra,3,Codex,17760,54,62,3950989,10787,1228750,trajectory,gpt-6.3-astra/round-3/mechanical_animation_and_foley.json,41.607702208166664
+school_and_service_sign_dubbing,gpt-6.3-astra,3,Codex,13537,160,229,21606398,79665,20172177,trajectory,gpt-6.3-astra/round-3/school_and_service_sign_dubbing.json,66.66667
+community_sign_language_dubbing,gpt-6.3-astra,3,Codex,13826,162,286,23034022,102624,22091040,trajectory,gpt-6.3-astra/round-3/community_sign_language_dubbing.json,34.80952
+crochet_pattern_guide,gpt-6.3-astra,3,Codex,13904,278,464,39933876,233496,33307325,trajectory,gpt-6.3-astra/round-3/crochet_pattern_guide.json,28.6761
+doubles_badminton_match_audit,gpt-6.3-astra,3,Codex,17950,154,260,15723024,60665,12232645,trajectory,gpt-6.3-astra/round-3/doubles_badminton_match_audit.json,70.53190162049965
+badminton_rally_analysis,gpt-6.3-astra,3,Codex,17626,253,383,33945728,118624,29337019,trajectory,gpt-6.3-astra/round-3/badminton_rally_analysis.json,80.54456059573266
+nature_scene_foley,gpt-6.3-astra,3,Codex,11718,173,204,18312437,112390,17363308,trajectory,gpt-6.3-astra/round-3/nature_scene_foley.json,62.1173093334
+group_banter_reconstruction,gpt-6.3-astra,3,Codex,15181,180,289,25746010,126154,24226213,trajectory,gpt-6.3-astra/round-3/group_banter_reconstruction.json,69.0
+ensemble_dialogue_animation,gpt-6.3-astra,3,Codex,17710,235,351,30368341,163141,29168132,trajectory,gpt-6.3-astra/round-3/ensemble_dialogue_animation.json,73.4407114624506
+animation_audio_description,gpt-6.3-astra,3,Codex,13317,177,210,21234501,106237,20281399,trajectory,gpt-6.3-astra/round-3/animation_audio_description.json,92.5
+multichannel_speaker_isolation,gpt-6.3-astra,3,Codex,11365,305,425,44968641,178527,41555727,trajectory,gpt-6.3-astra/round-3/multichannel_speaker_isolation.json,35.9259
+target_speaker_extraction,gpt-6.3-astra,3,Codex,12458,241,414,33696007,168838,32407354,trajectory,gpt-6.3-astra/round-3/target_speaker_extraction.json,32.7077
+string_trio_part_remixing,gpt-6.3-astra,3,Codex,17334,120,128,15285911,69552,11589644,trajectory,gpt-6.3-astra/round-3/string_trio_part_remixing.json,65.16
+woodwind_trio_part_remixing,gpt-6.3-astra,3,Codex,16127,172,183,21346541,100912,16505125,trajectory,gpt-6.3-astra/round-3/woodwind_trio_part_remixing.json,55.36
+quintet_score_reconstruction,gpt-6.3-astra,3,Codex,17704,133,144,16517937,60120,11925499,trajectory,gpt-6.3-astra/round-3/quintet_score_reconstruction.json,66.9134110979824
+singing_voice_reconstruction,gpt-6.3-astra,3,Codex,9409,177,275,23110387,117217,22183216,trajectory,gpt-6.3-astra/round-3/singing_voice_reconstruction.json,51.978695073235684
+joneses_video_wall_tracing,gpt-6.3-astra,3,Codex,17947,371,434,54540614,183342,50549496,trajectory,gpt-6.3-astra/round-3/joneses_video_wall_tracing.json,82.5525675958241
+overlord_video_wall_tracing,gpt-6.3-astra,3,Codex,17350,334,399,47480681,154649,44710038,trajectory,gpt-6.3-astra/round-3/overlord_video_wall_tracing.json,92.65803527956803
+paracord_tutorial_illustration,gpt-6.3-astra,3,Codex,13417,205,284,26695493,128154,23098286,trajectory,gpt-6.3-astra/round-3/paracord_tutorial_illustration.json,41.9303
+valkaama_dialogue_assembly,claude-opus-5-6,1,Claude Code,8442,238,388,23910384,605377,22429361,trajectory,claude-opus-5-6/round-1/valkaama_dialogue_assembly.json,95.0169
+film_dialogue_reconstruction,claude-opus-5-6,1,Claude Code,7092,214,371,22263499,467384,20913525,trajectory,claude-opus-5-6/round-1/film_dialogue_reconstruction.json,62.7543
+adr_take_selection,claude-opus-5-6,1,Claude Code,11487,334,617,34026151,688420,30818885,trajectory,claude-opus-5-6/round-1/adr_take_selection.json,72.4286
+cart_assembly_manual,claude-opus-5-6,1,Claude Code,8272,211,514,21929004,489169,19853037,trajectory,claude-opus-5-6/round-1/cart_assembly_manual.json,67.57142857142857
+assembly_action_log,claude-opus-5-6,1,Claude Code,7249,,,,,,partial,claude-opus-5-6/round-1/assembly_action_log.json,52.9362
+animated_film_av_restoration,claude-opus-5-6,1,Claude Code,15982,289,402,28104270,741599,26123296,trajectory,claude-opus-5-6/round-1/animated_film_av_restoration.json,65.848287114874
+race_scene_av_editing,claude-opus-5-6,1,Claude Code,17421,397,680,40882956,709280,38208750,trajectory,claude-opus-5-6/round-1/race_scene_av_editing.json,62.47
+character_rigging_and_animation,claude-opus-5-6,1,Claude Code,17146,381,667,38148553,1085050,34874049,trajectory,claude-opus-5-6/round-1/character_rigging_and_animation.json,80.694
+bird_identification_field_guide,claude-opus-5-6,1,Claude Code,7474,197,383,20616317,407890,19233824,trajectory,claude-opus-5-6/round-1/bird_identification_field_guide.json,82.5
+bughouse_game_reconstruction,claude-opus-5-6,1,Claude Code,5942,229,567,22895074,277669,20920384,trajectory,claude-opus-5-6/round-1/bughouse_game_reconstruction.json,88.17142857142858
+waterhole_camera_trap_audit,claude-opus-5-6,1,Claude Code,15571,494,1422,51870717,739536,47203888,trajectory,claude-opus-5-6/round-1/waterhole_camera_trap_audit.json,39.80769230769231
+camera_trap_event_audit,claude-opus-5-6,1,Claude Code,14169,491,1282,50730801,649964,46215877,trajectory,claude-opus-5-6/round-1/camera_trap_event_audit.json,57.01923076923077
+cooking_error_review_video,claude-opus-5-6,1,Claude Code,6620,195,461,19857201,359095,18082394,trajectory,claude-opus-5-6/round-1/cooking_error_review_video.json,70.8724373351546
+card_trick_audio_description,claude-opus-5-6,1,Claude Code,12314,267,432,28715371,560396,26295013,trajectory,claude-opus-5-6/round-1/card_trick_audio_description.json,63.76068376068376
+string_quartet_performance_qc,claude-opus-5-6,1,Claude Code,13981,418,762,41601659,863550,38745986,trajectory,claude-opus-5-6/round-1/string_quartet_performance_qc.json,94.46696533234845
+mixed_ensemble_concert_qc,claude-opus-5-6,1,Claude Code,13094,453,873,46439062,699925,43308846,trajectory,claude-opus-5-6/round-1/mixed_ensemble_concert_qc.json,90.73806761661996
+action_scene_foley,claude-opus-5-6,1,Claude Code,9440,282,530,28934106,549474,26682453,trajectory,claude-opus-5-6/round-1/action_scene_foley.json,65.3703304738
+esports_team_replay_dashboard,claude-opus-5-6,1,Claude Code,12564,386,857,41707371,742454,37672208,trajectory,claude-opus-5-6/round-1/esports_team_replay_dashboard.json,70.0
+code_driven_vocal_music_video,claude-opus-5-6,1,Claude Code,13644,364,563,37283445,779982,34682491,trajectory,claude-opus-5-6/round-1/code_driven_vocal_music_video.json,57.2731
+vocal_arrangement_and_music_video,claude-opus-5-6,1,Claude Code,13485,338,539,34772789,788346,32593806,trajectory,claude-opus-5-6/round-1/vocal_arrangement_and_music_video.json,68.8218
+brand_ident_animation,claude-opus-5-6,1,Claude Code,17270,406,789,41157647,1073504,37681046,trajectory,claude-opus-5-6/round-1/brand_ident_animation.json,57.2618016217104
+concert_four_stem_separation,claude-opus-5-6,1,Claude Code,8737,228,385,22234593,570690,20528772,trajectory,claude-opus-5-6/round-1/concert_four_stem_separation.json,7.87
+regional_folktale_localization,claude-opus-5-6,1,Claude Code,15833,198,328,19966402,758355,17734481,trajectory,claude-opus-5-6/round-1/regional_folktale_localization.json,34.23
+dialect_story_subtitling,claude-opus-5-6,1,Claude Code,16481,344,533,34499836,930946,31667508,trajectory,claude-opus-5-6/round-1/dialect_story_subtitling.json,62.83
+drum_performance_audio_repair,claude-opus-5-6,1,Claude Code,10506,360,614,35593663,710282,32895354,trajectory,claude-opus-5-6/round-1/drum_performance_audio_repair.json,95.0
+listening_and_score_study_guide,claude-opus-5-6,1,Claude Code,8949,225,510,22812606,581985,20385646,trajectory,claude-opus-5-6/round-1/listening_and_score_study_guide.json,75.0
+newsroom_footage_privacy_redaction,claude-opus-5-6,1,Claude Code,15085,416,614,45533559,807401,42260110,trajectory,claude-opus-5-6/round-1/newsroom_footage_privacy_redaction.json,55.6415
+selective_av_privacy_redaction,claude-opus-5-6,1,Claude Code,15475,329,486,34158326,684144,31693240,trajectory,claude-opus-5-6/round-1/selective_av_privacy_redaction.json,86.5761
+swedish_film_localization,claude-opus-5-6,1,Claude Code,15971,300,541,32343145,803892,26897315,trajectory,claude-opus-5-6/round-1/swedish_film_localization.json,55.824240351698876
+dual_mix_mandarin_dubbing,claude-opus-5-6,1,Claude Code,14566,348,550,36941232,670587,34050730,trajectory,claude-opus-5-6/round-1/dual_mix_mandarin_dubbing.json,76.97351772262164
+guitar_masked_note_recovery,claude-opus-5-6,1,Claude Code,11026,364,633,34945170,839053,32124721,trajectory,claude-opus-5-6/round-1/guitar_masked_note_recovery.json,74.17912022965214
+concert_lead_vocal_extraction,claude-opus-5-6,1,Claude Code,4690,131,200,12509629,204611,11542233,trajectory,claude-opus-5-6/round-1/concert_lead_vocal_extraction.json,22.61
+visual_speech_dub_verification,claude-opus-5-6,1,Claude Code,13787,366,634,36952527,730456,33986069,trajectory,claude-opus-5-6/round-1/visual_speech_dub_verification.json,81.75
+mandarin_dub_lip_sync_review,claude-opus-5-6,1,Claude Code,17079,248,447,24825095,679671,21746612,trajectory,claude-opus-5-6/round-1/mandarin_dub_lip_sync_review.json,75.75
+film_scene_retrieval_and_captioning,claude-opus-5-6,1,Claude Code,5643,208,484,20022870,277673,18350705,trajectory,claude-opus-5-6/round-1/film_scene_retrieval_and_captioning.json,56.0683
+trapped_commentary_editing,claude-opus-5-6,1,Claude Code,15201,329,729,34530423,826331,28286500,trajectory,claude-opus-5-6/round-1/trapped_commentary_editing.json,55.1022
+scarlet_street_paired_shot_editing,claude-opus-5-6,1,Claude Code,14224,360,612,36281556,672793,31024583,trajectory,claude-opus-5-6/round-1/scarlet_street_paired_shot_editing.json,48.9476
+low_light_performance_restoration,claude-opus-5-6,1,Claude Code,15315,359,459,37738411,853348,33196779,trajectory,claude-opus-5-6/round-1/low_light_performance_restoration.json,82.59242701888135
+heavy_mech_animation_and_foley,claude-opus-5-6,1,Claude Code,28724,468,724,49091461,1125510,44173777,trajectory,claude-opus-5-6/round-1/heavy_mech_animation_and_foley.json,76.19889651306806
+egocentric_meeting_subtitles,claude-opus-5-6,1,Claude Code,7312,209,338,21670198,405348,20184305,trajectory,claude-opus-5-6/round-1/egocentric_meeting_subtitles.json,75.42631000711813
+overlapping_meeting_subtitles,claude-opus-5-6,1,Claude Code,12993,330,668,32797295,655420,30062909,trajectory,claude-opus-5-6/round-1/overlapping_meeting_subtitles.json,85.78967895202067
+mid_lane_duel_analysis,claude-opus-5-6,1,Claude Code,9199,230,435,24034675,550536,21216828,trajectory,claude-opus-5-6/round-1/mid_lane_duel_analysis.json,41.5
+locked_picture_music_editing,claude-opus-5-6,1,Claude Code,4272,114,264,10747117,311138,9732875,trajectory,claude-opus-5-6/round-1/locked_picture_music_editing.json,47.2770995190529
+lazy_song_music_video_qc,claude-opus-5-6,1,Claude Code,13411,445,1024,45616813,826499,39796711,trajectory,claude-opus-5-6/round-1/lazy_song_music_video_qc.json,78.5
+uptown_funk_music_video_qc,claude-opus-5-6,1,Claude Code,12929,393,1206,40073639,624986,36030901,trajectory,claude-opus-5-6/round-1/uptown_funk_music_video_qc.json,51.19
+piano_score_study_site,claude-opus-5-6,1,Claude Code,16334,286,597,29830959,809921,25977847,trajectory,claude-opus-5-6/round-1/piano_score_study_site.json,84
+kitchen_utensil_sound_detection,claude-opus-5-6,1,Claude Code,15142,318,467,34476566,562528,31801727,trajectory,claude-opus-5-6/round-1/kitchen_utensil_sound_detection.json,7.9842
+object_sound_event_detection,claude-opus-5-6,1,Claude Code,17101,358,584,38114344,732526,34656243,trajectory,claude-opus-5-6/round-1/object_sound_event_detection.json,2.0853
+training_kitchen_acoustic_timeline,claude-opus-5-6,1,Claude Code,14725,324,782,32219503,735020,29470981,trajectory,claude-opus-5-6/round-1/training_kitchen_acoustic_timeline.json,57.5009
+offscreen_multicam_forensics,claude-opus-5-6,1,Claude Code,15510,404,743,39270245,1152543,36115615,trajectory,claude-opus-5-6/round-1/offscreen_multicam_forensics.json,48.6002
+screencast_guided_web_editing,claude-opus-5-6,1,Claude Code,3641,110,240,10751586,202698,9675401,trajectory,claude-opus-5-6/round-1/screencast_guided_web_editing.json,84.43
+multichannel_acoustic_evidence,claude-opus-5-6,1,Claude Code,14089,274,464,28957901,990095,24249875,trajectory,claude-opus-5-6/round-1/multichannel_acoustic_evidence.json,0.0
+spatial_audio_forensics,claude-opus-5-6,1,Claude Code,8909,207,317,21253005,644612,19477392,trajectory,claude-opus-5-6/round-1/spatial_audio_forensics.json,71.99845679012347
+multiview_animation_and_foley,claude-opus-5-6,1,Claude Code,17165,348,609,35579884,776146,28716180,trajectory,claude-opus-5-6/round-1/multiview_animation_and_foley.json,67.45605533421408
+chordal_piano_animation,claude-opus-5-6,1,Claude Code,16361,334,531,35553386,930766,27996518,trajectory,claude-opus-5-6/round-1/chordal_piano_animation.json,29.139759371612797
+piano_transcription_and_fingering,claude-opus-5-6,1,Claude Code,12895,277,438,28375890,758322,21696505,trajectory,claude-opus-5-6/round-1/piano_transcription_and_fingering.json,41.600845059056084
+piano_performance_feedback,claude-opus-5-6,1,Claude Code,2652,82,123,8246060,246646,7641757,trajectory,claude-opus-5-6/round-1/piano_performance_feedback.json,78.25
+evacuation_previs_sync,claude-opus-5-6,1,Claude Code,17801,299,608,32115860,1107696,24142340,trajectory,claude-opus-5-6/round-1/evacuation_previs_sync.json,72.9167
+show_jumping_previs_sync,claude-opus-5-6,1,Claude Code,17628,366,742,38431817,1189960,31182107,trajectory,claude-opus-5-6/round-1/show_jumping_previs_sync.json,72.3503
+forgive_reaper_mix_reconstruction,claude-opus-5-6,1,Claude Code,15852,267,354,27950087,859575,21523088,trajectory,claude-opus-5-6/round-1/forgive_reaper_mix_reconstruction.json,77.85357548454168
+shines_mix_and_score_matching,claude-opus-5-6,1,Claude Code,16316,262,376,25592260,898222,19304920,trajectory,claude-opus-5-6/round-1/shines_mix_and_score_matching.json,61.27502634329104
+chroma_key_and_dialogue_separation,claude-opus-5-6,1,Claude Code,14372,379,712,39802416,930616,31219038,trajectory,claude-opus-5-6/round-1/chroma_key_and_dialogue_separation.json,70.1044
+design_review_brief_editing,claude-opus-5-6,1,Claude Code,10751,269,521,28041107,649306,24110553,trajectory,claude-opus-5-6/round-1/design_review_brief_editing.json,48.1772
+meeting_brief_editing,claude-opus-5-6,1,Claude Code,12029,206,411,22378531,859795,16734924,trajectory,claude-opus-5-6/round-1/meeting_brief_editing.json,69.1371
+panoramic_soundscape_workbench,claude-opus-5-6,1,Claude Code,16905,300,496,32381871,927410,28041265,trajectory,claude-opus-5-6/round-1/panoramic_soundscape_workbench.json,74.56
+spatial_audio_annotation_player,claude-opus-5-6,1,Claude Code,9202,185,366,18607224,657258,15812226,trajectory,claude-opus-5-6/round-1/spatial_audio_annotation_player.json,67.58
+rubiks_cube_finger_animation,claude-opus-5-6,1,Claude Code,13962,260,413,25757934,621534,22669478,trajectory,claude-opus-5-6/round-1/rubiks_cube_finger_animation.json,92.33396708179376
+narrative_sdh_sound_captioning,claude-opus-5-6,1,Claude Code,16365,345,962,34459097,552436,31437792,trajectory,claude-opus-5-6/round-1/narrative_sdh_sound_captioning.json,29.7447
+bilingual_sdh_film_subtitling,claude-opus-5-6,1,Claude Code,10196,288,766,27624445,474327,23719424,trajectory,claude-opus-5-6/round-1/bilingual_sdh_film_subtitling.json,58.7129
+mechanical_animation_and_foley,claude-opus-5-6,1,Claude Code,17819,430,905,45605425,1038066,41244928,trajectory,claude-opus-5-6/round-1/mechanical_animation_and_foley.json,66.72403183636666
+school_and_service_sign_dubbing,claude-opus-5-6,1,Claude Code,10130,266,614,25665419,591366,22894662,trajectory,claude-opus-5-6/round-1/school_and_service_sign_dubbing.json,61.66667
+community_sign_language_dubbing,claude-opus-5-6,1,Claude Code,16725,397,720,39407948,795074,36361113,trajectory,claude-opus-5-6/round-1/community_sign_language_dubbing.json,40.02381
+crochet_pattern_guide,claude-opus-5-6,1,Claude Code,13747,334,785,33496508,758096,29968767,trajectory,claude-opus-5-6/round-1/crochet_pattern_guide.json,26.7983
+doubles_badminton_match_audit,claude-opus-5-6,1,Claude Code,16491,162,440,20530369,677893,17542534,trajectory,claude-opus-5-6/round-1/doubles_badminton_match_audit.json,82.86599718864663
+badminton_rally_analysis,claude-opus-5-6,1,Claude Code,16027,343,720,32798485,871644,29741092,trajectory,claude-opus-5-6/round-1/badminton_rally_analysis.json,82.12969305346587
+nature_scene_foley,claude-opus-5-6,1,Claude Code,12609,376,671,37073596,589977,33960140,trajectory,claude-opus-5-6/round-1/nature_scene_foley.json,50.7432888506
+group_banter_reconstruction,claude-opus-5-6,1,Claude Code,17380,388,677,39882046,769136,35996165,trajectory,claude-opus-5-6/round-1/group_banter_reconstruction.json,89.95370370370371
+ensemble_dialogue_animation,claude-opus-5-6,1,Claude Code,17228,369,669,38396362,905429,34601348,trajectory,claude-opus-5-6/round-1/ensemble_dialogue_animation.json,62.440711462450594
+animation_audio_description,claude-opus-5-6,1,Claude Code,8201,153,257,15347892,504791,12131827,trajectory,claude-opus-5-6/round-1/animation_audio_description.json,73.33333333333334
+multichannel_speaker_isolation,claude-opus-5-6,1,Claude Code,14457,373,595,38341293,627154,34666461,trajectory,claude-opus-5-6/round-1/multichannel_speaker_isolation.json,31.8519
+target_speaker_extraction,claude-opus-5-6,1,Claude Code,13537,338,481,34898486,599086,32826266,trajectory,claude-opus-5-6/round-1/target_speaker_extraction.json,26.1799
+string_trio_part_remixing,claude-opus-5-6,1,Claude Code,14958,211,311,20328765,622284,17702924,trajectory,claude-opus-5-6/round-1/string_trio_part_remixing.json,78.16
+woodwind_trio_part_remixing,claude-opus-5-6,1,Claude Code,17335,254,359,24639092,735454,21315666,trajectory,claude-opus-5-6/round-1/woodwind_trio_part_remixing.json,47.51
+quintet_score_reconstruction,claude-opus-5-6,1,Claude Code,16143,428,794,41575613,1024586,38214829,trajectory,claude-opus-5-6/round-1/quintet_score_reconstruction.json,87.52453890119325
+singing_voice_reconstruction,claude-opus-5-6,1,Claude Code,12454,197,271,20763972,412686,18979050,trajectory,claude-opus-5-6/round-1/singing_voice_reconstruction.json,53.978695073235684
+joneses_video_wall_tracing,claude-opus-5-6,1,Claude Code,17810,385,717,38101914,745973,34374644,trajectory,claude-opus-5-6/round-1/joneses_video_wall_tracing.json,58.42590295334624
+overlord_video_wall_tracing,claude-opus-5-6,1,Claude Code,17108,347,654,34344379,688566,30945399,trajectory,claude-opus-5-6/round-1/overlord_video_wall_tracing.json,66.33865882783431
+paracord_tutorial_illustration,claude-opus-5-6,1,Claude Code,12566,297,690,31912449,590126,28655764,trajectory,claude-opus-5-6/round-1/paracord_tutorial_illustration.json,51.3326
+valkaama_dialogue_assembly,claude-opus-5-6,2,Claude Code,7249,187,312,19294079,441700,17313206,trajectory,claude-opus-5-6/round-2/valkaama_dialogue_assembly.json,94.9843
+film_dialogue_reconstruction,claude-opus-5-6,2,Claude Code,11803,243,422,24238688,894234,18589345,trajectory,claude-opus-5-6/round-2/film_dialogue_reconstruction.json,79.0937
+adr_take_selection,claude-opus-5-6,2,Claude Code,12918,301,534,30048622,792269,24458287,trajectory,claude-opus-5-6/round-2/adr_take_selection.json,70.1367
+cart_assembly_manual,claude-opus-5-6,2,Claude Code,9530,226,528,23347577,530876,21249830,trajectory,claude-opus-5-6/round-2/cart_assembly_manual.json,67.1
+assembly_action_log,claude-opus-5-6,2,Claude Code,5928,130,364,13014119,331348,10999058,trajectory,claude-opus-5-6/round-2/assembly_action_log.json,51.5699
+animated_film_av_restoration,claude-opus-5-6,2,Claude Code,15880,350,493,35793431,881090,32971119,trajectory,claude-opus-5-6/round-2/animated_film_av_restoration.json,66.93724285015966
+race_scene_av_editing,claude-opus-5-6,2,Claude Code,12644,238,381,25026749,451606,22281884,trajectory,claude-opus-5-6/round-2/race_scene_av_editing.json,52.95
+character_rigging_and_animation,claude-opus-5-6,2,Claude Code,17377,315,550,31138428,1018873,27873782,trajectory,claude-opus-5-6/round-2/character_rigging_and_animation.json,82.845
+bird_identification_field_guide,claude-opus-5-6,2,Claude Code,9399,199,394,20329850,463514,18890036,trajectory,claude-opus-5-6/round-2/bird_identification_field_guide.json,90.0
+bughouse_game_reconstruction,claude-opus-5-6,2,Claude Code,8403,235,587,22810845,292806,19839283,trajectory,claude-opus-5-6/round-2/bughouse_game_reconstruction.json,94.08045977011494
+waterhole_camera_trap_audit,claude-opus-5-6,2,Claude Code,14722,362,960,36978429,556622,34254186,trajectory,claude-opus-5-6/round-2/waterhole_camera_trap_audit.json,30.673076923076923
+camera_trap_event_audit,claude-opus-5-6,2,Claude Code,15401,374,1128,38660779,593860,33886626,trajectory,claude-opus-5-6/round-2/camera_trap_event_audit.json,54.32692307692308
+cooking_error_review_video,claude-opus-5-6,2,Claude Code,14520,319,783,34035173,617378,30259055,trajectory,claude-opus-5-6/round-2/cooking_error_review_video.json,63.439507886008265
+card_trick_audio_description,claude-opus-5-6,2,Claude Code,15464,264,483,27000399,620070,24356073,trajectory,claude-opus-5-6/round-2/card_trick_audio_description.json,80.55555555555556
+string_quartet_performance_qc,claude-opus-5-6,2,Claude Code,17329,443,840,45127888,901535,41365251,trajectory,claude-opus-5-6/round-2/string_quartet_performance_qc.json,95.53179052179144
+mixed_ensemble_concert_qc,claude-opus-5-6,2,Claude Code,17019,424,915,44247517,873120,40127110,trajectory,claude-opus-5-6/round-2/mixed_ensemble_concert_qc.json,72.72041551622829
+action_scene_foley,claude-opus-5-6,2,Claude Code,14322,384,688,41005450,686924,36691028,trajectory,claude-opus-5-6/round-2/action_scene_foley.json,63.0359340277
+esports_team_replay_dashboard,claude-opus-5-6,2,Claude Code,9736,248,550,26993067,580302,24300545,trajectory,claude-opus-5-6/round-2/esports_team_replay_dashboard.json,51.95833333333333
+code_driven_vocal_music_video,claude-opus-5-6,2,Claude Code,15195,321,512,33354226,808687,29853154,trajectory,claude-opus-5-6/round-2/code_driven_vocal_music_video.json,53.2563
+vocal_arrangement_and_music_video,claude-opus-5-6,2,Claude Code,15409,324,497,34528450,810993,31600543,trajectory,claude-opus-5-6/round-2/vocal_arrangement_and_music_video.json,61.8907
+brand_ident_animation,claude-opus-5-6,2,Claude Code,17705,316,735,30715874,931871,27073640,trajectory,claude-opus-5-6/round-2/brand_ident_animation.json,59.25125392734594
+concert_four_stem_separation,claude-opus-5-6,2,Claude Code,13657,298,490,29146728,703251,26707930,trajectory,claude-opus-5-6/round-2/concert_four_stem_separation.json,7.0
+regional_folktale_localization,claude-opus-5-6,2,Claude Code,14980,311,532,30893569,877447,27826264,trajectory,claude-opus-5-6/round-2/regional_folktale_localization.json,38.01
+dialect_story_subtitling,claude-opus-5-6,2,Claude Code,16124,338,560,34297654,1075677,31148090,trajectory,claude-opus-5-6/round-2/dialect_story_subtitling.json,58.73
+drum_performance_audio_repair,claude-opus-5-6,2,Claude Code,14855,453,840,44071922,898028,40590879,trajectory,claude-opus-5-6/round-2/drum_performance_audio_repair.json,91.0
+listening_and_score_study_guide,claude-opus-5-6,2,Claude Code,10645,297,673,30125748,643187,27295393,trajectory,claude-opus-5-6/round-2/listening_and_score_study_guide.json,80.0
+newsroom_footage_privacy_redaction,claude-opus-5-6,2,Claude Code,16645,451,652,47153984,962864,43801384,trajectory,claude-opus-5-6/round-2/newsroom_footage_privacy_redaction.json,63.2488
+selective_av_privacy_redaction,claude-opus-5-6,2,Claude Code,17082,484,697,51567293,854464,48405490,trajectory,claude-opus-5-6/round-2/selective_av_privacy_redaction.json,76.0
+swedish_film_localization,claude-opus-5-6,2,Claude Code,15676,333,489,34830771,652374,32450061,trajectory,claude-opus-5-6/round-2/swedish_film_localization.json,56.998649028038884
+dual_mix_mandarin_dubbing,claude-opus-5-6,2,Claude Code,14830,314,479,32144319,691288,28893881,trajectory,claude-opus-5-6/round-2/dual_mix_mandarin_dubbing.json,78.748445407972
+guitar_masked_note_recovery,claude-opus-5-6,2,Claude Code,13442,424,746,42217787,1024728,38801270,trajectory,claude-opus-5-6/round-2/guitar_masked_note_recovery.json,93.75
+concert_lead_vocal_extraction,claude-opus-5-6,2,Claude Code,2986,65,129,6580067,135023,6000611,trajectory,claude-opus-5-6/round-2/concert_lead_vocal_extraction.json,22.84
+visual_speech_dub_verification,claude-opus-5-6,2,Claude Code,11517,256,432,25842136,530367,23852351,trajectory,claude-opus-5-6/round-2/visual_speech_dub_verification.json,85.0
+mandarin_dub_lip_sync_review,claude-opus-5-6,2,Claude Code,16728,327,487,33115694,681521,30963629,trajectory,claude-opus-5-6/round-2/mandarin_dub_lip_sync_review.json,59.5
+film_scene_retrieval_and_captioning,claude-opus-5-6,2,Claude Code,9540,348,824,35580510,466585,33038251,trajectory,claude-opus-5-6/round-2/film_scene_retrieval_and_captioning.json,59.5715
+trapped_commentary_editing,claude-opus-5-6,2,Claude Code,7818,202,447,21207594,443112,19366136,trajectory,claude-opus-5-6/round-2/trapped_commentary_editing.json,52.4514
+scarlet_street_paired_shot_editing,claude-opus-5-6,2,Claude Code,11963,336,629,34869005,563203,32423569,trajectory,claude-opus-5-6/round-2/scarlet_street_paired_shot_editing.json,52.0843
+low_light_performance_restoration,claude-opus-5-6,2,Claude Code,16285,358,445,36651087,763817,34719548,trajectory,claude-opus-5-6/round-2/low_light_performance_restoration.json,82.82630579193071
+heavy_mech_animation_and_foley,claude-opus-5-6,2,Claude Code,23935,465,711,48572211,1038453,43336029,trajectory,claude-opus-5-6/round-2/heavy_mech_animation_and_foley.json,82.89963143908194
+egocentric_meeting_subtitles,claude-opus-5-6,2,Claude Code,8432,201,403,20494772,393554,18968463,trajectory,claude-opus-5-6/round-2/egocentric_meeting_subtitles.json,76.67195230033452
+overlapping_meeting_subtitles,claude-opus-5-6,2,Claude Code,12816,372,660,39644950,622052,36717248,trajectory,claude-opus-5-6/round-2/overlapping_meeting_subtitles.json,86.22292825645815
+mid_lane_duel_analysis,claude-opus-5-6,2,Claude Code,10292,279,537,29440724,543776,26849345,trajectory,claude-opus-5-6/round-2/mid_lane_duel_analysis.json,66.5
+locked_picture_music_editing,claude-opus-5-6,2,Claude Code,4054,115,282,11671546,256589,10792274,trajectory,claude-opus-5-6/round-2/locked_picture_music_editing.json,45.94062153163152
+lazy_song_music_video_qc,claude-opus-5-6,2,Claude Code,11354,419,1083,41938059,591269,38467953,trajectory,claude-opus-5-6/round-2/lazy_song_music_video_qc.json,65.39
+uptown_funk_music_video_qc,claude-opus-5-6,2,Claude Code,15079,361,1013,36738109,501610,32938982,trajectory,claude-opus-5-6/round-2/uptown_funk_music_video_qc.json,47.02
+piano_score_study_site,claude-opus-5-6,2,Claude Code,14501,318,672,33451908,712343,30563339,trajectory,claude-opus-5-6/round-2/piano_score_study_site.json,84
+kitchen_utensil_sound_detection,claude-opus-5-6,2,Claude Code,14496,262,426,28248404,518293,25449958,trajectory,claude-opus-5-6/round-2/kitchen_utensil_sound_detection.json,7.6391
+object_sound_event_detection,claude-opus-5-6,2,Claude Code,13784,337,534,36604211,607329,34101149,trajectory,claude-opus-5-6/round-2/object_sound_event_detection.json,4.3814
+training_kitchen_acoustic_timeline,claude-opus-5-6,2,Claude Code,15848,405,877,42654704,731410,39686435,trajectory,claude-opus-5-6/round-2/training_kitchen_acoustic_timeline.json,47.217
+offscreen_multicam_forensics,claude-opus-5-6,2,Claude Code,15054,348,558,36366887,1092741,33689691,trajectory,claude-opus-5-6/round-2/offscreen_multicam_forensics.json,44.7939
+screencast_guided_web_editing,claude-opus-5-6,2,Claude Code,4833,124,327,11352419,231536,10119009,trajectory,claude-opus-5-6/round-2/screencast_guided_web_editing.json,84.43
+multichannel_acoustic_evidence,claude-opus-5-6,2,Claude Code,14899,300,544,32343460,1012646,28888823,trajectory,claude-opus-5-6/round-2/multichannel_acoustic_evidence.json,16.666666666666664
+spatial_audio_forensics,claude-opus-5-6,2,Claude Code,10026,227,410,23680754,733848,21492961,trajectory,claude-opus-5-6/round-2/spatial_audio_forensics.json,72.91666666666667
+multiview_animation_and_foley,claude-opus-5-6,2,Claude Code,16325,463,777,47454261,909070,44123916,trajectory,claude-opus-5-6/round-2/multiview_animation_and_foley.json,67.76471222520185
+chordal_piano_animation,claude-opus-5-6,2,Claude Code,14241,354,528,35017230,710655,32698833,trajectory,claude-opus-5-6/round-2/chordal_piano_animation.json,27.323475126622245
+piano_transcription_and_fingering,claude-opus-5-6,2,Claude Code,11083,338,494,35795457,661157,33642835,trajectory,claude-opus-5-6/round-2/piano_transcription_and_fingering.json,27.14275828906336
+piano_performance_feedback,claude-opus-5-6,2,Claude Code,2451,72,106,6951714,220179,6383732,trajectory,claude-opus-5-6/round-2/piano_performance_feedback.json,88.57
+evacuation_previs_sync,claude-opus-5-6,2,Claude Code,17507,429,747,47779702,1072591,43693834,trajectory,claude-opus-5-6/round-2/evacuation_previs_sync.json,70.7915
+show_jumping_previs_sync,claude-opus-5-6,2,Claude Code,17518,418,753,45184428,1090635,41777544,trajectory,claude-opus-5-6/round-2/show_jumping_previs_sync.json,75.3449
+forgive_reaper_mix_reconstruction,claude-opus-5-6,2,Claude Code,17108,437,543,44669234,929013,41707591,trajectory,claude-opus-5-6/round-2/forgive_reaper_mix_reconstruction.json,87.03224435098508
+shines_mix_and_score_matching,claude-opus-5-6,2,Claude Code,16030,308,417,33821670,791621,31196107,trajectory,claude-opus-5-6/round-2/shines_mix_and_score_matching.json,66.99317972815321
+chroma_key_and_dialogue_separation,claude-opus-5-6,2,Claude Code,15763,446,822,44104463,854948,40870627,trajectory,claude-opus-5-6/round-2/chroma_key_and_dialogue_separation.json,74.0231
+design_review_brief_editing,claude-opus-5-6,2,Claude Code,5978,157,297,15840741,316202,14687867,trajectory,claude-opus-5-6/round-2/design_review_brief_editing.json,37.9633
+meeting_brief_editing,claude-opus-5-6,2,Claude Code,9779,222,382,22972644,537968,21024656,trajectory,claude-opus-5-6/round-2/meeting_brief_editing.json,71.0395
+panoramic_soundscape_workbench,claude-opus-5-6,2,Claude Code,9986,186,301,20008891,564892,18304814,trajectory,claude-opus-5-6/round-2/panoramic_soundscape_workbench.json,71.63
+spatial_audio_annotation_player,claude-opus-5-6,2,Claude Code,11643,251,501,26467189,734707,23909513,trajectory,claude-opus-5-6/round-2/spatial_audio_annotation_player.json,76.29
+rubiks_cube_finger_animation,claude-opus-5-6,2,Claude Code,8176,163,300,15816930,516677,14101554,trajectory,claude-opus-5-6/round-2/rubiks_cube_finger_animation.json,82.03243198174746
+narrative_sdh_sound_captioning,claude-opus-5-6,2,Claude Code,14784,421,1106,43497511,634031,38950548,trajectory,claude-opus-5-6/round-2/narrative_sdh_sound_captioning.json,31.708
+bilingual_sdh_film_subtitling,claude-opus-5-6,2,Claude Code,9041,254,581,26416924,502868,23977772,trajectory,claude-opus-5-6/round-2/bilingual_sdh_film_subtitling.json,54.8209
+mechanical_animation_and_foley,claude-opus-5-6,2,Claude Code,17586,420,807,43811663,1080512,39087167,trajectory,claude-opus-5-6/round-2/mechanical_animation_and_foley.json,62.89105266706666
+school_and_service_sign_dubbing,claude-opus-5-6,2,Claude Code,10624,257,708,24532120,616945,21961129,trajectory,claude-opus-5-6/round-2/school_and_service_sign_dubbing.json,59.16667
+community_sign_language_dubbing,claude-opus-5-6,2,Claude Code,7940,216,474,20627136,427542,18799541,trajectory,claude-opus-5-6/round-2/community_sign_language_dubbing.json,28.08333
+crochet_pattern_guide,claude-opus-5-6,2,Claude Code,16247,452,956,45574667,995076,40770421,trajectory,claude-opus-5-6/round-2/crochet_pattern_guide.json,25.4185
+doubles_badminton_match_audit,claude-opus-5-6,2,Claude Code,16586,389,1054,38958547,894866,33538528,trajectory,claude-opus-5-6/round-2/doubles_badminton_match_audit.json,84.42515106159152
+badminton_rally_analysis,claude-opus-5-6,2,Claude Code,17212,304,819,28804568,1019168,23207438,trajectory,claude-opus-5-6/round-2/badminton_rally_analysis.json,81.81918270094813
+nature_scene_foley,claude-opus-5-6,2,Claude Code,14076,373,715,39461430,681219,34712273,trajectory,claude-opus-5-6/round-2/nature_scene_foley.json,65.4597356273
+group_banter_reconstruction,claude-opus-5-6,2,Claude Code,17125,347,532,35103278,575997,27970331,trajectory,claude-opus-5-6/round-2/group_banter_reconstruction.json,66.9537037037037
+ensemble_dialogue_animation,claude-opus-5-6,2,Claude Code,17386,472,812,49907761,790785,46071037,trajectory,claude-opus-5-6/round-2/ensemble_dialogue_animation.json,87.97628458498023
+animation_audio_description,claude-opus-5-6,2,Claude Code,9242,158,307,16205534,464190,13068486,trajectory,claude-opus-5-6/round-2/animation_audio_description.json,92.5
+multichannel_speaker_isolation,claude-opus-5-6,2,Claude Code,15163,281,413,28345055,612843,22028980,trajectory,claude-opus-5-6/round-2/multichannel_speaker_isolation.json,36.1111
+target_speaker_extraction,claude-opus-5-6,2,Claude Code,16656,392,561,41432569,675677,34880785,trajectory,claude-opus-5-6/round-2/target_speaker_extraction.json,40.7771
+string_trio_part_remixing,claude-opus-5-6,2,Claude Code,15286,181,277,19106238,632108,14270673,trajectory,claude-opus-5-6/round-2/string_trio_part_remixing.json,69.06
+woodwind_trio_part_remixing,claude-opus-5-6,2,Claude Code,13286,228,333,22538673,673163,17124114,trajectory,claude-opus-5-6/round-2/woodwind_trio_part_remixing.json,39.27
+quintet_score_reconstruction,claude-opus-5-6,2,Claude Code,16146,321,645,32133834,1084598,24496562,trajectory,claude-opus-5-6/round-2/quintet_score_reconstruction.json,91.18336916488893
+singing_voice_reconstruction,claude-opus-5-6,2,Claude Code,11530,189,292,19710659,591462,13866910,trajectory,claude-opus-5-6/round-2/singing_voice_reconstruction.json,41.31202840656902
+joneses_video_wall_tracing,claude-opus-5-6,2,Claude Code,17529,404,765,40203530,887497,31701634,trajectory,claude-opus-5-6/round-2/joneses_video_wall_tracing.json,62.41514404143302
+overlord_video_wall_tracing,claude-opus-5-6,2,Claude Code,16936,410,791,40686235,827818,32259970,trajectory,claude-opus-5-6/round-2/overlord_video_wall_tracing.json,71.56322246841128
+paracord_tutorial_illustration,claude-opus-5-6,2,Claude Code,10398,230,558,23194649,705480,16937108,trajectory,claude-opus-5-6/round-2/paracord_tutorial_illustration.json,56.4216
+valkaama_dialogue_assembly,claude-opus-5-6,3,Claude Code,6047,180,259,17515907,395359,16089506,trajectory,claude-opus-5-6/round-3/valkaama_dialogue_assembly.json,94.9746
+film_dialogue_reconstruction,claude-opus-5-6,3,Claude Code,7373,196,363,20216928,524517,18544896,trajectory,claude-opus-5-6/round-3/film_dialogue_reconstruction.json,65.4256
+adr_take_selection,claude-opus-5-6,3,Claude Code,11748,357,692,36421917,744809,33709149,trajectory,claude-opus-5-6/round-3/adr_take_selection.json,36.1122
+cart_assembly_manual,claude-opus-5-6,3,Claude Code,9727,249,641,26295777,598175,23461614,trajectory,claude-opus-5-6/round-3/cart_assembly_manual.json,62.457142857142856
+assembly_action_log,claude-opus-5-6,3,Claude Code,6927,245,593,25249824,381006,23160878,trajectory,claude-opus-5-6/round-3/assembly_action_log.json,53.6782
+animated_film_av_restoration,claude-opus-5-6,3,Claude Code,15145,424,593,42718968,904898,40546425,trajectory,claude-opus-5-6/round-3/animated_film_av_restoration.json,69.17636163954992
+race_scene_av_editing,claude-opus-5-6,3,Claude Code,15222,221,390,21974268,548726,19589110,trajectory,claude-opus-5-6/round-3/race_scene_av_editing.json,55.62
+character_rigging_and_animation,claude-opus-5-6,3,Claude Code,17192,336,650,35889827,1152346,30257779,trajectory,claude-opus-5-6/round-3/character_rigging_and_animation.json,87.622
+bird_identification_field_guide,claude-opus-5-6,3,Claude Code,10425,209,440,22179807,514977,19978366,trajectory,claude-opus-5-6/round-3/bird_identification_field_guide.json,99.99999999999999
+bughouse_game_reconstruction,claude-opus-5-6,3,Claude Code,11116,277,708,27871788,590586,25127816,trajectory,claude-opus-5-6/round-3/bughouse_game_reconstruction.json,89.08045977011494
+waterhole_camera_trap_audit,claude-opus-5-6,3,Claude Code,16622,453,1458,47094260,785464,39342450,trajectory,claude-opus-5-6/round-3/waterhole_camera_trap_audit.json,27.98076923076923
+camera_trap_event_audit,claude-opus-5-6,3,Claude Code,13120,468,1156,48042397,579712,43876981,trajectory,claude-opus-5-6/round-3/camera_trap_event_audit.json,57.01923076923077
+cooking_error_review_video,claude-opus-5-6,3,Claude Code,7830,216,518,21213655,416054,18855179,trajectory,claude-opus-5-6/round-3/cooking_error_review_video.json,66.64285714285714
+card_trick_audio_description,claude-opus-5-6,3,Claude Code,10431,278,569,28145720,551377,25702910,trajectory,claude-opus-5-6/round-3/card_trick_audio_description.json,63.148148148148145
+string_quartet_performance_qc,claude-opus-5-6,3,Claude Code,16548,457,919,46630195,986980,39938408,trajectory,claude-opus-5-6/round-3/string_quartet_performance_qc.json,96.3952665155542
+mixed_ensemble_concert_qc,claude-opus-5-6,3,Claude Code,17013,425,902,43989511,932020,36957221,trajectory,claude-opus-5-6/round-3/mixed_ensemble_concert_qc.json,78.58131368617194
+action_scene_foley,claude-opus-5-6,3,Claude Code,16177,378,669,39848238,773018,32788545,trajectory,claude-opus-5-6/round-3/action_scene_foley.json,66.0327358518
+esports_team_replay_dashboard,claude-opus-5-6,3,Claude Code,14126,393,922,39935473,814253,32948324,trajectory,claude-opus-5-6/round-3/esports_team_replay_dashboard.json,45.95833333333333
+code_driven_vocal_music_video,claude-opus-5-6,3,Claude Code,15572,351,547,33870959,802463,28668025,trajectory,claude-opus-5-6/round-3/code_driven_vocal_music_video.json,52.5828
+vocal_arrangement_and_music_video,claude-opus-5-6,3,Claude Code,14032,363,596,37229408,817507,30158171,trajectory,claude-opus-5-6/round-3/vocal_arrangement_and_music_video.json,65.9709
+brand_ident_animation,claude-opus-5-6,3,Claude Code,17444,336,764,33601275,1056551,26119320,trajectory,claude-opus-5-6/round-3/brand_ident_animation.json,58.29162576587751
+concert_four_stem_separation,claude-opus-5-6,3,Claude Code,9275,115,230,10771530,446372,8172362,trajectory,claude-opus-5-6/round-3/concert_four_stem_separation.json,10.32
+regional_folktale_localization,claude-opus-5-6,3,Claude Code,16551,233,418,22485670,930867,16570752,trajectory,claude-opus-5-6/round-3/regional_folktale_localization.json,35.81
+dialect_story_subtitling,claude-opus-5-6,3,Claude Code,16219,297,527,29915699,1001987,23514417,trajectory,claude-opus-5-6/round-3/dialect_story_subtitling.json,72.67
+drum_performance_audio_repair,claude-opus-5-6,3,Claude Code,15400,454,774,46232815,843736,42063774,trajectory,claude-opus-5-6/round-3/drum_performance_audio_repair.json,80.0
+listening_and_score_study_guide,claude-opus-5-6,3,Claude Code,14483,281,560,29686051,1044354,21773824,trajectory,claude-opus-5-6/round-3/listening_and_score_study_guide.json,70.0
+newsroom_footage_privacy_redaction,claude-opus-5-6,3,Claude Code,17548,381,546,40663618,914655,33849010,trajectory,claude-opus-5-6/round-3/newsroom_footage_privacy_redaction.json,49.6189
+selective_av_privacy_redaction,claude-opus-5-6,3,Claude Code,16876,355,542,39536667,839870,31997667,trajectory,claude-opus-5-6/round-3/selective_av_privacy_redaction.json,87.3154
+swedish_film_localization,claude-opus-5-6,3,Claude Code,15829,356,615,36070207,906854,30949322,trajectory,claude-opus-5-6/round-3/swedish_film_localization.json,60.54266096026998
+dual_mix_mandarin_dubbing,claude-opus-5-6,3,Claude Code,14903,246,467,26665567,742715,19968779,trajectory,claude-opus-5-6/round-3/dual_mix_mandarin_dubbing.json,76.47683508931367
+guitar_masked_note_recovery,claude-opus-5-6,3,Claude Code,9317,203,403,19853780,549577,15489387,trajectory,claude-opus-5-6/round-3/guitar_masked_note_recovery.json,93.75
+concert_lead_vocal_extraction,claude-opus-5-6,3,Claude Code,9489,108,195,10717635,224660,8670606,trajectory,claude-opus-5-6/round-3/concert_lead_vocal_extraction.json,24.32
+visual_speech_dub_verification,claude-opus-5-6,3,Claude Code,10688,240,462,24233453,508543,21980846,trajectory,claude-opus-5-6/round-3/visual_speech_dub_verification.json,93.75
+mandarin_dub_lip_sync_review,claude-opus-5-6,3,Claude Code,15655,267,436,26554738,642868,23828707,trajectory,claude-opus-5-6/round-3/mandarin_dub_lip_sync_review.json,62.5
+film_scene_retrieval_and_captioning,claude-opus-5-6,3,Claude Code,11676,319,654,31785837,459932,29200225,trajectory,claude-opus-5-6/round-3/film_scene_retrieval_and_captioning.json,60.0698
+trapped_commentary_editing,claude-opus-5-6,3,Claude Code,12631,234,563,23210292,588703,20572044,trajectory,claude-opus-5-6/round-3/trapped_commentary_editing.json,54.6695
+scarlet_street_paired_shot_editing,claude-opus-5-6,3,Claude Code,14331,291,580,29703509,629038,26945768,trajectory,claude-opus-5-6/round-3/scarlet_street_paired_shot_editing.json,49.7398
+low_light_performance_restoration,claude-opus-5-6,3,Claude Code,16327,393,506,38898089,845998,36619560,trajectory,claude-opus-5-6/round-3/low_light_performance_restoration.json,82.05907097618027
+heavy_mech_animation_and_foley,claude-opus-5-6,3,Claude Code,17992,348,540,37600164,790198,34226415,trajectory,claude-opus-5-6/round-3/heavy_mech_animation_and_foley.json,71.76260667442459
+egocentric_meeting_subtitles,claude-opus-5-6,3,Claude Code,11770,259,532,24163718,667733,21206588,trajectory,claude-opus-5-6/round-3/egocentric_meeting_subtitles.json,82.49615099439072
+overlapping_meeting_subtitles,claude-opus-5-6,3,Claude Code,10822,282,472,29250604,513411,26934780,trajectory,claude-opus-5-6/round-3/overlapping_meeting_subtitles.json,84.07219199684367
+mid_lane_duel_analysis,claude-opus-5-6,3,Claude Code,14591,331,637,33766253,636254,30264388,trajectory,claude-opus-5-6/round-3/mid_lane_duel_analysis.json,43.5
+locked_picture_music_editing,claude-opus-5-6,3,Claude Code,5880,135,345,12626916,379897,10901185,trajectory,claude-opus-5-6/round-3/locked_picture_music_editing.json,49.692008879023305
+lazy_song_music_video_qc,claude-opus-5-6,3,Claude Code,15665,461,1033,46582184,605248,42587726,trajectory,claude-opus-5-6/round-3/lazy_song_music_video_qc.json,78.5
+uptown_funk_music_video_qc,claude-opus-5-6,3,Claude Code,14674,361,1080,36540128,522260,32503768,trajectory,claude-opus-5-6/round-3/uptown_funk_music_video_qc.json,45.81
+piano_score_study_site,claude-opus-5-6,3,Claude Code,11189,243,583,25447482,674941,22534334,trajectory,claude-opus-5-6/round-3/piano_score_study_site.json,84
+kitchen_utensil_sound_detection,claude-opus-5-6,3,Claude Code,15392,262,392,28285594,602767,26056733,trajectory,claude-opus-5-6/round-3/kitchen_utensil_sound_detection.json,5.2435
+object_sound_event_detection,claude-opus-5-6,3,Claude Code,15621,256,435,27700047,542130,24438008,trajectory,claude-opus-5-6/round-3/object_sound_event_detection.json,1.3902
+training_kitchen_acoustic_timeline,claude-opus-5-6,3,Claude Code,13104,348,737,35464850,654306,32565518,trajectory,claude-opus-5-6/round-3/training_kitchen_acoustic_timeline.json,52.7657
+offscreen_multicam_forensics,claude-opus-5-6,3,Claude Code,14623,328,706,32455627,1047872,28990423,trajectory,claude-opus-5-6/round-3/offscreen_multicam_forensics.json,61.361
+screencast_guided_web_editing,claude-opus-5-6,3,Claude Code,4710,101,225,10345322,206655,9130389,trajectory,claude-opus-5-6/round-3/screencast_guided_web_editing.json,77.56
+multichannel_acoustic_evidence,claude-opus-5-6,3,Claude Code,14186,304,534,33239241,864133,29645191,trajectory,claude-opus-5-6/round-3/multichannel_acoustic_evidence.json,16.666666666666664
+spatial_audio_forensics,claude-opus-5-6,3,Claude Code,9944,207,375,22247610,634936,20277422,trajectory,claude-opus-5-6/round-3/spatial_audio_forensics.json,84.72222222222223
+multiview_animation_and_foley,claude-opus-5-6,3,Claude Code,16631,474,814,47949724,953974,44752703,trajectory,claude-opus-5-6/round-3/multiview_animation_and_foley.json,67.56304457472505
+chordal_piano_animation,claude-opus-5-6,3,Claude Code,13609,344,523,36238498,783416,33690677,trajectory,claude-opus-5-6/round-3/chordal_piano_animation.json,32.097677769528715
+piano_transcription_and_fingering,claude-opus-5-6,3,Claude Code,12925,291,447,30847647,735653,28716693,trajectory,claude-opus-5-6/round-3/piano_transcription_and_fingering.json,38.52109970644814
+piano_performance_feedback,claude-opus-5-6,3,Claude Code,2256,58,88,5589396,210120,5075534,trajectory,claude-opus-5-6/round-3/piano_performance_feedback.json,76.35
+evacuation_previs_sync,claude-opus-5-6,3,Claude Code,17667,404,721,44875043,956332,40985263,trajectory,claude-opus-5-6/round-3/evacuation_previs_sync.json,69.5137
+show_jumping_previs_sync,claude-opus-5-6,3,Claude Code,17715,399,756,43926571,965211,40348145,trajectory,claude-opus-5-6/round-3/show_jumping_previs_sync.json,70.5333
+forgive_reaper_mix_reconstruction,claude-opus-5-6,3,Claude Code,17232,345,473,35550510,923971,32196679,trajectory,claude-opus-5-6/round-3/forgive_reaper_mix_reconstruction.json,73.08458889887658
+shines_mix_and_score_matching,claude-opus-5-6,3,Claude Code,15726,309,399,34722960,725511,32228353,trajectory,claude-opus-5-6/round-3/shines_mix_and_score_matching.json,68.9270774424853
+chroma_key_and_dialogue_separation,claude-opus-5-6,3,Claude Code,15120,373,731,37701717,852305,34560771,trajectory,claude-opus-5-6/round-3/chroma_key_and_dialogue_separation.json,71.6638
+design_review_brief_editing,claude-opus-5-6,3,Claude Code,5680,154,306,16111731,334471,14722487,trajectory,claude-opus-5-6/round-3/design_review_brief_editing.json,44.6836
+meeting_brief_editing,claude-opus-5-6,3,Claude Code,7236,190,385,19752187,453470,17710895,trajectory,claude-opus-5-6/round-3/meeting_brief_editing.json,64.5287
+panoramic_soundscape_workbench,claude-opus-5-6,3,Claude Code,12756,312,521,33367329,893805,30843216,trajectory,claude-opus-5-6/round-3/panoramic_soundscape_workbench.json,77.67
+spatial_audio_annotation_player,claude-opus-5-6,3,Claude Code,10350,263,494,28681817,684969,26330808,trajectory,claude-opus-5-6/round-3/spatial_audio_annotation_player.json,79.15
+rubiks_cube_finger_animation,claude-opus-5-6,3,Claude Code,13775,269,466,28061748,615095,25801212,trajectory,claude-opus-5-6/round-3/rubiks_cube_finger_animation.json,94.38656896821281
+narrative_sdh_sound_captioning,claude-opus-5-6,3,Claude Code,15853,406,1134,41376952,842510,36988924,trajectory,claude-opus-5-6/round-3/narrative_sdh_sound_captioning.json,32.2249
+bilingual_sdh_film_subtitling,claude-opus-5-6,3,Claude Code,11402,361,797,36805489,581385,33939854,trajectory,claude-opus-5-6/round-3/bilingual_sdh_film_subtitling.json,57.3383
+mechanical_animation_and_foley,claude-opus-5-6,3,Claude Code,17604,460,911,48819402,1113785,44961652,trajectory,claude-opus-5-6/round-3/mechanical_animation_and_foley.json,63.90769918519999
+school_and_service_sign_dubbing,claude-opus-5-6,3,Claude Code,10544,245,474,24204963,560867,22416410,trajectory,claude-opus-5-6/round-3/school_and_service_sign_dubbing.json,68.33333
+community_sign_language_dubbing,claude-opus-5-6,3,Claude Code,12807,329,747,30959595,693705,28030053,trajectory,claude-opus-5-6/round-3/community_sign_language_dubbing.json,33.88095
+crochet_pattern_guide,claude-opus-5-6,3,Claude Code,14633,355,746,34333951,836964,31254759,trajectory,claude-opus-5-6/round-3/crochet_pattern_guide.json,29.1001
+doubles_badminton_match_audit,claude-opus-5-6,3,Claude Code,17038,259,638,25784954,795009,22469776,trajectory,claude-opus-5-6/round-3/doubles_badminton_match_audit.json,82.51453488876554
+badminton_rally_analysis,claude-opus-5-6,3,Claude Code,16661,270,676,25943023,825756,22642111,trajectory,claude-opus-5-6/round-3/badminton_rally_analysis.json,81.90534955428053
+nature_scene_foley,claude-opus-5-6,3,Claude Code,13874,420,706,44770095,664806,41750277,trajectory,claude-opus-5-6/round-3/nature_scene_foley.json,55.9557214776
+group_banter_reconstruction,claude-opus-5-6,3,Claude Code,17137,399,715,39165902,729279,36202824,trajectory,claude-opus-5-6/round-3/group_banter_reconstruction.json,95.95370370370371
+ensemble_dialogue_animation,claude-opus-5-6,3,Claude Code,17088,441,782,44106797,968039,40811207,trajectory,claude-opus-5-6/round-3/ensemble_dialogue_animation.json,73.9407114624506
+animation_audio_description,claude-opus-5-6,3,Claude Code,8847,209,359,21449828,436794,19777067,trajectory,claude-opus-5-6/round-3/animation_audio_description.json,82.5
+multichannel_speaker_isolation,claude-opus-5-6,3,Claude Code,12719,406,638,43346885,664673,40996347,trajectory,claude-opus-5-6/round-3/multichannel_speaker_isolation.json,39.0741
+target_speaker_extraction,claude-opus-5-6,3,Claude Code,13942,373,532,37872345,660561,35956013,trajectory,claude-opus-5-6/round-3/target_speaker_extraction.json,25.7219
+string_trio_part_remixing,claude-opus-5-6,3,Claude Code,15260,311,434,30583203,806711,27923937,trajectory,claude-opus-5-6/round-3/string_trio_part_remixing.json,75.2
+woodwind_trio_part_remixing,claude-opus-5-6,3,Claude Code,16682,252,380,25447804,642017,23041441,trajectory,claude-opus-5-6/round-3/woodwind_trio_part_remixing.json,57.97
+quintet_score_reconstruction,claude-opus-5-6,3,Claude Code,14187,408,793,39139885,951509,35963708,trajectory,claude-opus-5-6/round-3/quintet_score_reconstruction.json,89.76383505090331
+singing_voice_reconstruction,claude-opus-5-6,3,Claude Code,11886,236,295,24154870,407856,22403698,trajectory,claude-opus-5-6/round-3/singing_voice_reconstruction.json,51.978695073235684
+joneses_video_wall_tracing,claude-opus-5-6,3,Claude Code,17053,358,608,85435715,729590,82301059,trajectory,claude-opus-5-6/round-3/joneses_video_wall_tracing.json,69.20730990427391
+overlord_video_wall_tracing,claude-opus-5-6,3,Claude Code,17473,488,975,48682469,843175,44856913,trajectory,claude-opus-5-6/round-3/overlord_video_wall_tracing.json,44.8901328003302
+paracord_tutorial_illustration,claude-opus-5-6,3,Claude Code,10545,297,737,31191665,674693,27937831,trajectory,claude-opus-5-6/round-3/paracord_tutorial_illustration.json,48.147
+valkaama_dialogue_assembly,gemini-4-neon,1,Antigravity,2860,65,107,11422301,132393,10801001,trajectory,gemini-4-neon/round-1/valkaama_dialogue_assembly.json,86.9621
+film_dialogue_reconstruction,gemini-4-neon,1,Antigravity,5844,63,103,10524024,127101,9928171,trajectory,gemini-4-neon/round-1/film_dialogue_reconstruction.json,66.5416
+adr_take_selection,gemini-4-neon,1,Antigravity,2741,76,94,16311757,163982,15477795,trajectory,gemini-4-neon/round-1/adr_take_selection.json,70.917
+cart_assembly_manual,gemini-4-neon,1,Antigravity,7141,93,236,11554761,160387,11163685,trajectory,gemini-4-neon/round-1/cart_assembly_manual.json,45.628571428571426
+assembly_action_log,gemini-4-neon,1,Antigravity,3441,71,137,4783642,114932,4552157,trajectory,gemini-4-neon/round-1/assembly_action_log.json,7.3294
+animated_film_av_restoration,gemini-4-neon,1,Antigravity,9286,78,123,13847368,174673,13237648,trajectory,gemini-4-neon/round-1/animated_film_av_restoration.json,47.51879736812861
+race_scene_av_editing,gemini-4-neon,1,Antigravity,1657,36,70,3842130,118532,3461576,trajectory,gemini-4-neon/round-1/race_scene_av_editing.json,55.02
+character_rigging_and_animation,gemini-4-neon,1,Antigravity,10646,127,156,24287497,202214,21618585,trajectory,gemini-4-neon/round-1/character_rigging_and_animation.json,42.218
+bird_identification_field_guide,gemini-4-neon,1,Antigravity,11646,75,180,17991192,146688,11952605,trajectory,gemini-4-neon/round-1/bird_identification_field_guide.json,62.22222222222222
+bughouse_game_reconstruction,gemini-4-neon,1,Antigravity,17891,302,367,67776866,899790,65324296,trajectory,gemini-4-neon/round-1/bughouse_game_reconstruction.json,57.95238095238095
+waterhole_camera_trap_audit,gemini-4-neon,1,Antigravity,17572,92,216,13703101,154784,13307270,trajectory,gemini-4-neon/round-1/waterhole_camera_trap_audit.json,2.6923076923076925
+camera_trap_event_audit,gemini-4-neon,1,Antigravity,7372,93,178,10788493,108780,10454140,trajectory,gemini-4-neon/round-1/camera_trap_event_audit.json,21.53846153846154
+cooking_error_review_video,gemini-4-neon,1,Antigravity,8179,136,209,26527576,205759,25797312,trajectory,gemini-4-neon/round-1/cooking_error_review_video.json,33.921895424836606
+card_trick_audio_description,gemini-4-neon,1,Antigravity,4589,41,81,3895293,80004,3453926,trajectory,gemini-4-neon/round-1/card_trick_audio_description.json,82.22222222222223
+string_quartet_performance_qc,gemini-4-neon,1,Antigravity,8143,63,112,13708040,194975,9062421,trajectory,gemini-4-neon/round-1/string_quartet_performance_qc.json,42.7942413674231
+mixed_ensemble_concert_qc,gemini-4-neon,1,Antigravity,15158,119,201,21191523,318283,18142355,trajectory,gemini-4-neon/round-1/mixed_ensemble_concert_qc.json,12.294828411266066
+action_scene_foley,gemini-4-neon,1,Antigravity,4166,65,101,7580013,105575,7117390,trajectory,gemini-4-neon/round-1/action_scene_foley.json,46.9839880676
+esports_team_replay_dashboard,gemini-4-neon,1,Antigravity,8971,100,169,20113048,168547,18919118,trajectory,gemini-4-neon/round-1/esports_team_replay_dashboard.json,28.708333333333332
+code_driven_vocal_music_video,gemini-4-neon,1,Antigravity,2368,68,99,9978255,153746,9449905,trajectory,gemini-4-neon/round-1/code_driven_vocal_music_video.json,61.0051
+vocal_arrangement_and_music_video,gemini-4-neon,1,Antigravity,2087,47,77,6326309,157370,5486668,trajectory,gemini-4-neon/round-1/vocal_arrangement_and_music_video.json,66.8244
+brand_ident_animation,gemini-4-neon,1,Antigravity,3339,58,122,7538999,163712,6654205,trajectory,gemini-4-neon/round-1/brand_ident_animation.json,31.206673554354545
+concert_four_stem_separation,gemini-4-neon,1,Antigravity,4677,83,163,8564010,106870,8244355,trajectory,gemini-4-neon/round-1/concert_four_stem_separation.json,14.4
+regional_folktale_localization,gemini-4-neon,1,Antigravity,3895,68,168,7209558,111291,6964482,trajectory,gemini-4-neon/round-1/regional_folktale_localization.json,22.93
+dialect_story_subtitling,gemini-4-neon,1,Antigravity,3119,78,154,8436766,111257,7954960,trajectory,gemini-4-neon/round-1/dialect_story_subtitling.json,26.65
+drum_performance_audio_repair,gemini-4-neon,1,Antigravity,4600,70,145,6684064,121833,6274761,trajectory,gemini-4-neon/round-1/drum_performance_audio_repair.json,19.0
+listening_and_score_study_guide,gemini-4-neon,1,Antigravity,8777,83,165,18262241,219832,16588163,trajectory,gemini-4-neon/round-1/listening_and_score_study_guide.json,70
+newsroom_footage_privacy_redaction,gemini-4-neon,1,Antigravity,4670,101,138,19888107,176730,18921550,trajectory,gemini-4-neon/round-1/newsroom_footage_privacy_redaction.json,18.647
+selective_av_privacy_redaction,gemini-4-neon,1,Antigravity,3858,128,184,25401885,186289,24637919,trajectory,gemini-4-neon/round-1/selective_av_privacy_redaction.json,52.4006
+swedish_film_localization,gemini-4-neon,1,Antigravity,2954,93,137,21511272,151836,20683705,trajectory,gemini-4-neon/round-1/swedish_film_localization.json,58.97277173770352
+dual_mix_mandarin_dubbing,gemini-4-neon,1,Antigravity,5826,77,189,9608361,162399,8494088,trajectory,gemini-4-neon/round-1/dual_mix_mandarin_dubbing.json,57.007656108878074
+guitar_masked_note_recovery,gemini-4-neon,1,Antigravity,5556,88,163,13564684,211827,12999915,trajectory,gemini-4-neon/round-1/guitar_masked_note_recovery.json,10.813914218169538
+concert_lead_vocal_extraction,gemini-4-neon,1,Antigravity,2392,44,121,3265658,84095,3059775,trajectory,gemini-4-neon/round-1/concert_lead_vocal_extraction.json,16.72
+visual_speech_dub_verification,gemini-4-neon,1,Antigravity,3853,55,140,6942780,170134,6464620,trajectory,gemini-4-neon/round-1/visual_speech_dub_verification.json,83.75
+mandarin_dub_lip_sync_review,gemini-4-neon,1,Antigravity,3461,49,121,4878570,220172,4563512,trajectory,gemini-4-neon/round-1/mandarin_dub_lip_sync_review.json,30.0
+film_scene_retrieval_and_captioning,gemini-4-neon,1,Antigravity,5998,87,135,15029360,145819,14481034,trajectory,gemini-4-neon/round-1/film_scene_retrieval_and_captioning.json,52.119
+trapped_commentary_editing,gemini-4-neon,1,Antigravity,3574,61,154,11040840,97646,10683539,trajectory,gemini-4-neon/round-1/trapped_commentary_editing.json,53.2444
+scarlet_street_paired_shot_editing,gemini-4-neon,1,Antigravity,7126,53,138,7821938,102912,7281443,trajectory,gemini-4-neon/round-1/scarlet_street_paired_shot_editing.json,51.4891
+low_light_performance_restoration,gemini-4-neon,1,Antigravity,9729,85,95,13197166,145529,12635003,trajectory,gemini-4-neon/round-1/low_light_performance_restoration.json,59.062655763993064
+heavy_mech_animation_and_foley,gemini-4-neon,1,Antigravity,3292,81,103,12973544,180200,12363333,trajectory,gemini-4-neon/round-1/heavy_mech_animation_and_foley.json,60.415388569382195
+egocentric_meeting_subtitles,gemini-4-neon,1,Antigravity,6266,98,184,17096260,163101,16527094,trajectory,gemini-4-neon/round-1/egocentric_meeting_subtitles.json,63.952906140632905
+overlapping_meeting_subtitles,gemini-4-neon,1,Antigravity,4800,99,131,17799421,179355,17344023,trajectory,gemini-4-neon/round-1/overlapping_meeting_subtitles.json,69.17649669822742
+mid_lane_duel_analysis,gemini-4-neon,1,Antigravity,6457,103,228,26665998,187744,26138174,trajectory,gemini-4-neon/round-1/mid_lane_duel_analysis.json,64.5
+locked_picture_music_editing,gemini-4-neon,1,Antigravity,2958,74,148,13257921,131575,9027170,trajectory,gemini-4-neon/round-1/locked_picture_music_editing.json,36.79985201627821
+lazy_song_music_video_qc,gemini-4-neon,1,Antigravity,8449,89,167,17853962,163462,17296599,trajectory,gemini-4-neon/round-1/lazy_song_music_video_qc.json,27.0
+uptown_funk_music_video_qc,gemini-4-neon,1,Antigravity,3321,71,129,13779883,163579,12771961,trajectory,gemini-4-neon/round-1/uptown_funk_music_video_qc.json,25.69
+piano_score_study_site,gemini-4-neon,1,Antigravity,4660,79,159,16520404,196540,16050929,trajectory,gemini-4-neon/round-1/piano_score_study_site.json,78.5
+kitchen_utensil_sound_detection,gemini-4-neon,1,Antigravity,3225,69,100,9039338,124605,7807435,trajectory,gemini-4-neon/round-1/kitchen_utensil_sound_detection.json,7.9981
+object_sound_event_detection,gemini-4-neon,1,Antigravity,5133,81,123,15005257,141620,14630851,trajectory,gemini-4-neon/round-1/object_sound_event_detection.json,3.6353
+training_kitchen_acoustic_timeline,gemini-4-neon,1,Antigravity,9737,122,230,28223794,242280,27526169,trajectory,gemini-4-neon/round-1/training_kitchen_acoustic_timeline.json,11.0051
+offscreen_multicam_forensics,gemini-4-neon,1,Antigravity,6837,120,160,25180042,456029,23117117,trajectory,gemini-4-neon/round-1/offscreen_multicam_forensics.json,46.5722
+screencast_guided_web_editing,gemini-4-neon,1,Antigravity,2572,54,149,10595292,90705,10239468,trajectory,gemini-4-neon/round-1/screencast_guided_web_editing.json,77.56000000000002
+multichannel_acoustic_evidence,gemini-4-neon,1,Antigravity,2672,45,80,7595880,206899,6995293,trajectory,gemini-4-neon/round-1/multichannel_acoustic_evidence.json,38.88888888888889
+spatial_audio_forensics,gemini-4-neon,1,Antigravity,3357,33,61,4394809,128926,4154153,trajectory,gemini-4-neon/round-1/spatial_audio_forensics.json,52.62345679012346
+multiview_animation_and_foley,gemini-4-neon,1,Antigravity,6623,84,112,12524168,160568,12171777,trajectory,gemini-4-neon/round-1/multiview_animation_and_foley.json,51.118843920976715
+chordal_piano_animation,gemini-4-neon,1,Antigravity,6653,73,130,15355023,171775,14967584,trajectory,gemini-4-neon/round-1/chordal_piano_animation.json,18.857254785037163
+piano_transcription_and_fingering,gemini-4-neon,1,Antigravity,3785,65,101,10118621,147149,9791059,trajectory,gemini-4-neon/round-1/piano_transcription_and_fingering.json,15.972823639606545
+piano_performance_feedback,gemini-4-neon,1,Antigravity,10934,55,92,8822053,134455,8325959,trajectory,gemini-4-neon/round-1/piano_performance_feedback.json,69.56
+evacuation_previs_sync,gemini-4-neon,1,Antigravity,6424,61,98,11741510,179687,11368693,trajectory,gemini-4-neon/round-1/evacuation_previs_sync.json,71.9589
+show_jumping_previs_sync,gemini-4-neon,1,Antigravity,4350,48,81,8038889,118606,7420544,trajectory,gemini-4-neon/round-1/show_jumping_previs_sync.json,65.4542
+forgive_reaper_mix_reconstruction,gemini-4-neon,1,Antigravity,6655,115,154,30620947,242191,29686827,trajectory,gemini-4-neon/round-1/forgive_reaper_mix_reconstruction.json,58.80537481048626
+shines_mix_and_score_matching,gemini-4-neon,1,Antigravity,5394,95,106,22815505,214429,21945176,trajectory,gemini-4-neon/round-1/shines_mix_and_score_matching.json,48.69872581954963
+chroma_key_and_dialogue_separation,gemini-4-neon,1,Antigravity,2362,70,102,8205972,114506,7949158,trajectory,gemini-4-neon/round-1/chroma_key_and_dialogue_separation.json,61.5568
+design_review_brief_editing,gemini-4-neon,1,Antigravity,1937,41,77,4434941,100120,3972027,trajectory,gemini-4-neon/round-1/design_review_brief_editing.json,30.4483
+meeting_brief_editing,gemini-4-neon,1,Antigravity,1549,41,66,6136761,109706,5644478,trajectory,gemini-4-neon/round-1/meeting_brief_editing.json,68.4457
+panoramic_soundscape_workbench,gemini-4-neon,1,Antigravity,4080,72,130,14912414,157833,14110679,trajectory,gemini-4-neon/round-1/panoramic_soundscape_workbench.json,75.16
+spatial_audio_annotation_player,gemini-4-neon,1,Antigravity,5639,60,117,9295398,162190,8939539,trajectory,gemini-4-neon/round-1/spatial_audio_annotation_player.json,74.48
+rubiks_cube_finger_animation,gemini-4-neon,1,Antigravity,4181,63,103,12181128,154462,11842709,trajectory,gemini-4-neon/round-1/rubiks_cube_finger_animation.json,22.33664579957569
+narrative_sdh_sound_captioning,gemini-4-neon,1,Antigravity,9079,111,194,21577435,190016,20028021,trajectory,gemini-4-neon/round-1/narrative_sdh_sound_captioning.json,7.2775
+bilingual_sdh_film_subtitling,gemini-4-neon,1,Antigravity,5897,113,178,20608494,170774,19281377,trajectory,gemini-4-neon/round-1/bilingual_sdh_film_subtitling.json,43.8872
+mechanical_animation_and_foley,gemini-4-neon,1,Antigravity,11225,97,220,14079792,186299,13435143,trajectory,gemini-4-neon/round-1/mechanical_animation_and_foley.json,24.52994915795
+school_and_service_sign_dubbing,gemini-4-neon,1,Antigravity,6382,88,231,8374140,102265,8097624,trajectory,gemini-4-neon/round-1/school_and_service_sign_dubbing.json,3.33333
+community_sign_language_dubbing,gemini-4-neon,1,Antigravity,4299,58,148,4959618,100668,3617300,trajectory,gemini-4-neon/round-1/community_sign_language_dubbing.json,6.16667
+crochet_pattern_guide,gemini-4-neon,1,Antigravity,3483,106,337,23338334,194273,21473058,trajectory,gemini-4-neon/round-1/crochet_pattern_guide.json,21.2072
+doubles_badminton_match_audit,gemini-4-neon,1,Antigravity,7732,81,143,8380158,109350,8067603,trajectory,gemini-4-neon/round-1/doubles_badminton_match_audit.json,0.0
+badminton_rally_analysis,gemini-4-neon,1,Antigravity,15322,112,182,17685880,184044,17202073,trajectory,gemini-4-neon/round-1/badminton_rally_analysis.json,48.45791823028115
+nature_scene_foley,gemini-4-neon,1,Antigravity,3928,52,78,4474795,83216,4271253,trajectory,gemini-4-neon/round-1/nature_scene_foley.json,39.6381067601
+group_banter_reconstruction,gemini-4-neon,1,Antigravity,13054,89,113,17143411,180148,16446127,trajectory,gemini-4-neon/round-1/group_banter_reconstruction.json,15.0
+ensemble_dialogue_animation,gemini-4-neon,1,Antigravity,13935,98,129,20382277,193702,19576485,trajectory,gemini-4-neon/round-1/ensemble_dialogue_animation.json,15.940711462450594
+animation_audio_description,gemini-4-neon,1,Antigravity,2018,41,72,3836197,74551,2921975,trajectory,gemini-4-neon/round-1/animation_audio_description.json,75.0
+multichannel_speaker_isolation,gemini-4-neon,1,Antigravity,3877,89,95,18135953,184848,17314995,trajectory,gemini-4-neon/round-1/multichannel_speaker_isolation.json,31.821
+target_speaker_extraction,gemini-4-neon,1,Antigravity,4678,75,105,11050524,136319,10012532,trajectory,gemini-4-neon/round-1/target_speaker_extraction.json,26.3009
+string_trio_part_remixing,gemini-4-neon,1,Antigravity,2009,55,69,7367875,126552,6890153,trajectory,gemini-4-neon/round-1/string_trio_part_remixing.json,24.67
+woodwind_trio_part_remixing,gemini-4-neon,1,Antigravity,3179,73,134,11434221,173743,10863311,trajectory,gemini-4-neon/round-1/woodwind_trio_part_remixing.json,10.02
+quintet_score_reconstruction,gemini-4-neon,1,Antigravity,3553,87,125,14118002,195412,13414657,trajectory,gemini-4-neon/round-1/quintet_score_reconstruction.json,51.33492420874725
+singing_voice_reconstruction,gemini-4-neon,1,Antigravity,5215,70,105,12276692,102298,11533566,trajectory,gemini-4-neon/round-1/singing_voice_reconstruction.json,39.66666666666667
+joneses_video_wall_tracing,gemini-4-neon,1,Antigravity,13383,236,293,57628651,492344,55340470,trajectory,gemini-4-neon/round-1/joneses_video_wall_tracing.json,30.720541875014597
+overlord_video_wall_tracing,gemini-4-neon,1,Antigravity,17872,328,367,68086142,601042,64685010,trajectory,gemini-4-neon/round-1/overlord_video_wall_tracing.json,13.644288351728093
+paracord_tutorial_illustration,gemini-4-neon,1,Antigravity,2824,58,150,8423853,154823,7851575,trajectory,gemini-4-neon/round-1/paracord_tutorial_illustration.json,50.9222
+valkaama_dialogue_assembly,gemini-4-neon,2,Antigravity,2422,66,133,11631288,123566,10959412,trajectory,gemini-4-neon/round-2/valkaama_dialogue_assembly.json,85.0489
+film_dialogue_reconstruction,gemini-4-neon,2,Antigravity,10231,71,149,10587286,134356,9563077,trajectory,gemini-4-neon/round-2/film_dialogue_reconstruction.json,62.2213
+adr_take_selection,gemini-4-neon,2,Antigravity,3003,86,103,18076426,178062,17251106,trajectory,gemini-4-neon/round-2/adr_take_selection.json,52.6259
+cart_assembly_manual,gemini-4-neon,2,Antigravity,5067,84,191,9325540,159315,8917407,trajectory,gemini-4-neon/round-2/cart_assembly_manual.json,57.73571428571429
+assembly_action_log,gemini-4-neon,2,Antigravity,2355,39,99,2979510,88252,2644585,trajectory,gemini-4-neon/round-2/assembly_action_log.json,51.8699
+animated_film_av_restoration,gemini-4-neon,2,Antigravity,8432,87,129,18634705,204281,17204486,trajectory,gemini-4-neon/round-2/animated_film_av_restoration.json,58.31499241848418
+race_scene_av_editing,gemini-4-neon,2,Antigravity,2113,48,90,5351418,125244,4922249,trajectory,gemini-4-neon/round-2/race_scene_av_editing.json,52.0
+character_rigging_and_animation,gemini-4-neon,2,Antigravity,11220,97,141,14531923,193398,14110479,trajectory,gemini-4-neon/round-2/character_rigging_and_animation.json,37.093
+bird_identification_field_guide,gemini-4-neon,2,Antigravity,4834,62,135,7848220,100307,6741961,trajectory,gemini-4-neon/round-2/bird_identification_field_guide.json,77.77777777777779
+bughouse_game_reconstruction,gemini-4-neon,2,Antigravity,13981,209,286,42353288,420959,41355509,trajectory,gemini-4-neon/round-2/bughouse_game_reconstruction.json,77.92817679558011
+waterhole_camera_trap_audit,gemini-4-neon,2,Antigravity,16899,56,80,6179785,76209,5890621,trajectory,gemini-4-neon/round-2/waterhole_camera_trap_audit.json,0.0
+camera_trap_event_audit,gemini-4-neon,2,Antigravity,10722,115,230,18448178,106869,17944528,trajectory,gemini-4-neon/round-2/camera_trap_event_audit.json,2.6923076923076925
+cooking_error_review_video,gemini-4-neon,2,Antigravity,3465,65,105,6793687,80088,6436147,trajectory,gemini-4-neon/round-2/cooking_error_review_video.json,56.94852941176471
+card_trick_audio_description,gemini-4-neon,2,Antigravity,3766,38,76,3325433,78117,2878554,trajectory,gemini-4-neon/round-2/card_trick_audio_description.json,90.0
+string_quartet_performance_qc,gemini-4-neon,2,Antigravity,4917,141,179,31396245,319701,29580424,trajectory,gemini-4-neon/round-2/string_quartet_performance_qc.json,36.684451750580216
+mixed_ensemble_concert_qc,gemini-4-neon,2,Antigravity,7817,125,276,30135384,367361,28464517,trajectory,gemini-4-neon/round-2/mixed_ensemble_concert_qc.json,19.981975396745817
+action_scene_foley,gemini-4-neon,2,Antigravity,5276,60,85,7126511,104391,6673557,trajectory,gemini-4-neon/round-2/action_scene_foley.json,37.7525213413
+esports_team_replay_dashboard,gemini-4-neon,2,Antigravity,7525,110,153,20818405,180852,20129348,trajectory,gemini-4-neon/round-2/esports_team_replay_dashboard.json,43.916666666666664
+code_driven_vocal_music_video,gemini-4-neon,2,Antigravity,4889,56,89,7687570,167074,7169228,trajectory,gemini-4-neon/round-2/code_driven_vocal_music_video.json,56.4036
+vocal_arrangement_and_music_video,gemini-4-neon,2,Antigravity,2183,42,63,5244401,147327,4882237,trajectory,gemini-4-neon/round-2/vocal_arrangement_and_music_video.json,63.8367
+brand_ident_animation,gemini-4-neon,2,Antigravity,3547,68,115,7520785,170074,7113802,trajectory,gemini-4-neon/round-2/brand_ident_animation.json,28.445412428323642
+concert_four_stem_separation,gemini-4-neon,2,Antigravity,5439,81,175,9872165,130345,9542118,trajectory,gemini-4-neon/round-2/concert_four_stem_separation.json,8.63
+regional_folktale_localization,gemini-4-neon,2,Antigravity,2871,78,156,19287524,139300,14626275,trajectory,gemini-4-neon/round-2/regional_folktale_localization.json,25.34
+dialect_story_subtitling,gemini-4-neon,2,Antigravity,4981,64,133,6960181,111847,6625111,trajectory,gemini-4-neon/round-2/dialect_story_subtitling.json,33.03
+drum_performance_audio_repair,gemini-4-neon,2,Antigravity,3081,70,106,7165113,145403,6844578,trajectory,gemini-4-neon/round-2/drum_performance_audio_repair.json,23.0
+listening_and_score_study_guide,gemini-4-neon,2,Antigravity,6254,82,157,16458509,187849,15103589,trajectory,gemini-4-neon/round-2/listening_and_score_study_guide.json,70
+newsroom_footage_privacy_redaction,gemini-4-neon,2,Antigravity,4861,84,109,12385691,169986,12027040,trajectory,gemini-4-neon/round-2/newsroom_footage_privacy_redaction.json,15.557
+selective_av_privacy_redaction,gemini-4-neon,2,Antigravity,2682,91,138,14305648,154431,13712064,trajectory,gemini-4-neon/round-2/selective_av_privacy_redaction.json,63.7573
+swedish_film_localization,gemini-4-neon,2,Antigravity,5832,98,223,14708448,149699,14262087,trajectory,gemini-4-neon/round-2/swedish_film_localization.json,53.79784651466855
+dual_mix_mandarin_dubbing,gemini-4-neon,2,Antigravity,2953,100,200,15229830,137594,14860968,trajectory,gemini-4-neon/round-2/dual_mix_mandarin_dubbing.json,60.736281717882136
+guitar_masked_note_recovery,gemini-4-neon,2,Antigravity,6180,106,159,20221251,230245,18972113,trajectory,gemini-4-neon/round-2/guitar_masked_note_recovery.json,17.507598784194528
+concert_lead_vocal_extraction,gemini-4-neon,2,Antigravity,2372,58,118,5611981,78639,5353970,trajectory,gemini-4-neon/round-2/concert_lead_vocal_extraction.json,18.37
+visual_speech_dub_verification,gemini-4-neon,2,Antigravity,5590,65,106,8499115,178683,8112091,trajectory,gemini-4-neon/round-2/visual_speech_dub_verification.json,76.25
+mandarin_dub_lip_sync_review,gemini-4-neon,2,Antigravity,5208,54,109,6168532,191988,4459213,trajectory,gemini-4-neon/round-2/mandarin_dub_lip_sync_review.json,37.75
+film_scene_retrieval_and_captioning,gemini-4-neon,2,Antigravity,5388,92,199,13386986,140120,12789868,trajectory,gemini-4-neon/round-2/film_scene_retrieval_and_captioning.json,41.1673
+trapped_commentary_editing,gemini-4-neon,2,Antigravity,4579,78,138,12554841,115513,12050188,trajectory,gemini-4-neon/round-2/trapped_commentary_editing.json,46.4172
+scarlet_street_paired_shot_editing,gemini-4-neon,2,Antigravity,3585,81,164,10203242,112786,9896168,trajectory,gemini-4-neon/round-2/scarlet_street_paired_shot_editing.json,24.3275
+low_light_performance_restoration,gemini-4-neon,2,Antigravity,6390,85,100,13291220,181129,12709873,trajectory,gemini-4-neon/round-2/low_light_performance_restoration.json,54.2982634588812
+heavy_mech_animation_and_foley,gemini-4-neon,2,Antigravity,3555,79,95,10762290,164824,10212928,trajectory,gemini-4-neon/round-2/heavy_mech_animation_and_foley.json,56.86631484967546
+egocentric_meeting_subtitles,gemini-4-neon,2,Antigravity,2938,119,132,25567887,191067,25058245,trajectory,gemini-4-neon/round-2/egocentric_meeting_subtitles.json,73.36578599879095
+overlapping_meeting_subtitles,gemini-4-neon,2,Antigravity,6252,68,96,10192474,155722,9809962,trajectory,gemini-4-neon/round-2/overlapping_meeting_subtitles.json,75.27559911789002
+mid_lane_duel_analysis,gemini-4-neon,2,Antigravity,7178,118,190,22475119,194645,21851604,trajectory,gemini-4-neon/round-2/mid_lane_duel_analysis.json,50.875
+locked_picture_music_editing,gemini-4-neon,2,Antigravity,1858,52,122,6838755,125323,3293688,trajectory,gemini-4-neon/round-2/locked_picture_music_editing.json,45.691823899371066
+lazy_song_music_video_qc,gemini-4-neon,2,Antigravity,8407,75,166,13389389,150456,12847961,trajectory,gemini-4-neon/round-2/lazy_song_music_video_qc.json,29.25
+uptown_funk_music_video_qc,gemini-4-neon,2,Antigravity,8525,71,139,14168329,152715,13508055,trajectory,gemini-4-neon/round-2/uptown_funk_music_video_qc.json,14.06
+piano_score_study_site,gemini-4-neon,2,Antigravity,8441,108,197,27104144,258511,26183946,trajectory,gemini-4-neon/round-2/piano_score_study_site.json,69.5
+kitchen_utensil_sound_detection,gemini-4-neon,2,Antigravity,4528,66,108,9139451,131650,8541032,trajectory,gemini-4-neon/round-2/kitchen_utensil_sound_detection.json,8.74
+object_sound_event_detection,gemini-4-neon,2,Antigravity,7365,67,118,10010155,168208,9639172,trajectory,gemini-4-neon/round-2/object_sound_event_detection.json,2.0922
+training_kitchen_acoustic_timeline,gemini-4-neon,2,Antigravity,5650,136,229,27988125,306625,26263995,trajectory,gemini-4-neon/round-2/training_kitchen_acoustic_timeline.json,27.4532
+offscreen_multicam_forensics,gemini-4-neon,2,Antigravity,7868,97,189,20473676,286554,19620087,trajectory,gemini-4-neon/round-2/offscreen_multicam_forensics.json,50.2013
+screencast_guided_web_editing,gemini-4-neon,2,Antigravity,4108,54,160,6720736,86684,6374541,trajectory,gemini-4-neon/round-2/screencast_guided_web_editing.json,39.15
+multichannel_acoustic_evidence,gemini-4-neon,2,Antigravity,2620,46,77,8244506,183076,7614350,trajectory,gemini-4-neon/round-2/multichannel_acoustic_evidence.json,38.88888888888889
+spatial_audio_forensics,gemini-4-neon,2,Antigravity,4334,50,78,6552295,150417,6207283,trajectory,gemini-4-neon/round-2/spatial_audio_forensics.json,56.172839506172835
+multiview_animation_and_foley,gemini-4-neon,2,Antigravity,5544,67,118,10235512,184095,9847029,trajectory,gemini-4-neon/round-2/multiview_animation_and_foley.json,52.98235113289076
+chordal_piano_animation,gemini-4-neon,2,Antigravity,6405,59,101,8358067,136891,7955881,trajectory,gemini-4-neon/round-2/chordal_piano_animation.json,18.60487804878049
+piano_transcription_and_fingering,gemini-4-neon,2,Antigravity,6218,71,108,10940446,154993,10338583,trajectory,gemini-4-neon/round-2/piano_transcription_and_fingering.json,16.72
+piano_performance_feedback,gemini-4-neon,2,Antigravity,4138,44,85,5041780,137661,4616611,trajectory,gemini-4-neon/round-2/piano_performance_feedback.json,69.56
+evacuation_previs_sync,gemini-4-neon,2,Antigravity,5039,52,109,6225278,111539,5903750,trajectory,gemini-4-neon/round-2/evacuation_previs_sync.json,37.81
+show_jumping_previs_sync,gemini-4-neon,2,Antigravity,3664,45,67,5449034,104648,4172411,trajectory,gemini-4-neon/round-2/show_jumping_previs_sync.json,54.3008
+forgive_reaper_mix_reconstruction,gemini-4-neon,2,Antigravity,7126,109,162,30851023,253287,30119379,trajectory,gemini-4-neon/round-2/forgive_reaper_mix_reconstruction.json,52.24122350516162
+shines_mix_and_score_matching,gemini-4-neon,2,Antigravity,10680,113,195,29746205,216255,28247206,trajectory,gemini-4-neon/round-2/shines_mix_and_score_matching.json,53.63568376919943
+chroma_key_and_dialogue_separation,gemini-4-neon,2,Antigravity,3840,61,106,6121491,116611,5830304,trajectory,gemini-4-neon/round-2/chroma_key_and_dialogue_separation.json,54.5091
+design_review_brief_editing,gemini-4-neon,2,Antigravity,1984,63,96,6081572,84221,5658748,trajectory,gemini-4-neon/round-2/design_review_brief_editing.json,25.5638
+meeting_brief_editing,gemini-4-neon,2,Antigravity,1675,71,105,8147200,104719,7833260,trajectory,gemini-4-neon/round-2/meeting_brief_editing.json,58.0455
+panoramic_soundscape_workbench,gemini-4-neon,2,Antigravity,3711,46,118,7597608,139976,7117897,trajectory,gemini-4-neon/round-2/panoramic_soundscape_workbench.json,70.67
+spatial_audio_annotation_player,gemini-4-neon,2,Antigravity,5476,64,119,7421692,172428,7082773,trajectory,gemini-4-neon/round-2/spatial_audio_annotation_player.json,44.87
+rubiks_cube_finger_animation,gemini-4-neon,2,Antigravity,4613,68,70,9360590,141121,9065080,trajectory,gemini-4-neon/round-2/rubiks_cube_finger_animation.json,20.166577298889806
+narrative_sdh_sound_captioning,gemini-4-neon,2,Antigravity,5408,136,229,29312940,196572,28160406,trajectory,gemini-4-neon/round-2/narrative_sdh_sound_captioning.json,5.1015
+bilingual_sdh_film_subtitling,gemini-4-neon,2,Antigravity,9085,100,131,17336670,185397,16553809,trajectory,gemini-4-neon/round-2/bilingual_sdh_film_subtitling.json,57.5452
+mechanical_animation_and_foley,gemini-4-neon,2,Antigravity,7282,88,204,12953999,179890,12563904,trajectory,gemini-4-neon/round-2/mechanical_animation_and_foley.json,20.20063455655
+school_and_service_sign_dubbing,gemini-4-neon,2,Antigravity,4285,66,229,7141260,126184,5995735,trajectory,gemini-4-neon/round-2/school_and_service_sign_dubbing.json,16.66667
+community_sign_language_dubbing,gemini-4-neon,2,Antigravity,1066,38,49,1854135,44545,1632269,trajectory,gemini-4-neon/round-2/community_sign_language_dubbing.json,0.83333
+crochet_pattern_guide,gemini-4-neon,2,Antigravity,3665,96,193,17054048,189029,15903682,trajectory,gemini-4-neon/round-2/crochet_pattern_guide.json,27.878
+doubles_badminton_match_audit,gemini-4-neon,2,Antigravity,7245,112,186,20995371,229557,20389877,trajectory,gemini-4-neon/round-2/doubles_badminton_match_audit.json,45.35190377207479
+badminton_rally_analysis,gemini-4-neon,2,Antigravity,3732,123,151,22933402,206244,22420141,trajectory,gemini-4-neon/round-2/badminton_rally_analysis.json,41.96681066639153
+nature_scene_foley,gemini-4-neon,2,Antigravity,3053,53,78,3924298,98911,3714239,trajectory,gemini-4-neon/round-2/nature_scene_foley.json,26.1355492999
+group_banter_reconstruction,gemini-4-neon,2,Antigravity,8445,116,154,21986560,178943,20894790,trajectory,gemini-4-neon/round-2/group_banter_reconstruction.json,
+ensemble_dialogue_animation,gemini-4-neon,2,Antigravity,6971,116,181,21790900,180207,21199202,trajectory,gemini-4-neon/round-2/ensemble_dialogue_animation.json,0.0
+animation_audio_description,gemini-4-neon,2,Antigravity,2102,51,96,3407327,77310,3200059,trajectory,gemini-4-neon/round-2/animation_audio_description.json,31.66666666666666
+multichannel_speaker_isolation,gemini-4-neon,2,Antigravity,4621,89,110,15403951,182775,14558738,trajectory,gemini-4-neon/round-2/multichannel_speaker_isolation.json,24.3765
+target_speaker_extraction,gemini-4-neon,2,Antigravity,6313,89,94,14509394,173729,14117240,trajectory,gemini-4-neon/round-2/target_speaker_extraction.json,27.3016
+string_trio_part_remixing,gemini-4-neon,2,Antigravity,2748,68,77,8349924,135931,7677047,trajectory,gemini-4-neon/round-2/string_trio_part_remixing.json,14.61
+woodwind_trio_part_remixing,gemini-4-neon,2,Antigravity,3754,82,86,11615934,165651,11003112,trajectory,gemini-4-neon/round-2/woodwind_trio_part_remixing.json,12.81
+quintet_score_reconstruction,gemini-4-neon,2,Antigravity,4070,90,142,13956185,167248,13323938,trajectory,gemini-4-neon/round-2/quintet_score_reconstruction.json,52.85078892858755
+singing_voice_reconstruction,gemini-4-neon,2,Antigravity,4155,90,140,14859061,109137,14505794,trajectory,gemini-4-neon/round-2/singing_voice_reconstruction.json,33.31202840656902
+joneses_video_wall_tracing,gemini-4-neon,2,Antigravity,13603,311,409,65758707,558607,61518115,trajectory,gemini-4-neon/round-2/joneses_video_wall_tracing.json,41.3660347317097
+overlord_video_wall_tracing,gemini-4-neon,2,Antigravity,16970,263,315,62071157,462562,60268284,trajectory,gemini-4-neon/round-2/overlord_video_wall_tracing.json,10.224139411584376
+paracord_tutorial_illustration,gemini-4-neon,2,Antigravity,1877,48,140,4262795,120984,4071455,trajectory,gemini-4-neon/round-2/paracord_tutorial_illustration.json,21.4816
+valkaama_dialogue_assembly,gemini-4-neon,3,Antigravity,3400,66,123,11947898,117793,11369826,trajectory,gemini-4-neon/round-3/valkaama_dialogue_assembly.json,86.9646
+film_dialogue_reconstruction,gemini-4-neon,3,Antigravity,4726,67,128,11075534,133831,10534679,trajectory,gemini-4-neon/round-3/film_dialogue_reconstruction.json,58.6204
+adr_take_selection,gemini-4-neon,3,Antigravity,3766,79,206,13207364,136226,12716711,trajectory,gemini-4-neon/round-3/adr_take_selection.json,64.9135
+cart_assembly_manual,gemini-4-neon,3,Antigravity,6488,100,196,11816529,161689,11363689,trajectory,gemini-4-neon/round-3/cart_assembly_manual.json,38.278571428571425
+assembly_action_log,gemini-4-neon,3,Antigravity,6187,43,109,2623853,94855,2393551,trajectory,gemini-4-neon/round-3/assembly_action_log.json,5.5689
+animated_film_av_restoration,gemini-4-neon,3,Antigravity,4973,69,118,13769552,188476,13046746,trajectory,gemini-4-neon/round-3/animated_film_av_restoration.json,48.24639918867762
+race_scene_av_editing,gemini-4-neon,3,Antigravity,2214,49,89,6295115,143632,5849713,trajectory,gemini-4-neon/round-3/race_scene_av_editing.json,60.95
+character_rigging_and_animation,gemini-4-neon,3,Antigravity,5675,72,127,10995802,170513,10369975,trajectory,gemini-4-neon/round-3/character_rigging_and_animation.json,47.263
+bird_identification_field_guide,gemini-4-neon,3,Antigravity,6070,78,176,5614157,90905,5237463,trajectory,gemini-4-neon/round-3/bird_identification_field_guide.json,0.0
+bughouse_game_reconstruction,gemini-4-neon,3,Antigravity,12071,259,311,56963317,741380,55094374,trajectory,gemini-4-neon/round-3/bughouse_game_reconstruction.json,80.95505617977528
+waterhole_camera_trap_audit,gemini-4-neon,3,Antigravity,17582,66,110,8472572,78120,8043374,trajectory,gemini-4-neon/round-3/waterhole_camera_trap_audit.json,8.076923076923077
+camera_trap_event_audit,gemini-4-neon,3,Antigravity,10946,50,98,4201218,74006,3973911,trajectory,gemini-4-neon/round-3/camera_trap_event_audit.json,5.384615384615385
+cooking_error_review_video,gemini-4-neon,3,Antigravity,6005,73,113,7585895,94518,6968438,trajectory,gemini-4-neon/round-3/cooking_error_review_video.json,54.384624987516226
+card_trick_audio_description,gemini-4-neon,3,Antigravity,3787,62,90,5982237,99193,5584656,trajectory,gemini-4-neon/round-3/card_trick_audio_description.json,88.88888888888889
+string_quartet_performance_qc,gemini-4-neon,3,Antigravity,9089,105,149,23436365,229576,22473305,trajectory,gemini-4-neon/round-3/string_quartet_performance_qc.json,24.138357404381857
+mixed_ensemble_concert_qc,gemini-4-neon,3,Antigravity,4364,85,115,16843763,333657,15063191,trajectory,gemini-4-neon/round-3/mixed_ensemble_concert_qc.json,25.60838276720144
+action_scene_foley,gemini-4-neon,3,Antigravity,4883,87,113,11532374,130756,10948055,trajectory,gemini-4-neon/round-3/action_scene_foley.json,43.1544637297
+esports_team_replay_dashboard,gemini-4-neon,3,Antigravity,5883,94,178,16097173,193556,15489768,trajectory,gemini-4-neon/round-3/esports_team_replay_dashboard.json,37.291666666666664
+code_driven_vocal_music_video,gemini-4-neon,3,Antigravity,2225,50,69,6617345,156213,6102419,trajectory,gemini-4-neon/round-3/code_driven_vocal_music_video.json,55.6352
+vocal_arrangement_and_music_video,gemini-4-neon,3,Antigravity,5680,51,82,6140482,121024,5736654,trajectory,gemini-4-neon/round-3/vocal_arrangement_and_music_video.json,66.164
+brand_ident_animation,gemini-4-neon,3,Antigravity,3289,60,118,7899763,151772,7435101,trajectory,gemini-4-neon/round-3/brand_ident_animation.json,24.458848993027203
+concert_four_stem_separation,gemini-4-neon,3,Antigravity,6075,86,173,11261602,146755,10892401,trajectory,gemini-4-neon/round-3/concert_four_stem_separation.json,11.81
+regional_folktale_localization,gemini-4-neon,3,Antigravity,6351,70,159,7188579,111972,6549075,trajectory,gemini-4-neon/round-3/regional_folktale_localization.json,20.43
+dialect_story_subtitling,gemini-4-neon,3,Antigravity,3978,61,129,5939687,108433,5604251,trajectory,gemini-4-neon/round-3/dialect_story_subtitling.json,30.67
+drum_performance_audio_repair,gemini-4-neon,3,Antigravity,2658,46,98,3702668,101640,3407409,trajectory,gemini-4-neon/round-3/drum_performance_audio_repair.json,29.0
+listening_and_score_study_guide,gemini-4-neon,3,Antigravity,10265,110,233,21963386,250968,21376785,trajectory,gemini-4-neon/round-3/listening_and_score_study_guide.json,45
+newsroom_footage_privacy_redaction,gemini-4-neon,3,Antigravity,3554,141,206,33101421,209212,32255729,trajectory,gemini-4-neon/round-3/newsroom_footage_privacy_redaction.json,17.1623
+selective_av_privacy_redaction,gemini-4-neon,3,Antigravity,3409,72,97,11170407,174775,10600323,trajectory,gemini-4-neon/round-3/selective_av_privacy_redaction.json,40.7575
+swedish_film_localization,gemini-4-neon,3,Antigravity,5860,74,149,13615111,122077,13061176,trajectory,gemini-4-neon/round-3/swedish_film_localization.json,58.550744662431555
+dual_mix_mandarin_dubbing,gemini-4-neon,3,Antigravity,7908,89,186,13601632,142429,13186809,trajectory,gemini-4-neon/round-3/dual_mix_mandarin_dubbing.json,54.25232442363979
+guitar_masked_note_recovery,gemini-4-neon,3,Antigravity,3947,84,144,12077455,185082,11549523,trajectory,gemini-4-neon/round-3/guitar_masked_note_recovery.json,21.525244849712934
+concert_lead_vocal_extraction,gemini-4-neon,3,Antigravity,3567,53,135,5032706,91956,4795012,trajectory,gemini-4-neon/round-3/concert_lead_vocal_extraction.json,20.4
+visual_speech_dub_verification,gemini-4-neon,3,Antigravity,2923,48,113,6170532,177009,5769149,trajectory,gemini-4-neon/round-3/visual_speech_dub_verification.json,81.25
+mandarin_dub_lip_sync_review,gemini-4-neon,3,Antigravity,1869,42,100,3363182,109029,2296702,trajectory,gemini-4-neon/round-3/mandarin_dub_lip_sync_review.json,24.25
+film_scene_retrieval_and_captioning,gemini-4-neon,3,Antigravity,3686,80,149,12843055,138052,12279811,trajectory,gemini-4-neon/round-3/film_scene_retrieval_and_captioning.json,51.8162
+trapped_commentary_editing,gemini-4-neon,3,Antigravity,2972,61,128,7463754,92478,6975944,trajectory,gemini-4-neon/round-3/trapped_commentary_editing.json,43.3897
+scarlet_street_paired_shot_editing,gemini-4-neon,3,Antigravity,4572,61,119,6546602,98214,6019567,trajectory,gemini-4-neon/round-3/scarlet_street_paired_shot_editing.json,47.2932
+low_light_performance_restoration,gemini-4-neon,3,Antigravity,5766,99,123,14307447,171680,13675816,trajectory,gemini-4-neon/round-3/low_light_performance_restoration.json,56.40937619111622
+heavy_mech_animation_and_foley,gemini-4-neon,3,Antigravity,4133,92,117,14228427,160356,13657951,trajectory,gemini-4-neon/round-3/heavy_mech_animation_and_foley.json,45.127760483509924
+egocentric_meeting_subtitles,gemini-4-neon,3,Antigravity,3110,89,203,13102534,153482,12695321,trajectory,gemini-4-neon/round-3/egocentric_meeting_subtitles.json,62.864349430356285
+overlapping_meeting_subtitles,gemini-4-neon,3,Antigravity,4896,103,167,20970165,180381,19848989,trajectory,gemini-4-neon/round-3/overlapping_meeting_subtitles.json,80.27654709236727
+mid_lane_duel_analysis,gemini-4-neon,3,Antigravity,6612,99,166,18286732,166521,17464730,trajectory,gemini-4-neon/round-3/mid_lane_duel_analysis.json,54.0
+locked_picture_music_editing,gemini-4-neon,3,Antigravity,1939,61,91,6894025,117235,5385905,trajectory,gemini-4-neon/round-3/locked_picture_music_editing.json,35.77413984461709
+lazy_song_music_video_qc,gemini-4-neon,3,Antigravity,9041,83,176,15791003,156078,15327800,trajectory,gemini-4-neon/round-3/lazy_song_music_video_qc.json,31.06
+uptown_funk_music_video_qc,gemini-4-neon,3,Antigravity,7728,64,111,12561615,153656,11677051,trajectory,gemini-4-neon/round-3/uptown_funk_music_video_qc.json,20.0
+piano_score_study_site,gemini-4-neon,3,Antigravity,3894,72,149,15325102,182555,14579623,trajectory,gemini-4-neon/round-3/piano_score_study_site.json,78.5
+kitchen_utensil_sound_detection,gemini-4-neon,3,Antigravity,4787,87,131,16983551,137789,16397175,trajectory,gemini-4-neon/round-3/kitchen_utensil_sound_detection.json,4.886
+object_sound_event_detection,gemini-4-neon,3,Antigravity,5100,81,131,13624646,142894,12963943,trajectory,gemini-4-neon/round-3/object_sound_event_detection.json,6.5839
+training_kitchen_acoustic_timeline,gemini-4-neon,3,Antigravity,5616,141,205,31358840,366048,29633610,trajectory,gemini-4-neon/round-3/training_kitchen_acoustic_timeline.json,24.2642
+offscreen_multicam_forensics,gemini-4-neon,3,Antigravity,8053,143,311,33758958,348584,33068526,trajectory,gemini-4-neon/round-3/offscreen_multicam_forensics.json,49.8668
+screencast_guided_web_editing,gemini-4-neon,3,Antigravity,4146,103,195,15406702,154317,14483522,trajectory,gemini-4-neon/round-3/screencast_guided_web_editing.json,86.25
+multichannel_acoustic_evidence,gemini-4-neon,3,Antigravity,2503,55,91,9686091,182727,9037340,trajectory,gemini-4-neon/round-3/multichannel_acoustic_evidence.json,38.88888888888889
+spatial_audio_forensics,gemini-4-neon,3,Antigravity,3009,40,74,5193421,150857,4635418,trajectory,gemini-4-neon/round-3/spatial_audio_forensics.json,52.62345679012346
+multiview_animation_and_foley,gemini-4-neon,3,Antigravity,5743,93,124,14215713,187909,13607442,trajectory,gemini-4-neon/round-3/multiview_animation_and_foley.json,54.12711810789251
+chordal_piano_animation,gemini-4-neon,3,Antigravity,6596,82,135,16428794,154735,15765985,trajectory,gemini-4-neon/round-3/chordal_piano_animation.json,17.634146341463413
+piano_transcription_and_fingering,gemini-4-neon,3,Antigravity,4425,59,95,9334473,141783,8628331,trajectory,gemini-4-neon/round-3/piano_transcription_and_fingering.json,16.453333333333333
+piano_performance_feedback,gemini-4-neon,3,Antigravity,3667,52,90,5918317,121885,5208951,trajectory,gemini-4-neon/round-3/piano_performance_feedback.json,76.39
+evacuation_previs_sync,gemini-4-neon,3,Antigravity,3192,53,96,7539070,120246,7037942,trajectory,gemini-4-neon/round-3/evacuation_previs_sync.json,69.9803
+show_jumping_previs_sync,gemini-4-neon,3,Antigravity,4489,52,95,7254231,148846,6770033,trajectory,gemini-4-neon/round-3/show_jumping_previs_sync.json,57.6844
+forgive_reaper_mix_reconstruction,gemini-4-neon,3,Antigravity,9438,147,196,37978438,293701,36757586,trajectory,gemini-4-neon/round-3/forgive_reaper_mix_reconstruction.json,51.05301534751349
+shines_mix_and_score_matching,gemini-4-neon,3,Antigravity,11149,133,231,36048372,293547,34698560,trajectory,gemini-4-neon/round-3/shines_mix_and_score_matching.json,53.663594348171706
+chroma_key_and_dialogue_separation,gemini-4-neon,3,Antigravity,5471,85,134,12255739,162900,11680717,trajectory,gemini-4-neon/round-3/chroma_key_and_dialogue_separation.json,60.6492
+design_review_brief_editing,gemini-4-neon,3,Antigravity,1615,53,80,5818674,77839,5379584,trajectory,gemini-4-neon/round-3/design_review_brief_editing.json,49.6789
+meeting_brief_editing,gemini-4-neon,3,Antigravity,1480,44,78,5503257,86967,5053076,trajectory,gemini-4-neon/round-3/meeting_brief_editing.json,68.4606
+panoramic_soundscape_workbench,gemini-4-neon,3,Antigravity,3564,56,121,9142665,158778,8561933,trajectory,gemini-4-neon/round-3/panoramic_soundscape_workbench.json,78.36
+spatial_audio_annotation_player,gemini-4-neon,3,Antigravity,5475,72,104,11287177,169472,10727864,trajectory,gemini-4-neon/round-3/spatial_audio_annotation_player.json,72.29
+rubiks_cube_finger_animation,gemini-4-neon,3,Antigravity,8522,112,180,22141280,159576,21441588,trajectory,gemini-4-neon/round-3/rubiks_cube_finger_animation.json,17.19530698659139
+narrative_sdh_sound_captioning,gemini-4-neon,3,Antigravity,8907,84,134,17594308,125667,17000997,trajectory,gemini-4-neon/round-3/narrative_sdh_sound_captioning.json,3.1306
+bilingual_sdh_film_subtitling,gemini-4-neon,3,Antigravity,5641,84,155,14264615,144482,13728856,trajectory,gemini-4-neon/round-3/bilingual_sdh_film_subtitling.json,42.4442
+mechanical_animation_and_foley,gemini-4-neon,3,Antigravity,8238,103,194,14087151,154773,13713307,trajectory,gemini-4-neon/round-3/mechanical_animation_and_foley.json,18.5037507658
+school_and_service_sign_dubbing,gemini-4-neon,3,Antigravity,6642,82,173,10657777,121870,8661242,trajectory,gemini-4-neon/round-3/school_and_service_sign_dubbing.json,7.5
+community_sign_language_dubbing,gemini-4-neon,3,Antigravity,1819,57,80,4624636,55426,4402656,trajectory,gemini-4-neon/round-3/community_sign_language_dubbing.json,0.0
+crochet_pattern_guide,gemini-4-neon,3,Antigravity,2978,98,184,16492282,227761,15474706,trajectory,gemini-4-neon/round-3/crochet_pattern_guide.json,21.5612
+doubles_badminton_match_audit,gemini-4-neon,3,Antigravity,8063,114,242,21413272,236551,20905277,trajectory,gemini-4-neon/round-3/doubles_badminton_match_audit.json,38.31846933901467
+badminton_rally_analysis,gemini-4-neon,3,Antigravity,11807,171,283,36960406,218920,36041037,trajectory,gemini-4-neon/round-3/badminton_rally_analysis.json,63.6035553526183
+nature_scene_foley,gemini-4-neon,3,Antigravity,4839,60,86,5692677,111057,5352549,trajectory,gemini-4-neon/round-3/nature_scene_foley.json,42.0356862873
+group_banter_reconstruction,gemini-4-neon,3,Antigravity,9646,131,204,28590345,215028,27689981,trajectory,gemini-4-neon/round-3/group_banter_reconstruction.json,
+ensemble_dialogue_animation,gemini-4-neon,3,Antigravity,9282,98,155,17552627,179291,16818626,trajectory,gemini-4-neon/round-3/ensemble_dialogue_animation.json,
+animation_audio_description,gemini-4-neon,3,Antigravity,3618,59,85,4701780,79804,4481613,trajectory,gemini-4-neon/round-3/animation_audio_description.json,0.0
+multichannel_speaker_isolation,gemini-4-neon,3,Antigravity,2747,113,154,22428575,171727,21658830,trajectory,gemini-4-neon/round-3/multichannel_speaker_isolation.json,28.8519
+target_speaker_extraction,gemini-4-neon,3,Antigravity,7386,88,115,17305769,202999,16316804,trajectory,gemini-4-neon/round-3/target_speaker_extraction.json,27.7219
+string_trio_part_remixing,gemini-4-neon,3,Antigravity,1468,61,111,7945419,123891,7356730,trajectory,gemini-4-neon/round-3/string_trio_part_remixing.json,24.36
+woodwind_trio_part_remixing,gemini-4-neon,3,Antigravity,2698,75,92,8610390,149696,8130473,trajectory,gemini-4-neon/round-3/woodwind_trio_part_remixing.json,12.43
+quintet_score_reconstruction,gemini-4-neon,3,Antigravity,2837,67,109,9624553,188226,9015876,trajectory,gemini-4-neon/round-3/quintet_score_reconstruction.json,51.48016044218241
+singing_voice_reconstruction,gemini-4-neon,3,Antigravity,3460,67,75,6822451,96312,6460438,trajectory,gemini-4-neon/round-3/singing_voice_reconstruction.json,43.66666666666667
+joneses_video_wall_tracing,gemini-4-neon,3,Antigravity,11128,223,305,48860446,499607,46713958,trajectory,gemini-4-neon/round-3/joneses_video_wall_tracing.json,19.60999600190428
+overlord_video_wall_tracing,gemini-4-neon,3,Antigravity,15559,486,638,116822382,923155,112951532,trajectory,gemini-4-neon/round-3/overlord_video_wall_tracing.json,25.945112973219686
+paracord_tutorial_illustration,gemini-4-neon,3,Antigravity,2184,44,107,5954709,129163,5480610,trajectory,gemini-4-neon/round-3/paracord_tutorial_illustration.json,49.4068

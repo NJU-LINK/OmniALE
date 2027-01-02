@@ -1,0 +1,19 @@
+{
+  "task_id": "film_scene_retrieval_and_captioning",
+  "delivery": {
+    "required": [
+      "captions.json",
+      "report.md"
+    ],
+    "mode": "caption"
+  },
+  "evaluation": {
+    "rubric_version": "caption-v2.2-tiou30-eventf1-1x-gemini4",
+    "pass_rate_reported": false,
+    "layer0_hard_gate": "Layer 0：完整覆盖 CAP01..CAP06、合法不越界时间窗、文本非空且无跨目标复制粘贴",
+    "objective_share": "30%（多阈值 tIoU）",
+    "judge_share": "70%（原子事件 F1 含幻觉惩罚）",
+    "judge_protocol": "gemini-helium (thinkingLevel=HIGH) 二值逐目标原子事件召回 + 原话引证式 1× 精确率审计（需原文精确子串核验）",
+    "benchmark_alignment": "ActivityNet / Charades-STA 多阈值检索 mIoU（0.50/0.70/0.80/0.90/0.95 均值）+ 密集原子事件 F1（tIoU<0.50 该项归零）"
+  }
+}

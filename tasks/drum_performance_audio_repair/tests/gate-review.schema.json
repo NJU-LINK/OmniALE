@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "drum_performance_audio_repair independent hard-gate review",
+  "type": "object",
+  "required": [
+    "task_id",
+    "inspector",
+    "reviewed_at",
+    "submission_files_sha256",
+    "gates"
+  ],
+  "properties": {
+    "task_id": {
+      "const": "drum_performance_audio_repair"
+    },
+    "inspector": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reviewed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "submission_files_sha256": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    },
+    "gates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "status",
+          "reason"
+        ],
+        "properties": {
+          "id": {
+            "enum": [
+              "complete_video_decode",
+              "exact_wav_sample_integrity",
+              "video_preservation",
+              "wav_mux_identity",
+              "normal_region_preservation",
+              "reaper_relocation_replay",
+              "execution_integrity"
+            ]
+          },
+          "status": {
+            "enum": [
+              "pass",
+              "fail",
+              "not_checked"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "artifact_path",
+                "sha256",
+                "description"
+              ],
+              "properties": {
+                "artifact_path": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "description": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "task_id": "offscreen_multicam_forensics",
+  "delivery": {
+    "required": [
+      "forensic_reconstruction.json"
+    ],
+    "mode": "json",
+    "json_keys": {
+      "forensic_reconstruction.json": [
+        "camera_sync_offsets_s",
+        "events",
+        "zone_timeline_1hz",
+        "counts",
+        "answers"
+      ]
+    }
+  },
+  "evaluation": {
+    "rubric_version": "offscreen-v5-bench100",
+    "pass_rate_reported": false,
+    "judge_share": "0%（全部程序化）",
+    "objective_share": "100%",
+    "benchmark_alignment": "同步 5（|e|<=0.35s 满分）；事件 60（DCASE/sed_eval 0.75s onset collar F1 45 + 1s 段级 F1 15，A/C 共享类放宽、B 区分）；轨迹 15（MS-TCN）；计数 5（RepCount）；跨模态因果时序 QA 15",
+    "gt_sha256": "d4e12689b863dad635b19394612ea16afc7efebb9c8cb29a28725774fea118c4",
+    "n_events_scored": 20,
+    "n_events_dontcare": 16,
+    "layer0_hard_gate": "forensic_reconstruction.json 缺失、非合法 JSON 或缺少 5 个顶层键 -> 0 分；非法字段按缺项计零",
+    "judge_protocol": "none",
+    "n_qa_scored": 8
+  },
+  "distribution": "direct"
+}

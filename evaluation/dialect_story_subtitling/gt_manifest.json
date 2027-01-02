@@ -1,0 +1,10 @@
+{
+  "task_id": "dialect_story_subtitling",
+  "binary_assets": [
+    {
+      "path": "gt/clean_master.wav",
+      "bytes": 18385964,
+      "sha256": "323f95ecf378db0be2a54c74719e09c5fecc5a72825637d7bf466a333396dd81"
+    }
+  ]
+}

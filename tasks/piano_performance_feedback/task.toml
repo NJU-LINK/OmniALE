@@ -1,0 +1,17 @@
+task_id = "piano_performance_feedback"
+domain = "music_production_and_performance"
+source_license = "CC BY-NC-SA 4.0 + CC0 1.0 + Public Domain"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Measure-by-Measure Piano Practice Recording Critique Against Sheet Music"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Localize pitch/rhythm/tempo/dynamics/voicing errors and extract verbatim WAV evidence slices."
+visual_necessity = "Read measure/beat/key signatures from score.pdf and map errors strictly to measure ranges."
+
+[pass_criteria]
+summary = "Deliver verified audio evidence clips, accurate feedback/followup JSON, and three targeted exercises."
+rationale = "A professional reviewer needs an accurate and independently verifiable delivery."

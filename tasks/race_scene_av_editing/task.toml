@@ -1,0 +1,23 @@
+task_id = "race_scene_av_editing"
+title = "Race Scene Dialogue Picture and Sound Effects Editing"
+domain = "film_broadcast_and_visual_postproduction"
+source_license = "Third-Party Copyright (Link & Fetch) + CC BY-NC 4.0 + Apache-2.0"
+sensory_tag = "cross_software_production"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+revision = "1.0.1"
+scoring_revision = "av-wheel-equal-within-group-v4-replay-output"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "The reference soundtrack determines original dialogue, timing, music, and effects and is required to audition and reconstruct the requested audio edit."
+visual_necessity = "The images specify actors, screen text and sports action, including Turbo crossing the hub and the leaderboard cut."
+
+[input_delivery]
+mode = "preloaded_local_materials"
+organizer_only_directory = "organizer"
+preflight = "python3 organizer/verify_materials.py --probe"
+model_source_downloads = false
+preparation_outside_time_budget = true

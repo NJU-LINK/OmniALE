@@ -1,0 +1,106 @@
+[
+  {
+    "path": "README.md",
+    "bytes": 218,
+    "sha256": "ed127a9e764ce956c6a5b58b5b56f0c792088a7e9921c79cf6ac278686061a0e"
+  },
+  {
+    "path": "input/hard_constraints.json",
+    "bytes": 4349,
+    "sha256": "44c118748f45d42d86b60ebe8755e38392ab8bd8c192084f47c4c34cb5385493"
+  },
+  {
+    "path": "input/music_effects.wav",
+    "bytes": 207360102,
+    "sha256": "c73aacd54e8e74c2b9550b5646bfb55122b30fd98787296b3018d21b091a17af",
+    "probe": {
+      "programs": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "pcm_s24le",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "720.000000",
+        "filename": "environment/materials/input/music_effects.wav"
+      }
+    }
+  },
+  {
+    "path": "input/occurrence_catalog.json",
+    "bytes": 6185,
+    "sha256": "f1b9c0d9293d33619e1b155e72d72d0196ce5203007304c3a6b6541a6406cde2"
+  },
+  {
+    "path": "input/original.wav",
+    "bytes": 207360102,
+    "sha256": "3eae32619d60d5217173171d75459e48591e0caed73af9e5d6118147296c83b3",
+    "probe": {
+      "programs": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "pcm_s24le",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "720.000000",
+        "filename": "environment/materials/input/original.wav"
+      }
+    }
+  },
+  {
+    "path": "input/source.mp4",
+    "bytes": 145377016,
+    "sha256": "d5d3150751a08495f696e306902217e4083247c4376b5d0a3b3a9e68ad25e2bf",
+    "probe": {
+      "programs": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1024,
+          "height": 576,
+          "avg_frame_rate": "25/1"
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2,
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "720.000000",
+        "filename": "environment/materials/input/source.mp4"
+      }
+    }
+  },
+  {
+    "path": "input/terminology.json",
+    "bytes": 276,
+    "sha256": "94f15d26065d5f0bf7151d2166a6b9eeaffc9bcf7c4d28951a64335046a6dcf3"
+  },
+  {
+    "path": "submission_schema.json",
+    "bytes": 8794,
+    "sha256": "21c57ef678c6a9295659cce0cb9fdb6a8b085a6703188d66d2ba5c51c6d967f6"
+  },
+  {
+    "path": "MATERIALS.md",
+    "bytes": 527,
+    "sha256": "1dad676b1e52ce03b08d16628ea8e31e695b46fa7ce0194b99cf427c50285788"
+  }
+]

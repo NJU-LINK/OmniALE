@@ -1,0 +1,13 @@
+task_id = "multiview_animation_and_foley"
+title = "Multiview 3D Phoenix Animation Reconstruction and Original Foley"
+domain = "video_production_and_visual_effects"
+source_license = "CC BY 4.0 (Link & Fetch)"
+sensory_tag = "cross_software_production"
+docker_image = "omniale:v1.0"
+requires_gui = true
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Listen to self-selected Foley and the final mix to control timbre, transitions and action synchronization; the input videos are silent."
+visual_necessity = "Recover dynamic geometry, appearance, wing cadence and glide from three synchronized views."

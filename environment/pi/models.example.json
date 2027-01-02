@@ -1,0 +1,27 @@
+{
+  "providers": {
+    "custom_openai": {
+      "baseUrl": "https://<YOUR_GATEWAY_HOST>/v1",
+      "api": "openai-responses",
+      "apiKey": "${OPENAI_API_KEY}",
+      "models": [
+        {
+          "id": "gpt-6.2-astra",
+          "reasoning": true,
+          "input": ["text", "image"],
+          "thinkingLevelMap": {"xhigh": "xhigh"},
+          "contextWindow": 1000000,
+          "maxTokens": 128000
+        },
+        {
+          "id": "gpt-6.2-sol",
+          "reasoning": true,
+          "input": ["text", "image"],
+          "thinkingLevelMap": {"xhigh": "xhigh"},
+          "contextWindow": 1000000,
+          "maxTokens": 128000
+        }
+      ]
+    }
+  }
+}

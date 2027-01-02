@@ -1,0 +1,19 @@
+task_id = "design_review_brief_editing"
+domain = "enterprise_collaboration_and_digital_work"
+source_license = "CC BY 4.0"
+sensory_tag = "cross_software_production"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Remote-Control Design Review Multi-Camera Decision Brief Editing"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "Track who spoke, the corrected figures and changes in decision status"
+visual_necessity = "Find usable whiteboard, prototype, gesture and camera evidence"
+
+[pass_criteria]
+status = "score_only"
+summary = "Independent timeline replay. Score fact answers, timed captions, speaker audio IoU and verified picture IoUs separately."
+rationale = "A complete submission is required to assess task quality. The score is reported without a separate pass threshold."

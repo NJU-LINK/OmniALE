@@ -1,0 +1,360 @@
+{
+  "task_id": "low_light_performance_restoration",
+  "score_weights_frozen": true,
+  "files": [
+    {
+      "path": "environment/Dockerfile",
+      "bytes": 66,
+      "sha256": "bd4bcc16fd335346b0e0a8eb49c90998fbd0f6449e42c632b93bdf43fe727772",
+      "storage": "git"
+    },
+    {
+      "path": "environment/ENVIRONMENT.md",
+      "bytes": 3709,
+      "sha256": "3f3707f02d41892231db934a0251382fed5157fb1539f6826f48da8b53234d53",
+      "storage": "git"
+    },
+    {
+      "path": "environment/candidate-mounts.json",
+      "bytes": 2659,
+      "sha256": "dfe889d55b254d9250b2d8ba10a7d0db7c8aef9432cfdf400a4df517e849888e",
+      "storage": "git"
+    },
+    {
+      "path": "environment/materials-manifest.json",
+      "bytes": 2681,
+      "sha256": "0a1ef82e2b7debdab411e0d6f2061a35b94fce5ab8cead878913fc21a0685f51",
+      "storage": "git"
+    },
+    {
+      "path": "environment/materials.manifest.json",
+      "bytes": 2681,
+      "sha256": "0a1ef82e2b7debdab411e0d6f2061a35b94fce5ab8cead878913fc21a0685f51",
+      "storage": "git"
+    },
+    {
+      "path": "environment/materials/MATERIALS.md",
+      "bytes": 512,
+      "sha256": "236bd0ec82de84eda3e4f4951489f2235d194010aceec009759c0a74c62bed2e",
+      "storage": "git"
+    },
+    {
+      "path": "environment/materials/audio_report.schema.json",
+      "bytes": 896,
+      "sha256": "2e04654a862c80fa75b5afbfa0ccabbc352f32dde5797c0425c2ec7c7349cc90",
+      "storage": "git"
+    },
+    {
+      "path": "environment/materials/input/damaged.mkv",
+      "bytes": 304020790,
+      "sha256": "8602b0e4eed47b9805aec85748d4c89f4da1e8ed52c1efd61ad12d1e9b442c67",
+      "storage": "host_archive"
+    },
+    {
+      "path": "environment/materials/input/damaged_av.mkv",
+      "bytes": 309015423,
+      "sha256": "b3e77c07c8e501a9c87936175c7380654b0167a3867512ccb241a5c5f349e9bd",
+      "storage": "host_archive"
+    },
+    {
+      "path": "environment/materials/input/music_damaged.wav",
+      "bytes": 4992044,
+      "sha256": "7d3daee9a81d149243a8b2bf2dbf6852b94b767acdd68c7c836b596a28f2bb48",
+      "storage": "host_archive"
+    },
+    {
+      "path": "environment/materials/output_schema.json",
+      "bytes": 1222,
+      "sha256": "2b3cf09c928cc157c5f268c6fdf5f1049f92f28c7b4b13b3f0143d20a6f434c5",
+      "storage": "git"
+    },
+    {
+      "path": "environment/materials/project_schema.json",
+      "bytes": 774,
+      "sha256": "d71898d0b7c5cd22074cd801332d5b04a2ec5c400d511f8e000c88c1495bd98c",
+      "storage": "git"
+    },
+    {
+      "path": "environment/materials/report_schema.json",
+      "bytes": 1226,
+      "sha256": "97ea94c67e7041981790226eaff4b91b43b048a46aaa9b48ac9d449e81eaacb8",
+      "storage": "git"
+    },
+    {
+      "path": "environment/materials/version.json",
+      "bytes": 111,
+      "sha256": "dc60de4bf8695fe8749104018432ffd279fd885d97f553472d62a6fe6495ea18",
+      "storage": "git"
+    },
+    {
+      "path": "environment/support/materials.lock.json",
+      "bytes": 3786,
+      "sha256": "83cada1718099581f2d482d6bf2ac73755b3e6919f3bdd1b25a94e1302942605",
+      "storage": "git"
+    },
+    {
+      "path": "environment/support/materials_tool.py",
+      "bytes": 4974,
+      "sha256": "349dc5b9b1dc4411fde8a4feb8301466273bca191922ef3aacc3b5c737978d0b",
+      "storage": "git"
+    },
+    {
+      "path": "environment/support/prepare_materials.py",
+      "bytes": 133,
+      "sha256": "6b50d117ff059579288ac6a5220a012c88b3c1b65e0ca9c26e628aabfdcaf8de",
+      "storage": "git"
+    },
+    {
+      "path": "environment/support/restore_package.py",
+      "bytes": 5458,
+      "sha256": "b0181d7a3002d35868836c2b1419f2e1810d2738676397e2cdcd6669a8690114",
+      "storage": "git"
+    },
+    {
+      "path": "environment/support/sources.json",
+      "bytes": 1914,
+      "sha256": "fe4205dae00325ff0c6882d78b519b2273a873dea1f7b0c3edf14ddfdf75c9d8",
+      "storage": "git"
+    },
+    {
+      "path": "environment/support/verify_materials.py",
+      "bytes": 132,
+      "sha256": "1bc1b6040d2f4262f8a8ff3a2ffa412cb6a12da471c8e37de688fa976df2aa31",
+      "storage": "git"
+    },
+    {
+      "path": "instruction.md",
+      "bytes": 5602,
+      "sha256": "04a9ecbc9ca1899234b2186b9960472a2f82f1473f8334889a77b3e47ea89f53",
+      "storage": "git"
+    },
+    {
+      "path": "materials.json",
+      "bytes": 2611,
+      "sha256": "44e34ecadd4b4adff87bf2204c609684816a41401d3c230679a1070538391d6c",
+      "storage": "git"
+    },
+    {
+      "path": "task.toml",
+      "bytes": 866,
+      "sha256": "022ddf89bc81654ce9b16d333f341676e72057ccbc63e962c06242253773bac1",
+      "storage": "git"
+    },
+    {
+      "path": "tests/binary_review.py",
+      "bytes": 6568,
+      "sha256": "6113bdf52e22dacc1d776dde82e87f9360bc66a063f99c9c684aeb719767a472",
+      "storage": "git"
+    },
+    {
+      "path": "tests/evaluator.py",
+      "bytes": 7780,
+      "sha256": "465e5fbdee316294438d9f9b28e274cf03d6564b0d33e318aa65331f73733a25",
+      "storage": "git"
+    },
+    {
+      "path": "tests/evaluator_impl.py",
+      "bytes": 10201,
+      "sha256": "1ba7c8f9c3c61cd27ba87133157d4c2951461c91f246a2f31b47f130e797bfcb",
+      "storage": "git"
+    },
+    {
+      "path": "tests/evaluator_legacy.py",
+      "bytes": 23005,
+      "sha256": "8dfe25f28d8624f07c21f46d26d2a4c954c82715aa695c69dfe33cd3753bc844",
+      "storage": "git"
+    },
+    {
+      "path": "tests/ground_truth/damage.reviewed.json",
+      "bytes": 12341,
+      "sha256": "dad060b19bd2bfc1ece85a9cf934e6fcca03136f85d30b40565cc7526377afc2",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/restoration/clean_audio.wav",
+      "bytes": 4992044,
+      "sha256": "4a7c46fb3117f94410c3121faf4601b21ca1d063636eeb444a40c86a569d72cc",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/restoration/display_provenance.json",
+      "bytes": 400,
+      "sha256": "6c731ba06026c8794bd560ca1f077572da12fd8254aaba7e3bb3df7a96e04948",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/restoration/display_rgb8.mkv",
+      "bytes": 159036961,
+      "sha256": "facb55dc6182e8745a75c94c7b7464b2b078011b08da3b2e1778f3acf03e6eb9",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/restoration/generation_report.json",
+      "bytes": 156718,
+      "sha256": "209f2279516971c58af4636952057e1aa3482006a6514ed431b34bada49b2b4d",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/restoration/ground_truth.json",
+      "bytes": 1430,
+      "sha256": "924cdb2f953a1bb7b725338eef2b7d2fbcdd85ee856f3b963e01920d12c2c825",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/restoration/motion_rebuild_check.json",
+      "bytes": 529,
+      "sha256": "00adeb91611c2c267a05c36ca98f8cf72666a0b6f787cd961e7d644201a2fdb6",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/restoration/motion_regenerated.npz",
+      "bytes": 118309108,
+      "sha256": "e110843c8c54d434045989f42d3234bd080363a893a2f6614434cef216b83176",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/restoration/target.mkv",
+      "bytes": 157691817,
+      "sha256": "f821e5d2bc437ddd0c86fdaf87fc1d501b889620512a5cdcd7cfe34884b33814",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/source_labels/audio_construction.json",
+      "bytes": 6289,
+      "sha256": "505770a65067c3392a152b9711c1241b92265d463726b17c7c60ed6b4ea3c94b",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/source_labels/music_clean.wav",
+      "bytes": 4992044,
+      "sha256": "4a7c46fb3117f94410c3121faf4601b21ca1d063636eeb444a40c86a569d72cc",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/gt_manifest.json",
+      "bytes": 1180,
+      "sha256": "cccb1d1f004a43d0b194afbe7208c85721a5bce2198977cb69287e67acffcfbd",
+      "storage": "git"
+    },
+    {
+      "path": "tests/host_preflight.py",
+      "bytes": 1746,
+      "sha256": "74dd58a1faf740c172100fe4ec1cc7504304751bcb71aaafc24618b8e45f98c5",
+      "storage": "git"
+    },
+    {
+      "path": "tests/judge_prompts/checklist.json",
+      "bytes": 333,
+      "sha256": "7b8b01a2d6b78b36d53e2ae10eefd92abef34d259a33124d8d4f8b7a453eb3bb",
+      "storage": "git"
+    },
+    {
+      "path": "tests/legacy/audio_metrics.py",
+      "bytes": 4146,
+      "sha256": "3e0a3f7fc71c516a11c6268381e4bcb250259d92cb6d34509ed1fcf55ffad95e",
+      "storage": "git"
+    },
+    {
+      "path": "tests/legacy/picture/common.py",
+      "bytes": 3677,
+      "sha256": "b79801ead27aecf3d83fe638427082b90d9efcffe4b13317332688bc851015ed",
+      "storage": "git"
+    },
+    {
+      "path": "tests/legacy/picture/grade26.py",
+      "bytes": 7889,
+      "sha256": "d972181515776293fbbbcb9f98962c491c9c4af51e1d41aadd3fb6613706c9a2",
+      "storage": "git"
+    },
+    {
+      "path": "tests/legacy/picture/media.py",
+      "bytes": 2318,
+      "sha256": "cb7d703fd0b984559f2f8126fc8a7cd77bf58cf2461e4469a55b6114d00f93e9",
+      "storage": "git"
+    },
+    {
+      "path": "tests/legacy/picture/restore26.py",
+      "bytes": 2090,
+      "sha256": "e203b57cce374b36593bedef89c118d16638b7d4f55002ff5825a69a2a873e79",
+      "storage": "git"
+    },
+    {
+      "path": "tests/legacy_rubric.json",
+      "bytes": 9624,
+      "sha256": "e8122dca057f72a51035c12b0b045ff35f366160a41cdcb84b6b4ae786f992a8",
+      "storage": "git"
+    },
+    {
+      "path": "tests/replay_check.py",
+      "bytes": 6307,
+      "sha256": "b66d1fd973b426cc07d15209ba78a0854cfc8423105df3e4ae30f920794fc1c9",
+      "storage": "git"
+    },
+    {
+      "path": "tests/required_host_assets.json",
+      "bytes": 835,
+      "sha256": "0362a80bc5334b2c1596c65223da3e324275b84683bd4acff57ab5fd199dbacf",
+      "storage": "git"
+    },
+    {
+      "path": "tests/restoration_picture.py",
+      "bytes": 5411,
+      "sha256": "fd8234770d410ac4fa17dcc2e476fc22c218e0d3c059f81c682703152b8d2c1c",
+      "storage": "git"
+    },
+    {
+      "path": "tests/restoration_quality.py",
+      "bytes": 11349,
+      "sha256": "a592336403849b0b4311caeff8a433443f9332801d8b6dd342f8841b50847a6e",
+      "storage": "git"
+    },
+    {
+      "path": "tests/restoration_weighting.py",
+      "bytes": 6361,
+      "sha256": "45ef8b5e4f132645439dfe8cd00b6dca5e3989389be05899a4024afd1a2b3bd4",
+      "storage": "git"
+    },
+    {
+      "path": "tests/rubric.yaml",
+      "bytes": 8164,
+      "sha256": "9f5231f87a469efe071ff9601836733ceb4fd8046cbb2bca337c88ba0985f822",
+      "storage": "git"
+    },
+    {
+      "path": "tests/score_review.py",
+      "bytes": 5314,
+      "sha256": "9babcbc61aaf2c82b074266dfa9a3b6b9968939bd26cb5fa32cb911760da9df6",
+      "storage": "git"
+    },
+    {
+      "path": "tests/test_wrapper_output_boundary.py",
+      "bytes": 8117,
+      "sha256": "217d7861d5e4e393c17007777ff6bf9bad786c3c0088790f545f89be1b1b65f0",
+      "storage": "git"
+    },
+    {
+      "path": "tests/test_restoration_repair.py",
+      "bytes": 9115,
+      "sha256": "efce4300316b2c4c1452a7d412b1fae02fe10c76e63bf134b0a79b54ca534af2",
+      "storage": "git"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 991,
+      "sha256": "069f3ab65c4a75b17175572192078d7d6d1b64ef36ce859be5b8042ae4fd3b3a",
+      "storage": "git"
+    },
+    {
+      "path": "tests/GT_FREEZE.json",
+      "bytes": 2242,
+      "sha256": "71b7c957a623aa7c561f4106cd5d13f0a58b08cc3e0f2e6ee60eac57aa643a53",
+      "storage": "git"
+    },
+    {
+      "path": "tests/test_review_policy.py",
+      "bytes": 3832,
+      "sha256": "c9ad0db5fbabb996b3283fae42fc88caeae52981bc0096ba309280ac3b383cdf",
+      "storage": "git"
+    }
+  ]
+}

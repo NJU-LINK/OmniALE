@@ -1,0 +1,333 @@
+{
+  "status": "reviewed",
+  "task_id": "low_light_performance_restoration",
+  "required_outputs": [
+    "submission.json",
+    "restored.mkv",
+    "repair.mkv",
+    "preview.mp4",
+    "project.json",
+    "report.json",
+    "restored_audio.wav",
+    "restored_av.mp4",
+    "audio_report.json",
+    "replay.py"
+  ],
+  "known_false_penalties": "Canny edge IoU is retained as a diagnostic. Pixel recovery uses RGB error and calibrated motion, temporal and lighting measurements.",
+  "score_weights_frozen": true,
+  "calibration": [
+    "reference",
+    "shifted_or_incomplete",
+    "single_modality_or_empty",
+    "human_judge_agreement_if_used"
+  ],
+  "case_number": "05",
+  "admission_state": "reviewed",
+  "version": "case05-l1-rgb-motion-replay",
+  "pass_criteria": {
+    "summary": "Total ≥80, picture ≥30/50, sound ≥30/50, and all published protected-window, sync, replay and critical checks pass.",
+    "rationale": "The masters must improve both picture and music and reproduce the edit.",
+    "frozen": true,
+    "scope": "Historical diagnostic only. The released continuous score defines no binary pass threshold.",
+    "authoritative": false
+  },
+  "historical": {
+    "source": "tests/rubric.yaml",
+    "rule": "80 overall, 42/70 picture and 18/30 sound"
+  },
+  "media_contracts": {
+    "restored_av.mp4": {
+      "duration": 26,
+      "audio": true,
+      "tolerance": 0.08,
+      "frames": 624
+    }
+  },
+  "layers": {
+    "L0": {
+      "required_files": [
+        "submission.json",
+        "restored.mkv",
+        "repair.mkv",
+        "preview.mp4",
+        "project.json",
+        "report.json",
+        "restored_audio.wav",
+        "restored_av.mp4",
+        "audio_report.json",
+        "replay.py"
+      ],
+      "published_media_contract": {
+        "restored_av.mp4": {
+          "duration": 26,
+          "audio": true,
+          "tolerance": 0.08,
+          "frames": 624
+        }
+      },
+      "audio_thresholds": {
+        "band_seconds": [
+          [
+            2,
+            8
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            19,
+            24
+          ]
+        ],
+        "min_output_snr_db": 3,
+        "min_snr_gain_db": 0.5,
+        "protected_seconds": [
+          [
+            0,
+            2
+          ],
+          [
+            24,
+            26
+          ]
+        ],
+        "min_protected_snr_db": 30,
+        "min_interleaved_pearson": 0.65,
+        "min_normalized_peak": 0.0001,
+        "sample_rate": 48000,
+        "sample_frames": 1248000,
+        "channels": 2,
+        "sample_format": "PCM16",
+        "max_trailing_aac_frames": 1024,
+        "min_aac_to_master_snr_db": 25,
+        "bounds": "inclusive"
+      },
+      "preview_policy": "Required delivery checks scored independently in L1. Missing or failed previews do not zero valid masters."
+    },
+    "L1": {
+      "target": "100 objective points against pre-damage picture and clean stereo, with 50 points per modality.",
+      "source": "tests/rubric.yaml",
+      "picture_points": {
+        "restoration": 15,
+        "motion_detail": 9,
+        "temporal": 4,
+        "lighting": 11,
+        "protected": 3,
+        "motion_boundary": 4,
+        "local_artifact": 3,
+        "light_direction": 1
+      },
+      "program": "tests/legacy/picture/grade26.py, tests/restoration_picture.py, tests/restoration_weighting.py and tests/replay_check.py",
+      "audio_points": {
+        "relative_improvement": 10,
+        "absolute_waveform": 9,
+        "spectral_fidelity": 10,
+        "onset_timing": 4,
+        "damage_events": 2,
+        "stereo_preservation": 4,
+        "normal_protection": 3,
+        "onset_strength": 3,
+        "natural_decay": 3,
+        "added_pumping": 2
+      },
+      "audio_anchors": {
+        "relative_improvement": [
+          19.0,
+          1.0
+        ],
+        "absolute_waveform": [
+          38.0,
+          4.0
+        ],
+        "spectral_fidelity": [
+          0.6,
+          11.0
+        ],
+        "onset_timing": [
+          2.0,
+          17.0
+        ],
+        "damage_events": [
+          32.0,
+          4.0
+        ],
+        "stereo_preservation": [
+          0.008,
+          0.21
+        ],
+        "normal_protection": [
+          52.0,
+          30.0
+        ],
+        "onset_strength": [
+          0.85,
+          5.5
+        ],
+        "natural_decay": [
+          1.05,
+          6.4
+        ],
+        "added_pumping": [
+          0.32,
+          2.0
+        ]
+      },
+      "anchor_order": [
+        "full_credit",
+        "zero_credit"
+      ],
+      "pooling": "Equal weight on mean credit and worst-quarter mean for multi-window metrics. Picture uses block RGB PSNR gain, motion detail and contour, temporal residual and trailing, linear RGB lighting error and direction, and protected frame error. Each defective preview component removes 4% of its own master score, additive within a modality.",
+      "intermediate_anchors": {
+        "audio.relative_improvement": [
+          4.0,
+          0.27
+        ],
+        "audio.absolute_waveform": [
+          10.0,
+          0.23
+        ],
+        "audio.spectral_fidelity": [
+          7.5,
+          0.42
+        ],
+        "picture.restoration": [
+          3.0,
+          0.5
+        ]
+      },
+      "picture_canny_iou": {
+        "points": 0,
+        "frame_count": 624,
+        "frame_selection": "all_aligned_frames",
+        "pooling": "arithmetic_mean",
+        "reference": "tests/ground_truth/restoration/target.mkv",
+        "canny_thresholds": [
+          80,
+          160
+        ],
+        "roi_xyxy_half_open": [
+          64,
+          46,
+          512,
+          305
+        ],
+        "full_frame_weight": 0.3,
+        "roi_weight": 0.7,
+        "empty_union_iou": 0.0
+      },
+      "picture_anchors": {
+        "restoration": [
+          12.0,
+          1.0
+        ],
+        "motion_interior": [
+          0.008,
+          0.055
+        ],
+        "motion_edges": [
+          0.075,
+          0.55
+        ],
+        "temporal": [
+          0.004,
+          0.03
+        ],
+        "lighting": [
+          0.002,
+          0.024
+        ],
+        "protected": [
+          0.0008,
+          0.005
+        ],
+        "motion_boundary": [
+          0.085,
+          0.48
+        ],
+        "local_artifact": [
+          0.05,
+          0.3
+        ],
+        "light_direction": [
+          0.11,
+          0.44
+        ]
+      },
+      "preview_fraction": {
+        "silent_picture": 0.04,
+        "av_picture": 0.04,
+        "av_audio": 0.04
+      },
+      "repair_policy": "For otherwise valid submissions, an empty or inconsistent repair layer or failed candidate replay forfeits only picture credit. Keep the independently measured sound score after preview deductions. Missing mandatory files and invalid master formats remain hard failures. Host failures produce infrastructure_error with no score."
+    },
+    "L2": {
+      "judge_protocol": "blind, single review, no voting aggregation, temperature 0",
+      "model_version": "gemini-helium",
+      "answer_type": "yes_no",
+      "checklist_path": "tests/judge_prompts/checklist.json",
+      "item_count": 0,
+      "score_points": 0,
+      "purpose": "Objective picture and audio quality only.",
+      "votes": 1,
+      "thinking_level": "HIGH"
+    }
+  },
+  "remaining_evidence": [
+    "The masters must improve both picture and music and reproduce the edit.",
+    "Independent audiovisual review with bound observations",
+    "Reference, degraded and single-modality calibration in the formal runtime",
+    "A/B threshold sign-off"
+  ],
+  "decision_conditions": [
+    {
+      "id": "05-audio",
+      "op": "verified",
+      "meaning": "The restored music retains real attacks in the reviewed interval."
+    },
+    {
+      "id": "05-visual",
+      "op": "verified",
+      "meaning": "The repaired image preserves intentional hand motion."
+    },
+    {
+      "id": "task_specific_acceptance",
+      "op": "verified",
+      "meaning": "Total ≥80, picture ≥30/50, sound ≥30/50, and all published protected-window, sync, replay and critical checks pass."
+    },
+    {
+      "id": "offline_integrity",
+      "op": "verified",
+      "meaning": "All required isolated rebuild and runtime integrity checks completed according to the task."
+    },
+    {
+      "id": "calibration",
+      "op": "verified",
+      "meaning": "The frozen objective and perceptual thresholds passed the documented reference, negative and independent-review calibration."
+    },
+    {
+      "id": "total_score",
+      "op": "ge",
+      "minimum": 80
+    },
+    {
+      "id": "picture_points",
+      "op": "ge",
+      "minimum": 30
+    },
+    {
+      "id": "audio_points",
+      "op": "ge",
+      "minimum": 30
+    }
+  ],
+  "implementation_status": "Objective picture /50 and sound /50 with independent delivery checks. Replay is tested at strengths 0, 0.5 and 1.",
+  "binary_review_version": "atomic-yes-no-v1",
+  "binary_checklist_path": "tests/judge_prompts/checklist.json",
+  "binary_score_binding": "Host-signed objective measurements where existing scorer has no metric, evaluated from fixed checklists. Checklist digest is mandatory.",
+  "scoring_revision": "restoration-independent-replay-v2"
+}

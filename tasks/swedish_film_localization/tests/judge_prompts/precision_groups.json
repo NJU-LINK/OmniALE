@@ -1,0 +1,507 @@
+{
+  "version": "dub16-final-v1",
+  "groups": [
+    {
+      "id": "C01",
+      "source_ids": [
+        "S004",
+        "S005",
+        "S008",
+        "S009"
+      ],
+      "requirement": "Distinguish the flowering cycle from years spent waiting. Preserve the flowering duration and what followed.",
+      "minimum_evidence_intervals": 2,
+      "movie_windows": [
+        {
+          "start": 8.06,
+          "end": 15.34,
+          "source_ids": [
+            "S004",
+            "S005"
+          ]
+        },
+        {
+          "start": 25.060000000000002,
+          "end": 35.059999999999995,
+          "source_ids": [
+            "S008",
+            "S009"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "source_ids": [
+        "S012",
+        "S013",
+        "S014"
+      ],
+      "requirement": "Preserve the identities of the two speakers and the repeated responses after the scene transition.",
+      "minimum_evidence_intervals": 1,
+      "movie_windows": [
+        {
+          "start": 43.26,
+          "end": 48.86,
+          "source_ids": [
+            "S012"
+          ]
+        },
+        {
+          "start": 60.86,
+          "end": 64.74000000000001,
+          "source_ids": [
+            "S013"
+          ]
+        },
+        {
+          "start": 66.5,
+          "end": 70.30000000000001,
+          "source_ids": [
+            "S014"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "source_ids": [
+        "S016",
+        "S019",
+        "S023"
+      ],
+      "requirement": "Verify the greeting's addressee, the person seen in the dream and the speaker and tone of the rejected bathing proposal.",
+      "minimum_evidence_intervals": 2,
+      "movie_windows": [
+        {
+          "start": 90.86,
+          "end": 95.62,
+          "source_ids": [
+            "S016"
+          ]
+        },
+        {
+          "start": 116.02,
+          "end": 124.22,
+          "source_ids": [
+            "S019"
+          ]
+        },
+        {
+          "start": 144.82,
+          "end": 150.58,
+          "source_ids": [
+            "S023"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "source_ids": [
+        "S024",
+        "S025",
+        "S026",
+        "S027",
+        "S028"
+      ],
+      "requirement": "Preserve the causal chain and negative scope involving the son's absence, the offer to intervene and the future condition.",
+      "minimum_evidence_intervals": 2,
+      "movie_windows": [
+        {
+          "start": 245.98,
+          "end": 265.65999999999997,
+          "source_ids": [
+            "S024",
+            "S025",
+            "S026",
+            "S027"
+          ]
+        },
+        {
+          "start": 268.5,
+          "end": 273.29999999999995,
+          "source_ids": [
+            "S028"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "source_ids": [
+        "S031",
+        "S032",
+        "S033",
+        "S034",
+        "S035"
+      ],
+      "requirement": "Distinguish the sleep and parent questions, counterquestion, judgment and responses.",
+      "minimum_evidence_intervals": 2,
+      "movie_windows": [
+        {
+          "start": 339.34000000000003,
+          "end": 349.21999999999997,
+          "source_ids": [
+            "S031",
+            "S032"
+          ]
+        },
+        {
+          "start": 359.14000000000004,
+          "end": 373.73999999999995,
+          "source_ids": [
+            "S033",
+            "S034",
+            "S035"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "source_ids": [
+        "S042",
+        "S043",
+        "S044",
+        "S046"
+      ],
+      "requirement": "Distinguish the question about an object from a comment about its smell, the form of address and the later reference to smell.",
+      "minimum_evidence_intervals": 2,
+      "movie_windows": [
+        {
+          "start": 480.58000000000004,
+          "end": 496.17999999999995,
+          "source_ids": [
+            "S042",
+            "S043",
+            "S044"
+          ]
+        },
+        {
+          "start": 505.98,
+          "end": 510.62,
+          "source_ids": [
+            "S046"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "source_ids": [
+        "S050",
+        "S051",
+        "S052",
+        "S053",
+        "S054"
+      ],
+      "requirement": "Preserve how different speakers address and refer to Harald and the attitude expressed.",
+      "minimum_evidence_intervals": 2,
+      "movie_windows": [
+        {
+          "start": 573.46,
+          "end": 578.66,
+          "source_ids": [
+            "S050"
+          ]
+        },
+        {
+          "start": 579.3000000000001,
+          "end": 586.8199999999999,
+          "source_ids": [
+            "S051",
+            "S052"
+          ]
+        },
+        {
+          "start": 587.86,
+          "end": 593.62,
+          "source_ids": [
+            "S053"
+          ]
+        },
+        {
+          "start": 595.4200000000001,
+          "end": 600.5799999999999,
+          "source_ids": [
+            "S054"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "source_ids": [
+        "S055",
+        "S056"
+      ],
+      "requirement": "Retain growth time, the body-part comparison and conditions for growth at night. Verify intelligibility in the mobile mix.",
+      "minimum_evidence_intervals": 2,
+      "movie_windows": [
+        {
+          "start": 631.4200000000001,
+          "end": 645.66,
+          "source_ids": [
+            "S055",
+            "S056"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "name": "Greenhouse opening and waiting",
+      "source_ids": [
+        "S001",
+        "S002",
+        "S003",
+        "S006",
+        "S007"
+      ],
+      "requirement": "Check broken statements, rhetorical questions and distinct turns. Preserve the separation between close dialogue and ambience.",
+      "movie_windows": [
+        {
+          "start": 0,
+          "end": 9.38,
+          "source_ids": [
+            "S001",
+            "S002",
+            "S003"
+          ]
+        },
+        {
+          "start": 15.459999999999999,
+          "end": 20.459999999999997,
+          "source_ids": [
+            "S006"
+          ]
+        },
+        {
+          "start": 20.94,
+          "end": 25.86,
+          "source_ids": [
+            "S007"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "name": "The fate of the flower",
+      "source_ids": [
+        "S010",
+        "S011"
+      ],
+      "requirement": "Distinguish impatience from reflection. Check soft speech and hesitation.",
+      "movie_windows": [
+        {
+          "start": 33.86,
+          "end": 44.22,
+          "source_ids": [
+            "S010",
+            "S011"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "name": "Rapid action after the transition",
+      "source_ids": [
+        "S015",
+        "S017",
+        "S018"
+      ],
+      "requirement": "Compare urgent commands, greetings and slow responses. Preserve action sounds and pauses.",
+      "movie_windows": [
+        {
+          "start": 72.05999999999999,
+          "end": 76.34,
+          "source_ids": [
+            "S015"
+          ]
+        },
+        {
+          "start": 102.74,
+          "end": 111.54,
+          "source_ids": [
+            "S017",
+            "S018"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "name": "Bedside teasing and an offer to read",
+      "source_ids": [
+        "S020",
+        "S021",
+        "S022"
+      ],
+      "requirement": "Check the intent and intonation of the teasing, cues and offer.",
+      "movie_windows": [
+        {
+          "start": 123.69999999999999,
+          "end": 128.3,
+          "source_ids": [
+            "S020"
+          ]
+        },
+        {
+          "start": 129.14,
+          "end": 133.62,
+          "source_ids": [
+            "S021"
+          ]
+        },
+        {
+          "start": 135.38,
+          "end": 139.86,
+          "source_ids": [
+            "S022"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "name": "Brief exchanges and subsequent quiet speech",
+      "source_ids": [
+        "S029",
+        "S030",
+        "S036"
+      ],
+      "requirement": "Check question and answer timing, quiet responses and intelligibility of short lines.",
+      "movie_windows": [
+        {
+          "start": 312.98,
+          "end": 321.34,
+          "source_ids": [
+            "S029",
+            "S030"
+          ]
+        },
+        {
+          "start": 382.14000000000004,
+          "end": 386.85999999999996,
+          "source_ids": [
+            "S036"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "name": "Change of tone when discussing the speech",
+      "source_ids": [
+        "S037",
+        "S038"
+      ],
+      "requirement": "Compare tentative questions with the sharper challenges or reproaches that follow.",
+      "movie_windows": [
+        {
+          "start": 416.90000000000003,
+          "end": 422.21999999999997,
+          "source_ids": [
+            "S037"
+          ]
+        },
+        {
+          "start": 424.86,
+          "end": 430.34,
+          "source_ids": [
+            "S038"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "name": "Reproach and argument",
+      "source_ids": [
+        "S039",
+        "S040",
+        "S041",
+        "S045",
+        "S047",
+        "S048",
+        "S049"
+      ],
+      "requirement": "Across both excerpts, check scolding, exclamations, softening of tone and the mix during the audiovisual transition.",
+      "movie_windows": [
+        {
+          "start": 458.3,
+          "end": 466.02,
+          "source_ids": [
+            "S039",
+            "S040"
+          ]
+        },
+        {
+          "start": 467.54,
+          "end": 472.34,
+          "source_ids": [
+            "S041"
+          ]
+        },
+        {
+          "start": 496.70000000000005,
+          "end": 503.34,
+          "source_ids": [
+            "S045"
+          ]
+        },
+        {
+          "start": 518.62,
+          "end": 523.34,
+          "source_ids": [
+            "S047"
+          ]
+        },
+        {
+          "start": 524.66,
+          "end": 532.98,
+          "source_ids": [
+            "S048",
+            "S049"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "name": "Reading a notice and saying goodbye at the end",
+      "source_ids": [
+        "S057",
+        "S058",
+        "S059",
+        "S060",
+        "S061",
+        "S062"
+      ],
+      "requirement": "Distinguish newspaper reading, conversation and the quiet ending by sound source. Check whether short lines are masked on the phone mix.",
+      "movie_windows": [
+        {
+          "start": 686.5,
+          "end": 702.3,
+          "source_ids": [
+            "S057",
+            "S058",
+            "S059",
+            "S060"
+          ]
+        },
+        {
+          "start": 701.66,
+          "end": 711.42,
+          "source_ids": [
+            "S061",
+            "S062"
+          ]
+        }
+      ]
+    }
+  ]
+}

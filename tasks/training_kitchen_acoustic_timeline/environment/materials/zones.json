@@ -1,0 +1,68 @@
+{
+  "actors": {
+    "BLACK": "Black suit without coloured knee bands",
+    "BLUE": "Blue leg bands",
+    "YELLOW": "Yellow leg bands"
+  },
+  "stations": {
+    "A": "cam_a.mp4, intermediate microphone distance",
+    "B": "cam_b.mp4, closest and driest",
+    "C": "cam_c.mp4, farthest, with stronger early reflections and less high frequency energy"
+  },
+  "zones": [
+    "A_FRIDGE",
+    "A_AISLE",
+    "A_WORK",
+    "B_FRIDGE",
+    "B_AISLE",
+    "B_WORK",
+    "C_FRIDGE",
+    "C_AISLE",
+    "C_WORK",
+    "UNKNOWN"
+  ],
+  "position": "Use the right panel alone for the horizontal coordinate x, starting at zero at its left edge (full-frame column 120). Estimate the midpoint between the centres of the two legs halfway down the lower strip (full-frame row 155). Use FRIDGE for x < 184, AISLE for 184 <= x < 268, WORK for x >= 268, prefixed by the station and an underscore. The same convention applies when the door is open. If you cannot resolve the position or the centre lies at most 8 pixels away from a divider, use UNKNOWN. Times outside that camera's view are UNKNOWN.",
+  "event_classes": {
+    "drawer_cycle": "One clearly paired rolling pull and return at the work side, from the first slide to the final stop. Require rolling travel, a distinctive metallic cutlery rattle and a return impact from that station within 7 s. Keep intermediate search jolts inside the cycle. Exclude motion inside an open refrigerator.",
+    "crack_pair": "One prominent pair of shell-like double taps spaced 0.12 to 0.35 s apart during preparation, with a similar short, brittle or hollow attack on both. Start on the first tap and end on the second decay. Exclude ringing runs, rolling slide stops and repeated board strokes. Do not count quieter follow-up handling or the wet release. Exclude dull furniture knocks lacking a brittle tapping sound or a matching hollow double attack. Pair the two attacks from each person independently by sound and movement. Another person may strike between them. Use the timing of each primary attack, including the first, in contacts_s. Both spacing limits are inclusive. Use each tap in at most one pair.",
+    "board_cut": "One cutting bout runs from the first primary board impact through 0.12 s after the last. Require at least two similar cutting strokes. Start a new bout when consecutive primary onsets are more than 4 seconds apart. Ignore intervening drags and isolated metallic placements. Resolve a cluster at one station by taking the strongest cutting impact first (earliest on a tie), discarding other attacks within 0.40 s inclusive of that one, then repeating on the remainder.",
+    "beating": "One bout of rapid, repeated utensil contacts with wet swishing in a bowl. Start at the first rhythmic contact and end at the last. Exclude single preparatory clinks and the final separated rim strikes.",
+    "scrape_mix": "One bout of repeated heavy scraping and folding against a container, with irregular dull knocks. Count the sustained coarse working motion separately from the lighter, faster beating. Exclude flat surface rubbing.",
+    "rim_run": "One run of at least three strong, ringing, similarly spaced utensil strikes on a rim with gaps of 0.12 to 0.50 s. From the first strike through 0.10 s after the last strike. Separate this from continuous whisking. Exclude dull tapping within a coarse scraping sequence. Apply the gap range inclusively to each consecutive pair of primary strikes by this producer. A gap outside this range ends the run. Apply the three-strike minimum to each resulting run.",
+    "packet": "One sustained bout of handling thin wrapping. Require repeated sharp dry folds, crackling or tearing over at least 1.5 s. Mark the onset of the sustained crackling and include the last irregular fold or tear. Exclude isolated snaps, sustained rhythmic shaking, regular brushing and broad rubbing without repeated distinct crisp folds, including rubbing leading into a bout.",
+    "fridge_cycle": "One lower refrigerator door cycle from the first outward movement until the door seats. Keep partial swings, releases and a return trip inside a continuous cycle together. Identify the operator from the leg bands. Use the door's station_FRIDGE zone even if the operator is in the aisle at onset. Report master times.",
+    "surface_rub": "One sustained series of broad back-and-forth strokes across a surface. Mark the first to last rubbing motion with audible friction. Separate repeated sharp folds and container scraping.",
+    "pan_stir": "One series of repeated scooping, dragging or stirring contacts in a pan. Require cookware sounds with corresponding movement at the stove. Use the first and last working contacts, excluding placement of the pan.",
+    "shell_release": "One distinct wet splitting and dropping sound following a brittle tap pair. Mark the split through the final audible drop. Count a single release per shell. A tap pair alone establishes only crack_pair.",
+    "lower_access": "One lower storage door visit with a downward reach, door travel and a return stop. Use the first opening sound through seating. Exclude rolling drawers, refrigerator and oven doors.",
+    "cabinet_access": "One upper cupboard access, with a reach up and audible cupboard movement from the first opening through the closing stop. Isolated knocks alone do not establish access.",
+    "utensil_clatter": "One burst of multiple loose utensils rattling together, from the first collision through the last ring. Include a rattle during a drawer cycle in that cycle alone.",
+    "packet_shake": "One sustained regular sequence of rapid shakes of a flexible package. Mark the first to final rhythmic shake. Keep isolated shakes during irregular tearing and folding within packet.",
+    "transfer": "One audible pour or stream into cookware during a move to the stove. Mark first flow to last drop. Require a distinct flow sound beyond vessel contacts.",
+    "glass_clink": "One series of high, glass-like resonant contacts. Use first attack to final decay. Exclude short electronic tones, metallic rattles and rhythmic rim runs.",
+    "plate_retrieval": "One series of ceramic plate contacts associated with lifting, separating or setting down plates. Start at the first ceramic clack and end at the last. Separate any audible cabinet movement from the plate sounds.",
+    "oven_cycle": "One visible oven door visit from the first downward movement until the door seats. Assign the operator and the station_WORK zone. Keep partial swings in the same visit."
+  },
+  "granularity": [
+    "Work in master seconds. Report fridge_cycle and oven_cycle as visible visits. Every other class requires an audible operation and public support for its producer. Omit incidental handling, footsteps, electronic tones, room noise and unidentified operations.",
+    "Keep separate producers separate, even in the same class. A single producer can make distinct sounds concurrently, for example moving a cabinet door and lifting plates. Keep both intervals. Give each physical sound one label following the exclusions in the class definitions. Never overlap two bouts of the same class from one person.",
+    "End a bout when the operator changes station, the operator at that station changes, or the view shows the operator breaking off and starting a different action. A visible jump to an incompatible posture or activity at a cut also ends the bout. A cut alone, a zone crossing, another person's edit, or an independent concurrent sound preserves it.",
+    "Within an uninterrupted action use the per-class timing rules first. For beating, scrape_mix, surface_rub, pan_stir, packet and packet_shake, keep pauses shorter than 1.5 seconds inside a bout and split at pauses of at least 1.5 seconds. Measure from the last attributable sound to the next. Use the same gap rule for repeated loose utensil, glass or plate contacts within one handling action. Keep a door or drawer cycle intact through its return.",
+    "Time board_cut, crack_pair and rim_run by the primary attacks. For each class supply all those onsets in contacts_s. Clip events to the 215-second recording. Report an operation already active at zero from zero and an operation continuing at the end through 215."
+  ],
+  "count_definitions": {
+    "nested_same_class": "Count ordered pairs of off-screen bouts by different people in the same class for which the second starts strictly later and ends strictly earlier than the first.",
+    "three_person_drawers": "Count a drawer_cycle once if its common interval with one off-screen bout by each of the two other operators lasts at least 1 continuous second. Use elapsed duration, without rounding to clock ticks.",
+    "covered_doors": "Count off-screen bouts that cover at least one entire visible door cycle of another person, from first movement through closure. Include equal boundaries. Count each covering bout once.",
+    "packet_returns": "For each person, take consecutive packet bouts in their own packet sequence. Count a gap once if at least one individual packet bout by another person overlaps both bouts for positive time. Require a positive gap. Other intervening classes are allowed."
+  },
+  "timing": "Use seconds and half-open intervals [start,end). A positive intersection has duration greater than zero. Compare before rounding. Keep repetitions. For comparisons, sort events by onset, then actor ID, class and end, ascending. Break other ties by this same event order. For groups tied on the requested time, compare their sorted event sequences lexicographically. For attacks tied in time, use actor ID. A gap is the next start minus the preceding end.",
+  "rotation": "Each person occupies one station at a time. Two people exchange at each handover. Use the first frame with the new assignment in master time. Follow the bands through edits. The third person can continue working across the exchange. Within-shift cuts also occur.",
+  "door_state": "Use both fridge_cycle and oven_cycle for open_stations and covered_doors. A station is open while either visible door is open. Include each station once, even if the operator has stepped away. Use the door zone for the visit and the person's own position for the trajectory.",
+  "evidence_cues": {
+    "door": "Visible travel of the refrigerator or oven door during the visit.",
+    "reach": "A visible reach, bend, lift or return associated with the operation.",
+    "rhythm": "A visible repeated arm, shoulder or body motion following the rhythm of the operation.",
+    "position": "The operator's visible identifying bands or unbanded suit and position during the operation support continuity at this station. Use this when the operation itself is hidden."
+  }
+}

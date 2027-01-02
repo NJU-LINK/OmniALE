@@ -1,0 +1,35 @@
+{
+  "task_id": "school_and_service_sign_dubbing",
+  "case_number": "16",
+  "source_acquisition_by": "environment/support",
+  "files": [
+    {
+      "path": "input/source.mkv",
+      "package_path": "environment/materials/input/source.mkv",
+      "bytes": 54955154,
+      "sha256": "63d4c68cb17509fdb8cfaf1f8b23e3e3375835cf94e31e303cbe01556c925b6f",
+      "phase": 1
+    },
+    {
+      "path": "output_schema.json",
+      "package_path": "environment/materials/output_schema.json",
+      "bytes": 906,
+      "sha256": "a34c253f47aac52ae2027bd3d0ed39474e8ad8a4fcf404279a85aedf2e5688d2",
+      "phase": 1
+    },
+    {
+      "path": "segments.json",
+      "package_path": "environment/materials/segments.json",
+      "bytes": 4240,
+      "sha256": "bc9b18a5631981bf1a94ff220ca74927614307be5f1f42e67ec72f2af7c5e7dc",
+      "phase": 1
+    },
+    {
+      "path": "MATERIALS.md",
+      "package_path": "environment/materials/MATERIALS.md",
+      "bytes": 288,
+      "sha256": "bbd91390443de3707bf0636eed70784bc139d845289419bcdf040fe58f1f717a",
+      "phase": 1
+    }
+  ]
+}

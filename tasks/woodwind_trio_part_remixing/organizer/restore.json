@@ -1,0 +1,32 @@
+{
+  "before": "b1443a655b2589257ebe7dbaf1e1818b3b824eef56298ba4f3ba75cab05af9f0",
+  "after": "861cb4f2007985a1d16e18174cfa69a4410277c3ceb2c3a71ff9fdd5ceecf9d0",
+  "offset": 81644,
+  "original_hex": "a9746f6f0000001d6461746100000001000000004c61766635382e37362e313030",
+  "tags": {
+    "streams": [
+      {
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]"
+        }
+      },
+      {
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler",
+          "vendor_id": "[0][0][0][0]"
+        }
+      }
+    ],
+    "format": {
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41"
+      }
+    }
+  },
+  "unchanged_except_tag": true
+}

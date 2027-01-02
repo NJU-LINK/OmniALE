@@ -1,0 +1,50 @@
+{
+  "task_id": "panoramic_soundscape_workbench",
+  "noncommercial": false,
+  "files": [
+    {
+      "path": "public/media/scene-foa.wav",
+      "bytes": 11520044,
+      "sha256": "87aa3b3d2cfb76e97d05a8942e80fe88af2d46ab17ceae83da252a2e9c442864",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "public/media/scene-mono.wav",
+      "bytes": 2880044,
+      "sha256": "4875d677def51b106924c199c4c931f9620df025b2bcb35cd52f8d736e5f69f0",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "public/media/scene-stereo.wav",
+      "bytes": 5760044,
+      "sha256": "7f7c25cccb01ce6ac7d7b7749ec68269740cc64ba188fd1602ecd81e8a98f5c6",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "public/media/scene.mp4",
+      "bytes": 10255606,
+      "sha256": "1d2ed225ccaf65f750c2e72a1e774ad1d2e256d9a491f67922a4f6248dbd0dd7",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "initial-frames/1.0s.jpg",
+      "bytes": 285405,
+      "sha256": "023310187b9d6fb8c717d215b0b76657aa14644cd858d0c2aa408a80979d2222",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "initial-frames/20.0s.jpg",
+      "bytes": 290745,
+      "sha256": "b9d2a3be41d02fc494ec82e87c18e2576b43e241336362b4770e25800938ec0c",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "initial-frames/40.0s.jpg",
+      "bytes": 292667,
+      "sha256": "b45a854be2bee58890f67a2a65b9fa25637464ad39fc95286709c4ed8552f819",
+      "source": "authorized-cache"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

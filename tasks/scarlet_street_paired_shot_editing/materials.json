@@ -1,0 +1,26 @@
+{
+  "task_id": "scarlet_street_paired_shot_editing",
+  "noncommercial": false,
+  "files": [
+    {
+      "path": "input/script.md",
+      "bytes": 11464,
+      "sha256": "35a29683ecb8ffe3dfd0db8701a3a5f3879e343d27ffde52620a3557aa2d6af0",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "input/script_plan.json",
+      "bytes": 19144,
+      "sha256": "030ac55cf2c70263fa78510fcd217ef45e5fb9eb3b5d00bc669091511c3314ef",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "input/source.mp4",
+      "bytes": 441562845,
+      "sha256": "f7e78f4069cc966e555cea1796565eac308372640376bf69f963ebfcf30097d4",
+      "source": "authorized-cache"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

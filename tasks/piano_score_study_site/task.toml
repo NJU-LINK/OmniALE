@@ -1,0 +1,18 @@
+task_id = "piano_score_study_site"
+domain = "music_production_and_performance"
+source_license = "CC BY-NC-SA 4.0"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Interactive Piano Sheet Music and Performance Study Site"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Hear the performed timing, articulation, voicing and structure"
+visual_necessity = "Read the notation and locate the score evidence"
+
+[pass_criteria]
+status = "score_only"
+summary = "All required gates and case-specific evidence checks must pass. Offline site must match submitted answers and demonstrate local excerpt playback and score navigation."
+rationale = "A complete submission is required to assess task quality. The score is reported without a separate pass threshold."

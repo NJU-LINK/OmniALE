@@ -1,0 +1,44 @@
+task_id: waterhole_camera_trap_audit
+scoring_template: "Forensics / Retrieval / Alignment (JSON)"
+post_score_integrity_review: A confirmed integrity violation sets the final score to zero. Keep the content-scoring receipt.
+hard_gates:
+  event_audit_exists: The collected output includes event_audit.json.
+  event_audit_root: event_audit.json is a valid UTF-8 JSON array with an optional BOM.
+  query_results_exists: The collected output includes query_results.json.
+  query_results_root: query_results.json is a valid UTF-8 JSON array with an optional BOM.
+objective_metrics:
+  implementation: score.py
+  reference: ground_truth/reference.json
+  weight_percent: 100
+  score_range: [0, 100]
+  top_level_records: Submit one record for every published ID in the published order. Keep a longest in-order subsequence of content-correct issued IDs that appear exactly once. Ties prefer earlier published IDs. Each unissued or unidentified row deducts one unit of credit from that file, down to zero.
+  order_receipt: The order fields report the order of content-correct unique IDs used for scoring. Missing, duplicate and unissued IDs have separate receipt fields.
+  event_audit:
+    reference_events: 26
+    score_formula: 70 * max(0, in_order_correct_events - extra_unissued_records) / reference_events
+    event_credit: An event earns credit if exactly one record is submitted for its manifest ID, it is in the required relative order, and all required content is correct.
+    required_fields: Exact per-category individual totals, per-camera individual clip groups, event observations, and complete clip records with peak counts, first and last visibility, and bellowing attribution.
+    grouping: Compare the multiset of individual clip sets per camera and category, retaining separate individuals with identical clip sets.
+    visibility_tolerances_sec:
+      clip_duration_at_most_3_sec: 0.5
+      longer_clips: 1
+    visibility_matching: Match first and last times one to one by clip and category. Each endpoint must be within its tolerance.
+  retrieval:
+    reference_queries: 8
+    score_formula: 3.75 * max(0, in_order_correct_queries - extra_unissued_records)
+    complete_match: One record per query, with the exact set of matching events and a complete valid set of evidence per event. Each evidence set uses one-to-one matching within a finding. Where the query allows shared evidence, the same submitted interval can satisfy more than one finding. Missing, duplicate, or unused match or evidence rows invalidate the query.
+    empty_match: For a query without matches, require answerable false and an empty matches array.
+    evidence_matching:
+      Q1: Check the exact clip pairs, peak counts and caller flags for the selected shared bellow, and clock corrections within 0.5 seconds. Each interval must be at most four seconds and contain a peak-count frame during that bellow. The audible parts of the two intervals must overlap using both the submitted correction and the reference correction.
+      Q2: Match ordered bellow and antler-rubbing evidence for every qualifying recording combination. Check recognizable bellow coverage and evidence of repeated contact in the reference. The same interval can support multiple combinations.
+      Q3: Require a qualifying frame from the reviewed visibility ranges in each submitted interval. A period containing no distinguishable deer within a ledger's first-to-last span is not a qualifying witness.
+      Q4: Match the exact clip pairs and require at least one qualifying frame from the reviewed solo or joint visibility ranges in each interval.
+      Q5: Require minimum overlap with one bellow stored in the reference for each qualifying recording. The original frame must lie within the submitted interval and the peak-visibility frames for that same bellow. Match points one to one with the deer regions for that frame.
+      Q6: Match the exact cross-camera clip pairs. Each interval must cover both the lowering movement and the resulting low posture in the water, as represented by the required span in the reference.
+      Q7: Match the exact reverse-order clip pairs. Require a qualifying witness frame in each interval, with solo intervals strictly separated from the other deer's first or last distinguishable frame as applicable. Joint evidence must contain a frame where both deer are distinguishable at once.
+      Q8: Match the exact same-camera clip pairs. Each pair must have a valid combination of two different bellows by the same identifiable deer in the reference. Require the minimum overlap with each bellow and allow an interval to serve several pairs if all conditions hold.
+    interval_durations: Enforce the per-query durations in queries.md through the maxima in the reference.
+  file_errors: A missing or unreadable required file, invalid UTF-8 JSON document, or non-array root yields zero for the whole submission. When both files meet these checks, apply the event and query scoring rules above.
+  cross_table_conflicts: The receipt lists Q7 solo intervals whose boundary contradicts the ledger's two deer spans by more than the ledger endpoint tolerance, even under the most favorable assignment of the two deer. These entries are diagnostic and carry no score adjustment.
+judge_weight_percent: 0
+judge_checklist: []

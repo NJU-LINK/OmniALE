@@ -1,0 +1,20 @@
+{
+  "task_id": "concert_lead_vocal_extraction",
+  "source_acquisition_by": "organizer",
+  "files": [
+    {
+      "path": "input.mp4",
+      "bytes": 21346088,
+      "sha256": "e0b219544c8a2e5138a624219a264779e7654f76db6b6562ce34d2172147850d",
+      "package_path": "environment/materials/input.mp4",
+      "phase": 1
+    },
+    {
+      "path": "format.md",
+      "bytes": 272,
+      "sha256": "f09a46b460a67b3f1e825a7bd370ff567dae2e0a3dedfc2795bc133bccc65b2e",
+      "package_path": "environment/materials/format.md",
+      "phase": 1
+    }
+  ]
+}

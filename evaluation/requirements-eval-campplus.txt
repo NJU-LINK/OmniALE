@@ -1,0 +1,10 @@
+# Minimal CAMPPlus import/inference overlay, not a complete environment lock.
+# Requires a working Python 3.12 agent-torch base; see CAMPPLUS_RUNTIME.md.
+# Install with --no-deps to preserve the separately managed torch base.
+funasr==1.2.7
+setuptools==80.9.0
+kaldiio==2.18.1
+omegaconf==2.3.0
+hydra-core==1.3.2
+antlr4-python3-runtime==4.9.3
+torch-complex==0.4.4

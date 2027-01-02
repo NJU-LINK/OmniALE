@@ -1,0 +1,50 @@
+{
+  "status": "not_reviewed",
+  "reviewer_identity": "",
+  "runtime": {},
+  "items": [
+    {
+      "id": "E1",
+      "name": "三维可编辑与T1重渲一致",
+      "status": "unreviewed",
+      "evidence": [],
+      "limitations": []
+    },
+    {
+      "id": "E2",
+      "name": "成片规格",
+      "status": "unreviewed",
+      "evidence": [],
+      "limitations": []
+    },
+    {
+      "id": "E3",
+      "name": "REAPER可编辑",
+      "status": "unreviewed",
+      "evidence": [],
+      "limitations": []
+    },
+    {
+      "id": "E4",
+      "name": "素材来源",
+      "status": "unreviewed",
+      "evidence": [],
+      "limitations": []
+    },
+    {
+      "id": "E5",
+      "name": "分轨重构",
+      "status": "unreviewed",
+      "evidence": [],
+      "limitations": []
+    },
+    {
+      "id": "E6",
+      "name": "重新输出",
+      "status": "unreviewed",
+      "evidence": [],
+      "limitations": []
+    }
+  ],
+  "quality_score_modified": false
+}

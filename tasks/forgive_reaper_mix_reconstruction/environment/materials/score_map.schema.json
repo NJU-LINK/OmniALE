@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Score fragment map",
+  "description": "Write each issued PNG basename exactly once in ascending order, from fragment-01.png through fragment-06.png.",
+  "type": "object",
+  "required": [
+    "fragment-01.png",
+    "fragment-02.png",
+    "fragment-03.png",
+    "fragment-04.png",
+    "fragment-05.png",
+    "fragment-06.png"
+  ],
+  "properties": {
+    "fragment-01.png": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/matched"
+        },
+        {
+          "$ref": "#/$defs/unmatched"
+        }
+      ]
+    },
+    "fragment-02.png": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/matched"
+        },
+        {
+          "$ref": "#/$defs/unmatched"
+        }
+      ]
+    },
+    "fragment-03.png": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/matched"
+        },
+        {
+          "$ref": "#/$defs/unmatched"
+        }
+      ]
+    },
+    "fragment-04.png": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/matched"
+        },
+        {
+          "$ref": "#/$defs/unmatched"
+        }
+      ]
+    },
+    "fragment-05.png": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/matched"
+        },
+        {
+          "$ref": "#/$defs/unmatched"
+        }
+      ]
+    },
+    "fragment-06.png": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/matched"
+        },
+        {
+          "$ref": "#/$defs/unmatched"
+        }
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "matched": {
+      "type": "object",
+      "required": [
+        "track_id",
+        "start_sec"
+      ],
+      "properties": {
+        "track_id": {
+          "enum": [
+            "Track_01",
+            "Track_02",
+            "Track_03",
+            "Track_04",
+            "Track_05",
+            "Track_06",
+            "Track_07",
+            "Track_08",
+            "Track_09",
+            "Track_10",
+            "Track_11",
+            "Track_12",
+            "Track_13",
+            "Track_14",
+            "Track_15",
+            "Track_16"
+          ]
+        },
+        "start_sec": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 311.589778354,
+          "description": "Start of the first notated bar in seconds from project time zero."
+        }
+      },
+      "additionalProperties": false
+    },
+    "unmatched": {
+      "type": "object",
+      "required": [
+        "track_id"
+      ],
+      "properties": {
+        "track_id": {
+          "const": "unused"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "revision": "1.2.0",
+  "events_sha256": "71b1b9093d8072b05efed48c2f0e5582ab8f8954197c0a4f97281811fd436b90",
+  "files": {
+    "environment/engraving.lock": "0a68ce521b333a645d0ddcf6916753ddeb34afb1b8e3ce6376c83ce761996f3e",
+    "environment/materials/engrave.py": "e75671b094e5bd7a4542e550d30f67f55affafdf309310056bb3eff81ec5c991",
+    "environment/materials/format.md": "58c6b8a5bf137e9ff14ec2100da3c70e8c397932adbe22b27d203d0c5fc4c4b1",
+    "instruction.md": "8f9cdecb0d07d6958d7de5fba0bf6d28e488ba93f2a0f82c8b8eb063a0c99403",
+    "materials.json": "ae6e137b7087ee4543db054b1ff9aff04a717c208c0693a4b1f37fb8b7efb761",
+    "task.toml": "8134b8aadfa3be06a4bb74126e67a75721fa63df592f5e05bcc40d456014e9a4",
+    "tests/SCORING.md": "c9504de293ce373490b0a236324569d22a3cba2a2c622e0048101b99bf32ce91",
+    "tests/engine.py": "6bb9cd94eed32cdfca8d0cf2fa0a85c1a2e1fae934d6422128275150ebf05e8a",
+    "tests/evaluator.py": "dc755cf928dfd2c29bcb24da38f561b2ae19d6de4f11b5c256844a56ab086510",
+    "tests/evaluator_impl.py": "44b3e5f7d1f5d6836ecc69f6b7f2a28dee50ca5b21e44f63fa77a08e26f90bc8",
+    "tests/host_preflight.py": "93ff5473c41956ebd0fce5607dc5cf56434c0b2060effd298b2a711198abe106",
+    "tests/judge.py": "d9ff13657fb815495d446c5f75728af2baba4bca6759728cf3cb6c73e41ce179",
+    "tests/judge_prompts/checklist.json": "1f3d6b1147144f90c342703b57147276ecf51d1a5a3880fa8c879ab7e58bf6ac",
+    "tests/judge_prompts/prompt.md": "4d05ebed57e8f70f42d6b6c170cae1a5e84688aa36440db1f772731af554e30d",
+    "tests/judge_prompts/protocol.md": "9ed4995332ec1c6479bdb1f1d7cfd19550d5b13a32cde884176b1441a11cc804",
+    "tests/legacy.py": "65a3518f55da1cccacf26a46f7fe991a8594c6d48f1686ea3bc28cb0c2f08ac5",
+    "tests/notation.py": "e9f306b7f8561d54075a6735e10d728483779ccf0b810c3b945cfe5263a0572e",
+    "tests/paper.py": "3c2d8fa2ee453f5dd7f27057f75fcc95b46ab272eb53126b3b06d864b50f4019",
+    "tests/required_host_assets.json": "dc9d54d11d8f956a7438941e7089046288d9d59aa64b8d4660ad3f295aa457ed",
+    "tests/requirements.txt": "40a5952eb530c7d65f0cb8db3d4f2d9e3b50de02170467d44a3a1cf0dd57c87a",
+    "tests/rubric.yaml": "86de460982bec04804276bb3543c21baed1ebc3c4f79748cea6e4e9d5223ea68",
+    "tests/timeline.py": "9cd75d163a90f0310bdd1f88b3f061b656d411abc178c70a40fbc7aee5c5130f"
+  },
+  "schema_version": 1,
+  "freeze_id": "quintet_score_reconstruction-v1.0",
+  "task_id": "quintet_score_reconstruction",
+  "status": "reviewed"
+}

@@ -1,0 +1,19 @@
+task_id = "rubiks_cube_finger_animation"
+domain = "video_production_and_visual_effects"
+source_license = "CC0 1.0 + MIT + Bitstream Vera"
+sensory_tag = "cross_software_production"
+docker_image = "omniale:v1.0"
+requires_gui = true
+wall_time_limit_sec = 18000
+author = "OmniALE Rubik Fingertricks contributors"
+scoring_version = "0.5.3"
+title = "Three-by-Three Rubik's Cube 3D Fingertrick Animation and Beat Sync"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "Turn onsets, detents, wide-layer friction, handling sounds and quiet holds must be audible and aligned with the animation."
+visual_necessity = "Audio cannot establish the layer sequence, solved state, actual finger contact, or whether the tutorial and its alternate camera angle show the motion clearly."
+
+[pass_criteria]
+status = "score_only"
+summary = "This task reports a continuous score without a separate pass threshold."

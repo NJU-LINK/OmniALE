@@ -1,0 +1,70 @@
+{
+  "task_id": "code_driven_vocal_music_video",
+  "delivery": {
+    "required": [
+      "accompaniment.wav",
+      "mix.wav",
+      "mv.mp4",
+      "arrangement_notes.json",
+      "project/",
+      "README.md"
+    ],
+    "mode": "composition",
+    "media": {
+      "accompaniment.wav": {
+        "audio": {
+          "channels": 2,
+          "sample_rate": "48000"
+        },
+        "seconds": [
+          89.85,
+          90.15
+        ]
+      },
+      "mix.wav": {
+        "audio": {
+          "channels": 2,
+          "sample_rate": "48000"
+        },
+        "seconds": [
+          89.85,
+          90.15
+        ]
+      },
+      "mv.mp4": {
+        "video": {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "channels": 2,
+          "sample_rate": "48000"
+        },
+        "seconds": [
+          89.75,
+          90.25
+        ]
+      }
+    },
+    "json_keys": {
+      "arrangement_notes.json": [
+        "key",
+        "bpm",
+        "sections",
+        "instruments"
+      ]
+    }
+  },
+  "evaluation": {
+    "rubric_version": "code2av-bolero-v3-natural80-gemini4-bin16",
+    "pass_rate_reported": false,
+    "layer0_hard_gate": "L1: media specs, stem separation and vocal preservation, no prohibited external media.",
+    "objective_share": "80%",
+    "judge_share": "20%",
+    "judge_protocol": "Bolero round 1 only: 16 binary checks, 1.25 points each.",
+    "benchmark_alignment": "Harmony and rhythm 30, arrangement 15, mixing 6, visual scenes and sync 29, audiovisual review 20."
+  }
+}

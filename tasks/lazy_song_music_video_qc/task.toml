@@ -1,0 +1,17 @@
+task_id = "lazy_song_music_video_qc"
+domain = "music_production_and_performance"
+source_license = "Third-Party Copyright (Link & Fetch)"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Lazy Song Music Video Continuity and Sync Audit"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Detect pure-audio technical defects and audio-visual synchrony faults."
+visual_necessity = "Verify visual continuity, text, and contact physics with falsifiable normal explanations."
+
+[pass_criteria]
+summary = "Recover grounded audio, visual, and AV findings with tight intervals and uncertainty separation."
+rationale = "A professional reviewer needs an accurate and independently verifiable delivery."

@@ -1,0 +1,16 @@
+{
+  "task_id": "guitar_masked_note_recovery",
+  "version": "event-exact-v1",
+  "failure_multiplier": 0,
+  "rules": [
+    {
+      "id": "delivery",
+      "requirement": "Exactly reconstructed_notes.json, a regular unlinked file up to 1 MiB, in the submission directory."
+    },
+    {
+      "id": "structure",
+      "requirement": "UTF-8 JSON without BOM, duplicate keys or nonfinite numbers. Follow reconstructed_notes.schema.json and use every template ID exactly once."
+    }
+  ],
+  "integrity": "Source lookup and external assistance require separate run-log review. JSON alone cannot establish compliance."
+}

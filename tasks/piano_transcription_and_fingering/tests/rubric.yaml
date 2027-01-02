@@ -1,0 +1,296 @@
+{
+  "task_id": "piano_transcription_and_fingering",
+  "status": "scoring",
+  "scoring_version": "0.8.1",
+  "source_scoring_version": "0.7.0-draft.1",
+  "layer0": {
+    "required": [
+      "tutorial.mp4",
+      "scene.blend",
+      "score.musicxml",
+      "score.pdf",
+      "performance.mid",
+      "soundtrack.wav",
+      "delivery.json"
+    ],
+    "native_score_one_of": [
+      "score.mscz",
+      "score.mscx"
+    ],
+    "missing_required_score": 0,
+    "early_zero_gates": [
+      "scorable_delivery",
+      "no_recording_reuse"
+    ],
+    "compliance_gates": [
+      "delivery_files",
+      "delivery_metadata_valid",
+      "video_format_valid",
+      "projects_editable",
+      "audio_non_silent",
+      "standard_piano_synthesis",
+      "mux_audio_sync",
+      "scene_audio_replay_match",
+      "soundtrack_format_valid",
+      "video_replay_match",
+      "score_consistent"
+    ],
+    "minimum_synthesis_f1": 0.9,
+    "minimum_mux_audio_sync": 0.95,
+    "minimum_video_replay_match": 0.95
+  },
+  "layer2": {
+    "judge_protocol": "piano-contact-stage3-draft.1",
+    "models": {
+      "visual": {
+        "provider": "gemini_api",
+        "model": "gemini-helium"
+      }
+    },
+    "historical_certificates_accepted": false,
+    "points_owned_by_checklist": [
+      "score_readable",
+      "score_interpretable"
+    ],
+    "votes_per_check": 1,
+    "channel_b_window_seconds": 2.0,
+    "channel_b_samples_per_window": 8,
+    "channel_a_window_seconds": 4.0,
+    "channel_a_samples_per_window": 8,
+    "posture_reference_image": "hand_posture_reference.jpg"
+  },
+  "pass_criteria": {
+    "status": "score_only",
+    "frozen_before_eval": false
+  },
+  "layer1": {
+    "score_items": {
+      "A": [
+        [
+          "performance_f1",
+          6,
+          "transcription"
+        ],
+        [
+          "notation_f1",
+          12,
+          "notation"
+        ],
+        [
+          "score_readable",
+          1,
+          "judgements.score_readable"
+        ],
+        [
+          "score_interpretable",
+          1,
+          "judgements.score_interpretable"
+        ]
+      ],
+      "B": []
+    },
+    "total_points": 100,
+    "recording_reuse_fraction": 0.95,
+    "minimum_active_reuse_windows": 0,
+    "full_segment_grace_seconds": 0.05,
+    "standard_piano_programs": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "percussion_channel": 9,
+    "symbolic": {
+      "onset_seconds": 0.05,
+      "pitch_cents": 50.0,
+      "release_ratio": 0.2,
+      "release_min_seconds": 0.05,
+      "notation_tolerance_beats": 0.125,
+      "performance_weights": {
+        "onset_f1": 0.6,
+        "sustain_offset_f1": 0.2,
+        "velocity_weighted_f1": 0.2
+      },
+      "sustain_threshold": 64,
+      "velocity_corr_range": [
+        0.15,
+        0.75
+      ]
+    },
+    "key_contact": {
+      "sample_fps": 60,
+      "press_depth_m": 0.005,
+      "release_depth_m": 0.002,
+      "minimum_pressed_samples": 1,
+      "minimum_hold_coverage": 0.9,
+      "minimum_midi_hold_ratio": 0.7,
+      "visibility_radius_seconds": 0.55,
+      "visibility_frame_count": 2,
+      "minimum_changed_pixels": 128,
+      "deep_penetration_m": 0.003,
+      "max_depression_m": 0.016,
+      "max_key_pivot_drift_m": 0.002,
+      "max_key_lateral_drift_m": 0.0015,
+      "contact_gap_range_m": [
+        -0.0025,
+        0.002
+      ],
+      "palmar_normal_z_max": 0.25,
+      "reference_hold_exempt_seconds": 0.15,
+      "reference_hold_min_ratio": 0.35,
+      "reference_hold_cap_seconds": 0.25,
+      "minimum_key_pixels": 12
+    },
+    "hand_geometry": {
+      "gap_frame_periods": 1.5,
+      "collision_m": 0.003,
+      "shape_outlier_fraction": 0.08,
+      "speed_m_s": 3.0,
+      "severe_collision_m": 0.01,
+      "severe_shape_outlier_fraction": 0.2,
+      "severe_speed_m_s": 6.0,
+      "shape_outlier_full": 0.065,
+      "shape_outlier_zero": 0.16,
+      "edge_ratio_range": [
+        0.45,
+        1.65
+      ],
+      "key_body_penetration_m": [
+        0.001,
+        0.005
+      ],
+      "key_body_gross_m": [
+        0.008,
+        0.016
+      ],
+      "self_neighbor_depth_m": [
+        0.0045,
+        0.008
+      ],
+      "self_other_depth_m": [
+        0.001,
+        0.003
+      ],
+      "anatomy_length_tolerance": 0.1,
+      "anatomy_angle_degrees": 110.0,
+      "anatomy_extension_degrees": 12.0,
+      "anatomy_lateral_degrees": 15.0,
+      "wrist_flexion_degrees": [
+        40.0,
+        75.0
+      ],
+      "wrist_deviation_degrees": [
+        30.0,
+        60.0
+      ],
+      "palm_pronation_z_range": [
+        -0.2,
+        0.3
+      ],
+      "uniform_scale_full_range": [
+        0.85,
+        1.2
+      ],
+      "uniform_scale_zero_range": [
+        0.65,
+        1.4
+      ],
+      "speed_m_s_range": [
+        2.0,
+        4.0
+      ],
+      "jump_speed_m_s": 4.0,
+      "jump_penalty_per_episode": 0.12,
+      "accel_spike_m_s2": 60.0,
+      "accel_bad_fraction_range": [
+        0.05,
+        0.25
+      ],
+      "hold_slip_m_range": [
+        0.006,
+        0.018
+      ],
+      "attack_articulation_window_seconds": [
+        -0.12,
+        0.06
+      ],
+      "attack_local_disp_m_range": [
+        0.0015,
+        0.005
+      ],
+      "attack_angle_delta_deg_range": [
+        2.0,
+        8.0
+      ],
+      "resting_finger_hyperext_deg_range": [
+        -5.0,
+        -20.0
+      ],
+      "resting_finger_flat_deg_range": [
+        10.0,
+        2.0
+      ],
+      "bimanual_min_share_range": [
+        0.05,
+        0.2
+      ],
+      "single_hand_span_m_range": [
+        0.24,
+        0.32
+      ]
+    },
+    "media_matching": {
+      "sample_rate": 16000,
+      "window_seconds": 2.0,
+      "search_margin_seconds": 0.4,
+      "silent_reference_rms": 1e-05,
+      "silent_delivery_rms": 0.0001,
+      "minimum_audio_ncc": 0.9,
+      "maximum_audio_lag_seconds": 0.05,
+      "maximum_image_mae": 0.025,
+      "maximum_image_rmse": 0.065,
+      "maximum_pdf_mae": 0.025,
+      "minimum_audio_peak": 1.52587890625e-05
+    },
+    "delivery": {
+      "schema_version": 1,
+      "maximum_seconds": 180,
+      "allowed_synthesis_engines": [
+        "musescore",
+        "fluidsynth"
+      ],
+      "allowed_soundfonts": [
+        "fluid",
+        "musescore"
+      ],
+      "maximum_synth_gain": 2.0
+    },
+    "video_contract": {
+      "minimum_width": 1280,
+      "minimum_height": 720,
+      "minimum_fps": 30,
+      "video_codec": "h264",
+      "audio_codec": "aac"
+    },
+    "b_weights": {
+      "performance_quality": 70,
+      "teaching_presentation": 10,
+      "presentation_area_share": 0.3,
+      "presentation_visual_share": 0.7
+    },
+    "presentation_area": {
+      "hand_pixel_fraction_range": [
+        0.003,
+        0.03
+      ],
+      "key_pixel_fraction_range": [
+        0.008,
+        0.06
+      ],
+      "key_visible_rate_range": [
+        0.4,
+        0.9
+      ]
+    }
+  }
+}

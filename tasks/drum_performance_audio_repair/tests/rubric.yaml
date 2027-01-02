@@ -1,0 +1,65 @@
+{
+  "task_id": "drum_performance_audio_repair",
+  "version": "reference-continuity",
+  "maximum_points": 100,
+  "reporting_convention": "Code scores onset timing and measurable edit continuity. Helium scores production quality.",
+  "deterministic_points": 80,
+  "subjective_points": 20,
+  "components": [
+    {
+      "id": "performance_match",
+      "points": 60,
+      "classification": "deterministic",
+      "rule": "Score 10 frozen visual hits per supplied repair window. Each one-to-one onset match within 80 ms earns 1.2 points when the Pearson lag gate passes. The audio used for scoring must preserve protected samples and the window must contain actual edits.",
+      "scoring_method": "code"
+    },
+    {
+      "id": "blending",
+      "points": 20,
+      "classification": "deterministic",
+      "rule": "Five repairs, four binary checks each. Check actual entry and exit seams and compare signed level changes at the fixed boundaries to frozen clean-audio statistics (5.5 dB tolerance). Check interior gaps, active dynamic range (6 dB tolerance) and sustained roll activity. See ground_truth/continuity.json and scoring-standard.md.",
+      "scoring_method": "code"
+    },
+    {
+      "id": "production_quality",
+      "points": 20,
+      "classification": "subjective",
+      "rule": "Each repair earns 4 points if all M1–M4 pass and 0 if any fails. A repair with unknown judgments and no confirmed failure remains pending. Judge each condition using the before and after recordings.",
+      "scoring_method": "helium"
+    }
+  ],
+  "rules": "rubric-notes.md",
+  "judge_model": "gemini-helium",
+  "judge_reasoning": "high",
+  "evaluator": "evaluator.py",
+  "missing_review": "incomplete; never impute a score",
+  "non_scored_delivery_checks": "delivery-contract.json",
+  "reference_data": "ground_truth/",
+  "judge_instructions": "judge_prompts/",
+  "evaluation_runtime": "Evaluator-side Python >= 3.11, NumPy, FFmpeg and FFprobe.",
+  "hard_gates": {
+    "rules": "hard-gates.json",
+    "review_schema": "gate-review.schema.json",
+    "failure_multiplier": 0,
+    "unknown_multiplier": null,
+    "quality_components_preserved": true,
+    "task_pass_criteria_defined": false
+  },
+  "result_schema": "eval-result.schema.json",
+  "code_points": 80,
+  "helium_points": 20,
+  "judge_protocol": {
+    "version": "helium-single-round-v1",
+    "thinking_level": "HIGH",
+    "rounds": 1,
+    "aggregation": "single_round",
+    "blind": true,
+    "units": [
+      "E1_quality",
+      "E2_quality",
+      "E3_quality",
+      "E4_quality",
+      "E5_quality"
+    ]
+  }
+}

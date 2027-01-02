@@ -1,0 +1,25 @@
+{
+  "task_id": "character_rigging_and_animation",
+  "files": [
+    {
+      "path": "assets/characters.blend",
+      "bytes": 3516392,
+      "sha256": "51f4d94a491640b6e68a09b52cbd786808fdb1c1ae870f410bf8923db8b5a07d",
+      "source": "repository"
+    },
+    {
+      "path": "media/reference_silent.mp4",
+      "bytes": 1120619,
+      "sha256": "b2d2a82d3372707e2b9958d39b212e6756cbf8a2da6e624bfacc3ce17b87a093",
+      "source": "repository"
+    },
+    {
+      "path": "media/source_recording.wav",
+      "bytes": 28827002,
+      "sha256": "52e44589cc160df813e4b7fc44a3a64518d80d5dbea742936ab89cd7d2286028",
+      "source": "repository"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

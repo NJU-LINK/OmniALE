@@ -1,0 +1,183 @@
+{
+  "task_id": "quintet_score_reconstruction",
+  "score_weights_frozen": true,
+  "files": [
+    {
+      "path": "environment/Dockerfile",
+      "bytes": 37,
+      "sha256": "1b37e3992744c603b75606c8d08c29521f2795a4fc5d22ccc34d67cb7ed28ed4"
+    },
+    {
+      "path": "environment/ENVIRONMENT.md",
+      "bytes": 1815,
+      "sha256": "bf626188198541beeb1240ba25b48a056babc4533ad3f8355becd384a4184ea6"
+    },
+    {
+      "path": "environment/candidate-mounts.json",
+      "bytes": 1236,
+      "sha256": "2bfba6775a87f272605b1fb6aabb4d19636f4e2dc4e7c6444210c72ed1adff3b"
+    },
+    {
+      "path": "environment/engraving.lock",
+      "bytes": 176,
+      "sha256": "0a68ce521b333a645d0ddcf6916753ddeb34afb1b8e3ce6376c83ce761996f3e"
+    },
+    {
+      "path": "environment/materials/engrave.py",
+      "bytes": 1610,
+      "sha256": "e75671b094e5bd7a4542e550d30f67f55affafdf309310056bb3eff81ec5c991"
+    },
+    {
+      "path": "environment/materials/format.md",
+      "bytes": 2830,
+      "sha256": "58c6b8a5bf137e9ff14ec2100da3c70e8c397932adbe22b27d203d0c5fc4c4b1"
+    },
+    {
+      "path": "environment/materials-manifest.json",
+      "bytes": 416,
+      "sha256": "72b24477d7f926cfa933f087b185fcf5e707e4cd1774ec5d283349cc74ac59d2"
+    },
+    {
+      "path": "environment/wheels.sha256",
+      "bytes": 2524,
+      "sha256": "9b3aa17be782704cebe2596ae400e7ec735881fb7434b32c9f8e4a303e60a0e2"
+    },
+    {
+      "path": "instruction.md",
+      "bytes": 3458,
+      "sha256": "8f9cdecb0d07d6958d7de5fba0bf6d28e488ba93f2a0f82c8b8eb063a0c99403"
+    },
+    {
+      "path": "materials.json",
+      "bytes": 815,
+      "sha256": "ae6e137b7087ee4543db054b1ff9aff04a717c208c0693a4b1f37fb8b7efb761"
+    },
+    {
+      "path": "organizer/compare_archive.py",
+      "bytes": 2633,
+      "sha256": "b3a6219cac600f20b9ffd283b12934c329ff502388737a0be9b1f04e7a2e850c"
+    },
+    {
+      "path": "organizer/materials.lock.json",
+      "bytes": 804,
+      "sha256": "ab7ede11eedd2665536881bd12ab9c063e9c191d8e0f433b87d85ab3b713e6f0"
+    },
+    {
+      "path": "organizer/materials_tool.py",
+      "bytes": 5024,
+      "sha256": "e81d0dd1d0751cb13d99cb7cb7bcf6cbc2d4e2d0b2523f07287472107ab27d48"
+    },
+    {
+      "path": "organizer/verify_materials.py",
+      "bytes": 132,
+      "sha256": "1bc1b6040d2f4262f8a8ff3a2ffa412cb6a12da471c8e37de688fa976df2aa31"
+    },
+    {
+      "path": "task.toml",
+      "bytes": 864,
+      "sha256": "8134b8aadfa3be06a4bb74126e67a75721fa63df592f5e05bcc40d456014e9a4"
+    },
+    {
+      "path": "tests/GT_FREEZE.json",
+      "bytes": 2408,
+      "sha256": "40cadd0557c8f1835871329eba2397c97e8bb9f752008dd63f8de33a3a82dec4"
+    },
+    {
+      "path": "tests/engine.py",
+      "bytes": 4198,
+      "sha256": "6bb9cd94eed32cdfca8d0cf2fa0a85c1a2e1fae934d6422128275150ebf05e8a"
+    },
+    {
+      "path": "tests/evaluator.py",
+      "bytes": 8502,
+      "sha256": "dc755cf928dfd2c29bcb24da38f561b2ae19d6de4f11b5c256844a56ab086510"
+    },
+    {
+      "path": "tests/evaluator_impl.py",
+      "bytes": 2116,
+      "sha256": "44b3e5f7d1f5d6836ecc69f6b7f2a28dee50ca5b21e44f63fa77a08e26f90bc8"
+    },
+    {
+      "path": "tests/host_preflight.py",
+      "bytes": 2281,
+      "sha256": "93ff5473c41956ebd0fce5607dc5cf56434c0b2060effd298b2a711198abe106"
+    },
+    {
+      "path": "tests/judge.py",
+      "bytes": 9884,
+      "sha256": "d9ff13657fb815495d446c5f75728af2baba4bca6759728cf3cb6c73e41ce179"
+    },
+    {
+      "path": "tests/judge_prompts/checklist.json",
+      "bytes": 1953,
+      "sha256": "1f3d6b1147144f90c342703b57147276ecf51d1a5a3880fa8c879ab7e58bf6ac"
+    },
+    {
+      "path": "tests/judge_prompts/prompt.md",
+      "bytes": 1729,
+      "sha256": "4d05ebed57e8f70f42d6b6c170cae1a5e84688aa36440db1f772731af554e30d"
+    },
+    {
+      "path": "tests/judge_prompts/protocol.md",
+      "bytes": 523,
+      "sha256": "9ed4995332ec1c6479bdb1f1d7cfd19550d5b13a32cde884176b1441a11cc804"
+    },
+    {
+      "path": "tests/legacy.py",
+      "bytes": 9956,
+      "sha256": "65a3518f55da1cccacf26a46f7fe991a8594c6d48f1686ea3bc28cb0c2f08ac5"
+    },
+    {
+      "path": "tests/notation.py",
+      "bytes": 6872,
+      "sha256": "e9f306b7f8561d54075a6735e10d728483779ccf0b810c3b945cfe5263a0572e"
+    },
+    {
+      "path": "tests/paper.py",
+      "bytes": 2895,
+      "sha256": "3c2d8fa2ee453f5dd7f27057f75fcc95b46ab272eb53126b3b06d864b50f4019"
+    },
+    {
+      "path": "tests/required_host_assets.json",
+      "bytes": 292,
+      "sha256": "dc9d54d11d8f956a7438941e7089046288d9d59aa64b8d4660ad3f295aa457ed"
+    },
+    {
+      "path": "tests/requirements.txt",
+      "bytes": 265,
+      "sha256": "40a5952eb530c7d65f0cb8db3d4f2d9e3b50de02170467d44a3a1cf0dd57c87a"
+    },
+    {
+      "path": "tests/rubric.yaml",
+      "bytes": 1185,
+      "sha256": "86de460982bec04804276bb3543c21baed1ebc3c4f79748cea6e4e9d5223ea68"
+    },
+    {
+      "path": "tests/timeline.py",
+      "bytes": 3118,
+      "sha256": "9cd75d163a90f0310bdd1f88b3f061b656d411abc178c70a40fbc7aee5c5130f"
+    },
+    {
+      "path": "tests/test_single_review.py",
+      "bytes": 4956,
+      "sha256": "5d8996ddc6573b566b6e990627bcabd2a777facbcdb7723921d1bf0187fe6412"
+    },
+    {
+      "path": "environment/materials/performance.mp4",
+      "bytes": 39001196,
+      "sha256": "85d0204a68473a865c14b6c2eb900fdfe6c979dd0c5069955e9bba4417ee025a",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/test_formal_entry_boundary.py",
+      "bytes": 1445,
+      "sha256": "29e4e0310a215ac5b0977599084a67841eb9cf3cc2a7997461809bed28926447",
+      "storage": "git"
+    },
+    {
+      "path": "tests/test_tempo_visibility.py",
+      "bytes": 2729,
+      "sha256": "6fd99c2b1bd23272bf29c4a465bd8da6b2386c5d6b9e5c02adbd81eedb5200cf"
+    }
+  ]
+}

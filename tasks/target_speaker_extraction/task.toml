@@ -1,0 +1,18 @@
+task_id = "target_speaker_extraction"
+domain = "audio_post_and_sound_engineering"
+source_license = "CC BY-NC 4.0"
+sensory_tag = "cross_software_production"
+docker_image = "omniale:v1.0"
+requires_gui = true
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Visually Designated Target Speaker Extraction Under Heavy Overlap"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Recognize the same speaker in the array mix and preserve their original words, timing, and vocal detail amid overlap"
+visual_necessity = "The marked frame identifies which person and visual tracking links them to the mixture"
+
+[pass_criteria]
+status = "score_only"
+summary = "All required gates and case-specific evidence checks must pass. Portable REAPER replay and aligned PCM. Overlap SI-SDR improvement ≥10 dB, solo SI-SDR loss ≤1 dB, leakage attenuation ≥20 dB."
+rationale = "A complete submission is required to assess task quality. The score is reported without a separate pass threshold."

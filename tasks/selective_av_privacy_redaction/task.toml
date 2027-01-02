@@ -1,0 +1,18 @@
+task_id = "selective_av_privacy_redaction"
+domain = "localization_accessibility_and_distribution"
+source_license = "CC BY 4.0 + CC BY-NC 3.0 + Mixkit Free License (Link & Fetch)"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Consent-Driven Selective Audio-Visual Field Privacy Redaction Pipeline"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "Consent and refusal are only spoken on camera (no portraits or name lists); spoken PII must be removed from a mono two-talker mixture while overlapping non-sensitive speech stays intelligible."
+visual_necessity = "Faces (including mirror/glass reflections), moving plates and on-screen prose must be anonymized selectively; the spoken consent must be bound to the right face and re-identified across shots."
+
+[pass_criteria]
+summary = "Reusable CPU redactor run blind on six unseen recordings. Score = 60% mean + 40% bottom-two mean. Development is diagnostic."
+rationale = "A publication desk needs a redactor that generalizes to new recordings without per-recording tuning."

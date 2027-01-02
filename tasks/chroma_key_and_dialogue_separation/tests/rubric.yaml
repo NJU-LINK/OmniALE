@@ -1,0 +1,66 @@
+{
+  "version": "v2-linux",
+  "task_id": "chroma_key_and_dialogue_separation",
+  "admission_state": "reviewed",
+  "required_outputs": [
+    "output_1.mp4",
+    "output_2.mp4",
+    "voice_A.wav",
+    "voice_B.wav",
+    "voice_C.wav",
+    "dialogue_review.mp4",
+    "route.json",
+    "README.md"
+  ],
+  "layers": {
+    "L0": {
+      "points": 0,
+      "required_files": [
+        "output_1.mp4",
+        "output_2.mp4",
+        "voice_A.wav",
+        "voice_B.wav",
+        "voice_C.wav",
+        "dialogue_review.mp4",
+        "route.json",
+        "README.md"
+      ],
+      "policy": "Required items are tracked separately. Unsafe paths or no usable media fail the delivery. Missing files disable dependent components only."
+    },
+    "L1": {
+      "points": 95,
+      "visual_iou": 70,
+      "audio": {
+        "source": 9.375,
+        "overlap": 9.375,
+        "leakage": 6.25
+      }
+    },
+    "L2": {
+      "points": 5,
+      "item_count": 38,
+      "score_bearing": 8,
+      "visual_scoring_inputs": 30,
+      "model_version": "gemini-helium",
+      "votes": 1,
+      "thinking_level": "HIGH",
+      "judge_protocol": "Single Gemini review with evidence; no voting aggregation."
+    }
+  },
+  "binary_checklist_path": "tests/judge_prompts/checklist.json",
+  "required_directories": {
+    "foreground_1": 100,
+    "foreground_2": 100
+  },
+  "pass_policy": "not_defined_per_specification",
+  "legacy_implementation": "tests/evaluator_legacy.py",
+  "legacy_rubric": "tests/legacy_rubric.json",
+  "policy_note": "Report continuous scoring and technical delivery gates. Human sign-off and research admission are tracked independently.",
+  "reviewed_scoring": {
+    "visual": "Identify the correct subject in each sampled frame. Require at least two of three checks and retention of at least 0.30. Weight full frame 0.30 and ROI 0.70 for 7 points per frame.",
+    "audio": "Each speaker can earn 25/3 points. Raw score = 25/32 × [4 × all-active SNR + 4 × overlap SNR + (8/3) × (0.8 × leakage suppression + 0.2 × joint silence suppression)]. Linearly normalize and clip each metric. A confirmed wrong speaker zeros the objective score for that stem.",
+    "rebuild": "Rebuild each shot separately from 100 RGBA frames. Wrong video format, missing layers, invalid opacity or mean absolute channel error above 3 in any frame costs only that shot. One unusable stem loses only its objective credit and makes SOLO unverifiable. A failed submitted or rebuilt SOLO costs only the 5 listening points.",
+    "temporal": "For each shot, compute alpha error changes across 99 consecutive frame pairs. Normalize by the larger adjacent ground truth foreground area and clip at 1. Multiply the sampled frame score by one minus the mean change."
+  },
+  "score_weights_frozen": true
+}

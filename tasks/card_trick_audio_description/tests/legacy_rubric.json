@@ -1,0 +1,135 @@
+{
+  "status": "reviewed",
+  "task_id": "card_trick_audio_description",
+  "required_outputs": [
+    "accessible.mp4",
+    "base_track.wav",
+    "ducked_base_track.wav",
+    "ad_track.wav",
+    "mix.wav",
+    "ad.vtt",
+    "cues/",
+    "ad_plan.json",
+    "self_check.json",
+    "player_config.json",
+    "player.html",
+    "rebuild.json",
+    "README.md"
+  ],
+  "known_false_penalties": "Several descriptions of the same handoff may be correct. For each fact, check when it first becomes knowable, when it stops being useful and how much can be spoken at normal speed. Remove mandatory descriptions that cannot fit.",
+  "score_weights_frozen": true,
+  "calibration": [
+    "reference",
+    "shifted_or_incomplete",
+    "single_modality_or_empty",
+    "human_judge_agreement_if_used"
+  ],
+  "offline_rebuild_entry": "Equivalent offline reconstruction scripts allowed",
+  "case_number": "10",
+  "admission_state": "reviewed",
+  "version": "round1-final",
+  "pass_criteria": {
+    "summary": "Total ≥85 with delivery coefficient and visual-fact score resolved, cues placed after visible reveals inside feasible audio windows and a real narration toggle.",
+    "rationale": "A listener must be able to follow the reveal while hearing the original story.",
+    "frozen": true,
+    "scope": "Historical diagnostic only. The released continuous score defines no binary pass threshold.",
+    "authoritative": false
+  },
+  "historical": {
+    "source": "tests/rubric.yaml",
+    "rule": "85, with every critical gate passed"
+  },
+  "media_contracts": {},
+  "layers": {
+    "L0": {
+      "required_files": [
+        "accessible.mp4",
+        "base_track.wav",
+        "ducked_base_track.wav",
+        "ad_track.wav",
+        "mix.wav",
+        "ad.vtt",
+        "cues/",
+        "ad_plan.json",
+        "self_check.json",
+        "player_config.json",
+        "player.html",
+        "rebuild.json",
+        "README.md"
+      ],
+      "published_media_contract": {}
+    },
+    "L1": {
+      "target": "Cue timing and stems, mix attenuation, player states and rebuild; semantic reference",
+      "source": "tests/rubric.yaml"
+    },
+    "L2": {
+      "judge_protocol": "blind, single review, no voting aggregation, temperature 0",
+      "model_version": "gemini-helium",
+      "answer_type": "yes_no",
+      "checklist_path": "tests/judge_prompts/checklist.json",
+      "item_count": 67,
+      "judge_item_count": 64,
+      "objective_items_in_shared_checklist": 3,
+      "votes": 1,
+      "thinking_level": "HIGH"
+    }
+  },
+  "remaining_evidence": [
+    "A listener must be able to follow the reveal while hearing the original story.",
+    "Independent audiovisual review with bound observations",
+    "Reference, degraded and single-modality calibration in the formal runtime",
+    "A/B threshold sign-off"
+  ],
+  "decision_conditions": [
+    {
+      "id": "10-audio",
+      "op": "verified",
+      "meaning": "The narration can be understood without masking protected original sound."
+    },
+    {
+      "id": "10-visual",
+      "op": "verified",
+      "meaning": "The described card action is knowable by its narration time."
+    },
+    {
+      "id": "task_specific_acceptance",
+      "op": "verified",
+      "meaning": "Total ≥85 with delivery coefficient and visual-fact score resolved, cues placed after visible reveals inside feasible audio windows and a real narration toggle."
+    },
+    {
+      "id": "offline_integrity",
+      "op": "verified",
+      "meaning": "All required isolated rebuild and runtime integrity checks completed according to the task."
+    },
+    {
+      "id": "calibration",
+      "op": "verified",
+      "meaning": "The frozen objective and perceptual thresholds passed the documented reference, negative and independent-review calibration."
+    },
+    {
+      "id": "total_score",
+      "op": "ge",
+      "minimum": 85
+    }
+  ],
+  "implementation_status": "Check subtitles, synchronized track lengths, nonsilent narration and the rebuild entry point. Assess card facts and dialogue protection in the actual windows.",
+  "binary_review_version": "atomic-yes-no-v1",
+  "binary_checklist_path": "tests/judge_prompts/checklist.json",
+  "binary_score_binding": "Host-signed objective measurements where existing scorer has no metric, evaluated from fixed checklists. Checklist digest is mandatory.",
+  "input_preflight": {
+    "entry": "tests/check_materials.py",
+    "failure_status": "evaluation_error",
+    "passed": null,
+    "score": null
+  },
+  "delivery_contract": {
+    "summary": "Accept PCM16/24/32 and IEEE float32/64. Normalize all tracks before comparison. Evaluation infrastructure errors do not count as zero scores for the model.",
+    "published_rule": "For the four full-length WAV tracks, signed integer PCM at 16, 24 or 32 bits and IEEE floating-point PCM at 32 or 64 bits are accepted. Every track must be 48 kHz stereo, finite, unclipped and aligned to the same timeline. Different accepted bit depths may be used across tracks. Gain, waveform retention and mix-sum error are measured after normalization to full scale; a higher PCM bit depth is not a format failure.",
+    "scoring_weights_changed": false,
+    "infrastructure_failure": {
+      "status": "infrastructure_error",
+      "score": null
+    }
+  }
+}

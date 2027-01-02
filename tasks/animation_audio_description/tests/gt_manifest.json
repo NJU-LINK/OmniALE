@@ -1,0 +1,7 @@
+{
+  "task_id": "animation_audio_description",
+  "audience": "evaluator_host_only",
+  "files": [],
+  "setup": "../environment/support/restore_package.py",
+  "note": "Restore before evaluation; never mount tests in the candidate container."
+}

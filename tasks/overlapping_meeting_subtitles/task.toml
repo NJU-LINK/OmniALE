@@ -1,0 +1,22 @@
+task_id = "overlapping_meeting_subtitles"
+author = "OmniALE Contributors"
+revision = "v1-portrait-references"
+domain = "localization_accessibility_and_distribution"
+source_license = "CC BY 4.0"
+sensory_tag = "asr_signal_solvable"
+wall_time_limit_sec = 18000
+requires_gui = false
+docker_image = "omniale:v1.0"
+title = "Multi-Speaker Overlapping Meeting Attribution and Timed Subtitling"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "The original meeting audio provides actual words, utterance timing, overlapping speech and repeated replies."
+visual_necessity = "The four original participant photographs (input/speaker_A.jpg through input/speaker_D.jpg) define the named identities. Match each photographed person to visible speaking turns in the edited AMI meeting, including across cuts and overlapping turns, then assign each voice and subtitle to that person. Anonymous audio-only speaker clusters do not identify which photographed person is speaking. The visual contribution awaits ablation."
+
+[input_delivery]
+mode = "preloaded_local_materials"
+organizer_only_directory = "environment/support"
+preflight = "python3 environment/support/verify_materials.py --probe"
+model_source_downloads = false
+preparation_outside_time_budget = true

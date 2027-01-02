@@ -1,0 +1,46 @@
+task_id: forgive_reaper_mix_reconstruction
+scoring_template: Project reconstruction with objective audio and score localization
+post_score_integrity_review: A confirmed integrity violation sets the final score to zero. Keep the content-scoring receipt.
+hard_gates:
+  files:
+    - restored.rpp is readable with a valid REAPER_PROJECT root and closed project chunks.
+    - The submitted master and all 16 stems are valid audible full-length stereo 44.1 kHz PCM WAVs.
+    - Measure audibility as channel-wise DC-removed RMS. Check clipping at the format’s full-scale codes and plateau transitions.
+    - score_map.json is present and parses as a UTF-8 JSON object.
+    - Any missing, unreadable, unparseable or wrong-format required file or required container makes the whole task score zero.
+  engineering:
+    - restored.rpp reopens in isolation with the project dependencies and produces every required WAV.
+    - Original track names, routing, tempo, signatures, MIDI events and bypassed inserts are retained. Project media takes are MIDI and active missing plug-ins are replaced by enabled, online substitutes on their original tracks.
+    - The original playback routes carry the original MIDI events, including simultaneous controller and pitch-bend messages in order. Read all takes for forbidden audio and the playing takes for MIDI. A separate named keyswitch take can add note-on and note-off messages for articulation. Preserve original bypassed effect instances.
+    - The independently re-rendered master and all 16 stems are valid audible full-length stereo 44.1 kHz PCM WAVs.
+    - Compare every export with its independent re-render across all samples in both channels. Require the same frame count, peak error at most 2 / 32768, and RMS error at most 1 / 32768 in full-scale units.
+  disposition: Failure of any hard gate gives the whole task zero points.
+objective_metrics:
+  implementation: score_submission.py
+  score_range: [0, 100]
+  audio_coverage:
+    configuration: ground_truth/scoring.json
+    level_match: Multiply active-window similarity by exp(-(gain_error_db / 12)^2), using the RMS ratio to the target after removing each channel’s DC offset.
+    windows: Contiguous 8-second windows from time zero through the render end. Include the shorter final window.
+    reference_activity: A window is active when its reference RMS is above a floor 50 dB below the maximum reference-window RMS of that stem or mix. A route at or below the floor scores zero in an active window.
+    aggregation: Weight active windows by duration. A quiet reference window earns no credit and adds duration to the denominator only for excess candidate sound. Scale its duration by max(0, 1 - quiet floor / candidate RMS), with zero duration when candidate RMS is at or below the floor. Use the larger added duration of the two routes.
+  stems:
+    weight_percent: 70
+    reference: ground_truth/stems
+    aggregation: Equal-weight mean across parts. For each active window, use the lower ALE similarity of the submitted stem and its independent re-render against the target stem. Aggregate across the full interval using audio_coverage.
+  mix:
+    weight_percent: 15
+    reference: ground_truth/reference_mix.flac
+    aggregation: Compare each route with the reference in the same active window. Use the lower of the two route scores and aggregate across the full interval using audio_coverage.
+    per_route: The minimum of combined ALE spectrum and dynamics similarity, stereo image, and relative part balance.
+    components: Report spectrum, dynamics, stereo_image and part_balance separately with the same per-window two-route minimum and full-interval aggregation.
+  score_map:
+    weight_percent: 15
+    reference: ground_truth/score_map.json
+    aggregation: Equal credit per fragment for exact track ID with the first-bar start within 0.5 seconds.
+    unmatched: Credit only an entry containing exactly track_id set to unused.
+    public_order: Check the root members in the saved text by issued fragment number, from fragment-01.png through fragment-06.png. Each must appear exactly once.
+    invalid_entry: An absent, invalid, repeated or out-of-position entry receives zero for its fragment. Keep a longest ascending subsequence of correct issued IDs that appear exactly once, preferring earlier issued IDs on ties.
+    extra_key: Report each unissued entry as a layout error and deduct one fragment’s credit from the score map, down to zero.
+judge_weight_percent: 0
+judge_checklist: []

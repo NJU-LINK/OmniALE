@@ -1,0 +1,80 @@
+schema_version: omniale-rubric-1
+task_id: mechanical_animation_and_foley
+score_weights_frozen: true
+revision: 3.1.4-no-rgb-gate
+scoring_revision: visual85-sfx15-lagoon-v314
+status: reviewed
+passed: null
+pass_policy: not_defined_per_specification
+judge: null
+layers:
+  hard_gates:
+    infrastructure_failure: unscored
+    whole_submission_zero:
+      - missing_project_document_or_video
+      - submitted_symlink_or_visual_source_assets_above_512MiB
+      - unreadable_or_blank_film
+      - both_components_invalid
+    visual_component_zero:
+      - missing_project_files_or_invalid_H264_1920x1080_30fps_300frames_10s
+      - invalid_native_visual_or_no_visible_annotated_object
+      - independent_native_scene_execution_failure
+    audio_component_zero:
+      - missing_or_malformed_event_table_renderer_WAVs_or_invalid_AAC
+      - missing_or_modified_cue_files
+      - silent_mix_or_clipped_WAV
+      - failed_isolated_replay_stem_sum_or_mux_binding
+      - failed_declared_cue_transform_binding
+      - failed_gain_cue_timing_duration_pan_or_deletion_probes
+  objective:
+    visual:
+      weight: 0.85
+      protocol: gt-film-annotated-v1-with-global-class-identity-v2
+      quality_protocol: reconstruction-four-attributes-v2
+      quality_formula_unchanged: true
+      lagoon_D2: One spatial check for marbles 09 to 12 at F246 to F266. Compare projected centroid and extent with reference-diameter tolerance. No exact pair gaps or extra sound cues.
+    audio:
+      weight: 0.15
+      protocol: catalog-foley-v312
+      components:
+        type_material: 0.25
+        onset: 0.25
+        duration_envelope: 0.15
+        attribution_coverage: 0.20
+        balance: 0.15
+      type_material: Correct heard cue category from private catalog map; actual PCM bound to declared cue.
+      onset: Impacts use allowed visual onset window with 1/30s grace and zero at 300ms. Sustained sources use union coverage of required support windows (M01 requires all 10 seconds, including offscreen intervals).
+      duration_envelope: Sustained required-window coverage accepts split or merged events and offscreen bridges within the clip. Impacts use allowed duration with graded outside penalty.
+      attribution_coverage: Correct audible category and correct source/target family.
+      balance: Impact peak RMS threshold 0.004; sustained local balance uses min(1, band RMS / 0.0035) times usable coverage. Both retain strong/quiet ordering.
+      sustained_signal:
+        measurement: Third-order Butterworth bandpass 70-15000 Hz on isolated bound stereo PCM; near-100 ms equal blocks including both ends.
+        local_level: Linear from 0 at RMS 0.001 to 1 at 0.003. Use for onset and correctly attributed coverage.
+        fidelity: Minimum of speed and band energy retention. Band share ramps from 0 at 35% to 1 at 75%.
+        speed: 96000 / transformed sample count. Full at 0.5-2x for pitched mechanisms and 1/3-5x for textures; linear to zero at 0.2x or 8x.
+        usable: Multiply local level by fidelity for material, envelope and balance. Max per millisecond per criterion, then mean over required windows only.
+      false_positive_penalty: required_count / (required_count + unmatched_audible_foreground_events)
+      individual_stem_silence: true
+      optional_ambience: true
+      unsupported_audio_forbidden_by_transform_binding: true
+  checklist:
+    weight: 0
+    answers: ["yes", "no"]
+    criteria:
+      - id: declared_transform_binding
+        assertion: Submitted PCM equals the declared licensed-cue transforms within the disclosed numerical tolerance.
+        critical: true
+      - id: audible_mix
+        assertion: The delivered mix contains nonzero audible waveform evidence above the stated silence threshold.
+        critical: true
+      - id: independent_human_review
+        assertion: Two distinct humans have signed the visual-event truth.
+        critical: false
+        current_answer: "no"
+calibration:
+  samples: [reference, shifted_300ms, swapped_cues, missing_event, extra_loop, wrong_pcm, alternate_gain, blank, equivalent_water_texture, split_continuous, stretched, quiet_middle, gap, fast_middle, overlap_gap]
+  reference_type: isolated_sample_arrangement
+  human_judge_agreement: not_applicable_no_scoring_judge
+limitations:
+  - This is cue selection and arrangement, not unrestricted sound synthesis or an aesthetics benchmark.
+  - Duration measures the exact audible-cue playback interval, not a learned perceptual decay.

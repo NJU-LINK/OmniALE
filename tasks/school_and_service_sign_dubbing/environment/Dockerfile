@@ -1,0 +1,3 @@
+ARG BASE_IMAGE=omniale:v1.0
+FROM ${BASE_IMAGE}
+WORKDIR /workspace

@@ -1,0 +1,22 @@
+task_id = "swedish_film_localization"
+author = "OmniALE Contributors"
+revision = "v1-dub16-fidelity-v1"
+domain = "localization_accessibility_and_distribution"
+source_license = "CC BY-NC-SA 2.5 SE"
+sensory_tag = "cross_software_production"
+wall_time_limit_sec = 18000
+requires_gui = false
+docker_image = "omniale:v1.0"
+title = "Swedish Film Mandarin Dubbing and Source Subtitle Production"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "Swedish wording, intent and voice identity require hearing actual utterances."
+visual_necessity = "Visual attribution, lip timing and offscreen speech require scene interpretation."
+
+[input_delivery]
+mode = "preloaded_local_materials"
+organizer_only_directory = "environment/support"
+preflight = "python3 environment/support/verify_materials.py --probe"
+model_source_downloads = false
+preparation_outside_time_budget = true

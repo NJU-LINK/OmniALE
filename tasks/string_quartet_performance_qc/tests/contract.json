@@ -1,0 +1,23 @@
+{
+  "task_id": "string_quartet_performance_qc",
+  "delivery": {
+    "required": [
+      "players.json",
+      "forensics.json"
+    ],
+    "mode": "chamber-review",
+    "json_roots": {
+      "players.json": "object",
+      "forensics.json": "array"
+    }
+  },
+  "evaluation": {
+    "rubric_version": "string_quartet_performance_qc",
+    "layer0_hard_gate": "The root of players.json must be an object and the root of forensics.json an array. Both files must be readable UTF-8 JSON, optionally with an initial BOM. A missing file, parsing failure or incorrect root type gives zero for the task.",
+    "objective_share": "100%",
+    "judge_share": "0%",
+    "judge_protocol": "The anomaly table is worth 100 points. The roster retains the longest ordered subsequence of correct, unique IDs. Each extra roster entry deducts one share of the issued stage positions, affecting only anomalies that reference players. Match anomalies by maximizing the number of valid matches first, then total IoU.",
+    "benchmark_alignment": "AVID SODA-m one-to-one matching with missed and extra reports in the denominator. Localization IoU must be at least 0.50. Row credit is 100 times IoU. The table score is the sum of row credits divided by the number of reference rows plus unmatched submitted rows.",
+    "post_score_integrity_review": "A confirmed integrity violation sets the final score to zero. Preserve the content-scoring receipt."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "task_id": "animated_film_av_restoration",
+  "audience": "evaluator_host_only",
+  "files": [
+    {
+      "path": "tests/ground_truth/music_clean.wav",
+      "bytes": 4992044,
+      "sha256": "d050dfcc92931062c1b14ef3e5d7e7044cc83f55a11a60a767a26bf15ed080f8"
+    },
+    {
+      "path": "tests/ground_truth/restoration/clean_audio.wav",
+      "bytes": 4992044,
+      "sha256": "d050dfcc92931062c1b14ef3e5d7e7044cc83f55a11a60a767a26bf15ed080f8"
+    },
+    {
+      "path": "tests/ground_truth/restoration/display_base.mkv",
+      "bytes": 84864422,
+      "sha256": "2f8c26dc0069765e2b8aab556d93d37191e34c2186e59c10dbc3d46afc682e40"
+    },
+    {
+      "path": "tests/ground_truth/restoration/motion.npz",
+      "bytes": 126677180,
+      "sha256": "3ac06a00741339ec68bdb779717262df311ca87e39bafaddbb426ef7e52d246a"
+    },
+    {
+      "path": "tests/ground_truth/restoration/target.mkv",
+      "bytes": 86197026,
+      "sha256": "c7f4d8225314aaff00e2043b71e9d516d386a815b651a2b6abe9ffc15873d1f3"
+    }
+  ],
+  "setup": "../environment/support/restore_package.py",
+  "note": "Restore before evaluation; never mount tests in the candidate container."
+}

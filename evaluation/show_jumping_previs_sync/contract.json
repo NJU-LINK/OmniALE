@@ -1,0 +1,38 @@
+{
+  "task_id": "show_jumping_previs_sync",
+  "delivery": {
+    "required": [
+      "solution.py",
+      "scene.blend",
+      "video.mp4",
+      "sync_report.json"
+    ],
+    "mode": "previs",
+    "media": {
+      "video.mp4": {
+        "video": {
+          "width": 640,
+          "height": 360
+        },
+        "audio": {}
+      }
+    },
+    "json_keys": {
+      "sync_report.json": [
+        "audio_offset_s",
+        "method",
+        "anchors",
+        "notes"
+      ]
+    }
+  },
+  "evaluation": {
+    "rubric_version": "previs-av-sync-v1-pvscore54-gemini4-sync20",
+    "pass_rate_reported": false,
+    "layer0_hard_gate": "Blender scene.blend 可重开、render.mp4/sync_report.json 齐备且音画回放通过",
+    "objective_share": "60%",
+    "judge_share": "40%",
+    "judge_protocol": "gemini-helium (thinkingLevel=HIGH) Screen Check（两轮盲视 P1 + V1–V4）",
+    "benchmark_alignment": "VibePrevisBench（pvscore 5.4 空间几何与镜头语言 + Two-Turn VLM Screen Check）+ 音频同步误差"
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "task_id": "case1",
+  "duration_s": 37.333333,
+  "sources": [
+    {
+      "source_id": "S1",
+      "description": "alarm ringing",
+      "label": "Alarm"
+    },
+    {
+      "source_id": "S2",
+      "description": "rustling plastic",
+      "label": "Plastic rustling"
+    },
+    {
+      "source_id": "S3",
+      "description": "jingling keys",
+      "label": "Keys"
+    }
+  ],
+  "coordinate_frames": {
+    "camera-body": "The current camera heading is forward",
+    "world": "The initial camera heading is +X; left is +Y",
+    "camera": "Camera rotation",
+    "mixed": "Consistency between camera rotation and source motion around the camera"
+  },
+  "records": [
+    {
+      "record_id": "C01",
+      "source_id": "camera",
+      "time_s": null,
+      "interval_s": [
+        0.0,
+        18.0
+      ],
+      "coordinate_frame": "camera",
+      "required_fields": [
+        "turn_direction",
+        "turn_degrees"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report whether the camera turns left or right.",
+        "Using the listed time and coordinate frame, report the angle of camera rotation in degrees."
+      ]
+    },
+    {
+      "record_id": "C02",
+      "source_id": "camera",
+      "time_s": null,
+      "interval_s": [
+        0.5,
+        37.0
+      ],
+      "coordinate_frame": "camera",
+      "required_fields": [
+        "turn_direction",
+        "turn_degrees"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report whether the camera turns left or right.",
+        "Using the listed time and coordinate frame, report the angle of camera rotation in degrees."
+      ]
+    },
+    {
+      "record_id": "C03",
+      "source_id": "S1",
+      "time_s": 9.0,
+      "interval_s": null,
+      "coordinate_frame": "camera-body",
+      "required_fields": [
+        "direction"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report the categorical bearing to the listed source."
+      ]
+    },
+    {
+      "record_id": "C04",
+      "source_id": "S1",
+      "time_s": 9.5,
+      "interval_s": null,
+      "coordinate_frame": "camera-body",
+      "required_fields": [
+        "direction",
+        "distance_m"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report the categorical bearing to the listed source.",
+        "Using the listed time and coordinate frame, report the metric distance to the listed source when calibrated evidence supports it."
+      ]
+    },
+    {
+      "record_id": "C05",
+      "source_id": "S1",
+      "time_s": null,
+      "interval_s": [
+        0.5,
+        37.0
+      ],
+      "coordinate_frame": "mixed",
+      "required_fields": [
+        "same_turn_direction"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report whether the listed source travels around the camera in the same overall left/right direction as the camera turns."
+      ]
+    },
+    {
+      "record_id": "C06",
+      "source_id": "S1",
+      "time_s": null,
+      "interval_s": [
+        0.5,
+        10.0
+      ],
+      "coordinate_frame": "world",
+      "required_fields": [
+        "motion_direction"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report the overall travel direction of the listed source."
+      ]
+    },
+    {
+      "record_id": "C07",
+      "source_id": "S1",
+      "time_s": 8.5,
+      "interval_s": null,
+      "coordinate_frame": "camera-body",
+      "required_fields": [
+        "turn_direction",
+        "turn_degrees"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report whether the camera turns left or right.",
+        "Using the listed time and coordinate frame, report the angle of camera rotation in degrees."
+      ]
+    },
+    {
+      "record_id": "C08",
+      "source_id": "S1",
+      "time_s": 2.5,
+      "interval_s": null,
+      "coordinate_frame": "camera-body",
+      "required_fields": [
+        "direction"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report the categorical bearing to the listed source."
+      ]
+    },
+    {
+      "record_id": "C09",
+      "source_id": "S2",
+      "time_s": 13.0,
+      "interval_s": null,
+      "coordinate_frame": "camera-body",
+      "required_fields": [
+        "direction"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report the categorical bearing to the listed source."
+      ]
+    },
+    {
+      "record_id": "C10",
+      "source_id": "S2",
+      "time_s": 21.0,
+      "interval_s": null,
+      "coordinate_frame": "camera-body",
+      "required_fields": [
+        "direction",
+        "distance_m"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report the categorical bearing to the listed source.",
+        "Using the listed time and coordinate frame, report the metric distance to the listed source when calibrated evidence supports it."
+      ]
+    },
+    {
+      "record_id": "C11",
+      "source_id": "S2",
+      "time_s": null,
+      "interval_s": [
+        12.0,
+        21.0
+      ],
+      "coordinate_frame": "world",
+      "required_fields": [
+        "motion_direction"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report the overall travel direction of the listed source."
+      ]
+    },
+    {
+      "record_id": "C12",
+      "source_id": "S2",
+      "time_s": 12.5,
+      "interval_s": null,
+      "coordinate_frame": "camera-body",
+      "required_fields": [
+        "turn_direction",
+        "turn_degrees"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report whether the camera turns left or right.",
+        "Using the listed time and coordinate frame, report the angle of camera rotation in degrees."
+      ]
+    },
+    {
+      "record_id": "C13",
+      "source_id": "S2",
+      "time_s": 16.0,
+      "interval_s": null,
+      "coordinate_frame": "camera-body",
+      "required_fields": [
+        "direction",
+        "distance_m"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report the categorical bearing to the listed source.",
+        "Using the listed time and coordinate frame, report the metric distance to the listed source when calibrated evidence supports it."
+      ]
+    },
+    {
+      "record_id": "C14",
+      "source_id": "S3",
+      "time_s": 25.0,
+      "interval_s": null,
+      "coordinate_frame": "camera-body",
+      "required_fields": [
+        "direction"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report the categorical bearing to the listed source."
+      ]
+    },
+    {
+      "record_id": "C15",
+      "source_id": "S3",
+      "time_s": 27.5,
+      "interval_s": null,
+      "coordinate_frame": "camera-body",
+      "required_fields": [
+        "direction",
+        "distance_m"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report the categorical bearing to the listed source.",
+        "Using the listed time and coordinate frame, report the metric distance to the listed source when calibrated evidence supports it."
+      ]
+    },
+    {
+      "record_id": "C16",
+      "source_id": "S3",
+      "time_s": null,
+      "interval_s": [
+        0.5,
+        37.0
+      ],
+      "coordinate_frame": "mixed",
+      "required_fields": [
+        "same_turn_direction"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report whether the listed source travels around the camera in the same overall left/right direction as the camera turns."
+      ]
+    },
+    {
+      "record_id": "C17",
+      "source_id": "S3",
+      "time_s": 34.5,
+      "interval_s": null,
+      "coordinate_frame": "camera-body",
+      "required_fields": [
+        "turn_direction",
+        "turn_degrees"
+      ],
+      "requests": [
+        "Using the listed time and coordinate frame, report whether the camera turns left or right.",
+        "Using the listed time and coordinate frame, report the angle of camera rotation in degrees."
+      ]
+    }
+  ],
+  "source_sha256": "71d0ddbff4b2c53ead6c93c52f2da8a68d9d628fadfd191402b7d7780b3068fd"
+}

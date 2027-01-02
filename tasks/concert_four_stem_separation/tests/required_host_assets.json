@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "files": [
+    "tests/evaluator_impl.py",
+    "tests/similarity.py",
+    "tests/media.py",
+    "tests/GT_FREEZE.json",
+    "tests/rubric.yaml",
+    "tests/ground_truth/acoustic_guitar.wav",
+    "tests/ground_truth/cymbals.wav",
+    "tests/ground_truth/electric_guitar.wav",
+    "tests/ground_truth/lead_vocal.wav",
+    "tests/ground_truth/provenance.json"
+  ]
+}

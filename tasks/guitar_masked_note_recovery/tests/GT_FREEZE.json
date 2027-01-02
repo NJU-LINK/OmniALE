@@ -1,0 +1,22 @@
+{
+  "task_id": "guitar_masked_note_recovery",
+  "scoring_revision": "event-exact-v1",
+  "file": "events.json",
+  "events": 63,
+  "bytes": 7059,
+  "sha256": "4f5fe2abba81f1d98cce78541a57f3a99cf13ee48548929ad511993bc1a10c0d",
+  "source": "GAPS v2, Zenodo 17152440, gaps_v1/midi/BSswc-fine-aligned.mid",
+  "attack_count": 93,
+  "single_events": 47,
+  "multi_events": 16,
+  "window_counts": [
+    14,
+    13,
+    14,
+    13,
+    9
+  ],
+  "source_sha256": "263585f04125ac817e39ee31b67e6bb18b4890dc594c6e6efb9ee37c93b5a727",
+  "source_doi": "10.5281/zenodo.17152440",
+  "license": "CC-BY-NC-SA-4.0"
+}

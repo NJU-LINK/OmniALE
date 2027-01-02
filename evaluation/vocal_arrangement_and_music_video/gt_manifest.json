@@ -1,0 +1,20 @@
+{
+  "task_id": "vocal_arrangement_and_music_video",
+  "binary_assets": [
+    {
+      "path": "gt/ref_accompaniment.wav",
+      "bytes": 25920044,
+      "sha256": "2be2e5119d9e1389bc44ee3a4fcf64a9e25493bf98ce76816398717d934819e0"
+    },
+    {
+      "path": "gt/ref_mix.wav",
+      "bytes": 25920044,
+      "sha256": "a30d5e0dac1affc446dc3c5da7455d2dd94df0611ce16f3d6051f05a3f2c7279"
+    },
+    {
+      "path": "gt/ref_vocals.wav",
+      "bytes": 25920044,
+      "sha256": "98bd57b03ade3ee343aec9424b34675cd84766a1435bc0868d02bb8beba60c68"
+    }
+  ]
+}

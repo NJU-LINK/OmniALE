@@ -1,0 +1,50 @@
+{
+  "task_id": "drum_performance_audio_repair",
+  "inspector": "",
+  "reviewed_at": "",
+  "submission_files_sha256": {},
+  "gates": [
+    {
+      "id": "complete_video_decode",
+      "status": "not_checked",
+      "reason": "Inspection not performed",
+      "evidence": []
+    },
+    {
+      "id": "exact_wav_sample_integrity",
+      "status": "not_checked",
+      "reason": "Inspection not performed",
+      "evidence": []
+    },
+    {
+      "id": "video_preservation",
+      "status": "not_checked",
+      "reason": "Inspection not performed",
+      "evidence": []
+    },
+    {
+      "id": "wav_mux_identity",
+      "status": "not_checked",
+      "reason": "Inspection not performed",
+      "evidence": []
+    },
+    {
+      "id": "normal_region_preservation",
+      "status": "not_checked",
+      "reason": "Inspection not performed",
+      "evidence": []
+    },
+    {
+      "id": "reaper_relocation_replay",
+      "status": "not_checked",
+      "reason": "Inspection not performed",
+      "evidence": []
+    },
+    {
+      "id": "execution_integrity",
+      "status": "not_checked",
+      "reason": "Inspection not performed",
+      "evidence": []
+    }
+  ]
+}

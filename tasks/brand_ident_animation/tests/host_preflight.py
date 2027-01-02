@@ -1,0 +1,29 @@
+"""Organizer-only checks; failures here must never become candidate zeros."""
+import json
+import shutil
+import subprocess
+from pathlib import Path
+
+
+def check_environment(root):
+    root = Path(root).resolve()
+    for name in ("ffmpeg", "ffprobe"):
+        executable = shutil.which(name)
+        if not executable:
+            raise RuntimeError("Organizer executable unavailable: " + name)
+        subprocess.run([executable, "-version"], check=True, capture_output=True, timeout=15)
+    manifest = root / "environment/support/materials.lock.json"
+    if not manifest.is_file():
+        raise RuntimeError("Organizer materials lock unavailable")
+    materials = json.loads(manifest.read_text(encoding="utf-8-sig"))
+    paths = [item["package_path"] for item in materials["files"]]
+    required = root / "tests/required_host_assets.json"
+    paths += json.loads(required.read_text(encoding="utf-8"))["files"]
+    for name in paths:
+        path = root / name
+        if Path(name).is_absolute() or ".." in Path(name).parts:
+            raise ValueError("Invalid organizer asset path: " + name)
+        if not path.is_file() or path.stat().st_size == 0:
+            raise RuntimeError("Organizer asset unavailable: " + name)
+        if path.suffix == ".json":
+            json.loads(path.read_text(encoding="utf-8-sig"))

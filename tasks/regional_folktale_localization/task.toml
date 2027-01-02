@@ -1,0 +1,17 @@
+task_id = "regional_folktale_localization"
+domain = "localization_accessibility_and_publication"
+source_license = "Third-Party Copyright (Public Web Video)"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Regional Dialect Folktale Subtitling and Audiovisual Timing Repair"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Translate independent six-dialect clips and detect audio_swap and lip_sync_drift faults."
+visual_necessity = "Verify lip synchronization, shot cuts, top-left corner slates, and lower-third banners."
+
+[pass_criteria]
+summary = "Deliver lip-synced repaired MKV, Styled Top/Bottom ASS subtitles, segments.json, and qc_report.json."
+rationale = "A professional reviewer needs an accurate and independently verifiable delivery."

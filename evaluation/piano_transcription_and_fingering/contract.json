@@ -1,0 +1,15 @@
+{
+  "task_id": "piano_transcription_and_fingering",
+  "delivery": {
+    "required": [],
+    "one_of": [
+      [
+        "score.mscz",
+        "score.mscx",
+        "performance.mid",
+        "score.pdf"
+      ]
+    ],
+    "mode": "piano_transcription_and_fingering"
+  }
+}

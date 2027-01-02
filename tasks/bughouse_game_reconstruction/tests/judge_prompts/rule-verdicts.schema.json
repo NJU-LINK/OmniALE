@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bughouse rule judge response",
+  "type": "object",
+  "required": ["schema", "rules_sha256", "clauses"],
+  "properties": {
+    "schema": {"const": "wr-rule-judge"},
+    "rules_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "clauses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["target", "correct", "quotes", "reason"],
+        "properties": {
+          "target": {"enum": ["R1", "R2", "R3", null]},
+          "correct": {"type": ["boolean", "null"]},
+          "quotes": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "\\S"}},
+          "reason": {"type": "string", "pattern": "\\S"}
+        },
+        "if": {"properties": {"target": {"const": null}}},
+        "then": {"properties": {"correct": {"const": null}}},
+        "else": {"properties": {"correct": {"type": "boolean"}}}
+      }
+    }
+  }
+}

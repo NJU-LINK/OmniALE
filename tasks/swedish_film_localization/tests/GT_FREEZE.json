@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "freeze_id": "swedish_film_localization-v1.0",
+  "task_id": "swedish_film_localization",
+  "revision": "v1-dub16-fidelity-v1",
+  "status": "reviewed",
+  "files": [
+    {
+      "path": "tests/ground_truth/swedish_wer_reference.json",
+      "bytes": 295571,
+      "sha256": "0c5d8e89898f70a6e7a102c02fa7b5782abcd0237dcd0a10b90f8a31db22225b"
+    },
+    {
+      "path": "tests/ground_truth/technical/source_dialogue.json",
+      "bytes": 47293,
+      "sha256": "fb5f2a3d17b12d45ab99d7531b5b4b3388bc26a3891ca2f295bb8e696e993457"
+    },
+    {
+      "path": "tests/ground_truth/technical/truth.json",
+      "bytes": 140,
+      "sha256": "ebcc93b305045f6edf6acbd0dcc8f1606cbf82acf4b11ec491f88579be2368bd"
+    },
+    {
+      "path": "tests/ground_truth/voice_fidelity_references.json",
+      "bytes": 3863,
+      "sha256": "bab46692682548a0ab457b978a7ae3dad24795d2d2119d98b31e419299039ffa"
+    },
+    {
+      "path": "tests/ground_truth/voice_fidelity_review_receipt.json",
+      "bytes": 5924,
+      "sha256": "b8ee521f2720010a9b16dc63c3043e43c4800af1b13a13ca237e9363a685e768"
+    }
+  ]
+}

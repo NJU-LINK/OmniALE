@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "freeze_id": "doubles_badminton_match_audit-v1.0",
+  "task_id": "doubles_badminton_match_audit",
+  "status": "independently_verified",
+  "bound": true,
+  "source_sha256": "13d7efe028bfb621ca30332221c50881064ea050f78863ed679b46201383d7d0",
+  "hashes": {
+    "environment/materials-manifest.json": "9ba62c1c615a148cc9684835097c2e4698fa936445442c4bacac241d69a7213d",
+    "environment/materials/MATERIALS.md": "03975ceba7847f37438f180ee38b6d66ba9ea589702fd0bbba64842f7701f484",
+    "environment/materials/audio_events.schema.json": "874efc55c24d6d3d1ee6a14c82891f565e439decea8c66ad209cb4075cec0b98",
+    "environment/materials/format.md": "758c76fdd8c85422fcd7182f93d10ddd31bc7849c6dd09e17f1ffb50a70901fa",
+    "organizer/materials.lock.json": "a97ad3673de24c70b0e9adf9780d6eda5c687f7412f390872e449d485e6051d9",
+    "tests/audio_events.py": "496e4967d97322e9deca8fdc258249909378eff3fb66881da31b08edaed79f2c",
+    "tests/binary_review.py": "1cba288d8145b3380eca37ebc41a04beb60326f17e1dafd76d7da5a85a7860ed",
+    "tests/evaluator_impl.py": "43e2ffab7b04e9ca979a351e847d73536023796de02fdb778ba0d1b22d149e12",
+    "tests/evaluator_legacy.py": "b290f4fd7bb46b23133a2c128226ca582a03fd3df85aa28bbd29065822752728",
+    "tests/ground_truth/alignment.json": "5d6dfa5cdca2ba902e72a64be1019afab6f6faf6a7cac3e8e997a3379e652451",
+    "tests/ground_truth/audio_events.reference_status.md": "3da01679710da7bf9b542bada248147a20fea00ce389010d074274de01b24664",
+    "tests/ground_truth/audio_events.reviewed.json": "f7bf96d37eaf8e06e3c8653534b2b0e2bdec2adcd69eb86eb48b1b5e4ac61668",
+    "tests/ground_truth/contact.reviewed.json": "ab8b845d957b51e66ff3e7888c821f42065abe737d0ac02b48569a01037e9f7c",
+    "tests/ground_truth/source_labels/historical_analysis.json": "3ad6c470855e147ecccda97bebceccda84c50aa170b90eba7e729ffc307675ee",
+    "tests/ground_truth/source_labels/id_map.json": "10c12bfd6573bc7dad68873eb18163cec3c6ec72ecc83d0112b41da4a2382e71",
+    "tests/ground_truth/source_labels/provenance.json": "4c5172482630f855b01347e8b9d396d6c56a9bbec8c12e54d8f5e86bcbf86984",
+    "tests/ground_truth/source_labels/rallies.json": "564c44ed9762ef8c5ed16b655e5402e6fdec3972558b33a105db682fae050f37",
+    "tests/ground_truth/source_labels/selected.json": "78a5e001a2e20095f27bb9e63f96f935640bc4c9acdb37480a333a63441f06de",
+    "tests/ground_truth/source_labels/upstream_shots.json": "cd6b30a5d3e832a4d61b23d5a9afd3cdd3a8364cc820b0303dab95fd1b22933a",
+    "tests/judge_prompts/checklist.json": "5935d71c2527137d4eb866236a8809ef35621831ce159b826b788662a5ae77b5",
+    "tests/legacy_rubric.json": "cd3c9d364543ef20035e0056f62c600f3c43c58d1b670954034b11dfc49ae7a7",
+    "tests/rubric.yaml": "a1393ba110becdb42d9f2774f06bcb7ff417e0684eba066036b7eab6d52e9f3c",
+    "tests/sport_score.py": "0ebe13041aa76bf9095578d46658d31e33d6d8d606dcc07c0f74bf227d8ad81c",
+    "tests/sports_review.py": "abc55a0f22976dd46031cc1ae5515283f6b9647bd89ed941493286f43befc73b",
+    "tests/sports_report.py": "d7145d750aaa7b4876925ab2e146b78665e7534a20b4472ca1044445810686b0",
+    "tests/sports_judge_gateway.py": "95680d14153bfa0516b2f484528fe75e7a18dc574429ef45a04eeaf189fd9eb9",
+    "tests/ground_truth/sampled_visual_review.json": "2bb960e5677feb575333f21d281bf3741edce072dc8d93b15ed0c8421289504e",
+    "tests/judge_prompts/protocol.md": "28f855280525d440f1231ed93715552c2092101d0aba2d2e4854326c6229a910",
+    "tests/evaluator.py": "bd89f4ecea322bf9c9743190a972eff19d4ea176e5ba4c00576647ff509ef3be",
+    "tests/README.md": "d5fd74d1462cbe80a7d9a128210546bac37173c274d87c43dccb6060b09d276e",
+    "tests/required_host_assets.json": "64f29c4ca298217d8021d1046c85ecf00f91ffa4de9324e2816920607cdb8acb"
+  },
+  "final_export_sha256": "88439b73791eeea92f4cede1b2efdd9da5fbe04350e09c8187f149852b242ca9",
+  "authority": "Organizer inputs",
+  "files": {
+    "environment/materials-manifest.json": {
+      "sha256": "9ba62c1c615a148cc9684835097c2e4698fa936445442c4bacac241d69a7213d",
+      "bytes": 563
+    },
+    "environment/materials/MATERIALS.md": {
+      "sha256": "03975ceba7847f37438f180ee38b6d66ba9ea589702fd0bbba64842f7701f484",
+      "bytes": 377
+    },
+    "environment/materials/audio_events.schema.json": {
+      "sha256": "874efc55c24d6d3d1ee6a14c82891f565e439decea8c66ad209cb4075cec0b98",
+      "bytes": 1973
+    },
+    "environment/materials/format.md": {
+      "sha256": "758c76fdd8c85422fcd7182f93d10ddd31bc7849c6dd09e17f1ffb50a70901fa",
+      "bytes": 1963
+    },
+    "organizer/materials.lock.json": {
+      "sha256": "a97ad3673de24c70b0e9adf9780d6eda5c687f7412f390872e449d485e6051d9",
+      "bytes": 1008
+    },
+    "tests/audio_events.py": {
+      "sha256": "496e4967d97322e9deca8fdc258249909378eff3fb66881da31b08edaed79f2c",
+      "bytes": 7589
+    },
+    "tests/binary_review.py": {
+      "sha256": "1cba288d8145b3380eca37ebc41a04beb60326f17e1dafd76d7da5a85a7860ed",
+      "bytes": 6593
+    },
+    "tests/evaluator_impl.py": {
+      "sha256": "43e2ffab7b04e9ca979a351e847d73536023796de02fdb778ba0d1b22d149e12",
+      "bytes": 3902
+    },
+    "tests/evaluator_legacy.py": {
+      "sha256": "b290f4fd7bb46b23133a2c128226ca582a03fd3df85aa28bbd29065822752728",
+      "bytes": 21832
+    },
+    "tests/ground_truth/alignment.json": {
+      "sha256": "5d6dfa5cdca2ba902e72a64be1019afab6f6faf6a7cac3e8e997a3379e652451",
+      "bytes": 462
+    },
+    "tests/ground_truth/audio_events.reference_status.md": {
+      "sha256": "3da01679710da7bf9b542bada248147a20fea00ce389010d074274de01b24664",
+      "bytes": 174
+    },
+    "tests/ground_truth/audio_events.reviewed.json": {
+      "sha256": "f7bf96d37eaf8e06e3c8653534b2b0e2bdec2adcd69eb86eb48b1b5e4ac61668",
+      "bytes": 7093
+    },
+    "tests/ground_truth/contact.reviewed.json": {
+      "sha256": "ab8b845d957b51e66ff3e7888c821f42065abe737d0ac02b48569a01037e9f7c",
+      "bytes": 191989
+    },
+    "tests/ground_truth/source_labels/historical_analysis.json": {
+      "sha256": "3ad6c470855e147ecccda97bebceccda84c50aa170b90eba7e729ffc307675ee",
+      "bytes": 581
+    },
+    "tests/ground_truth/source_labels/id_map.json": {
+      "sha256": "10c12bfd6573bc7dad68873eb18163cec3c6ec72ecc83d0112b41da4a2382e71",
+      "bytes": 54406
+    },
+    "tests/ground_truth/source_labels/provenance.json": {
+      "sha256": "4c5172482630f855b01347e8b9d396d6c56a9bbec8c12e54d8f5e86bcbf86984",
+      "bytes": 2133
+    },
+    "tests/ground_truth/source_labels/rallies.json": {
+      "sha256": "564c44ed9762ef8c5ed16b655e5402e6fdec3972558b33a105db682fae050f37",
+      "bytes": 13699
+    },
+    "tests/ground_truth/source_labels/selected.json": {
+      "sha256": "78a5e001a2e20095f27bb9e63f96f935640bc4c9acdb37480a333a63441f06de",
+      "bytes": 696360
+    },
+    "tests/ground_truth/source_labels/upstream_shots.json": {
+      "sha256": "cd6b30a5d3e832a4d61b23d5a9afd3cdd3a8364cc820b0303dab95fd1b22933a",
+      "bytes": 361539
+    },
+    "tests/judge_prompts/checklist.json": {
+      "sha256": "5935d71c2527137d4eb866236a8809ef35621831ce159b826b788662a5ae77b5",
+      "bytes": 21096
+    },
+    "tests/legacy_rubric.json": {
+      "sha256": "cd3c9d364543ef20035e0056f62c600f3c43c58d1b670954034b11dfc49ae7a7",
+      "bytes": 5320
+    },
+    "tests/rubric.yaml": {
+      "sha256": "a1393ba110becdb42d9f2774f06bcb7ff417e0684eba066036b7eab6d52e9f3c",
+      "bytes": 4422
+    },
+    "tests/sport_score.py": {
+      "sha256": "0ebe13041aa76bf9095578d46658d31e33d6d8d606dcc07c0f74bf227d8ad81c",
+      "bytes": 8645
+    },
+    "tests/sports_review.py": {
+      "sha256": "abc55a0f22976dd46031cc1ae5515283f6b9647bd89ed941493286f43befc73b",
+      "bytes": 28556
+    },
+    "tests/sports_report.py": {
+      "sha256": "d7145d750aaa7b4876925ab2e146b78665e7534a20b4472ca1044445810686b0",
+      "bytes": 10432
+    },
+    "tests/sports_judge_gateway.py": {
+      "sha256": "95680d14153bfa0516b2f484528fe75e7a18dc574429ef45a04eeaf189fd9eb9",
+      "bytes": 1077
+    },
+    "tests/ground_truth/sampled_visual_review.json": {
+      "sha256": "2bb960e5677feb575333f21d281bf3741edce072dc8d93b15ed0c8421289504e",
+      "bytes": 5110
+    },
+    "tests/judge_prompts/protocol.md": {
+      "sha256": "28f855280525d440f1231ed93715552c2092101d0aba2d2e4854326c6229a910",
+      "bytes": 3294
+    },
+    "tests/evaluator.py": {
+      "sha256": "bd89f4ecea322bf9c9743190a972eff19d4ea176e5ba4c00576647ff509ef3be",
+      "bytes": 8123
+    },
+    "tests/README.md": {
+      "sha256": "d5fd74d1462cbe80a7d9a128210546bac37173c274d87c43dccb6060b09d276e",
+      "bytes": 5951
+    },
+    "tests/required_host_assets.json": {
+      "sha256": "64f29c4ca298217d8021d1046c85ecf00f91ffa4de9324e2816920607cdb8acb",
+      "bytes": 741
+    }
+  },
+  "revision": "one-minute-audio-v1"
+}

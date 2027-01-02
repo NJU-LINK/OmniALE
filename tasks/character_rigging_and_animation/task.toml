@@ -1,0 +1,19 @@
+task_id = "character_rigging_and_animation"
+domain = "video_production_and_visual_effects"
+source_license = "CC BY 4.0"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = true
+wall_time_limit_sec = 18000
+author = "OmniALE Berry Contact contributors"
+scoring_version = "0.3.1"
+title = "Dual-Character 3D Rigging Animation and Original Audio Sync"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "The silent picture contains no original mix. The supplied recording is needed to identify and preserve the matching music, character sounds, effects, and their timing."
+visual_necessity = "The original mix does not specify the visible poses, shot boundaries, framing, gaze, or occlusions. The silent picture establishes the 3D performance and the target window."
+
+[pass_criteria]
+status = "score_only"
+summary = "This task reports a continuous score without a separate pass threshold."

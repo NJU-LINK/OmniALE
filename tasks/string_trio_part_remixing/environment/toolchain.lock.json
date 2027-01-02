@@ -1,0 +1,7 @@
+{
+  "python": "3.12.13",
+  "ffmpeg": "ffmpeg version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2000-2021 the FFmpeg developers",
+  "image": "omniale:v1.0",
+  "formal_image_digest": null,
+  "formal_gpu_container_validated": false
+}

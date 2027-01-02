@@ -1,0 +1,1815 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "findings"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "findings": {
+      "type": "array",
+      "minItems": 17,
+      "maxItems": 17,
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "record_id": {
+                "const": "C01"
+              },
+              "source_id": {
+                "const": "camera"
+              },
+              "time_s": {
+                "const": null
+              },
+              "interval_s": {
+                "const": [
+                  0.5,
+                  45.0
+                ]
+              },
+              "coordinate_frame": {
+                "const": "camera"
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              },
+              "report_anchor": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+              },
+              "evidence_focus": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 8,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "evidence_id",
+                    "start_s",
+                    "end_s"
+                  ],
+                  "properties": {
+                    "evidence_id": {
+                      "type": "string"
+                    },
+                    "start_s": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "end_s": {
+                      "type": "number",
+                      "maximum": 45.013
+                    }
+                  }
+                }
+              },
+              "observation": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 2000
+              },
+              "source_association": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 1200
+              },
+              "limitations": {
+                "type": "string",
+                "minLength": 4,
+                "maxLength": 1200
+              },
+              "turn_direction": {
+                "enum": [
+                  "left",
+                  "right",
+                  "unknown"
+                ]
+              },
+              "turn_degrees": {
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 360
+                  },
+                  {
+                    "const": "unknown"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "record_id",
+              "source_id",
+              "time_s",
+              "interval_s",
+              "coordinate_frame",
+              "evidence_ids",
+              "report_anchor",
+              "evidence_focus",
+              "observation",
+              "source_association",
+              "limitations",
+              "turn_direction",
+              "turn_degrees"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "record_id": {
+                "const": "C02"
+              },
+              "source_id": {
+                "const": "camera"
+              },
+              "time_s": {
+                "const": null
+              },
+              "interval_s": {
+                "const": [
+                  0.0,
+                  17.0
+                ]
+              },
+              "coordinate_frame": {
+                "const": "camera"
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              },
+              "report_anchor": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+              },
+              "evidence_focus": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 8,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "evidence_id",
+                    "start_s",
+                    "end_s"
+                  ],
+                  "properties": {
+                    "evidence_id": {
+                      "type": "string"
+                    },
+                    "start_s": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "end_s": {
+                      "type": "number",
+                      "maximum": 45.013
+                    }
+                  }
+                }
+              },
+              "observation": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 2000
+              },
+              "source_association": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 1200
+              },
+              "limitations": {
+                "type": "string",
+                "minLength": 4,
+                "maxLength": 1200
+              },
+              "turn_direction": {
+                "enum": [
+                  "left",
+                  "right",
+                  "unknown"
+                ]
+              },
+              "turn_degrees": {
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 360
+                  },
+                  {
+                    "const": "unknown"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "record_id",
+              "source_id",
+              "time_s",
+              "interval_s",
+              "coordinate_frame",
+              "evidence_ids",
+              "report_anchor",
+              "evidence_focus",
+              "observation",
+              "source_association",
+              "limitations",
+              "turn_direction",
+              "turn_degrees"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "record_id": {
+                "const": "C03"
+              },
+              "source_id": {
+                "const": "S1"
+              },
+              "time_s": {
+                "const": 10.5
+              },
+              "interval_s": {
+                "const": null
+              },
+              "coordinate_frame": {
+                "const": "camera-body"
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              },
+              "report_anchor": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+              },
+              "evidence_focus": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 8,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "evidence_id",
+                    "start_s",
+                    "end_s"
+                  ],
+                  "properties": {
+                    "evidence_id": {
+                      "type": "string"
+                    },
+                    "start_s": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "end_s": {
+                      "type": "number",
+                      "maximum": 45.013
+                    }
+                  }
+                }
+              },
+              "observation": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 2000
+              },
+              "source_association": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 1200
+              },
+              "limitations": {
+                "type": "string",
+                "minLength": 4,
+                "maxLength": 1200
+              },
+              "direction": {
+                "enum": [
+                  "front",
+                  "front-left",
+                  "left",
+                  "back-left",
+                  "back",
+                  "back-right",
+                  "right",
+                  "front-right",
+                  "unknown"
+                ]
+              },
+              "turn_direction": {
+                "enum": [
+                  "left",
+                  "right",
+                  "unknown"
+                ]
+              },
+              "turn_degrees": {
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 360
+                  },
+                  {
+                    "const": "unknown"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "record_id",
+              "source_id",
+              "time_s",
+              "interval_s",
+              "coordinate_frame",
+              "evidence_ids",
+              "report_anchor",
+              "evidence_focus",
+              "observation",
+              "source_association",
+              "limitations",
+              "direction",
+              "turn_direction",
+              "turn_degrees"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "record_id": {
+                "const": "C04"
+              },
+              "source_id": {
+                "const": "S1"
+              },
+              "time_s": {
+                "const": 11.0
+              },
+              "interval_s": {
+                "const": null
+              },
+              "coordinate_frame": {
+                "const": "camera-body"
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              },
+              "report_anchor": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+              },
+              "evidence_focus": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 8,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "evidence_id",
+                    "start_s",
+                    "end_s"
+                  ],
+                  "properties": {
+                    "evidence_id": {
+                      "type": "string"
+                    },
+                    "start_s": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "end_s": {
+                      "type": "number",
+                      "maximum": 45.013
+                    }
+                  }
+                }
+              },
+              "observation": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 2000
+              },
+              "source_association": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 1200
+              },
+              "limitations": {
+                "type": "string",
+                "minLength": 4,
+                "maxLength": 1200
+              },
+              "direction": {
+                "enum": [
+                  "front",
+                  "front-left",
+                  "left",
+                  "back-left",
+                  "back",
+                  "back-right",
+                  "right",
+                  "front-right",
+                  "unknown"
+                ]
+              },
+              "distance_m": {
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  {
+                    "const": "unknown"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "record_id",
+              "source_id",
+              "time_s",
+              "interval_s",
+              "coordinate_frame",
+              "evidence_ids",
+              "report_anchor",
+              "evidence_focus",
+              "observation",
+              "source_association",
+              "limitations",
+              "direction",
+              "distance_m"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "record_id": {
+                "const": "C05"
+              },
+              "source_id": {
+                "const": "S1"
+              },
+              "time_s": {
+                "const": null
+              },
+              "interval_s": {
+                "const": [
+                  0.0,
+                  17.0
+                ]
+              },
+              "coordinate_frame": {
+                "const": "mixed"
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              },
+              "report_anchor": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+              },
+              "evidence_focus": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 8,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "evidence_id",
+                    "start_s",
+                    "end_s"
+                  ],
+                  "properties": {
+                    "evidence_id": {
+                      "type": "string"
+                    },
+                    "start_s": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "end_s": {
+                      "type": "number",
+                      "maximum": 45.013
+                    }
+                  }
+                }
+              },
+              "observation": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 2000
+              },
+              "source_association": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 1200
+              },
+              "limitations": {
+                "type": "string",
+                "minLength": 4,
+                "maxLength": 1200
+              },
+              "same_turn_direction": {
+                "enum": [
+                  "yes",
+                  "no",
+                  "unknown"
+                ]
+              }
+            },
+            "required": [
+              "record_id",
+              "source_id",
+              "time_s",
+              "interval_s",
+              "coordinate_frame",
+              "evidence_ids",
+              "report_anchor",
+              "evidence_focus",
+              "observation",
+              "source_association",
+              "limitations",
+              "same_turn_direction"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "record_id": {
+                "const": "C06"
+              },
+              "source_id": {
+                "const": "S1"
+              },
+              "time_s": {
+                "const": null
+              },
+              "interval_s": {
+                "const": [
+                  0.5,
+                  22.5
+                ]
+              },
+              "coordinate_frame": {
+                "const": "world"
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              },
+              "report_anchor": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+              },
+              "evidence_focus": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 8,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "evidence_id",
+                    "start_s",
+                    "end_s"
+                  ],
+                  "properties": {
+                    "evidence_id": {
+                      "type": "string"
+                    },
+                    "start_s": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "end_s": {
+                      "type": "number",
+                      "maximum": 45.013
+                    }
+                  }
+                }
+              },
+              "observation": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 2000
+              },
+              "source_association": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 1200
+              },
+              "limitations": {
+                "type": "string",
+                "minLength": 4,
+                "maxLength": 1200
+              },
+              "motion_direction": {
+                "enum": [
+                  "front",
+                  "front-left",
+                  "left",
+                  "back-left",
+                  "back",
+                  "back-right",
+                  "right",
+                  "front-right",
+                  "unknown"
+                ]
+              }
+            },
+            "required": [
+              "record_id",
+              "source_id",
+              "time_s",
+              "interval_s",
+              "coordinate_frame",
+              "evidence_ids",
+              "report_anchor",
+              "evidence_focus",
+              "observation",
+              "source_association",
+              "limitations",
+              "motion_direction"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "record_id": {
+                "const": "C07"
+              },
+              "source_id": {
+                "const": "S1"
+              },
+              "time_s": {
+                "const": 4.5
+              },
+              "interval_s": {
+                "const": null
+              },
+              "coordinate_frame": {
+                "const": "camera-body"
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              },
+              "report_anchor": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+              },
+              "evidence_focus": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 8,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "evidence_id",
+                    "start_s",
+                    "end_s"
+                  ],
+                  "properties": {
+                    "evidence_id": {
+                      "type": "string"
+                    },
+                    "start_s": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "end_s": {
+                      "type": "number",
+                      "maximum": 45.013
+                    }
+                  }
+                }
+              },
+              "observation": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 2000
+              },
+              "source_association": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 1200
+              },
+              "limitations": {
+                "type": "string",
+                "minLength": 4,
+                "maxLength": 1200
+              },
+              "direction": {
+                "enum": [
+                  "front",
+                  "front-left",
+                  "left",
+                  "back-left",
+                  "back",
+                  "back-right",
+                  "right",
+                  "front-right",
+                  "unknown"
+                ]
+              }
+            },
+            "required": [
+              "record_id",
+              "source_id",
+              "time_s",
+              "interval_s",
+              "coordinate_frame",
+              "evidence_ids",
+              "report_anchor",
+              "evidence_focus",
+              "observation",
+              "source_association",
+              "limitations",
+              "direction"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "record_id": {
+                "const": "C08"
+              },
+              "source_id": {
+                "const": "S2"
+              },
+              "time_s": {
+                "const": 25.5
+              },
+              "interval_s": {
+                "const": null
+              },
+              "coordinate_frame": {
+                "const": "camera-body"
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              },
+              "report_anchor": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+              },
+              "evidence_focus": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 8,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "evidence_id",
+                    "start_s",
+                    "end_s"
+                  ],
+                  "properties": {
+                    "evidence_id": {
+                      "type": "string"
+                    },
+                    "start_s": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "end_s": {
+                      "type": "number",
+                      "maximum": 45.013
+                    }
+                  }
+                }
+              },
+              "observation": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 2000
+              },
+              "source_association": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 1200
+              },
+              "limitations": {
+                "type": "string",
+                "minLength": 4,
+                "maxLength": 1200
+              },
+              "direction": {
+                "enum": [
+                  "front",
+                  "front-left",
+                  "left",
+                  "back-left",
+                  "back",
+                  "back-right",
+                  "right",
+                  "front-right",
+                  "unknown"
+                ]
+              }
+            },
+            "required": [
+              "record_id",
+              "source_id",
+              "time_s",
+              "interval_s",
+              "coordinate_frame",
+              "evidence_ids",
+              "report_anchor",
+              "evidence_focus",
+              "observation",
+              "source_association",
+              "limitations",
+              "direction"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "record_id": {
+                "const": "C09"
+              },
+              "source_id": {
+                "const": "S2"
+              },
+              "time_s": {
+                "const": 26.0
+              },
+              "interval_s": {
+                "const": null
+              },
+              "coordinate_frame": {
+                "const": "camera-body"
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              },
+              "report_anchor": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+              },
+              "evidence_focus": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 8,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "evidence_id",
+                    "start_s",
+                    "end_s"
+                  ],
+                  "properties": {
+                    "evidence_id": {
+                      "type": "string"
+                    },
+                    "start_s": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "end_s": {
+                      "type": "number",
+                      "maximum": 45.013
+                    }
+                  }
+                }
+              },
+              "observation": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 2000
+              },
+              "source_association": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 1200
+              },
+              "limitations": {
+                "type": "string",
+                "minLength": 4,
+                "maxLength": 1200
+              },
+              "direction": {
+                "enum": [
+                  "front",
+                  "front-left",
+                  "left",
+                  "back-left",
+                  "back",
+                  "back-right",
+                  "right",
+                  "front-right",
+                  "unknown"
+                ]
+              },
+              "distance_m": {
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  {
+                    "const": "unknown"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "record_id",
+              "source_id",
+              "time_s",
+              "interval_s",
+              "coordinate_frame",
+              "evidence_ids",
+              "report_anchor",
+              "evidence_focus",
+              "observation",
+              "source_association",
+              "limitations",
+              "direction",
+              "distance_m"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "record_id": {
+                "const": "C10"
+              },
+              "source_id": {
+                "const": "S2"
+              },
+              "time_s": {
+                "const": null
+              },
+              "interval_s": {
+                "const": [
+                  0.5,
+                  45.0
+                ]
+              },
+              "coordinate_frame": {
+                "const": "mixed"
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              },
+              "report_anchor": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+              },
+              "evidence_focus": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 8,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "evidence_id",
+                    "start_s",
+                    "end_s"
+                  ],
+                  "properties": {
+                    "evidence_id": {
+                      "type": "string"
+                    },
+                    "start_s": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "end_s": {
+                      "type": "number",
+                      "maximum": 45.013
+                    }
+                  }
+                }
+              },
+              "observation": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 2000
+              },
+              "source_association": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 1200
+              },
+              "limitations": {
+                "type": "string",
+                "minLength": 4,
+                "maxLength": 1200
+              },
+              "same_turn_direction": {
+                "enum": [
+                  "yes",
+                  "no",
+                  "unknown"
+                ]
+              }
+            },
+            "required": [
+              "record_id",
+              "source_id",
+              "time_s",
+              "interval_s",
+              "coordinate_frame",
+              "evidence_ids",
+              "report_anchor",
+              "evidence_focus",
+              "observation",
+              "source_association",
+              "limitations",
+              "same_turn_direction"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "record_id": {
+                "const": "C11"
+              },
+              "source_id": {
+                "const": "S2"
+              },
+              "time_s": {
+                "const": null
+              },
+              "interval_s": {
+                "const": [
+                  25.0,
+                  37.5
+                ]
+              },
+              "coordinate_frame": {
+                "const": "world"
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              },
+              "report_anchor": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+              },
+              "evidence_focus": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 8,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "evidence_id",
+                    "start_s",
+                    "end_s"
+                  ],
+                  "properties": {
+                    "evidence_id": {
+                      "type": "string"
+                    },
+                    "start_s": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "end_s": {
+                      "type": "number",
+                      "maximum": 45.013
+                    }
+                  }
+                }
+              },
+              "observation": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 2000
+              },
+              "source_association": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 1200
+              },
+              "limitations": {
+                "type": "string",
+                "minLength": 4,
+                "maxLength": 1200
+              },
+              "motion_direction": {
+                "enum": [
+                  "front",
+                  "front-left",
+                  "left",
+                  "back-left",
+                  "back",
+                  "back-right",
+                  "right",
+                  "front-right",
+                  "unknown"
+                ]
+              }
+            },
+            "required": [
+              "record_id",
+              "source_id",
+              "time_s",
+              "interval_s",
+              "coordinate_frame",
+              "evidence_ids",
+              "report_anchor",
+              "evidence_focus",
+              "observation",
+              "source_association",
+              "limitations",
+              "motion_direction"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "record_id": {
+                "const": "C12"
+              },
+              "source_id": {
+                "const": "S2"
+              },
+              "time_s": {
+                "const": 29.5
+              },
+              "interval_s": {
+                "const": null
+              },
+              "coordinate_frame": {
+                "const": "camera-body"
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              },
+              "report_anchor": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+              },
+              "evidence_focus": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 8,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "evidence_id",
+                    "start_s",
+                    "end_s"
+                  ],
+                  "properties": {
+                    "evidence_id": {
+                      "type": "string"
+                    },
+                    "start_s": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "end_s": {
+                      "type": "number",
+                      "maximum": 45.013
+                    }
+                  }
+                }
+              },
+              "observation": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 2000
+              },
+              "source_association": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 1200
+              },
+              "limitations": {
+                "type": "string",
+                "minLength": 4,
+                "maxLength": 1200
+              },
+              "turn_direction": {
+                "enum": [
+                  "left",
+                  "right",
+                  "unknown"
+                ]
+              },
+              "turn_degrees": {
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 360
+                  },
+                  {
+                    "const": "unknown"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "record_id",
+              "source_id",
+              "time_s",
+              "interval_s",
+              "coordinate_frame",
+              "evidence_ids",
+              "report_anchor",
+              "evidence_focus",
+              "observation",
+              "source_association",
+              "limitations",
+              "turn_direction",
+              "turn_degrees"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "record_id": {
+                "const": "C13"
+              },
+              "source_id": {
+                "const": "S2"
+              },
+              "time_s": {
+                "const": 35.5
+              },
+              "interval_s": {
+                "const": null
+              },
+              "coordinate_frame": {
+                "const": "camera-body"
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              },
+              "report_anchor": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+              },
+              "evidence_focus": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 8,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "evidence_id",
+                    "start_s",
+                    "end_s"
+                  ],
+                  "properties": {
+                    "evidence_id": {
+                      "type": "string"
+                    },
+                    "start_s": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "end_s": {
+                      "type": "number",
+                      "maximum": 45.013
+                    }
+                  }
+                }
+              },
+              "observation": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 2000
+              },
+              "source_association": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 1200
+              },
+              "limitations": {
+                "type": "string",
+                "minLength": 4,
+                "maxLength": 1200
+              },
+              "direction": {
+                "enum": [
+                  "front",
+                  "front-left",
+                  "left",
+                  "back-left",
+                  "back",
+                  "back-right",
+                  "right",
+                  "front-right",
+                  "unknown"
+                ]
+              }
+            },
+            "required": [
+              "record_id",
+              "source_id",
+              "time_s",
+              "interval_s",
+              "coordinate_frame",
+              "evidence_ids",
+              "report_anchor",
+              "evidence_focus",
+              "observation",
+              "source_association",
+              "limitations",
+              "direction"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "record_id": {
+                "const": "C14"
+              },
+              "source_id": {
+                "const": "S3"
+              },
+              "time_s": {
+                "const": null
+              },
+              "interval_s": {
+                "const": [
+                  0.5,
+                  45.0
+                ]
+              },
+              "coordinate_frame": {
+                "const": "mixed"
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              },
+              "report_anchor": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+              },
+              "evidence_focus": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 8,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "evidence_id",
+                    "start_s",
+                    "end_s"
+                  ],
+                  "properties": {
+                    "evidence_id": {
+                      "type": "string"
+                    },
+                    "start_s": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "end_s": {
+                      "type": "number",
+                      "maximum": 45.013
+                    }
+                  }
+                }
+              },
+              "observation": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 2000
+              },
+              "source_association": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 1200
+              },
+              "limitations": {
+                "type": "string",
+                "minLength": 4,
+                "maxLength": 1200
+              },
+              "same_turn_direction": {
+                "enum": [
+                  "yes",
+                  "no",
+                  "unknown"
+                ]
+              }
+            },
+            "required": [
+              "record_id",
+              "source_id",
+              "time_s",
+              "interval_s",
+              "coordinate_frame",
+              "evidence_ids",
+              "report_anchor",
+              "evidence_focus",
+              "observation",
+              "source_association",
+              "limitations",
+              "same_turn_direction"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "record_id": {
+                "const": "C15"
+              },
+              "source_id": {
+                "const": "S3"
+              },
+              "time_s": {
+                "const": null
+              },
+              "interval_s": {
+                "const": [
+                  38.0,
+                  45.0
+                ]
+              },
+              "coordinate_frame": {
+                "const": "world"
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              },
+              "report_anchor": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+              },
+              "evidence_focus": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 8,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "evidence_id",
+                    "start_s",
+                    "end_s"
+                  ],
+                  "properties": {
+                    "evidence_id": {
+                      "type": "string"
+                    },
+                    "start_s": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "end_s": {
+                      "type": "number",
+                      "maximum": 45.013
+                    }
+                  }
+                }
+              },
+              "observation": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 2000
+              },
+              "source_association": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 1200
+              },
+              "limitations": {
+                "type": "string",
+                "minLength": 4,
+                "maxLength": 1200
+              },
+              "motion_direction": {
+                "enum": [
+                  "front",
+                  "front-left",
+                  "left",
+                  "back-left",
+                  "back",
+                  "back-right",
+                  "right",
+                  "front-right",
+                  "unknown"
+                ]
+              }
+            },
+            "required": [
+              "record_id",
+              "source_id",
+              "time_s",
+              "interval_s",
+              "coordinate_frame",
+              "evidence_ids",
+              "report_anchor",
+              "evidence_focus",
+              "observation",
+              "source_association",
+              "limitations",
+              "motion_direction"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "record_id": {
+                "const": "C16"
+              },
+              "source_id": {
+                "const": "S3"
+              },
+              "time_s": {
+                "const": 39.0
+              },
+              "interval_s": {
+                "const": null
+              },
+              "coordinate_frame": {
+                "const": "camera-body"
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              },
+              "report_anchor": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+              },
+              "evidence_focus": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 8,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "evidence_id",
+                    "start_s",
+                    "end_s"
+                  ],
+                  "properties": {
+                    "evidence_id": {
+                      "type": "string"
+                    },
+                    "start_s": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "end_s": {
+                      "type": "number",
+                      "maximum": 45.013
+                    }
+                  }
+                }
+              },
+              "observation": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 2000
+              },
+              "source_association": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 1200
+              },
+              "limitations": {
+                "type": "string",
+                "minLength": 4,
+                "maxLength": 1200
+              },
+              "turn_direction": {
+                "enum": [
+                  "left",
+                  "right",
+                  "unknown"
+                ]
+              },
+              "turn_degrees": {
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 360
+                  },
+                  {
+                    "const": "unknown"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "record_id",
+              "source_id",
+              "time_s",
+              "interval_s",
+              "coordinate_frame",
+              "evidence_ids",
+              "report_anchor",
+              "evidence_focus",
+              "observation",
+              "source_association",
+              "limitations",
+              "turn_direction",
+              "turn_degrees"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "record_id": {
+                "const": "C17"
+              },
+              "source_id": {
+                "const": "S3"
+              },
+              "time_s": {
+                "const": 41.5
+              },
+              "interval_s": {
+                "const": null
+              },
+              "coordinate_frame": {
+                "const": "camera-body"
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              },
+              "report_anchor": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+              },
+              "evidence_focus": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 8,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "evidence_id",
+                    "start_s",
+                    "end_s"
+                  ],
+                  "properties": {
+                    "evidence_id": {
+                      "type": "string"
+                    },
+                    "start_s": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "end_s": {
+                      "type": "number",
+                      "maximum": 45.013
+                    }
+                  }
+                }
+              },
+              "observation": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 2000
+              },
+              "source_association": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 1200
+              },
+              "limitations": {
+                "type": "string",
+                "minLength": 4,
+                "maxLength": 1200
+              },
+              "direction": {
+                "enum": [
+                  "front",
+                  "front-left",
+                  "left",
+                  "back-left",
+                  "back",
+                  "back-right",
+                  "right",
+                  "front-right",
+                  "unknown"
+                ]
+              }
+            },
+            "required": [
+              "record_id",
+              "source_id",
+              "time_s",
+              "interval_s",
+              "coordinate_frame",
+              "evidence_ids",
+              "report_anchor",
+              "evidence_focus",
+              "observation",
+              "source_association",
+              "limitations",
+              "direction"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      }
+    }
+  }
+}

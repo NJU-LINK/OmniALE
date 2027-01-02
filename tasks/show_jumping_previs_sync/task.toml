@@ -1,0 +1,17 @@
+task_id = "show_jumping_previs_sync"
+domain = "video_production_and_visual_effects"
+source_license = "Third-Party Copyright (Link & Fetch) + CC BY-NC-SA 4.0 + Apache-2.0"
+sensory_tag = "cross_software_production"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Equestrian Multi-Shot 3D Previsualization and Location Audio Sync"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Recover the exact start offset in the full field recording and align audible impacts/commands cleanly."
+visual_necessity = "Reconstruct shot timing, spatial layout, orientation, and subject motion cues from silent capture."
+
+[pass_criteria]
+summary = "Reproducible editable scene and standalone solution.py replayable VSE track, with independent picture reconstruction and sound alignment."
+rationale = "A downstream editor must be able to reopen, replay from scratch, re-render, and inspect both camera blocking and aligned original sound."

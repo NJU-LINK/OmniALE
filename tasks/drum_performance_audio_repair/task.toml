@@ -1,0 +1,13 @@
+task_id = "drum_performance_audio_repair"
+title = "Drum Performance Mismatch Localization and Multitrack Audio Repair"
+domain = "audio_post_and_sound_engineering"
+source_license = "Third-Party Copyright (Link & Fetch)"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = true
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Match the surrounding kit timbre, room sound, dynamics and edit continuity in the supplied repair windows."
+visual_necessity = "Identify visible instruments, strike order, simultaneous hits and rolls to guide local Foley."

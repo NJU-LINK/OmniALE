@@ -1,0 +1,10 @@
+{
+  "task_id": "piano_performance_feedback",
+  "binary_assets": [
+    {
+      "path": "gt/recording_reference.wav",
+      "bytes": 5533640,
+      "sha256": "4aa951cd4b368be9c69ae306e6fbaed34aa62cd79f8a4048a5a1cb2afb13dad6"
+    }
+  ]
+}

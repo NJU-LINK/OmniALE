@@ -1,0 +1,705 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OmniALE KPL replay dashboard commentary",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "task_id",
+    "view_rects",
+    "caption_rect",
+    "subtitles",
+    "highlights"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "2.0"
+    },
+    "task_id": {
+      "enum": [
+        "esports_team_replay_dashboard",
+        "mid_lane_duel_analysis",
+        "coach-review",
+        "mid-duel"
+      ]
+    },
+    "view_rects": {
+      "type": "object",
+      "properties": {
+        "xuanran": {
+          "$ref": "#/$defs/rect"
+        },
+        "zhongyi": {
+          "$ref": "#/$defs/rect"
+        },
+        "changsheng": {
+          "$ref": "#/$defs/rect"
+        },
+        "yinuo": {
+          "$ref": "#/$defs/rect"
+        },
+        "dashuai": {
+          "$ref": "#/$defs/rect"
+        },
+        "xiangyu": {
+          "$ref": "#/$defs/rect"
+        }
+      },
+      "additionalProperties": false
+    },
+    "caption_rect": {
+      "$ref": "#/$defs/rect",
+      "allOf": [
+        {
+          "properties": {
+            "width": {
+              "minimum": 300
+            },
+            "height": {
+              "minimum": 52
+            }
+          }
+        }
+      ]
+    },
+    "subtitles": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/subtitle"
+      },
+      "uniqueItems": true
+    },
+    "highlights": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/highlight"
+      },
+      "uniqueItems": true
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "task_id": {
+            "enum": [
+              "esports_team_replay_dashboard",
+              "coach-review"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "view_rects": {
+            "type": "object",
+            "required": [
+              "xuanran",
+              "zhongyi",
+              "changsheng",
+              "yinuo",
+              "dashuai"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "xuanran": {
+                "$ref": "#/$defs/rect"
+              },
+              "zhongyi": {
+                "$ref": "#/$defs/rect"
+              },
+              "changsheng": {
+                "$ref": "#/$defs/rect"
+              },
+              "yinuo": {
+                "$ref": "#/$defs/rect"
+              },
+              "dashuai": {
+                "$ref": "#/$defs/rect"
+              }
+            }
+          },
+          "highlights": {
+            "items": {
+              "properties": {
+                "players": {
+                  "items": {
+                    "enum": [
+                      "xuanran",
+                      "zhongyi",
+                      "changsheng",
+                      "yinuo",
+                      "dashuai"
+                    ]
+                  }
+                },
+                "event_view": {
+                  "enum": [
+                    "xuanran",
+                    "zhongyi",
+                    "changsheng",
+                    "yinuo",
+                    "dashuai"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "task_id": {
+            "enum": [
+              "mid_lane_duel_analysis",
+              "mid-duel"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "view_rects": {
+            "type": "object",
+            "required": [
+              "changsheng",
+              "xiangyu"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "changsheng": {
+                "$ref": "#/$defs/rect"
+              },
+              "xiangyu": {
+                "$ref": "#/$defs/rect"
+              }
+            }
+          },
+          "highlights": {
+            "items": {
+              "properties": {
+                "players": {
+                  "items": {
+                    "enum": [
+                      "changsheng",
+                      "xiangyu"
+                    ]
+                  }
+                },
+                "event_view": {
+                  "enum": [
+                    "changsheng",
+                    "xiangyu"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "rect": {
+      "type": "object",
+      "required": [
+        "x",
+        "y",
+        "width",
+        "height"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "x": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "y": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "seconds": {
+      "type": "number",
+      "minimum": 0
+    },
+    "entity": {
+      "type": "object",
+      "required": [
+        "kind",
+        "id"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "player",
+            "hero",
+            "team",
+            "unit",
+            "group",
+            "zone",
+            "skill"
+          ]
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "player"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "id": {
+                "enum": [
+                  "xuanran",
+                  "zhongyi",
+                  "changsheng",
+                  "yinuo",
+                  "dashuai",
+                  "xiangyu",
+                  "xiaopang",
+                  "daozai",
+                  "fly",
+                  "huayun",
+                  "wushuang",
+                  "chenfeng",
+                  "xiaoa",
+                  "guiqi",
+                  "yisheng"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "hero"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "id": {
+                "enum": [
+                  "charlotte",
+                  "da_siming",
+                  "mai_shiranui",
+                  "erin",
+                  "dun_shan",
+                  "damo",
+                  "geya",
+                  "nezha",
+                  "shen_mengxi",
+                  "wang_zhaojun",
+                  "hou_yi",
+                  "gongsun_li",
+                  "marco_polo",
+                  "sun_shangxiang",
+                  "meng_ya",
+                  "yao",
+                  "zhang_fei",
+                  "taiyi",
+                  "liu_bang",
+                  "lian_po",
+                  "miyue",
+                  "luban_no_7",
+                  "luban_master",
+                  "yixing",
+                  "sun_bin",
+                  "mulan",
+                  "huang_zhong",
+                  "han_xin",
+                  "mozi",
+                  "lan",
+                  "sima_yi",
+                  "dian_wei",
+                  "zhao_yun"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "team"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "id": {
+                "enum": [
+                  "ag",
+                  "rw",
+                  "wolves",
+                  "enemy",
+                  "ally"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "unit"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "id": {
+                "enum": [
+                  "minion",
+                  "minion_wave",
+                  "tower",
+                  "crystal",
+                  "red_buff",
+                  "blue_buff",
+                  "tyrant",
+                  "overlord",
+                  "jungle_monster",
+                  "health_pack"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "group"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "id": {
+                "enum": [
+                  "opponents",
+                  "allies",
+                  "enemy_junglers",
+                  "frontline",
+                  "backline",
+                  "support",
+                  "marksman"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "zone"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "id": {
+                "enum": [
+                  "river",
+                  "jungle",
+                  "red_jungle",
+                  "blue_jungle",
+                  "enemy_jungle",
+                  "own_jungle",
+                  "top_lane",
+                  "mid_lane",
+                  "bottom_lane",
+                  "base",
+                  "high_ground",
+                  "dragon_pit",
+                  "bush",
+                  "tower_range"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "skill"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "id": {
+                "enum": [
+                  "flash",
+                  "ultimate",
+                  "skill_1",
+                  "skill_2",
+                  "skill_3",
+                  "damo_ultimate",
+                  "freeze",
+                  "heal",
+                  "smite",
+                  "rocket",
+                  "stun",
+                  "knockback",
+                  "shield",
+                  "combine"
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "fact": {
+      "type": "object",
+      "required": [
+        "actor",
+        "predicate",
+        "polarity",
+        "mode"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "actor": {
+          "$ref": "#/$defs/entity"
+        },
+        "predicate": {
+          "enum": [
+            "move",
+            "enter",
+            "leave",
+            "retreat",
+            "circle_back",
+            "hold_position",
+            "pursue",
+            "use_skill",
+            "dodge",
+            "attack",
+            "focus_fire",
+            "deal_damage",
+            "take_damage",
+            "kill",
+            "be_killed",
+            "control",
+            "interrupt",
+            "engage",
+            "disengage",
+            "protect",
+            "provide_cover",
+            "block",
+            "combine",
+            "heal",
+            "be_low_health",
+            "survive",
+            "escape",
+            "secure",
+            "destroy",
+            "farm",
+            "clear_wave",
+            "group",
+            "contest",
+            "gain_advantage",
+            "lose_advantage",
+            "be_alive",
+            "finish_fight",
+            "peel",
+            "prepare_to_enter"
+          ]
+        },
+        "polarity": {
+          "enum": [
+            "affirmed",
+            "negated"
+          ]
+        },
+        "mode": {
+          "enum": [
+            "stated",
+            "attempted",
+            "counterfactual"
+          ]
+        },
+        "target": {
+          "$ref": "#/$defs/entity"
+        },
+        "via": {
+          "$ref": "#/$defs/entity"
+        },
+        "location": {
+          "$ref": "#/$defs/entity"
+        },
+        "timing": {
+          "enum": [
+            "early",
+            "on_time",
+            "late"
+          ]
+        },
+        "position": {
+          "enum": [
+            "front",
+            "back",
+            "left",
+            "right",
+            "deep",
+            "side"
+          ]
+        },
+        "when_without": {
+          "$ref": "#/$defs/entity"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "mode": {
+                "const": "counterfactual"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "when_without"
+            ]
+          },
+          "else": {
+            "not": {
+              "required": [
+                "when_without"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "subtitle": {
+      "type": "object",
+      "required": [
+        "start_s",
+        "end_s",
+        "facts"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "start_s": {
+          "$ref": "#/$defs/seconds"
+        },
+        "end_s": {
+          "$ref": "#/$defs/seconds"
+        },
+        "facts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/fact"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      }
+    },
+    "highlight": {
+      "type": "object",
+      "required": [
+        "start_s",
+        "end_s",
+        "players",
+        "subtitle_index",
+        "event_view",
+        "event_start_s",
+        "visual_facts"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "start_s": {
+          "$ref": "#/$defs/seconds"
+        },
+        "end_s": {
+          "$ref": "#/$defs/seconds"
+        },
+        "players": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "xuanran",
+              "zhongyi",
+              "changsheng",
+              "yinuo",
+              "dashuai",
+              "xiangyu"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "subtitle_index": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "event_view": {
+          "enum": [
+            "xuanran",
+            "zhongyi",
+            "changsheng",
+            "yinuo",
+            "dashuai",
+            "xiangyu"
+          ]
+        },
+        "event_start_s": {
+          "$ref": "#/$defs/seconds"
+        },
+        "visual_facts": {
+          "type": "array",
+          "items": {
+            "allOf": [
+              {
+                "$ref": "#/$defs/fact"
+              },
+              {
+                "properties": {
+                  "mode": {
+                    "enum": [
+                      "stated",
+                      "attempted"
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      }
+    }
+  }
+}

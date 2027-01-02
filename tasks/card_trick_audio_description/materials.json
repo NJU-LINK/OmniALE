@@ -1,0 +1,56 @@
+{
+  "task_id": "card_trick_audio_description",
+  "material_root": "/workspace/materials",
+  "files": [
+    {
+      "path": "input/SUBTITLE_NOTES.md",
+      "package_path": "environment/materials/input/SUBTITLE_NOTES.md",
+      "bytes": 412,
+      "sha256": "4a579e8fd8a2f5ba9abc2bb091d7bf1dc21a22773f1d196b29de317861fd0d0e",
+      "phase": 1,
+      "source": "repository"
+    },
+    {
+      "path": "input/original.wav",
+      "package_path": "environment/materials/input/original.wav",
+      "bytes": 56860764,
+      "sha256": "1d97b292bfa4bfa3764817c3302f99cbea6e1b0b2b358d62a6865648048585ea",
+      "phase": 1,
+      "source": "authorized-cache"
+    },
+    {
+      "path": "input/source.mp4",
+      "package_path": "environment/materials/input/source.mp4",
+      "bytes": 38288195,
+      "sha256": "9f64cd3d98cfac5098493ea6611bf07220897678c9fb643a092a99a000ecbf7a",
+      "phase": 1,
+      "source": "authorized-cache"
+    },
+    {
+      "path": "player.html",
+      "package_path": "environment/materials/player.html",
+      "bytes": 3164,
+      "sha256": "006b66877c4ed75403562e43703f4011e6d9b09109a7728f362f4e06917e3ba0",
+      "phase": 1,
+      "source": "repository"
+    },
+    {
+      "path": "submission_schema.json",
+      "package_path": "environment/materials/submission_schema.json",
+      "bytes": 5363,
+      "sha256": "11bc7bb2ca20e17bf8d76ef648134f3d61c7d0fc86d65d8a334e9f12d3cca3f6",
+      "phase": 1,
+      "source": "repository"
+    },
+    {
+      "path": "MATERIALS.md",
+      "package_path": "environment/materials/MATERIALS.md",
+      "bytes": 379,
+      "sha256": "45803ff13ce6ff1871108b66b97735e6ef87d2c4bdec8462cc8bda7aeeab9ad7",
+      "phase": 1,
+      "source": "repository"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

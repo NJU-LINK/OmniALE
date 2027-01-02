@@ -1,0 +1,23 @@
+task_id = "string_trio_part_remixing"
+title = "String Trio Audiovisual Part Separation and Track Remixing"
+domain = "audio_post_and_sound_engineering"
+source_license = "CC0 1.0"
+sensory_tag = "cross_software_production"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+revision = "1.0.0"
+scoring_revision = "urmp-objective-v1"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "The mono mixture is the only source of the original sound and gains, including the overlapping violin signals."
+visual_necessity = "The violinists share instrument type in the mono mixture. Left and center are visually defined, and bow motion helps bind each violin to its player."
+
+[input_delivery]
+mode = "preloaded_local_materials"
+organizer_only_directory = "organizer"
+preflight = "python3 organizer/verify_materials.py --probe"
+model_source_downloads = false
+preparation_outside_time_budget = true

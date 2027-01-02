@@ -1,0 +1,165 @@
+{
+  "task_id": "meeting_brief_editing",
+  "noncommercial": false,
+  "mount_path": "/workspace/materials",
+  "files": [
+    {
+      "path": "MEDIA_MANIFEST.json",
+      "bytes": 8717,
+      "sha256": "2807f1fa936869de813871f64f50f9339463968073e70032637177823af7838d",
+      "source": "repository"
+    },
+    {
+      "path": "format.md",
+      "bytes": 2384,
+      "sha256": "05717d797d55a5a5badf3d20a17281632a4167b705f21f49bcb4e68b4eb3fdd1",
+      "source": "repository"
+    },
+    {
+      "path": "media/audio/ES2002d.Headset-0.wav",
+      "source": "authorized-cache",
+      "sha256": "26f18390d64f5870e9473511b1faaeb386beb504344279b57216514ebb6515e6",
+      "bytes": 83974526
+    },
+    {
+      "path": "media/audio/ES2002d.Headset-1.wav",
+      "source": "authorized-cache",
+      "sha256": "81c33b49a1365d77fb49fe4b2a20d996a1835996577c6ad5ab7c1653644930c8",
+      "bytes": 83974526
+    },
+    {
+      "path": "media/audio/ES2002d.Headset-2.wav",
+      "source": "authorized-cache",
+      "sha256": "131d3ecbfa4ab828564614ebe7ac052ab39aaf1bac6b7c59fb8c24a5382dd4ae",
+      "bytes": 83974526
+    },
+    {
+      "path": "media/audio/ES2002d.Headset-3.wav",
+      "source": "authorized-cache",
+      "sha256": "f6305325f962846cd8ff89b0d5865fb02c27a84e86138a7809970e9a870e73a3",
+      "bytes": 83974526
+    },
+    {
+      "path": "media/audio/ES2002d.Mix-Headset.wav",
+      "source": "authorized-cache",
+      "sha256": "b8e0c2d0df9fccfcfab8e5d148f399a679bd2d90299c2262194b9db941749374",
+      "bytes": 83973504
+    },
+    {
+      "path": "media/resolve/ES2002d.Closeup1.mp4",
+      "source": "authorized-cache",
+      "sha256": "776f0aaf180aecfe70a6f6bf06317ccc6b332d5aa9af22b6d1340a9572a9194f",
+      "bytes": 58078874
+    },
+    {
+      "path": "media/resolve/ES2002d.Closeup2.mp4",
+      "source": "authorized-cache",
+      "sha256": "537544ce8b6f1819c790e4869037859970df40887b8caa3878bb85c880f93621",
+      "bytes": 69035138
+    },
+    {
+      "path": "media/resolve/ES2002d.Closeup3.mp4",
+      "source": "authorized-cache",
+      "sha256": "36f712eff583ed7810853db7da4f6fd312103e99bf67db69eb4ea2880d38eaa7",
+      "bytes": 74588753
+    },
+    {
+      "path": "media/resolve/ES2002d.Closeup4.mp4",
+      "source": "authorized-cache",
+      "sha256": "968a7dc74cf863106701cb35527bcea5041287b3ba190dbbaf8474d61fdc70ac",
+      "bytes": 63083174
+    },
+    {
+      "path": "media/resolve/ES2002d.Corner.mp4",
+      "source": "authorized-cache",
+      "sha256": "e4e459e0c71d7163c40d3fd64512619d3a36567d5cea9b571ca24204a2428b2a",
+      "bytes": 48619076
+    },
+    {
+      "path": "media/video/ES2002d.Closeup1.avi",
+      "source": "authorized-cache",
+      "sha256": "9c353b206a62e2f3f1bc8f7abe66509e1a90aa177a4a06fa2befe9007aeffcee",
+      "bytes": 75311652
+    },
+    {
+      "path": "media/video/ES2002d.Closeup2.avi",
+      "source": "authorized-cache",
+      "sha256": "802567b658e3516e7900485a30e5740e30b3349e3d0cc81a056e62154919d5be",
+      "bytes": 92667708
+    },
+    {
+      "path": "media/video/ES2002d.Closeup3.avi",
+      "source": "authorized-cache",
+      "sha256": "d212372c953a72b824478ee9002c5f80e4ed62e2f2eb0583b5fa301da2ed1bc5",
+      "bytes": 119225880
+    },
+    {
+      "path": "media/video/ES2002d.Closeup4.avi",
+      "source": "authorized-cache",
+      "sha256": "6b359629d45083c05665723a48d184b9fa9b10cf181c83c00eb24a72c12566e4",
+      "bytes": 82703446
+    },
+    {
+      "path": "media/video/ES2002d.Corner.avi",
+      "source": "authorized-cache",
+      "sha256": "e78f1160be777ee3afc1417dc85deb53d8d0ee07f7618be30e9b126c8984a731",
+      "bytes": 64072490
+    },
+    {
+      "path": "public/answers-template.json",
+      "bytes": 5003,
+      "sha256": "2f1bcac4bc311c766fa03e6ec9799673f4d935a35c13332af5c6fc07ae824735",
+      "source": "repository"
+    },
+    {
+      "path": "public/checklist.json",
+      "bytes": 4210,
+      "sha256": "d970b5c6c4d574eac100a547a017e89d9d3317cccf6ddc7a2852231d4a807b6e",
+      "source": "repository"
+    },
+    {
+      "path": "schemas/claims.schema.json",
+      "bytes": 2536,
+      "sha256": "8cbcc6c1663c0025eb4e3ad92b025ee988da7473d92e201979feb439de5abf11",
+      "source": "repository"
+    },
+    {
+      "path": "schemas/edit_map.schema.json",
+      "bytes": 3110,
+      "sha256": "0ab80e32892df3373865bf4df903151421b5d28df3f3ced23f5ba23e1299b41a",
+      "source": "repository"
+    },
+    {
+      "path": "schemas/speaker_map.schema.json",
+      "bytes": 3177,
+      "sha256": "a938aed8c17654e96476d5b7768d794e2c939188573a0c80d459b3e2fa22dbc6",
+      "source": "repository"
+    },
+    {
+      "path": "templates/claims.json",
+      "bytes": 22,
+      "sha256": "dfe1708eea85373088ee98ba33334e7b0cec94d8a451030790e27f4513b666aa",
+      "source": "repository"
+    },
+    {
+      "path": "templates/edit_map.json",
+      "bytes": 167,
+      "sha256": "ca992f416978ebb5745d45399ce301256ebe35ec8ae7af4db772616ed11c3bb5",
+      "source": "repository"
+    },
+    {
+      "path": "templates/speaker_map.json",
+      "bytes": 24,
+      "sha256": "08e1452f88cedf8865b18d10f63d0a4e6766ef9595e49b8cac29dc945ebff47d",
+      "source": "repository"
+    },
+    {
+      "path": "render_timeline.py",
+      "source": "repository",
+      "bytes": 10826,
+      "sha256": "9344e0ca694495321a3a182c4b7c6a0a3dfa86ab4a44e358eb7191f86404c20a"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

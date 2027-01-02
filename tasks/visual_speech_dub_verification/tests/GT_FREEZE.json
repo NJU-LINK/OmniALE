@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "freeze_id": "visual_speech_dub_verification-v1.0",
+  "task_id": "visual_speech_dub_verification",
+  "revision": "v1-mandarin-context-variant",
+  "status": "reviewed",
+  "files": [
+    {
+      "path": "tests/ground_truth/comparison_key.json",
+      "bytes": 10016,
+      "sha256": "61e5b869c5631ce4e137399405304b79a76186154a50f80ce897944d48298123"
+    },
+    {
+      "path": "tests/ground_truth/source_labels/comparison_key.provisional.json",
+      "bytes": 10016,
+      "sha256": "61e5b869c5631ce4e137399405304b79a76186154a50f80ce897944d48298123"
+    }
+  ]
+}

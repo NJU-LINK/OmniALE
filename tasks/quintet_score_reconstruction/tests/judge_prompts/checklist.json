@@ -1,0 +1,65 @@
+{
+  "items": [
+    {
+      "id": "V01",
+      "question": "V01: All noteheads are clear enough to identify their pitch positions on the staff.",
+      "critical": false
+    },
+    {
+      "id": "V02",
+      "question": "V02: All stems, flags and beams are clear enough to distinguish note values.",
+      "critical": false
+    },
+    {
+      "id": "V03",
+      "question": "V03: No overlap or obstruction impairs recognition of sharps, flats, naturals or augmentation dots.",
+      "critical": false
+    },
+    {
+      "id": "V04",
+      "question": "V04: The start and end of every tie and slur are clearly identifiable.",
+      "critical": false
+    },
+    {
+      "id": "V05",
+      "question": "V05: Adjacent notes have enough horizontal space to read without excessive crowding.",
+      "critical": false
+    },
+    {
+      "id": "V06",
+      "question": "V06: Adjacent systems have sufficient vertical space, with no collisions between symbols across systems.",
+      "critical": false
+    },
+    {
+      "id": "V07",
+      "question": "V07: Titles, text and performance markings do not obscure staves or musical symbols.",
+      "critical": false
+    },
+    {
+      "id": "V08",
+      "question": "V08: The first page of each part clearly identifies the performer number and corresponding instrument name.",
+      "critical": false
+    },
+    {
+      "id": "V09",
+      "question": "V09: A legible measure number at the start of each system helps players locate passages in rehearsal.",
+      "critical": false
+    },
+    {
+      "id": "V10",
+      "question": "V10: All system and page breaks occur at natural measure boundaries. No measure is split across systems or pages.",
+      "critical": false
+    }
+  ],
+  "profile": {
+    "model": "gemini-helium",
+    "generationConfig": {
+      "temperature": 0,
+      "thinkingConfig": {
+        "thinkingLevel": "HIGH"
+      },
+      "responseMimeType": "application/json"
+    }
+  },
+  "votes": 1
+}

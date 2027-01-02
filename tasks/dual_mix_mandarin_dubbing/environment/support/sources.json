@@ -1,0 +1,49 @@
+{
+  "task_id": "dual_mix_mandarin_dubbing",
+  "audience": "dataset_user_or_evaluation_organizer_only",
+  "model_visible": false,
+  "source_groups": {
+    "picture": {
+      "author": "Blender Foundation / Mango Open Movie Project",
+      "url": "https://download.blender.org/demo/movies/ToS/",
+      "license": "CC BY 3.0 for the finished film, with original credit scroll",
+      "transform": "Select film excerpt, retain its original soundtrack and define dialogue search windows.",
+      "distribution": "confirm film and derivative terms against official notice"
+    },
+    "music": {
+      "author": "Blender Foundation / Mango project, TOS_MUSIC+FX_NO_DIALOGUE.aif",
+      "url": "https://download.blender.org/demo/movies/ToS/",
+      "license": "individual M&E terms unverified; separate original soundtrack notice CC BY-ND 3.0",
+      "transform": "Adapt no-dialogue bed for localized deliverables.",
+      "distribution": "record permission for derivative mix"
+    },
+    "tts": {
+      "author": "F5-TTS, SWivid / Vocos, charactr",
+      "url": "https://huggingface.co/SWivid/F5-TTS",
+      "license": "F5 base CC BY-NC 4.0; Vocos terms to verify separately",
+      "transform": "Optional existing inference tools; no weight file assumed packaged.",
+      "distribution": "verify exact deployed weights before tool or model redistribution"
+    },
+    "team": {
+      "author": "OmniALE task authors / upstream tool authors where identified in file notices",
+      "url": null,
+      "license": "team-authored task layer or adapted tooling; public grant not recorded",
+      "transform": "Task redaction, packaging, editorial aids, contracts and benchmark-specific reference processing. Preserve file-level upstream notices.",
+      "distribution": "team release decision and upstream terms for incorporated work"
+    }
+  },
+  "source_urls": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://creativecommons.org/licenses/by/3.0/",
+    "https://download.blender.org/demo/movies/ToS/",
+    "https://github.com/SWivid/F5-TTS",
+    "https://huggingface.co/SWivid/F5-TTS",
+    "https://huggingface.co/charactr/vocos-mel-24khz",
+    "https://mango.blender.org/about/",
+    "https://mango.blender.org/production/soundtrack-files-released/",
+    "https://mango.blender.org/sharing/"
+  ],
+  "source_documents": [],
+  "preparation_notes": "Obtain the specified Tears of Steel film and TOS_MUSIC+FX_NO_DIALOGUE.aif. Prepare the same 525-second synchronized cut and 48 kHz stereo music/effects bed. Preserve the current registered bytes or verify and register an equivalent decoded version before benchmarking. Do not restore removed voice previews or helper scripts.",
+  "source_version_details": "../../../THIRD_PARTY_LICENSES.md"
+}

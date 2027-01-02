@@ -1,0 +1,128 @@
+{
+  "task_id": "overlapping_meeting_subtitles",
+  "stage_one": {
+    "mounts": [
+      {
+        "source": "instruction.md",
+        "target": "/workspace/instruction.md",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/ENVIRONMENT.md",
+        "target": "/workspace/ENVIRONMENT.md",
+        "mode": "ro"
+      },
+      {
+        "source": "run:models",
+        "target": "/models",
+        "mode": "ro"
+      },
+      {
+        "source": "run:scratch",
+        "target": "/workspace/work",
+        "mode": "rw"
+      },
+      {
+        "source": "run:submission",
+        "target": "/workspace/output",
+        "mode": "rw"
+      },
+      {
+        "source": "environment/materials/README.md",
+        "target": "/workspace/materials/README.md",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/edit_boundaries.json",
+        "target": "/workspace/materials/input/edit_boundaries.json",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/original.wav",
+        "target": "/workspace/materials/input/original.wav",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/source.mp4",
+        "target": "/workspace/materials/input/source.mp4",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/speaker_A.jpg",
+        "target": "/workspace/materials/input/speaker_A.jpg",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/speaker_B.jpg",
+        "target": "/workspace/materials/input/speaker_B.jpg",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/speaker_C.jpg",
+        "target": "/workspace/materials/input/speaker_C.jpg",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/speaker_D.jpg",
+        "target": "/workspace/materials/input/speaker_D.jpg",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/speakers.json",
+        "target": "/workspace/materials/input/speakers.json",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input/transcript.txt",
+        "target": "/workspace/materials/input/transcript.txt",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/input_manifest.json",
+        "target": "/workspace/materials/input_manifest.json",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/submission_schema.json",
+        "target": "/workspace/materials/submission_schema.json",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/tools/media.py",
+        "target": "/workspace/materials/tools/media.py",
+        "mode": "ro"
+      },
+      {
+        "source": "environment/materials/MATERIALS.md",
+        "target": "/workspace/materials/MATERIALS.md",
+        "mode": "ro"
+      }
+    ],
+    "material_files": [
+      "README.md",
+      "input/edit_boundaries.json",
+      "input/original.wav",
+      "input/source.mp4",
+      "input/speaker_A.jpg",
+      "input/speaker_B.jpg",
+      "input/speaker_C.jpg",
+      "input/speaker_D.jpg",
+      "input/speakers.json",
+      "input/transcript.txt",
+      "input_manifest.json",
+      "submission_schema.json",
+      "tools/media.py",
+      "MATERIALS.md"
+    ],
+    "preflight_required": true,
+    "setup_command": "python3 environment/support/verify_materials.py --probe"
+  },
+  "private_directories": [
+    "environment/support",
+    "licenses",
+    "public_release",
+    "tests",
+    "solution",
+    "review_web"
+  ]
+}

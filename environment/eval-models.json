@@ -1,0 +1,171 @@
+{
+  "schema_version": "omniale-eval-models-v1",
+  "note": "Pinned evaluator-side local models (separate from Agent container /models mounts; mount or unpack under HF_HOME).",
+  "hf_cache_archive": {
+    "filename": "omniale-eval-models.tar",
+    "bytes": 2513858560,
+    "sha256": "47745525a9551fcdc51610dd06233ff02b8677a1c1ae144e1672941911fb89fc",
+    "note": "Permissive host scoring models (Faster-Whisper small.en, LAION larger_clap_music, Meta audiobox-aesthetics, Alibaba 3D-Speaker CAM++ CN & CN-EN). Meta DINOv3 is excluded from the HF bundle; fetch via host/fetch_restricted_models.py --eval-only."
+  },
+  "models": [
+    {
+      "repo": "Systran/faster-whisper-small.en",
+      "revision": "d1d751a5f8271d482d14ca55d9e2deeebbae577f",
+      "extra_revisions": [],
+      "cache_subdirectory": "hub/models--Systran--faster-whisper-small.en",
+      "tasks": [
+        "trapped_commentary_editing",
+        "scarlet_street_paired_shot_editing"
+      ],
+      "purpose": "Deterministic original-audio English ASR recall (v_oa)",
+      "total_bytes": 486098798,
+      "files": [
+        {
+          "path": "config.json",
+          "size": 2657,
+          "hash_type": "sha256",
+          "digest": "666a9605530ac1f61fa8177f3702b4dacec9966749e42610839fcc32661d5fae"
+        },
+        {
+          "path": "model.bin",
+          "size": 483545366,
+          "hash_type": "sha256",
+          "digest": "62b2a45b05ee59acb4a5341b33ee35e041395d378d418a18acfe4c9e768ee37a"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 2128466,
+          "hash_type": "sha256",
+          "digest": "929c5252409436dce1b38a75d1abbcb5e132d170d8e324e4e04ed915fa2d22df"
+        },
+        {
+          "path": "vocabulary.txt",
+          "size": 422309,
+          "hash_type": "sha256",
+          "digest": "ff77588746d3a2595d32ab5b69ffd7b95ce2441ac57533cb66fc3eb575a115cf"
+        }
+      ]
+    },
+    {
+      "repo": "laion/larger_clap_music",
+      "revision": "a0b4534a14f58e20944452dff00a22a06ce629d1",
+      "extra_revisions": [
+        "4189a948e5e2aaa5df3e69da506e54513e977191"
+      ],
+      "cache_subdirectory": "hub/models--laion--larger_clap_music",
+      "tasks": [
+        "vocal_arrangement_and_music_video"
+      ],
+      "purpose": "Axis 2 A2.1 Accompaniment Prompt Adherence (APA) & CLAP similarity",
+      "total_bytes": 1556138286,
+      "extra_files": [
+        {
+          "path": "snapshots/4189a948e5e2aaa5df3e69da506e54513e977191/model.safetensors",
+          "size": 776327440,
+          "hash_type": "sha256",
+          "digest": "013f1d40b8981b5dd741c0ccc444ae6cf8485d7cd4333892bcb2c6e8c3047064"
+        }
+      ],
+      "files": [
+        {
+          "path": "config.json",
+          "size": 613,
+          "hash_type": "sha256",
+          "digest": "44bd54acd9c8dce496485ef895ca1f94b2d2d81ec728d7e5c399023ffc086bdc"
+        },
+        {
+          "path": "merges.txt",
+          "size": 456318,
+          "hash_type": "sha256",
+          "digest": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 541,
+          "hash_type": "sha256",
+          "digest": "9739f58296aa6f9ac18008fd0150fb2649bc554985fbde86d0a4041c882ac753"
+        },
+        {
+          "path": "pytorch_model.bin",
+          "size": 776444665,
+          "hash_type": "sha256",
+          "digest": "5c289311f4a030d768af7ffbfdecd01b008aa64824211899a4e59f4f9d154fd1"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 280,
+          "hash_type": "sha256",
+          "digest": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 2108774,
+          "hash_type": "sha256",
+          "digest": "dc239041d98de27ffc3975473a1a23e3db4c937b23c138c38bbc66588bd247e5"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 1362,
+          "hash_type": "sha256",
+          "digest": "e2eb445cfdbf4711de620cbdf10478b0423950799e85652d9f28da47066ab86d"
+        },
+        {
+          "path": "vocab.json",
+          "size": 798293,
+          "hash_type": "sha256",
+          "digest": "ed19656ea1707df69134c4af35c8ceda2cc9860bf2c3495026153a133670ab5e"
+        }
+      ]
+    },
+    {
+      "repo": "facebook/audiobox-aesthetics",
+      "revision": "9b1dd8e5df9af7216e836a98974fe3b82c56ded6",
+      "extra_revisions": [],
+      "cache_subdirectory": "hub/models--facebook--audiobox-aesthetics",
+      "tasks": [
+        "vocal_arrangement_and_music_video"
+      ],
+      "purpose": "Axis 2 A2.2 Meta Audiobox Aesthetics (CE/CU/PC/PQ)",
+      "total_bytes": 415473484,
+      "files": [
+        {
+          "path": "config.json",
+          "size": 492,
+          "hash_type": "sha256",
+          "digest": "0b8eabc5ced92cefed116a3aca8f1e59d2a33dc4d376b9e86dfb9c072e1d280d"
+        },
+        {
+          "path": "model.safetensors",
+          "size": 415472992,
+          "hash_type": "sha256",
+          "digest": "a5a3c2412649cc2384ec525ffd5180ce6c4778f43bed6108e0a1303de04d014e"
+        }
+      ]
+    },
+    {
+      "repo": "timm/vit_base_patch16_dinov3.lvd1689m",
+      "revision": "c6a5fb7d12bbd3cf3b0079253141c3332aaed7da",
+      "extra_revisions": [],
+      "cache_subdirectory": "hub/models--timm--vit_base_patch16_dinov3.lvd1689m",
+      "tasks": [
+        "vocal_arrangement_and_music_video"
+      ],
+      "purpose": "Axis 4 A4.2 Inter-section visual world novelty (DINOv3 ViT-B/16)",
+      "total_bytes": 342580397,
+      "files": [
+        {
+          "path": "config.json",
+          "size": 669,
+          "hash_type": "sha256",
+          "digest": "5ca17ece8677541aa067db570946330ecca4125b713a51e89be9e7ec97395e94"
+        },
+        {
+          "path": "model.safetensors",
+          "size": 342579728,
+          "hash_type": "sha256",
+          "digest": "1f9ed8a2378d65e24bb710ba522ac9fa7be4e036d7aefb4384ce022833926332"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "task_id": "mid_lane_duel_analysis",
+  "files": [
+    {
+      "path": "changsheng.mp4",
+      "source": "authorized-cache",
+      "bytes": 249291244,
+      "sha256": "135d019c8d9b176a363110a2fa4a5cdca55342c55cc1a8ab60fcf2f94bfd54f0"
+    },
+    {
+      "path": "xiangyu.mp4",
+      "source": "authorized-cache",
+      "bytes": 252328351,
+      "sha256": "b0b6fa90388f2aa8af138a5c5a4eff21c9aedf49e9b786087f39e2f54fcb846f"
+    },
+    {
+      "path": "commentary.m4a",
+      "source": "authorized-cache",
+      "bytes": 19297600,
+      "sha256": "74caa2956afbdcefd1a948ef75043283247a6a4807a42bbbed19b8415ed275ce"
+    },
+    {
+      "path": "av_overlays.py",
+      "source": "repository",
+      "bytes": 16177,
+      "sha256": "8370c893dad4c6f9274ecab0490a3f73c6328d7c4e81bf4b7c061cb1eda8e215"
+    },
+    {
+      "path": "commentary.schema.json",
+      "source": "repository",
+      "bytes": 15441,
+      "sha256": "60068ae2efbd4b4b872a65e681e419c4d32485cfbc16eff2f85da84cd451f140"
+    },
+    {
+      "path": "format.md",
+      "source": "repository",
+      "bytes": 2926,
+      "sha256": "b2b1b14c6853742d39b32cca214a2f511951b0045c66bfb8c0ecd1dc577f5321"
+    },
+    {
+      "path": "game-vocabulary.json",
+      "source": "repository",
+      "bytes": 6573,
+      "sha256": "2a7774088fd59012c30c85eba353e17d44ac8bc7f5cc967bf8a3bf7294f50d99"
+    }
+  ],
+  "material_root": "/workspace/materials",
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

@@ -1,0 +1,89 @@
+{
+  "edition": "v3.1-deer-A",
+  "scope": "Host migration regression, controlled score inputs and format fixtures. Independent expert review and full formal-container solve pending.",
+  "official_model_scores": null,
+  "source": {
+    "raw_sha256": "9ebd133e18abd265003cf727eea691b54546ce0e10e3f59957dcd8b611cf90ae",
+    "issued_sha256": "aa7cc4c03c2f0aea012dc282580c4a67541a89e85677cb5adfa3e1a8cfa7b1a2",
+    "preview_sha256": "5b4138d7463161d952aac6201dda03ab31ceb6966f10620a30beef75e078ccc2",
+    "ffprobe": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "30/1",
+          "nb_frames": "390"
+        }
+      ],
+      "format": {
+        "duration": "13.000000"
+      }
+    },
+    "correspondences": [
+      {
+        "frame": 0,
+        "raw_frame": 335,
+        "matching_inliers": 531
+      },
+      {
+        "frame": 30,
+        "raw_frame": 365,
+        "matching_inliers": 530
+      },
+      {
+        "frame": 90,
+        "raw_frame": 425,
+        "matching_inliers": 506
+      },
+      {
+        "frame": 180,
+        "raw_frame": 515,
+        "matching_inliers": 517
+      },
+      {
+        "frame": 300,
+        "raw_frame": 635,
+        "matching_inliers": 529
+      },
+      {
+        "frame": 389,
+        "raw_frame": 724,
+        "matching_inliers": 552
+      }
+    ],
+    "raw_first_frame": 335,
+    "raw_last_frame": 724
+  },
+  "weights": {
+    "picture": 70,
+    "audio_visual": 25,
+    "engineering": 5,
+    "deer": 10
+  },
+  "checklists": 79,
+  "weighted": 77,
+  "bound_scores": {
+    "complete_observations": 100.0,
+    "all_deer_failed": 90.0,
+    "antler_overflow_failed": 98.5,
+    "neck_occlusion_failed": 98.5,
+    "C_reveal_failed": 97.0
+  },
+  "measured_audio_peaks_s": {
+    "A": 0.9,
+    "B": 2.61,
+    "C": 4.3
+  },
+  "format_wrong_source_wrong_start_correct_source": [
+    "hard_gate_failed",
+    "hard_gate_failed",
+    "pending_content_review"
+  ],
+  "old_review_import": "rejected",
+  "deer_review_import": "accepted",
+  "media_manifest_hashes": "verified",
+  "stage_split": "verified"
+}

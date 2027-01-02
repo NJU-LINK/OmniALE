@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "freeze_id": "bird_identification_field_guide-v1.0",
+  "task_id": "bird_identification_field_guide",
+  "revision": "v1",
+  "status": "reviewed",
+  "files": [
+    {
+      "path": "tests/ground_truth/bird_reference.json",
+      "bytes": 22624,
+      "sha256": "f1b19955bc52e608217c12740ee7a8a56057bab81e59ca7a98cbcd2dd4364b1d"
+    },
+    {
+      "path": "tests/ground_truth/reference_chapters.json",
+      "bytes": 22624,
+      "sha256": "f1b19955bc52e608217c12740ee7a8a56057bab81e59ca7a98cbcd2dd4364b1d"
+    },
+    {
+      "path": "tests/ground_truth/reference_provenance.json",
+      "bytes": 572,
+      "sha256": "31731aa32596ee7c816e971ebfd47081cb19d80d845112a81a298939d3763476"
+    }
+  ]
+}

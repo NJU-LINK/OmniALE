@@ -1,0 +1,40 @@
+{
+  "task_id": "race_scene_av_editing",
+  "status": "reviewed",
+  "passed": null,
+  "scoring_revision": "av-wheel-equal-within-group-v4-replay-output",
+  "layers": {
+    "L0": {
+      "duration_tolerance_s": 0.08,
+      "sync_tolerance_s": 0.08,
+      "required_files": [
+        "final.mp4",
+        "render.sh",
+        "README.md"
+      ],
+      "isolated_source_free_replay": true,
+      "replay_output": "Completed isolated run producing final.mp4 with decodable video and audio"
+    },
+    "L1": {
+      "points": 16,
+      "start_alignment_points": 8,
+      "full_timeline_points": 8,
+      "time_error_full_loss_s": 0.04170833333333333,
+      "scoring_time_unit": "one source frame"
+    },
+    "L2": {
+      "weights": {
+        "IF": 20,
+        "FP": 40,
+        "quality": 24
+      },
+      "method": "Independent yes/no decisions; group maximum times yes count divided by item count. Round only the final score.",
+      "items": {
+        "IF": 15,
+        "FP": 14,
+        "quality": 6
+      }
+    }
+  },
+  "score_weights_frozen": true
+}

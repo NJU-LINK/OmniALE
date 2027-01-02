@@ -1,0 +1,175 @@
+{
+  "status": "reviewed",
+  "task_id": "cooking_error_review_video",
+  "required_outputs": [
+    "training.mp4",
+    "narration.wav",
+    "findings.json",
+    "audio_events.json"
+  ],
+  "known_false_penalties": "An omission requires evidence from before and after. V2 corrects the first checkpoint for B. Accept equivalent clips that establish the same omission. Earlier quality reviews used transcripts, frames and signal measurements. Verify intelligibility and synchronization on each submitted edit. No additional listening trial is certified here.",
+  "score_weights_frozen": true,
+  "calibration": [
+    "reference",
+    "shifted_or_incomplete",
+    "single_modality_or_empty",
+    "human_judge_agreement_if_used"
+  ],
+  "case_number": "01",
+  "admission_state": "reviewed",
+  "version": "step260-audio-window-additive-v3-metadata",
+  "pass_criteria": {
+    "summary": "Distinguish all four reference errors and the clean control, retain reviewable evidence, and independently verify the same-window sustained bowl-bottom rubbing observation, its visual attribution and the Mandarin explanation. All delivery and integrity gates must pass. Submit the one-minute source event log for C and calibrate its reviewed reference.",
+    "rationale": "Training supervisors must be able to identify the failed step and apply the spoken correction.",
+    "frozen": true,
+    "scope": "Historical diagnostic only. The released continuous score defines no binary pass threshold.",
+    "authoritative": false
+  },
+  "historical": {
+    "source": "Scoring specification",
+    "rule": "Use score_breakdown for the active linear calculation. Prior scoring snapshots are archived."
+  },
+  "media_contracts": {
+    "training.mp4": {
+      "audio": true
+    }
+  },
+  "layers": {
+    "L0": {
+      "required_files": [
+        "training.mp4",
+        "narration.wav",
+        "findings.json",
+        "audio_events.json"
+      ],
+      "published_media_contract": {
+        "training.mp4": {
+          "audio": true
+        }
+      }
+    },
+    "L1": {
+      "target": "One-to-one event F1 against four events, with step-260 typed sound and picture evidence inside the step and on the delivered timeline.",
+      "source": "tests/rubric.yaml",
+      "audio_events": {
+        "match_point_s": 0.75,
+        "timing_point_s": 0.3,
+        "match_interval_iou": 0.25,
+        "timing_interval_iou": 0.5,
+        "points": {
+          "detection_f1": 5,
+          "timing": 2,
+          "attribution": 3
+        },
+        "window_s": [
+          329,
+          389
+        ],
+        "source": "input/C.mp4",
+        "status": "reviewed_source_bound_required_on_host",
+        "reference": "tests/ground_truth/audio_events.reviewed.json",
+        "attribution": "Match reviewed source name or its curated equivalents. An unresolved reference source accepts unknown."
+      }
+    },
+    "L2": {
+      "judge_protocol": "blind, single review, no voting aggregation, temperature 0",
+      "model_version": "gemini-helium",
+      "answer_type": "yes_no",
+      "checklist_path": "tests/judge_prompts/checklist.json",
+      "item_count": 34,
+      "votes": 1,
+      "thinking_level": "HIGH"
+    }
+  },
+  "remaining_evidence": [
+    "Frozen reference submission and signed exact source window for the new event",
+    "Current-version clean-container Pass and independent audiovisual review",
+    "Matched-condition full, muted and audio-only ablation scores",
+    "Independently listen to C 329–389 s and review the timed audio event and source reference."
+  ],
+  "decision_conditions": [
+    {
+      "id": "01-audio",
+      "op": "verified",
+      "meaning": "The required correction is intelligible in the Mandarin soundtrack."
+    },
+    {
+      "id": "01-visual",
+      "op": "verified",
+      "meaning": "The source action is visible within the submitted evidence window."
+    },
+    {
+      "id": "task_specific_acceptance",
+      "op": "verified",
+      "meaning": "All three original official errors, the added step-260 technique error and the clean control are correctly distinguished, with a valid 2–20 s evidence interval for each required observation and a usable training delivery. Numerical cutoffs for partial coverage await calibration."
+    },
+    {
+      "id": "offline_integrity",
+      "op": "verified",
+      "meaning": "All required isolated rebuild and runtime integrity checks completed according to the task."
+    },
+    {
+      "id": "calibration",
+      "op": "verified",
+      "meaning": "The frozen objective and perceptual thresholds passed the documented reference, negative and independent-review calibration."
+    },
+    {
+      "id": "01-260-source-sound",
+      "op": "verified",
+      "meaning": "Can you hear sustained or repeatedly contiguous rubbing rather than an isolated tap in the specific source interval claimed by the answer, and does the answer describe that sound correctly?"
+    },
+    {
+      "id": "01-260-source-attribution",
+      "op": "verified",
+      "meaning": "Do audio and the simultaneous visible whisking action together attribute the reported rubbing to the whisk on the bowl bottom in step 260?"
+    },
+    {
+      "id": "01-260-output-reproduction",
+      "op": "verified",
+      "meaning": "Does the matching output excerpt visibly preserve the source action and audibly retain the same location rubbing?"
+    },
+    {
+      "id": "01-260-narration",
+      "op": "verified",
+      "meaning": "Does the actual Mandarin narration say that the rubbing sound supports the bowl-bottom finding and teach how to avoid sustained rubbing?"
+    }
+  ],
+  "implementation_status": "The entry point checks delivery, JSON, event F1, windows of 2–20 seconds and structured audiovisual fields for step 260. Listening, attribution within the same window, synchronous location sound in the final video and the Mandarin explanation are mandatory independent review gates.",
+  "score_breakdown": {
+    "formula": "S = B + Q; B = 75 * (B_original / 85) + A; 0 <= B <= 85; 0 <= Q <= 15; 0 <= A <= 10",
+    "B": {
+      "event_f1": 45,
+      "source_evidence": 25,
+      "observations_and_corrections": 15,
+      "allocation": "Four events are equally weighted within each of the evidence and observations/correction dimensions. For each event, observation, standard and remedy contribute in a 2:1:2 ratio. For step 260, evidence credit requires verified actual sound, contemporaneous visible attribution and the matching audible output excerpt. Unsupported sound loses the event evidence share (6.25) and observed-action share (1.5), independently of correctly supplied standard and remedy."
+    },
+    "Q": {
+      "visible_action": 5,
+      "mandarin_teaching": 3,
+      "synchronization": 2,
+      "mix": 1,
+      "training_edit": 4
+    },
+    "audio_events_points": 10,
+    "aggregation": "additive",
+    "content_maximum": 85,
+    "quality_maximum": 15
+  },
+  "certified_component_maxima": {
+    "other_source_evidence": 18.75,
+    "other_observation_and_correction": 11.25,
+    "step260_standard": 0.75,
+    "step260_remedy": 1.5,
+    "quality_visual": 5,
+    "quality_mandarin_other_events": 2.25,
+    "quality_mandarin_step260": 0.75,
+    "quality_sync": 2,
+    "quality_mix": 1,
+    "quality_edit": 4
+  },
+  "binary_review_version": "atomic-yes-no-v1",
+  "binary_checklist_path": "tests/judge_prompts/checklist.json",
+  "binary_score_binding": "Host-signed objective measurements where existing scorer has no metric, evaluated from fixed checklists. Checklist digest is mandatory.",
+  "calibration_receipt": "tests/calibration_samples/additive/summary.json",
+  "delivery_contract_revision": "step260-audio-window-additive-v3-metadata"
+}

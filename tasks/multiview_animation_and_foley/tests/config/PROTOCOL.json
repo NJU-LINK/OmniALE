@@ -1,0 +1,105 @@
+{
+  "revision": "phoenix-geometry40-visual40-audio20-r3",
+  "replay_camera": "Match T1 world pose and perspective projection across all sampled frames, independent of object name.",
+  "empty_submission_geometry": "With valid reference measurements, zero visible submission samples score zero for that frame only. Keep undefined distances null and retain all frames in the mean.",
+  "freeze_before_solver": false,
+  "frames": [
+    0,
+    20,
+    40,
+    60,
+    80,
+    99,
+    119,
+    139,
+    159,
+    179
+  ],
+  "fps": 30,
+  "weights": {
+    "geometry": 40,
+    "visual": 40,
+    "audio": 20
+  },
+  "primary_F1_tolerance_diagonal_fraction": 0.005,
+  "diagnostic_F1_tolerance_fractions": [
+    0.005,
+    0.01,
+    0.02,
+    0.05
+  ],
+  "reference_animation_union_bounds": [
+    [
+      -2.0761301517486572,
+      -1.762509822845459,
+      -1.7093952894210815
+    ],
+    [
+      2.022327423095703,
+      1.924483299255371,
+      1.7204768657684326
+    ]
+  ],
+  "reference_diagonal": 6.492710972788047,
+  "surface_seed": 20261124,
+  "alpha_threshold": 0.5,
+  "alpha_geometry": "Subdivide each UV-mapped triangle into 4x4 microtriangles, remove centroids with material alpha<0.5; a finer-reference check reports sensitivity. Opaque materials retain all surface.",
+  "surface_visibility": "Retain sample points visible to at least one supplied input camera I1/I2/I3 by BVH ray test; nearest distance is to the entire other alpha-valid mesh.",
+  "geometry_objects": "All render-enabled evaluated mesh objects; no normalization or ICP. Enumerate object identities in report.",
+  "silhouette_views": [
+    "I1",
+    "I2",
+    "I3",
+    "T1"
+  ],
+  "silhouette": "Actual material alpha, alpha>=0.5. Render with common calibrated cameras and world; disable compositing and motion blur for masks.",
+  "appearance_source": "Actual delivered T1.mp4 decoded at original dimensions; compare with original target RGBA PNG composited over #202630.",
+  "appearance_crop": [
+    279,
+    76,
+    917,
+    666
+  ],
+  "appearance_region": "Reference alpha>=0.5 within the frozen crop for each frame. Candidate pixels never change the averaging region.",
+  "SSIM": "Gaussian sigma1.5, population covariance, RGB mean; spatial map mean over reference foreground.",
+  "evaluation_cycles_policy": "Use Cycles CPU by default or enumerate only CUDA when --gpu is supplied. Disable Cycles denoising for native T1 replay and the calibrated masks.",
+  "blender_export_consistency": "Independently reopen the relocated project and re-render native T1 at the ten sampled frames. Inspect the paired RGB images, allowing ordinary render and codec differences, and bind the independent gate review to scene-export-consistency.json.",
+  "aggregation": "Exactly ten equally weighted frames. IoU equally weighted across I1/I2/I3/T1 and time. Audio covers all six seconds.",
+  "score_formula": "40*mean(exp(-14*d/D)) + 28*clip(mean(foreground_RGB_SSIM_T1),0,1) + 12*mean(IoU_four_views) + 2*sum(A1..A10)",
+  "missing_submission": "Missing required native scene is an engineering failure; only genuinely measurable components get scores.",
+  "controls": [
+    "reference self and shifted surface distance controls",
+    "fixed-seed baseline replay",
+    "formula and media hash validation"
+  ],
+  "limitations": [
+    "Thresholds and linear mappings inherit earlier asset-showcase conventions, not expert calibrated professional quality cutoffs.",
+    "Ten frames may miss inter-frame faults.",
+    "Alpha microtriangle approximation sensitivity is reported."
+  ],
+  "audio": "Fixed English translation of the Gemini prompt: A1-A10 each 0/1, raw total /10; external arithmetic multiplier 2 gives /20. No prompt adaptation.",
+  "task_version": "phoenix-multiview-v2",
+  "frame_count": 180,
+  "duration_s": 6,
+  "appearance_crop_policy": "Bounds of alpha>=0.5 across all 180 T1 truth frames, expanded by 24 pixels and clipped to canvas; frozen before solver.",
+  "F1_surface_sample_count_per_merged_surface": 50000,
+  "surface_seed_reference": 20261124,
+  "surface_seed_candidate": 20271124,
+  "geometry_protocol": "Original alpha-valid input-visible area samples to opposite full surface, symmetric mean Chamfer, exp(-14*d/D).",
+  "audio_motion_policy": "Assess synchronization and dynamics against actual submitted visual motion; do not double penalize visual reconstruction errors or impose a unique bone-speed-to-sound formula.",
+  "freeze_state": "final_user_approved_posthoc_scoring_revision",
+  "reference_alpha_union_bounds": [
+    303,
+    100,
+    893,
+    642
+  ],
+  "reference_render_blender": "4.5.3 LTS",
+  "deterministic_points": 80,
+  "perceptual_review_points": 20,
+  "bbox_scored": false,
+  "posthoc_revision": true,
+  "package_version": "1.0.1",
+  "evaluation_blender_versions": ["5.2.2", "4.5.3"],
+  "runtime_version_policy": "Use Blender 5.2.2 from the team image for current evaluations. Blender 4.5.3 is supported for reproducing earlier runs. Other versions require --allow-version-mismatch and are marked noncanonical."
+}

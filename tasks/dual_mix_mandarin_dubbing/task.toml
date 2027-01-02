@@ -1,0 +1,22 @@
+task_id = "dual_mix_mandarin_dubbing"
+author = "OmniALE Contributors"
+revision = "v1-dub16-fidelity-v1"
+domain = "localization_accessibility_and_distribution"
+source_license = "CC BY 3.0 (Film) + CC BY-ND 3.0 Restriction (M&E Bed, Link & Fetch)"
+sensory_tag = "cross_software_production"
+wall_time_limit_sec = 18000
+requires_gui = false
+docker_image = "omniale:v1.0"
+title = "English Film Mandarin Voice-Preserving Dubbing and Dual Mixes"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "Original language, voice identity, repeated lines and performance require the original mix."
+visual_necessity = "Speaker attribution and interpretation of on-screen text or reactions depend on the image."
+
+[input_delivery]
+mode = "preloaded_local_materials"
+organizer_only_directory = "environment/support"
+preflight = "python3 environment/support/verify_materials.py --probe"
+model_source_downloads = false
+preparation_outside_time_budget = true

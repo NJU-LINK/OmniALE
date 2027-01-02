@@ -1,0 +1,36 @@
+{
+  "task_id": "dialect_story_subtitling",
+  "delivery": {
+    "required": [
+      "zh-CN.ass",
+      "segments.json",
+      "qc_report.json",
+      "repaired_subtitled.mkv"
+    ],
+    "mode": "dialect",
+    "json_keys": {
+      "segments.json": [
+        "segments"
+      ],
+      "qc_report.json": [
+        "shots"
+      ]
+    },
+    "media": {
+      "repaired_subtitled.mkv": {
+        "subtitle": {},
+        "video": {},
+        "audio": {}
+      }
+    }
+  },
+  "evaluation": {
+    "rubric_version": "dialect-v3.1-av-gated-semantic-gemini4",
+    "pass_rate_reported": false,
+    "layer0_hard_gate": "Layer 0：非黑屏、非静音、流时长完整、UTF-8 合法字幕、像素烧录校验（违反直接 0 分）",
+    "objective_share": "乘法 AV 门控因子（唇音修复+安全区+切镜）",
+    "judge_share": "主导语义分（接受方言翻译高语义占比）",
+    "judge_protocol": "gemini-helium (thinkingLevel=HIGH)（24 镜方言普通话语义忠实度）× 乘法 AV 门控 (0.15 + 0.85 * AV_repair^0.7 * Vis^0.5)",
+    "benchmark_alignment": "音画唇形同步修复 + 花字避让 + 跨方言译制语义"
+  }
+}

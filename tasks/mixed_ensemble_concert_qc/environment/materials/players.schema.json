@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "List only the fixed performer IDs referenced in forensics.json, each exactly once, in ascending numerical order.",
+  "type": "object",
+  "properties": {
+    "P1": {
+      "$ref": "#/$defs/performer"
+    },
+    "P2": {
+      "$ref": "#/$defs/performer"
+    },
+    "P3": {
+      "$ref": "#/$defs/performer"
+    },
+    "P4": {
+      "$ref": "#/$defs/performer"
+    },
+    "P5": {
+      "$ref": "#/$defs/performer"
+    },
+    "P6": {
+      "$ref": "#/$defs/performer"
+    },
+    "P7": {
+      "$ref": "#/$defs/performer"
+    },
+    "P8": {
+      "$ref": "#/$defs/performer"
+    },
+    "P9": {
+      "$ref": "#/$defs/performer"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "performer": {
+      "type": "object",
+      "properties": {
+        "piece_id": {
+          "enum": [
+            "piece_1",
+            "piece_2"
+          ]
+        },
+        "instrument": {
+          "enum": [
+            "cello",
+            "viola",
+            "violin"
+          ]
+        },
+        "stage_pos": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        }
+      },
+      "required": [
+        "piece_id",
+        "instrument",
+        "stage_pos"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

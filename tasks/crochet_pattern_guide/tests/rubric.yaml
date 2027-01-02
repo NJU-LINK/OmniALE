@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "task_id": "crochet_pattern_guide",
+  "status": "scoring",
+  "rubric_version": "sophies-universe-pdf-semantic-v4-type3",
+  "layer_0": {
+    "checks": [
+      "tutorial.pdf",
+      "evidence.json"
+    ],
+    "case_specific": "Verify round checks and continuation answers on the PDF page and episode."
+  },
+  "delivery": {
+    "required": [
+      "tutorial.pdf",
+      "evidence.json"
+    ],
+    "mode": "generic",
+    "json_keys": {},
+    "media": {}
+  },
+  "metrics": {
+    "deterministic_points": 100,
+    "judge_dependent_points": 0,
+    "objective": {
+      "round_instructions": 40.0,
+      "stitch_placement": 26.666666666666668,
+      "continuation_cards": 26.666666666666668,
+      "source_evidence": 6.666666666666667
+    },
+    "checklist": {},
+    "objective_points": 100,
+    "objective_definition": "Fixed references and weights. Semantic equivalence can only recover an existing checkpoint. The legacy deterministic_points field reports objective points for compatibility.",
+    "semantic_scope": [
+      "round count descriptions",
+      "anchors",
+      "card actions and verification"
+    ]
+  },
+  "pass_criteria": {
+    "status": "score_only",
+    "summary": "All required gates and case-specific evidence checks must pass. Verify round checks and continuation answers on the PDF page and episode. Review annotated images and corrective guidance.",
+    "rationale": "A complete submission is required to assess task quality. The score is reported without a separate pass threshold.",
+    "frozen_before_eval": false
+  },
+  "verifier": {
+    "delivery_error_field": "delivery_error",
+    "packaged_requires": [
+      "oracle.json"
+    ],
+    "requires": [],
+    "score_field": "code_points",
+    "steps": [
+      {
+        "argv": [
+          "{python}",
+          "tools/score_structured.py",
+          "{reference}/oracle.json",
+          "{submission}"
+        ],
+        "report": "scoring.json",
+        "stdout": true
+      }
+    ],
+    "scale": 1.3333333333333333,
+    "semantic_equivalence": true
+  }
+}

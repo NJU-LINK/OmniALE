@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "task_id": "multichannel_speaker_isolation",
+  "status": "frozen",
+  "rubric_version": "multichannel_speaker_isolation-v1.0",
+  "layer_0": {
+    "checks": [
+      "A/target.wav",
+      "A/residual.wav",
+      "A/review.mp4",
+      "B/target.wav",
+      "B/residual.wav",
+      "B/review.mp4",
+      "C/target.wav",
+      "C/residual.wav",
+      "C/review.mp4",
+      "session.rpp",
+      "media/",
+      "source/",
+      "edit-notes.md",
+      "asset-use.json",
+      "CREDITS.txt"
+    ],
+    "case_specific": "Aligned PCM and portable session structure. Overlap gain ≥10 dB, solo loss ≤1 dB, leakage attenuation ≥20 dB."
+  },
+  "delivery": {
+    "required": [
+      "A/target.wav",
+      "A/residual.wav",
+      "A/review.mp4",
+      "B/target.wav",
+      "B/residual.wav",
+      "B/review.mp4",
+      "C/target.wav",
+      "C/residual.wav",
+      "C/review.mp4",
+      "session.rpp",
+      "media/",
+      "source/",
+      "edit-notes.md",
+      "asset-use.json",
+      "CREDITS.txt"
+    ],
+    "mode": "generic",
+    "json_keys": {},
+    "media": {
+      "A/target.wav": {
+        "audio": {
+          "sample_rate": 48000,
+          "channels": 1,
+          "codec_name": "pcm_f32le"
+        },
+        "seconds": [
+          59.94,
+          60.06
+        ]
+      },
+      "A/residual.wav": {
+        "audio": {
+          "sample_rate": 48000,
+          "channels": 1,
+          "codec_name": "pcm_f32le"
+        },
+        "seconds": [
+          59.94,
+          60.06
+        ]
+      },
+      "B/target.wav": {
+        "audio": {
+          "sample_rate": 48000,
+          "channels": 1,
+          "codec_name": "pcm_f32le"
+        },
+        "seconds": [
+          59.94,
+          60.06
+        ]
+      },
+      "B/residual.wav": {
+        "audio": {
+          "sample_rate": 48000,
+          "channels": 1,
+          "codec_name": "pcm_f32le"
+        },
+        "seconds": [
+          59.94,
+          60.06
+        ]
+      },
+      "C/target.wav": {
+        "audio": {
+          "sample_rate": 48000,
+          "channels": 1,
+          "codec_name": "pcm_f32le"
+        },
+        "seconds": [
+          59.94,
+          60.06
+        ]
+      },
+      "C/residual.wav": {
+        "audio": {
+          "sample_rate": 48000,
+          "channels": 1,
+          "codec_name": "pcm_f32le"
+        },
+        "seconds": [
+          59.94,
+          60.06
+        ]
+      },
+      "A/review.mp4": {
+        "video": {
+          "r_frame_rate": "20/1"
+        },
+        "audio": {},
+        "seconds": [
+          59.94,
+          60.06
+        ]
+      },
+      "B/review.mp4": {
+        "video": {
+          "r_frame_rate": "20/1"
+        },
+        "audio": {},
+        "seconds": [
+          59.94,
+          60.06
+        ]
+      },
+      "C/review.mp4": {
+        "video": {
+          "r_frame_rate": "20/1"
+        },
+        "audio": {},
+        "seconds": [
+          59.94,
+          60.06
+        ]
+      }
+    }
+  },
+  "metrics": {
+    "deterministic_points": 100,
+    "judge_dependent_points": 0,
+    "objective": {
+      "overlap": 73.33333333333333,
+      "solo": 20.0,
+      "leakage": 6.666666666666667
+    },
+    "checklist": {}
+  },
+  "pass_criteria": {
+    "status": "score_only",
+    "summary": "Aligned PCM and portable session structure. Overlap gain ≥10 dB, solo loss ≤1 dB, leakage attenuation ≥20 dB.",
+    "rationale": "A complete submission is required to assess task quality. The score is reported without a separate pass threshold.",
+    "frozen_before_eval": false
+  },
+  "verifier": {
+    "requires": [
+      "easycom-reference/A/reference_person_6.wav",
+      "easycom-reference/B/reference_person_4.wav",
+      "easycom-reference/C/reference_person_6.wav"
+    ],
+    "score_field": "automatic_score",
+    "steps": [
+      {
+        "argv": [
+          "{python}",
+          "{tests}/../environment/materials/tools/check_submission.py",
+          "--task",
+          "{materials}",
+          "--submission",
+          "{submission}",
+          "--out",
+          "{out}/preflight.json"
+        ],
+        "report": "preflight.json",
+        "stdout": false,
+        "success_codes": [
+          0,
+          1
+        ],
+        "stop_if_false": "structural_preflight"
+      },
+      {
+        "argv": [
+          "{python}",
+          "tools/score_separation.py",
+          "{reference}/oracle.json",
+          "{submission}",
+          "--references",
+          "{inputs}/easycom-reference",
+          "--materials",
+          "{materials}"
+        ],
+        "report": "scoring.json",
+        "stdout": true
+      }
+    ],
+    "failed_if_false": [
+      "structural_preflight"
+    ],
+    "default_materials": "candidate-materials",
+    "packaged_requires": [
+      "oracle.json"
+    ],
+    "materials_require": [
+      "INPUT-MANIFEST.json",
+      "input/A/monitor.wav",
+      "input/B/monitor.wav",
+      "input/C/monitor.wav"
+    ],
+    "scale": 1.3333333333333333
+  }
+}

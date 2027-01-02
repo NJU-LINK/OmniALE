@@ -1,0 +1,15 @@
+environment/materials/reference/
+tests/ground_truth/
+__pycache__/
+*.blend*
+*.npz
+*.mp4
+*.wav
+*.rpp
+
+*.log
+*.tmp
+*.pyc
+eval_result.json
+review.json
+clips/

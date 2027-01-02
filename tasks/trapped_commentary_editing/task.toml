@@ -1,0 +1,17 @@
+task_id = "trapped_commentary_editing"
+domain = "film_program_and_visual_postproduction"
+source_license = "Public Domain (US) + CC BY-NC-SA 4.0"
+sensory_tag = "cross_software_production"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Script-Guided Shot Retrieval and Chinese Commentary Film Editing"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Recover original dialogue and keep narration timing clear and expressive."
+visual_necessity = "Locate contiguous source film passages visibly showing each script beat."
+
+[pass_criteria]
+summary = "Retain intelligible dialogue, truthful source mapping, expressive narration, and compliant subtitles."
+rationale = "A professional reviewer needs an accurate and independently verifiable delivery."

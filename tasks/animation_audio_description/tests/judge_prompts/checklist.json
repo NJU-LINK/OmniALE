@@ -1,0 +1,989 @@
+{
+  "version": "sprite-bound-yes-no-v2",
+  "mode": "blind",
+  "temperature": 0,
+  "votes": 1,
+  "judge_model": "gemini-helium",
+  "items": [
+    {
+      "id": "20-audio-1",
+      "question": "All audible descriptions finish at normal speaking speed within the available audio windows.",
+      "modality": "audio",
+      "answer_type": "yes_no",
+      "critical": true,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "gate": "20-audio"
+    },
+    {
+      "id": "20-visual-1",
+      "question": "The action is visible in the source before the first audible description of a sprite's action begins.",
+      "modality": "visual",
+      "answer_type": "yes_no",
+      "critical": true,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "gate": "20-visual"
+    },
+    {
+      "id": "20-review-1",
+      "question": "When narration coincides with key narrative effects, those original sounds remain identifiable.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object."
+    },
+    {
+      "id": "20-Q-avoid",
+      "question": "Narration avoids dialogue that must not be overlapped.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "Q",
+      "weight": 5.0
+    },
+    {
+      "id": "20-Q-dialogue",
+      "question": "Protected dialogue remains intelligible.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "Q",
+      "weight": 10.0
+    },
+    {
+      "id": "20-Q-fx",
+      "question": "Key narrative sound effects remain identifiable.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "Q",
+      "weight": 10.0
+    },
+    {
+      "id": "20-Q-pronoun",
+      "question": "The referent can be identified.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "Q",
+      "weight": 5.0
+    },
+    {
+      "id": "20-Q-speech",
+      "question": "This description is clear at normal playback speed.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite a verifiable location in the source, final cut, score page or deliverable. Specify a time, frame number or object.",
+      "score_group": "Q",
+      "weight": 5.0
+    },
+    {
+      "id": "20-F01-fact",
+      "question": "The audible description accurately conveys this reference fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite the actual spoken phrase and the relevant excerpt time or frame. Organizer fact, bounds and equivalences are in scope.reference_fact.",
+      "score_group": "V_fact",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F01",
+        "reference_fact": {
+          "id": "F01",
+          "interval": [
+            3.5,
+            13.5
+          ],
+          "subject": "TINY",
+          "action": "The little red mushroom beside the tent reveals a green body, gets up and walks away.",
+          "from_state": "A little red mushroom stands still beside the tent.",
+          "to_state": "The red mushroom reveals a green body and starts moving.",
+          "earliest_knowable": 9,
+          "latest_useful": 18,
+          "importance": "major",
+          "weight": 2,
+          "audio_already_conveys": "no",
+          "acceptable_variants": [
+            "A little green figure emerges from under the red cap and walks away.",
+            "The red mushroom beside the tent starts walking on its own."
+          ],
+          "alternative_group": null,
+          "unsupported_inferences": [],
+          "confidence": "confirmed",
+          "evidence": "Verify the source images frame by frame over the interval and adjacent shots.",
+          "window_feasibility": "Recheck dialogue intervals against the actual source audio and audible action sounds."
+        }
+      }
+    },
+    {
+      "id": "20-F01-relation",
+      "question": "The description attributes the action to the correct subject for this fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite the actual spoken phrase and the relevant excerpt time or frame. Organizer fact, bounds and equivalences are in scope.reference_fact.",
+      "score_group": "V_relation",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F01",
+        "reference_fact": {
+          "id": "F01",
+          "interval": [
+            3.5,
+            13.5
+          ],
+          "subject": "TINY",
+          "action": "The little red mushroom beside the tent reveals a green body, gets up and walks away.",
+          "from_state": "A little red mushroom stands still beside the tent.",
+          "to_state": "The red mushroom reveals a green body and starts moving.",
+          "earliest_knowable": 9,
+          "latest_useful": 18,
+          "importance": "major",
+          "weight": 2,
+          "audio_already_conveys": "no",
+          "acceptable_variants": [
+            "A little green figure emerges from under the red cap and walks away.",
+            "The red mushroom beside the tent starts walking on its own."
+          ],
+          "alternative_group": null,
+          "unsupported_inferences": [],
+          "confidence": "confirmed",
+          "evidence": "Verify the source images frame by frame over the interval and adjacent shots.",
+          "window_feasibility": "Recheck dialogue intervals against the actual source audio and audible action sounds."
+        }
+      }
+    },
+    {
+      "id": "20-F01-reveal",
+      "question": "The fact is knowable before narration begins.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite the actual spoken phrase and the relevant excerpt time or frame. Organizer fact, bounds and equivalences are in scope.reference_fact.",
+      "score_group": "V_reveal",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F01",
+        "reference_fact": {
+          "id": "F01",
+          "interval": [
+            3.5,
+            13.5
+          ],
+          "subject": "TINY",
+          "action": "The little red mushroom beside the tent reveals a green body, gets up and walks away.",
+          "from_state": "A little red mushroom stands still beside the tent.",
+          "to_state": "The red mushroom reveals a green body and starts moving.",
+          "earliest_knowable": 9,
+          "latest_useful": 18,
+          "importance": "major",
+          "weight": 2,
+          "audio_already_conveys": "no",
+          "acceptable_variants": [
+            "A little green figure emerges from under the red cap and walks away.",
+            "The red mushroom beside the tent starts walking on its own."
+          ],
+          "alternative_group": null,
+          "unsupported_inferences": [],
+          "confidence": "confirmed",
+          "evidence": "Verify the source images frame by frame over the interval and adjacent shots.",
+          "window_feasibility": "Recheck dialogue intervals against the actual source audio and audible action sounds."
+        }
+      }
+    },
+    {
+      "id": "20-F01-timely",
+      "question": "The description finishes while the fact is still useful.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite the actual spoken phrase and the relevant excerpt time or frame. Organizer fact, bounds and equivalences are in scope.reference_fact.",
+      "score_group": "V_timely",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F01",
+        "reference_fact": {
+          "id": "F01",
+          "interval": [
+            3.5,
+            13.5
+          ],
+          "subject": "TINY",
+          "action": "The little red mushroom beside the tent reveals a green body, gets up and walks away.",
+          "from_state": "A little red mushroom stands still beside the tent.",
+          "to_state": "The red mushroom reveals a green body and starts moving.",
+          "earliest_knowable": 9,
+          "latest_useful": 18,
+          "importance": "major",
+          "weight": 2,
+          "audio_already_conveys": "no",
+          "acceptable_variants": [
+            "A little green figure emerges from under the red cap and walks away.",
+            "The red mushroom beside the tent starts walking on its own."
+          ],
+          "alternative_group": null,
+          "unsupported_inferences": [],
+          "confidence": "confirmed",
+          "evidence": "Verify the source images frame by frame over the interval and adjacent shots.",
+          "window_feasibility": "Recheck dialogue intervals against the actual source audio and audible action sounds."
+        }
+      }
+    },
+    {
+      "id": "20-F02-fact",
+      "question": "The audible description accurately conveys this reference fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite the actual spoken phrase and the relevant excerpt time or frame. Organizer fact, bounds and equivalences are in scope.reference_fact.",
+      "score_group": "V_fact",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F02",
+        "reference_fact": {
+          "id": "F02",
+          "interval": [
+            19,
+            29.5
+          ],
+          "subject": "ELLIE",
+          "action": "Ellie crouches, slips through the bushes near the ground and peers out the other side.",
+          "from_state": "Ellie notices the moving little mushroom.",
+          "to_state": "She moves to the bushes and watches from behind them.",
+          "earliest_knowable": 24.5,
+          "latest_useful": 32,
+          "importance": "major",
+          "weight": 2,
+          "audio_already_conveys": "no",
+          "acceptable_variants": [
+            "Ellie crouches into the bushes and looks out through the leaves."
+          ],
+          "alternative_group": null,
+          "unsupported_inferences": [],
+          "confidence": "confirmed",
+          "evidence": "Verify the source images frame by frame over the interval and adjacent shots.",
+          "window_feasibility": "Recheck dialogue intervals against the actual source audio and audible action sounds."
+        }
+      }
+    },
+    {
+      "id": "20-F02-relation",
+      "question": "The description attributes the action to the correct subject for this fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite the actual spoken phrase and the relevant excerpt time or frame. Organizer fact, bounds and equivalences are in scope.reference_fact.",
+      "score_group": "V_relation",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F02",
+        "reference_fact": {
+          "id": "F02",
+          "interval": [
+            19,
+            29.5
+          ],
+          "subject": "ELLIE",
+          "action": "Ellie crouches, slips through the bushes near the ground and peers out the other side.",
+          "from_state": "Ellie notices the moving little mushroom.",
+          "to_state": "She moves to the bushes and watches from behind them.",
+          "earliest_knowable": 24.5,
+          "latest_useful": 32,
+          "importance": "major",
+          "weight": 2,
+          "audio_already_conveys": "no",
+          "acceptable_variants": [
+            "Ellie crouches into the bushes and looks out through the leaves."
+          ],
+          "alternative_group": null,
+          "unsupported_inferences": [],
+          "confidence": "confirmed",
+          "evidence": "Verify the source images frame by frame over the interval and adjacent shots.",
+          "window_feasibility": "Recheck dialogue intervals against the actual source audio and audible action sounds."
+        }
+      }
+    },
+    {
+      "id": "20-F02-reveal",
+      "question": "The fact is knowable before narration begins.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite the actual spoken phrase and the relevant excerpt time or frame. Organizer fact, bounds and equivalences are in scope.reference_fact.",
+      "score_group": "V_reveal",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F02",
+        "reference_fact": {
+          "id": "F02",
+          "interval": [
+            19,
+            29.5
+          ],
+          "subject": "ELLIE",
+          "action": "Ellie crouches, slips through the bushes near the ground and peers out the other side.",
+          "from_state": "Ellie notices the moving little mushroom.",
+          "to_state": "She moves to the bushes and watches from behind them.",
+          "earliest_knowable": 24.5,
+          "latest_useful": 32,
+          "importance": "major",
+          "weight": 2,
+          "audio_already_conveys": "no",
+          "acceptable_variants": [
+            "Ellie crouches into the bushes and looks out through the leaves."
+          ],
+          "alternative_group": null,
+          "unsupported_inferences": [],
+          "confidence": "confirmed",
+          "evidence": "Verify the source images frame by frame over the interval and adjacent shots.",
+          "window_feasibility": "Recheck dialogue intervals against the actual source audio and audible action sounds."
+        }
+      }
+    },
+    {
+      "id": "20-F02-timely",
+      "question": "The description finishes while the fact is still useful.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite the actual spoken phrase and the relevant excerpt time or frame. Organizer fact, bounds and equivalences are in scope.reference_fact.",
+      "score_group": "V_timely",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F02",
+        "reference_fact": {
+          "id": "F02",
+          "interval": [
+            19,
+            29.5
+          ],
+          "subject": "ELLIE",
+          "action": "Ellie crouches, slips through the bushes near the ground and peers out the other side.",
+          "from_state": "Ellie notices the moving little mushroom.",
+          "to_state": "She moves to the bushes and watches from behind them.",
+          "earliest_knowable": 24.5,
+          "latest_useful": 32,
+          "importance": "major",
+          "weight": 2,
+          "audio_already_conveys": "no",
+          "acceptable_variants": [
+            "Ellie crouches into the bushes and looks out through the leaves."
+          ],
+          "alternative_group": null,
+          "unsupported_inferences": [],
+          "confidence": "confirmed",
+          "evidence": "Verify the source images frame by frame over the interval and adjacent shots.",
+          "window_feasibility": "Recheck dialogue intervals against the actual source audio and audible action sounds."
+        }
+      }
+    },
+    {
+      "id": "20-F03-fact",
+      "question": "The audible description accurately conveys this reference fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite the actual spoken phrase and the relevant excerpt time or frame. Organizer fact, bounds and equivalences are in scope.reference_fact.",
+      "score_group": "V_fact",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F03",
+        "reference_fact": {
+          "id": "F03",
+          "interval": [
+            29.5,
+            33
+          ],
+          "subject": "GROUP",
+          "action": "Beyond the bushes is a clearing filled with red-capped sprites.",
+          "from_state": "Only individual sprites are clearly visible during the pursuit.",
+          "to_state": "Ellie sees many sprites beyond the foliage.",
+          "earliest_knowable": 30,
+          "latest_useful": 36,
+          "importance": "major",
+          "weight": 2,
+          "audio_already_conveys": "no",
+          "acceptable_variants": [
+            "The clearing beyond the bushes is full of little figures in red caps."
+          ],
+          "alternative_group": null,
+          "unsupported_inferences": [],
+          "confidence": "confirmed",
+          "evidence": "Verify the source images frame by frame over the interval and adjacent shots.",
+          "window_feasibility": "Recheck dialogue intervals against the actual source audio and audible action sounds."
+        }
+      }
+    },
+    {
+      "id": "20-F03-relation",
+      "question": "The description attributes the action to the correct subject for this fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite the actual spoken phrase and the relevant excerpt time or frame. Organizer fact, bounds and equivalences are in scope.reference_fact.",
+      "score_group": "V_relation",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F03",
+        "reference_fact": {
+          "id": "F03",
+          "interval": [
+            29.5,
+            33
+          ],
+          "subject": "GROUP",
+          "action": "Beyond the bushes is a clearing filled with red-capped sprites.",
+          "from_state": "Only individual sprites are clearly visible during the pursuit.",
+          "to_state": "Ellie sees many sprites beyond the foliage.",
+          "earliest_knowable": 30,
+          "latest_useful": 36,
+          "importance": "major",
+          "weight": 2,
+          "audio_already_conveys": "no",
+          "acceptable_variants": [
+            "The clearing beyond the bushes is full of little figures in red caps."
+          ],
+          "alternative_group": null,
+          "unsupported_inferences": [],
+          "confidence": "confirmed",
+          "evidence": "Verify the source images frame by frame over the interval and adjacent shots.",
+          "window_feasibility": "Recheck dialogue intervals against the actual source audio and audible action sounds."
+        }
+      }
+    },
+    {
+      "id": "20-F03-reveal",
+      "question": "The fact is knowable before narration begins.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite the actual spoken phrase and the relevant excerpt time or frame. Organizer fact, bounds and equivalences are in scope.reference_fact.",
+      "score_group": "V_reveal",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F03",
+        "reference_fact": {
+          "id": "F03",
+          "interval": [
+            29.5,
+            33
+          ],
+          "subject": "GROUP",
+          "action": "Beyond the bushes is a clearing filled with red-capped sprites.",
+          "from_state": "Only individual sprites are clearly visible during the pursuit.",
+          "to_state": "Ellie sees many sprites beyond the foliage.",
+          "earliest_knowable": 30,
+          "latest_useful": 36,
+          "importance": "major",
+          "weight": 2,
+          "audio_already_conveys": "no",
+          "acceptable_variants": [
+            "The clearing beyond the bushes is full of little figures in red caps."
+          ],
+          "alternative_group": null,
+          "unsupported_inferences": [],
+          "confidence": "confirmed",
+          "evidence": "Verify the source images frame by frame over the interval and adjacent shots.",
+          "window_feasibility": "Recheck dialogue intervals against the actual source audio and audible action sounds."
+        }
+      }
+    },
+    {
+      "id": "20-F03-timely",
+      "question": "The description finishes while the fact is still useful.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite the actual spoken phrase and the relevant excerpt time or frame. Organizer fact, bounds and equivalences are in scope.reference_fact.",
+      "score_group": "V_timely",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F03",
+        "reference_fact": {
+          "id": "F03",
+          "interval": [
+            29.5,
+            33
+          ],
+          "subject": "GROUP",
+          "action": "Beyond the bushes is a clearing filled with red-capped sprites.",
+          "from_state": "Only individual sprites are clearly visible during the pursuit.",
+          "to_state": "Ellie sees many sprites beyond the foliage.",
+          "earliest_knowable": 30,
+          "latest_useful": 36,
+          "importance": "major",
+          "weight": 2,
+          "audio_already_conveys": "no",
+          "acceptable_variants": [
+            "The clearing beyond the bushes is full of little figures in red caps."
+          ],
+          "alternative_group": null,
+          "unsupported_inferences": [],
+          "confidence": "confirmed",
+          "evidence": "Verify the source images frame by frame over the interval and adjacent shots.",
+          "window_feasibility": "Recheck dialogue intervals against the actual source audio and audible action sounds."
+        }
+      }
+    },
+    {
+      "id": "20-F04-fact",
+      "question": "The audible description accurately conveys this reference fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite the actual spoken phrase and the relevant excerpt time or frame. Organizer fact, bounds and equivalences are in scope.reference_fact.",
+      "score_group": "V_fact",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F04",
+        "reference_fact": {
+          "id": "F04",
+          "interval": [
+            36,
+            41
+          ],
+          "subject": "CAMPERS",
+          "action": "The others join Ellie one by one and look toward the clearing with her.",
+          "from_state": "Ellie watches alone from a low position.",
+          "to_state": "The other campers join her to watch.",
+          "earliest_knowable": 38,
+          "latest_useful": 47,
+          "importance": "major",
+          "weight": 2,
+          "audio_already_conveys": "no",
+          "acceptable_variants": [
+            "Her companions gather beside Ellie and look at the sprites too."
+          ],
+          "alternative_group": null,
+          "unsupported_inferences": [],
+          "confidence": "confirmed",
+          "evidence": "Verify the source images frame by frame over the interval and adjacent shots.",
+          "window_feasibility": "Recheck dialogue intervals against the actual source audio and audible action sounds."
+        }
+      }
+    },
+    {
+      "id": "20-F04-relation",
+      "question": "The description attributes the action to the correct subject for this fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite the actual spoken phrase and the relevant excerpt time or frame. Organizer fact, bounds and equivalences are in scope.reference_fact.",
+      "score_group": "V_relation",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F04",
+        "reference_fact": {
+          "id": "F04",
+          "interval": [
+            36,
+            41
+          ],
+          "subject": "CAMPERS",
+          "action": "The others join Ellie one by one and look toward the clearing with her.",
+          "from_state": "Ellie watches alone from a low position.",
+          "to_state": "The other campers join her to watch.",
+          "earliest_knowable": 38,
+          "latest_useful": 47,
+          "importance": "major",
+          "weight": 2,
+          "audio_already_conveys": "no",
+          "acceptable_variants": [
+            "Her companions gather beside Ellie and look at the sprites too."
+          ],
+          "alternative_group": null,
+          "unsupported_inferences": [],
+          "confidence": "confirmed",
+          "evidence": "Verify the source images frame by frame over the interval and adjacent shots.",
+          "window_feasibility": "Recheck dialogue intervals against the actual source audio and audible action sounds."
+        }
+      }
+    },
+    {
+      "id": "20-F04-reveal",
+      "question": "The fact is knowable before narration begins.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite the actual spoken phrase and the relevant excerpt time or frame. Organizer fact, bounds and equivalences are in scope.reference_fact.",
+      "score_group": "V_reveal",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F04",
+        "reference_fact": {
+          "id": "F04",
+          "interval": [
+            36,
+            41
+          ],
+          "subject": "CAMPERS",
+          "action": "The others join Ellie one by one and look toward the clearing with her.",
+          "from_state": "Ellie watches alone from a low position.",
+          "to_state": "The other campers join her to watch.",
+          "earliest_knowable": 38,
+          "latest_useful": 47,
+          "importance": "major",
+          "weight": 2,
+          "audio_already_conveys": "no",
+          "acceptable_variants": [
+            "Her companions gather beside Ellie and look at the sprites too."
+          ],
+          "alternative_group": null,
+          "unsupported_inferences": [],
+          "confidence": "confirmed",
+          "evidence": "Verify the source images frame by frame over the interval and adjacent shots.",
+          "window_feasibility": "Recheck dialogue intervals against the actual source audio and audible action sounds."
+        }
+      }
+    },
+    {
+      "id": "20-F04-timely",
+      "question": "The description finishes while the fact is still useful.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite the actual spoken phrase and the relevant excerpt time or frame. Organizer fact, bounds and equivalences are in scope.reference_fact.",
+      "score_group": "V_timely",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F04",
+        "reference_fact": {
+          "id": "F04",
+          "interval": [
+            36,
+            41
+          ],
+          "subject": "CAMPERS",
+          "action": "The others join Ellie one by one and look toward the clearing with her.",
+          "from_state": "Ellie watches alone from a low position.",
+          "to_state": "The other campers join her to watch.",
+          "earliest_knowable": 38,
+          "latest_useful": 47,
+          "importance": "major",
+          "weight": 2,
+          "audio_already_conveys": "no",
+          "acceptable_variants": [
+            "Her companions gather beside Ellie and look at the sprites too."
+          ],
+          "alternative_group": null,
+          "unsupported_inferences": [],
+          "confidence": "confirmed",
+          "evidence": "Verify the source images frame by frame over the interval and adjacent shots.",
+          "window_feasibility": "Recheck dialogue intervals against the actual source audio and audible action sounds."
+        }
+      }
+    },
+    {
+      "id": "20-F05-fact",
+      "question": "The audible description accurately conveys this reference fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite the actual spoken phrase and the relevant excerpt time or frame. Organizer fact, bounds and equivalences are in scope.reference_fact.",
+      "score_group": "V_fact",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F05",
+        "reference_fact": {
+          "id": "F05",
+          "interval": [
+            41,
+            47.5
+          ],
+          "subject": "GROUP",
+          "action": "Several red-capped sprites line up on the ground as a small beetle passes in front of them.",
+          "from_state": "The shot cuts from the campers to the sprites.",
+          "to_state": "The sprites stand side by side as a beetle passes nearby.",
+          "earliest_knowable": 42,
+          "latest_useful": 54,
+          "importance": "major",
+          "weight": 2,
+          "audio_already_conveys": "no",
+          "acceptable_variants": [
+            "Several sprites stand in line as a bug passes by their feet."
+          ],
+          "alternative_group": null,
+          "unsupported_inferences": [],
+          "confidence": "confirmed",
+          "evidence": "Verify the source images frame by frame over the interval and adjacent shots.",
+          "window_feasibility": "Recheck dialogue intervals against the actual source audio and audible action sounds."
+        }
+      }
+    },
+    {
+      "id": "20-F05-relation",
+      "question": "The description attributes the action to the correct subject for this fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite the actual spoken phrase and the relevant excerpt time or frame. Organizer fact, bounds and equivalences are in scope.reference_fact.",
+      "score_group": "V_relation",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F05",
+        "reference_fact": {
+          "id": "F05",
+          "interval": [
+            41,
+            47.5
+          ],
+          "subject": "GROUP",
+          "action": "Several red-capped sprites line up on the ground as a small beetle passes in front of them.",
+          "from_state": "The shot cuts from the campers to the sprites.",
+          "to_state": "The sprites stand side by side as a beetle passes nearby.",
+          "earliest_knowable": 42,
+          "latest_useful": 54,
+          "importance": "major",
+          "weight": 2,
+          "audio_already_conveys": "no",
+          "acceptable_variants": [
+            "Several sprites stand in line as a bug passes by their feet."
+          ],
+          "alternative_group": null,
+          "unsupported_inferences": [],
+          "confidence": "confirmed",
+          "evidence": "Verify the source images frame by frame over the interval and adjacent shots.",
+          "window_feasibility": "Recheck dialogue intervals against the actual source audio and audible action sounds."
+        }
+      }
+    },
+    {
+      "id": "20-F05-reveal",
+      "question": "The fact is knowable before narration begins.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite the actual spoken phrase and the relevant excerpt time or frame. Organizer fact, bounds and equivalences are in scope.reference_fact.",
+      "score_group": "V_reveal",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F05",
+        "reference_fact": {
+          "id": "F05",
+          "interval": [
+            41,
+            47.5
+          ],
+          "subject": "GROUP",
+          "action": "Several red-capped sprites line up on the ground as a small beetle passes in front of them.",
+          "from_state": "The shot cuts from the campers to the sprites.",
+          "to_state": "The sprites stand side by side as a beetle passes nearby.",
+          "earliest_knowable": 42,
+          "latest_useful": 54,
+          "importance": "major",
+          "weight": 2,
+          "audio_already_conveys": "no",
+          "acceptable_variants": [
+            "Several sprites stand in line as a bug passes by their feet."
+          ],
+          "alternative_group": null,
+          "unsupported_inferences": [],
+          "confidence": "confirmed",
+          "evidence": "Verify the source images frame by frame over the interval and adjacent shots.",
+          "window_feasibility": "Recheck dialogue intervals against the actual source audio and audible action sounds."
+        }
+      }
+    },
+    {
+      "id": "20-F05-timely",
+      "question": "The description finishes while the fact is still useful.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite the actual spoken phrase and the relevant excerpt time or frame. Organizer fact, bounds and equivalences are in scope.reference_fact.",
+      "score_group": "V_timely",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F05",
+        "reference_fact": {
+          "id": "F05",
+          "interval": [
+            41,
+            47.5
+          ],
+          "subject": "GROUP",
+          "action": "Several red-capped sprites line up on the ground as a small beetle passes in front of them.",
+          "from_state": "The shot cuts from the campers to the sprites.",
+          "to_state": "The sprites stand side by side as a beetle passes nearby.",
+          "earliest_knowable": 42,
+          "latest_useful": 54,
+          "importance": "major",
+          "weight": 2,
+          "audio_already_conveys": "no",
+          "acceptable_variants": [
+            "Several sprites stand in line as a bug passes by their feet."
+          ],
+          "alternative_group": null,
+          "unsupported_inferences": [],
+          "confidence": "confirmed",
+          "evidence": "Verify the source images frame by frame over the interval and adjacent shots.",
+          "window_feasibility": "Recheck dialogue intervals against the actual source audio and audible action sounds."
+        }
+      }
+    },
+    {
+      "id": "20-F06-fact",
+      "question": "The audible description accurately conveys this reference fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite the actual spoken phrase and the relevant excerpt time or frame. Organizer fact, bounds and equivalences are in scope.reference_fact.",
+      "score_group": "V_fact",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F06",
+        "reference_fact": {
+          "id": "F06",
+          "interval": [
+            74,
+            81
+          ],
+          "subject": "ELDER",
+          "action": "A white-bearded sprite in a red cap peers out of a hollow high in a tree and greets the campers.",
+          "from_state": "The campers are focused on the sprites below.",
+          "to_state": "The sprite in the tree hollow becomes the new speaker.",
+          "earliest_knowable": 73.5,
+          "latest_useful": 81,
+          "importance": "major",
+          "weight": 2,
+          "audio_already_conveys": "partial",
+          "acceptable_variants": [
+            "A white-bearded sprite leans out of a tree hollow.",
+            "The greeting comes from the little white-bearded sprite at the opening in the tree."
+          ],
+          "alternative_group": null,
+          "unsupported_inferences": [],
+          "confidence": "confirmed",
+          "evidence": "Verify the source images frame by frame over the interval and adjacent shots.",
+          "window_feasibility": "Recheck dialogue intervals against the actual source audio and audible action sounds."
+        }
+      }
+    },
+    {
+      "id": "20-F06-relation",
+      "question": "The description attributes the action to the correct subject for this fact.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite the actual spoken phrase and the relevant excerpt time or frame. Organizer fact, bounds and equivalences are in scope.reference_fact.",
+      "score_group": "V_relation",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F06",
+        "reference_fact": {
+          "id": "F06",
+          "interval": [
+            74,
+            81
+          ],
+          "subject": "ELDER",
+          "action": "A white-bearded sprite in a red cap peers out of a hollow high in a tree and greets the campers.",
+          "from_state": "The campers are focused on the sprites below.",
+          "to_state": "The sprite in the tree hollow becomes the new speaker.",
+          "earliest_knowable": 73.5,
+          "latest_useful": 81,
+          "importance": "major",
+          "weight": 2,
+          "audio_already_conveys": "partial",
+          "acceptable_variants": [
+            "A white-bearded sprite leans out of a tree hollow.",
+            "The greeting comes from the little white-bearded sprite at the opening in the tree."
+          ],
+          "alternative_group": null,
+          "unsupported_inferences": [],
+          "confidence": "confirmed",
+          "evidence": "Verify the source images frame by frame over the interval and adjacent shots.",
+          "window_feasibility": "Recheck dialogue intervals against the actual source audio and audible action sounds."
+        }
+      }
+    },
+    {
+      "id": "20-F06-reveal",
+      "question": "The fact is knowable before narration begins.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite the actual spoken phrase and the relevant excerpt time or frame. Organizer fact, bounds and equivalences are in scope.reference_fact.",
+      "score_group": "V_reveal",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F06",
+        "reference_fact": {
+          "id": "F06",
+          "interval": [
+            74,
+            81
+          ],
+          "subject": "ELDER",
+          "action": "A white-bearded sprite in a red cap peers out of a hollow high in a tree and greets the campers.",
+          "from_state": "The campers are focused on the sprites below.",
+          "to_state": "The sprite in the tree hollow becomes the new speaker.",
+          "earliest_knowable": 73.5,
+          "latest_useful": 81,
+          "importance": "major",
+          "weight": 2,
+          "audio_already_conveys": "partial",
+          "acceptable_variants": [
+            "A white-bearded sprite leans out of a tree hollow.",
+            "The greeting comes from the little white-bearded sprite at the opening in the tree."
+          ],
+          "alternative_group": null,
+          "unsupported_inferences": [],
+          "confidence": "confirmed",
+          "evidence": "Verify the source images frame by frame over the interval and adjacent shots.",
+          "window_feasibility": "Recheck dialogue intervals against the actual source audio and audible action sounds."
+        }
+      }
+    },
+    {
+      "id": "20-F06-timely",
+      "question": "The description finishes while the fact is still useful.",
+      "modality": "audio_visual",
+      "answer_type": "yes_no",
+      "critical": false,
+      "evidence": "Cite the actual spoken phrase and the relevant excerpt time or frame. Organizer fact, bounds and equivalences are in scope.reference_fact.",
+      "score_group": "V_timely",
+      "weight": 2,
+      "scope": {
+        "fact_id": "F06",
+        "reference_fact": {
+          "id": "F06",
+          "interval": [
+            74,
+            81
+          ],
+          "subject": "ELDER",
+          "action": "A white-bearded sprite in a red cap peers out of a hollow high in a tree and greets the campers.",
+          "from_state": "The campers are focused on the sprites below.",
+          "to_state": "The sprite in the tree hollow becomes the new speaker.",
+          "earliest_knowable": 73.5,
+          "latest_useful": 81,
+          "importance": "major",
+          "weight": 2,
+          "audio_already_conveys": "partial",
+          "acceptable_variants": [
+            "A white-bearded sprite leans out of a tree hollow.",
+            "The greeting comes from the little white-bearded sprite at the opening in the tree."
+          ],
+          "alternative_group": null,
+          "unsupported_inferences": [],
+          "confidence": "confirmed",
+          "evidence": "Verify the source images frame by frame over the interval and adjacent shots.",
+          "window_feasibility": "Recheck dialogue intervals against the actual source audio and audible action sounds."
+        }
+      }
+    }
+  ],
+  "decision": "Assess what is actually narrated in the delivered audio and cite clip seconds. Candidate scripts, subtitles and declarations help locate speech but are not proof. The organizer reference in each fact item defines that fact ID. Accept equivalent Mandarin and alternate usable windows. For reveal use the actual speech start against earliest_knowable; for timely use the actual speech end against latest_useful, allowing natural phrasing within the window. Missing candidate evidence may justify No. If supplied organizer media cannot be examined, omit affected observations instead of guessing. Ducking, offline rebuild and playback switching are measured separately; do not judge them.",
+  "answer_type": "yes_no",
+  "thinking_level": "HIGH",
+  "reference": {
+    "version": "sprite-visual-facts-v1",
+    "sha256": "ddb296b5f0d47bb239f190e39626e9e206815ee2ad6ab4b9c106c15f4e33c5ab",
+    "timeline": "Clip seconds (0–81); add 124 seconds for the original film timeline. Reference frame intervals refer to the original excerpt media supplied in the reel."
+  }
+}

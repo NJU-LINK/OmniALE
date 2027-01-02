@@ -1,0 +1,32 @@
+{
+  "task_id": "bughouse_game_reconstruction",
+  "noncommercial": false,
+  "files": [
+    {
+      "path": "base-rules.md",
+      "bytes": 5367,
+      "sha256": "63e91b6901916ff96be14359dca246e8b6b8d5c60b0b15e7b62b56f40eb87e5a",
+      "source": "repository"
+    },
+    {
+      "path": "close-silent.mp4",
+      "bytes": 365868644,
+      "sha256": "6bc8d75daaf7d71cf1e1462565dce497f9966166b4f04ef75fb8338bc08d23a4",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "format.md",
+      "bytes": 5641,
+      "sha256": "c9c0ad7bb2096e42131c2da87b8a12eb42c997de21fc6d7badb8437811ddd60e",
+      "source": "repository"
+    },
+    {
+      "path": "rules-audio.m4a",
+      "bytes": 2281238,
+      "sha256": "bb3dc60462bbb8a4fdb464721b9b22c966ef3d7a3afbe8dbea74be50e4f58a3e",
+      "source": "authorized-cache"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

@@ -1,0 +1,32 @@
+{
+  "task_id": "piano_performance_feedback",
+  "noncommercial": true,
+  "files": [
+    {
+      "path": "lesson_notes_week2.md",
+      "bytes": 1067,
+      "sha256": "a770094dde0ce0f3da2e635c90dd1b552dbad5ba9d41c217d6b29d68856cf6cb",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "recording.m4a",
+      "bytes": 1018612,
+      "sha256": "4d3d98276fc7f50687b493718c1ace0fd6a341540cf2e56a3065a5812af22083",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "score.pdf",
+      "bytes": 72491,
+      "sha256": "84582f01b5f740bbd06a618aa41ed91da4552c12e2f40c1ba49784e867729e7e",
+      "source": "authorized-cache"
+    },
+    {
+      "path": "format.md",
+      "bytes": 1748,
+      "sha256": "249145604e636ca02b7191d5e5b066d7435bdb7dbdb8878615b721332be73b6a",
+      "source": "authorized-cache"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

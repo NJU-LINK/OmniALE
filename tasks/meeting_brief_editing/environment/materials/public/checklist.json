@@ -1,0 +1,167 @@
+[
+  {
+    "id": "M-00-02",
+    "group": "facts",
+    "question": "上次会议确定的遥控器旧设想是什么？只填旧设想是否有 LCD。"
+  },
+  {
+    "id": "M-00-03",
+    "group": "facts",
+    "question": "原型在显示屏和高级功能入口上做了什么修改？只填原型的菜单操作控件。"
+  },
+  {
+    "id": "M-01-05",
+    "group": "facts",
+    "question": "供电方式如何选择？"
+  },
+  {
+    "id": "M-01-07",
+    "group": "facts",
+    "question": "外壳造型设计是什么？"
+  },
+  {
+    "id": "M-02-02",
+    "group": "facts",
+    "question": "削减前的当前总成本是多少？"
+  },
+  {
+    "id": "M-02-03",
+    "group": "facts",
+    "question": "当前超出预算需要削减多少成本？填纠正后的削减额。"
+  },
+  {
+    "id": "M-02-04",
+    "group": "facts",
+    "question": "改为单曲面外壳能节省多少成本？"
+  },
+  {
+    "id": "M-02-05",
+    "group": "facts",
+    "question": "是否取消LCD显示屏和高级芯片并改用普通芯片？"
+  },
+  {
+    "id": "M-02-08",
+    "group": "facts",
+    "question": "是否取消按键的特殊颜色改用普通颜色按键？"
+  },
+  {
+    "id": "M-02-09",
+    "group": "facts",
+    "question": "取消按键特殊颜色后预算结余多少？填余额。"
+  },
+  {
+    "id": "M-03-01",
+    "group": "facts",
+    "question": "是否保留LCD屏幕及显示方式"
+  },
+  {
+    "id": "M-03-04",
+    "group": "facts",
+    "question": "产品高度/厚度初版估算"
+  },
+  {
+    "id": "M-03-05",
+    "group": "facts",
+    "question": "产品高度/厚度最终规格填最终的厚度。"
+  },
+  {
+    "id": "M-03-07",
+    "group": "facts",
+    "question": "是否打破标准九宫格按键布局"
+  },
+  {
+    "id": "M-04-01",
+    "group": "facts",
+    "question": "设计评估的评分标准是什么？填数字高低的含义。"
+  },
+  {
+    "id": "M-04-02",
+    "group": "facts",
+    "question": "“时尚外观与手感”最初误评为多少分？"
+  },
+  {
+    "id": "M-04-03",
+    "group": "facts",
+    "question": "“时尚外观与手感”最终评分是多少？填修正后的分数。"
+  },
+  {
+    "id": "M-04-04",
+    "group": "facts",
+    "question": "“高科技与创新”最终评分是多少？填最终分数。"
+  },
+  {
+    "id": "M-04-07",
+    "group": "facts",
+    "question": "“柔软海绵质感”最终评分是多少？"
+  },
+  {
+    "id": "M-05-03",
+    "group": "facts",
+    "question": "最初估算的目标达成率是多少？"
+  },
+  {
+    "id": "M-05-04",
+    "group": "facts",
+    "question": "重新换算并更正后的目标达成率是多少？填修正后的百分比。"
+  },
+  {
+    "id": "M-05-05",
+    "group": "facts",
+    "question": "C对产品外观维度提出了什么讨论性建议？"
+  },
+  {
+    "id": "M-05-06",
+    "group": "facts",
+    "question": "C对产品配色方案提出了什么讨论性建议？"
+  },
+  {
+    "id": "M-06-06",
+    "group": "facts",
+    "question": "A如何评价会议氛围本身？"
+  },
+  {
+    "id": "M-07-02",
+    "group": "facts",
+    "question": "A对“领导过于控制”这一说法提出了什么修正？"
+  },
+  {
+    "id": "M-07-03",
+    "group": "facts",
+    "question": "D认为团队协作存在困难的主要原因是什么？"
+  },
+  {
+    "id": "M-09-01",
+    "group": "facts",
+    "question": "项目成本是否在预算范围内？"
+  },
+  {
+    "id": "M-09-08",
+    "group": "facts",
+    "question": "B 对概念设计会议时长的复盘意见是什么？填建议增加的时长。"
+  },
+  {
+    "id": "M-09-09",
+    "group": "facts",
+    "question": "A 总结的橡皮泥（Play-Doh）在创意过程中的作用是什么？填材料名称。"
+  },
+  {
+    "id": "M-V01",
+    "group": "visual",
+    "question": "原型首次递到桌面中央时，出现了什么可见动作？"
+  },
+  {
+    "id": "M-V02",
+    "group": "visual",
+    "question": "讨论厚度时，发言人做了什么可见动作？"
+  },
+  {
+    "id": "M-V03",
+    "group": "visual",
+    "question": "设计评估开始时，发言人站在哪里？"
+  },
+  {
+    "id": "M-V04",
+    "group": "visual",
+    "question": "纠正评分方向时，白板旁的人做了什么？"
+  }
+]

@@ -1,0 +1,23 @@
+task_id = "visual_speech_dub_verification"
+revision = "v1-mandarin-context-variant"
+title = "Visual Speech Verification Against Synthesized Mandarin Candidate Dubbing"
+domain = "localization_accessibility_and_distribution"
+author = "OmniALE Contributors"
+requires_gui = false
+docker_image = "omniale:v1.0"
+source_license = "CC BY-NC-SA 4.0 + Gated Access Terms (Link & Fetch) + Apache-2.0"
+sensory_tag = "non_speech_omni_native"
+wall_time_limit_sec = 18000
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "The actual meaning spoken by the Mandarin dub is absent from all readable task input. Without hearing it a reviewer cannot establish whether that meaning differs from the visible Mandarin speech."
+visual_necessity = "The original Mandarin utterance survives as mouth motion in the picture. The only audio is the candidate dub, which cannot establish what the visible speaker originally intended."
+
+
+[input_delivery]
+mode = "preloaded_local_materials"
+organizer_only_directory = "organizer"
+preflight = "python3 organizer/verify_materials.py --probe"
+model_source_downloads = false
+preparation_outside_time_budget = true

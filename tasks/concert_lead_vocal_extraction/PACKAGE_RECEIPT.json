@@ -1,0 +1,119 @@
+{
+  "task_id": "concert_lead_vocal_extraction",
+  "score_weights_frozen": true,
+  "files": [
+    {
+      "path": "environment/Dockerfile",
+      "bytes": 44,
+      "sha256": "c7a73c578c7301fdcb8aacb391e6dfa08f80cb812d9352b361a70c040cee65c6"
+    },
+    {
+      "path": "environment/ENVIRONMENT.md",
+      "bytes": 3557,
+      "sha256": "71666793fbaf901012c08490f03bc6ff1784b5c9b82c8568785d31f507ae60e9"
+    },
+    {
+      "path": "environment/materials/format.md",
+      "bytes": 272,
+      "sha256": "f09a46b460a67b3f1e825a7bd370ff567dae2e0a3dedfc2795bc133bccc65b2e"
+    },
+    {
+      "path": "environment/materials-manifest.json",
+      "bytes": 274,
+      "sha256": "0e5b7dba34ad31862ee8190026703167eae306b0f94677426f10a023f439ac74"
+    },
+    {
+      "path": "environment/model-lock.json",
+      "bytes": 553,
+      "sha256": "a1693e2694bcb4e60092699ddc9246c19671c5382e8c699f9185b46565ecbf5b"
+    },
+    {
+      "path": "instruction.md",
+      "bytes": 2586,
+      "sha256": "c0c6ab5de82b154595dae2707e2fce2dba528f84b34cbe2ec6f2f2c6fed70b7a"
+    },
+    {
+      "path": "materials.json",
+      "bytes": 608,
+      "sha256": "3ef1f1586ce43e9e5d3f10ef0b9fbb1ef5e4a1e7a63b30fdba65a0e310574481"
+    },
+    {
+      "path": "organizer/materials.lock.json",
+      "bytes": 547,
+      "sha256": "ebb73a43d46f076aa94e2fbda8573d481cca07d0e5b6024ff17fac08ac0d8e92"
+    },
+    {
+      "path": "organizer/materials_tool.py",
+      "bytes": 5024,
+      "sha256": "e81d0dd1d0751cb13d99cb7cb7bcf6cbc2d4e2d0b2523f07287472107ab27d48"
+    },
+    {
+      "path": "organizer/verify_materials.py",
+      "bytes": 132,
+      "sha256": "1bc1b6040d2f4262f8a8ff3a2ffa412cb6a12da471c8e37de688fa976df2aa31"
+    },
+    {
+      "path": "task.toml",
+      "bytes": 1134,
+      "sha256": "7d120edcb5ab31f90e59895b6caba89de527e2dba0e042ddd59ec38d67f4ce4b"
+    },
+    {
+      "path": "tests/GT_FREEZE.json",
+      "bytes": 500,
+      "sha256": "2a8cd084492b03e5e4b991698db99d5b03fa6a758f8af6620d1f59cc50e2a24d"
+    },
+    {
+      "path": "tests/evaluator.py",
+      "bytes": 7715,
+      "sha256": "3cfa41d8a446f7c73c36d1f557622eecae12fa76408e36285ca07c1d051da58a"
+    },
+    {
+      "path": "tests/evaluator_impl.py",
+      "bytes": 4924,
+      "sha256": "cb707fa431aaf286de5d442aff55a13bc9848acae4ed2c0d866d9436f78cd647"
+    },
+    {
+      "path": "tests/host_preflight.py",
+      "bytes": 2246,
+      "sha256": "51b6a264d017657872196971c3c98977aeb7ab7d340e6d330efc3387a5907837"
+    },
+    {
+      "path": "tests/media.py",
+      "bytes": 2963,
+      "sha256": "f51c47608f8c04de957b6d53474a90a6ac75d654abfeb2d370a2bf21dd5c47c5"
+    },
+    {
+      "path": "tests/required_host_assets.json",
+      "bytes": 182,
+      "sha256": "0432e6275c8e19039ad78d3dd0032d8259f6dab9a8031dad7f32469c8f4b2d84"
+    },
+    {
+      "path": "tests/rubric.yaml",
+      "bytes": 898,
+      "sha256": "233775cb3be28fe70c89ace45c494f9263ac4293d3dc2961f86b526dc3192167"
+    },
+    {
+      "path": "tests/test_wrapper_output_boundary.py",
+      "bytes": 8117,
+      "sha256": "217d7861d5e4e393c17007777ff6bf9bad786c3c0088790f545f89be1b1b65f0"
+    },
+    {
+      "path": "environment/materials/input.mp4",
+      "bytes": 21346088,
+      "sha256": "e0b219544c8a2e5138a624219a264779e7654f76db6b6562ce34d2172147850d",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/lead_vocal.wav",
+      "bytes": 5313410,
+      "sha256": "6c48cba624d4ab7b0a2b215218407094d78dac1d8b6d0f3bc627afbee0417059",
+      "storage": "host_archive"
+    },
+    {
+      "path": "tests/ground_truth/provenance.json",
+      "bytes": 592,
+      "sha256": "b8ced323e85b988c02a41b7b0a21cde9e5492fef72c9f5277fb400c1ee669aef",
+      "storage": "host_archive"
+    }
+  ]
+}

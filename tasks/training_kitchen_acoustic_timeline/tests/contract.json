@@ -1,0 +1,121 @@
+{
+  "task_id": "training_kitchen_acoustic_timeline",
+  "delivery": {
+    "required": [
+      "forensic_reconstruction.json"
+    ],
+    "mode": "json",
+    "json_keys": {
+      "forensic_reconstruction.json": [
+        "camera_sync_offsets_s",
+        "events",
+        "zone_timeline_1hz",
+        "counts",
+        "answers"
+      ]
+    },
+    "json_roots": {
+      "forensic_reconstruction.json": "object"
+    }
+  },
+  "evaluation": {
+    "rubric_version": "training_kitchen_acoustic_timeline",
+    "score_version": "kitchen-mono-revised",
+    "layer0_hard_gate": "Check only submission structure, including the five sections, finite numeric values, event IDs, categories, interval bounds, camera frames and cue types, primary attack arrays, 215 unique indexed seconds, actor zones, open-station sets, four nonnegative integer counts, and the types and references of all ten answers. Structural failure returns hard_gate_failed with score 0. Finite out-of-range camera offsets and citations outside their submitted events are content errors.",
+    "objective_share": "100%",
+    "judge_share": "0%",
+    "judge_protocol": "Programmatic scoring: alignment 5 points, events 60, timeline 15, counts 5 and QA 15. A finite camera offset outside [-10, 10] earns no alignment credit for that camera and invalidates its event citations. A citation must overlap its submitted event for positive time on the submitted master clock. Evaluation failures return evaluation_error with score null.",
+    "benchmark_alignment": "Score each evidence-supported explanation independently and take the highest complete score. Attribution requires a matching camera frame and action cue. Reconstruct both door types, individual attacks, simultaneous intersections and consecutive operations across stations. QA cites events through the same matching.",
+    "post_score_integrity_review": "Review run integrity separately after content scoring. A confirmed violation sets the final score to zero. Retain the content scoring receipt.",
+    "public_schema": {
+      "actors": [
+        "BLACK",
+        "BLUE",
+        "YELLOW"
+      ],
+      "zones": [
+        "A_FRIDGE",
+        "A_AISLE",
+        "A_WORK",
+        "B_FRIDGE",
+        "B_AISLE",
+        "B_WORK",
+        "C_FRIDGE",
+        "C_AISLE",
+        "C_WORK",
+        "UNKNOWN"
+      ],
+      "classes": [
+        "drawer_cycle",
+        "crack_pair",
+        "board_cut",
+        "beating",
+        "scrape_mix",
+        "rim_run",
+        "packet",
+        "fridge_cycle",
+        "surface_rub",
+        "pan_stir",
+        "shell_release",
+        "lower_access",
+        "cabinet_access",
+        "utensil_clatter",
+        "packet_shake",
+        "transfer",
+        "glass_clink",
+        "plate_retrieval",
+        "oven_cycle"
+      ],
+      "cues": [
+        "door",
+        "reach",
+        "rhythm",
+        "position"
+      ],
+      "counts": [
+        "nested_same_class",
+        "three_person_drawers",
+        "covered_doors",
+        "packet_returns"
+      ],
+      "questions": {
+        "Q1": {
+          "type": "list"
+        },
+        "Q2": {
+          "type": "times",
+          "tol": 0.75
+        },
+        "Q3": {
+          "type": "times",
+          "tol": 0.75
+        },
+        "Q4": {
+          "type": "times",
+          "tol": 0.75
+        },
+        "Q5": {
+          "type": "list"
+        },
+        "Q6": {
+          "type": "times",
+          "tol": 0.75
+        },
+        "Q7": {
+          "type": "times",
+          "tol": 0.75
+        },
+        "Q8": {
+          "type": "list"
+        },
+        "Q9": {
+          "type": "list"
+        },
+        "Q10": {
+          "type": "times",
+          "tol": 0.75
+        }
+      }
+    }
+  }
+}

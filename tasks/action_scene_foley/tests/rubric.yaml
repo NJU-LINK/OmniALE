@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "task_id": "action_scene_foley",
+  "status": "scoring",
+  "rubric_version": "action_scene_foley-v1.0",
+  "layer_0": {
+    "checks": [
+      "v1/final.mp4",
+      "v1/mix.wav",
+      "v1/reaper/session.rpp",
+      "v1/shotcut/project.mlt",
+      "v1/stems/AMB.wav",
+      "v1/stems/FOLEY_HUMAN.wav",
+      "v1/stems/FOLEY_PROPS.wav",
+      "v1/stems/MECH.wav",
+      "v1/stems/SFX.wav",
+      "v1/media/",
+      "v1/cue_sheet.json",
+      "v1/asset_manifest.json",
+      "v1/processing_manifest.json"
+    ],
+    "case_specific": "Require portable native replay and summed contribution tracks. Score reference-relative event quality (70), continuous event-track IoU (15) and full mix (15) separately."
+  },
+  "delivery": {
+    "required": [
+      "v1/final.mp4",
+      "v1/mix.wav",
+      "v1/reaper/session.rpp",
+      "v1/shotcut/project.mlt",
+      "v1/stems/AMB.wav",
+      "v1/stems/FOLEY_HUMAN.wav",
+      "v1/stems/FOLEY_PROPS.wav",
+      "v1/stems/MECH.wav",
+      "v1/stems/SFX.wav",
+      "v1/media/",
+      "v1/cue_sheet.json",
+      "v1/asset_manifest.json",
+      "v1/processing_manifest.json"
+    ],
+    "mode": "generic",
+    "json_keys": {
+      "v1/cue_sheet.json": [
+        "cues"
+      ],
+      "v1/asset_manifest.json": [
+        "assets"
+      ],
+      "v1/processing_manifest.json": [
+        "reaper_project",
+        "shotcut_project",
+        "mix",
+        "stems"
+      ]
+    },
+    "media": {
+      "v1/mix.wav": {
+        "audio": {
+          "sample_rate": 48000,
+          "channels": 2,
+          "codec_name": "pcm_s24le"
+        }
+      },
+      "v1/stems/AMB.wav": {
+        "audio": {
+          "sample_rate": 48000,
+          "channels": 2,
+          "codec_name": "pcm_s24le"
+        }
+      },
+      "v1/stems/FOLEY_HUMAN.wav": {
+        "audio": {
+          "sample_rate": 48000,
+          "channels": 2,
+          "codec_name": "pcm_s24le"
+        }
+      },
+      "v1/stems/FOLEY_PROPS.wav": {
+        "audio": {
+          "sample_rate": 48000,
+          "channels": 2,
+          "codec_name": "pcm_s24le"
+        }
+      },
+      "v1/stems/MECH.wav": {
+        "audio": {
+          "sample_rate": 48000,
+          "channels": 2,
+          "codec_name": "pcm_s24le"
+        }
+      },
+      "v1/stems/SFX.wav": {
+        "audio": {
+          "sample_rate": 48000,
+          "channels": 2,
+          "codec_name": "pcm_s24le"
+        }
+      },
+      "v1/final.mp4": {
+        "video": {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 804,
+          "r_frame_rate": "24/1",
+          "nb_frames": 2160
+        },
+        "audio": {}
+      }
+    }
+  },
+  "metrics": {
+    "deterministic_points": 15,
+    "judge_dependent_points": 85,
+    "objective": {
+      "event_track_iou": 15
+    },
+    "checklist": {
+      "reference_relative_event_quality": 70,
+      "full_mix": 15
+    }
+  },
+  "pass_criteria": {
+    "status": "score_only",
+    "summary": "All required gates and case-specific evidence checks must pass. Require portable native replay and summed contribution tracks. Score reference-relative event quality (70), continuous event-track IoU (15) and full mix (15) separately.",
+    "rationale": "A complete submission is required to assess task quality. The score is reported without a separate pass threshold.",
+    "frozen_before_eval": false
+  },
+  "verifier": {
+    "packaged_requires": [
+      "oracle.json"
+    ],
+    "requires": [
+      "verified-replay/",
+      "replay-gate.json",
+      "listening.json",
+      "submission-sha256.json"
+    ],
+    "score_field": "total",
+    "steps": [
+      {
+        "argv": [
+          "{python}",
+          "tools/measure_foley.py",
+          "{reference}/oracle.json",
+          "{inputs}/verified-replay",
+          "--engineering",
+          "{inputs}/replay-gate.json"
+        ],
+        "report": "measured.json",
+        "stdout": true
+      },
+      {
+        "argv": [
+          "{python}",
+          "tools/score_foley.py",
+          "{reference}/oracle.json",
+          "{out}/measured.json",
+          "--review",
+          "{inputs}/listening.json"
+        ],
+        "report": "scoring.json",
+        "stdout": true
+      }
+    ],
+    "failed_if_false": [
+      "engineering_passed"
+    ],
+    "prepare": "foley",
+    "default_materials": "materials"
+  }
+}

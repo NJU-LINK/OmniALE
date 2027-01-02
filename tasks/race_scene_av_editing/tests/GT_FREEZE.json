@@ -1,0 +1,33 @@
+{
+  "freeze_id": "race_scene_av_editing-v1.0",
+  "task_id": "race_scene_av_editing",
+  "revision": "1.0.0",
+  "files": {
+    "tests/ground_truth/candidate_prelabel.json": {
+      "bytes": 12127,
+      "sha256": "1522f78dfb70715d0d556087b76fc5cd5faa08a92df3e157bc1f17b83e28e774"
+    },
+    "tests/ground_truth/checklist_fp.json": {
+      "bytes": 11235,
+      "sha256": "c1beca2545d469c30353449fc10da3997f8d5e9b72076ed5a190ade1c56718e5"
+    },
+    "tests/ground_truth/checklist_if.json": {
+      "bytes": 4340,
+      "sha256": "49ce7e99073bfb87039eee7e44e18b5da301be8df335e0cafbab9b48465ed7cf"
+    },
+    "tests/ground_truth/goals.json": {
+      "bytes": 895,
+      "sha256": "6c0ae0938cf27e3db215ee7a43f5a609b4d755891c4b9f9321763b9f32099f1a"
+    },
+    "tests/ground_truth/source_media.json": {
+      "bytes": 222,
+      "sha256": "2b53100f9483f82f39989cbe102e6a7370442ca576faf6c6da8b2c7450d68455"
+    },
+    "tests/ground_truth/task.json": {
+      "bytes": 29613,
+      "sha256": "cdcdb1594edad92486c8340e29b95c4148c84d6f9f51da06694b48f408d1e287"
+    }
+  },
+  "schema_version": 1,
+  "status": "reviewed"
+}

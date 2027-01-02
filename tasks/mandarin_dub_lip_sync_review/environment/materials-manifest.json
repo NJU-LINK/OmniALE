@@ -1,0 +1,46 @@
+[
+  {
+    "path": "input/dubbed_review.mp4",
+    "bytes": 5647246,
+    "sha256": "5e39447d1e13374ee08926ac4d2d9dba3638f40fd4043f38a11dd12f169bd4f9",
+    "probe": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "avg_frame_rate": "30/1",
+          "nb_frames": "2195"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "16000",
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1145"
+        }
+      ],
+      "format": {
+        "duration": "73.167000",
+        "filename": "environment/materials/input/dubbed_review.mp4"
+      }
+    }
+  },
+  {
+    "path": "segments.json",
+    "bytes": 1727,
+    "sha256": "0baf64458dd0314d70bec666c76977ba8921ba9ebc90d3e46a3d65fae3690867"
+  },
+  {
+    "path": "submission.schema.json",
+    "bytes": 5028,
+    "sha256": "984857cca1f33b046649763a384b7a22d49de0c5c112f403bd57ae0985f3c3da"
+  },
+  {
+    "path": "MATERIALS.md",
+    "bytes": 299,
+    "sha256": "cb12088ddbfeeb7ebd275e888026ce98e31ae8146bbf2aaa5b99bf8df0feb6d7"
+  }
+]

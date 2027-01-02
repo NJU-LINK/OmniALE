@@ -1,0 +1,19 @@
+{
+  "assets": [
+    {
+      "asset_id": "YOUR_ASSET_ID",
+      "provider": null,
+      "source_page": null,
+      "original_download_url": null,
+      "author": null,
+      "license_name": null,
+      "license_url": null,
+      "downloaded_at": null,
+      "local_file": null,
+      "sha256": null,
+      "original_format": null,
+      "is_preview": false,
+      "used_by_cues": []
+    }
+  ]
+}

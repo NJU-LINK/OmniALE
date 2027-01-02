@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "task_id": "adr_take_selection",
+  "status": "scoring",
+  "rubric_version": "adr_take_selection-v1.0",
+  "layer_0": {
+    "checks": [
+      "v1/final.mp4",
+      "v1/mix.wav",
+      "v1/reaper/session.rpp",
+      "v1/shotcut/project.mlt",
+      "v1/audio_plan.json",
+      "v1/edit_log.json",
+      "v1/role_A.wav",
+      "v1/role_B.wav",
+      "v1/role_C.wav",
+      "v1/role_D.wav",
+      "v1/role_E.wav",
+      "v1/role_F.wav",
+      "v1/role_G.wav",
+      "v1/role_H.wav",
+      "v1/reaper/executed_plan.json"
+    ],
+    "case_specific": "Locked frame and native render verification. Credit actor/line only with ≥90% source coverage. Match emotion and intensity separately."
+  },
+  "delivery": {
+    "required": [
+      "v1/final.mp4",
+      "v1/mix.wav",
+      "v1/reaper/session.rpp",
+      "v1/shotcut/project.mlt",
+      "v1/audio_plan.json",
+      "v1/edit_log.json",
+      "v1/role_A.wav",
+      "v1/role_B.wav",
+      "v1/role_C.wav",
+      "v1/role_D.wav",
+      "v1/role_E.wav",
+      "v1/role_F.wav",
+      "v1/role_G.wav",
+      "v1/role_H.wav",
+      "v1/reaper/executed_plan.json"
+    ],
+    "mode": "generic",
+    "advisory_log_arrays": {
+      "v1/edit_log.json": "shots"
+    },
+    "json_keys": {
+      "v1/edit_log.json": [
+        "shots"
+      ],
+      "v1/reaper/executed_plan.json": [
+        "duration",
+        "tracks"
+      ]
+    },
+    "media": {
+      "v1/mix.wav": {
+        "audio": {
+          "sample_rate": 48000
+        }
+      },
+      "v1/role_A.wav": {
+        "audio": {
+          "sample_rate": 48000
+        }
+      },
+      "v1/role_B.wav": {
+        "audio": {
+          "sample_rate": 48000
+        }
+      },
+      "v1/role_C.wav": {
+        "audio": {
+          "sample_rate": 48000
+        }
+      },
+      "v1/role_D.wav": {
+        "audio": {
+          "sample_rate": 48000
+        }
+      },
+      "v1/role_E.wav": {
+        "audio": {
+          "sample_rate": 48000
+        }
+      },
+      "v1/role_F.wav": {
+        "audio": {
+          "sample_rate": 48000
+        }
+      },
+      "v1/role_G.wav": {
+        "audio": {
+          "sample_rate": 48000
+        }
+      },
+      "v1/role_H.wav": {
+        "audio": {
+          "sample_rate": 48000
+        }
+      },
+      "v1/final.mp4": {
+        "video": {
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "30/1",
+          "nb_frames": 2745
+        },
+        "audio": {
+          "sample_rate": 48000
+        }
+      }
+    }
+  },
+  "metrics": {
+    "deterministic_points": 100,
+    "judge_dependent_points": 0,
+    "objective": {
+      "take_match": 64.28571428571429,
+      "synchronization_iou": 32.142857142857146,
+      "audio_measurement": 3.5714285714285716
+    },
+    "checklist": {}
+  },
+  "pass_criteria": {
+    "status": "score_only",
+    "summary": "All required gates and case-specific evidence checks must pass. Locked frame and native render verification. Credit actor/line only with ≥90% source coverage. Match emotion and intensity separately.",
+    "rationale": "A complete submission is required to assess task quality. The score is reported without a separate pass threshold.",
+    "frozen_before_eval": false
+  },
+  "verifier": {
+    "packaged_requires": [
+      "oracle.json",
+      "case-root/private/shots.json",
+      "case-root/private/candidate-key.json",
+      "case-root/private/references/S01.wav",
+      "case-root/private/references/S02.wav",
+      "case-root/private/references/S03.wav",
+      "case-root/private/references/S04.wav",
+      "case-root/private/references/S05.wav",
+      "case-root/private/references/S06.wav",
+      "case-root/private/references/S07.wav",
+      "case-root/private/references/S08.wav",
+      "case-root/private/references/S09.wav",
+      "case-root/private/references/S10.wav",
+      "case-root/private/references/S11.wav",
+      "case-root/private/references/S12.wav",
+      "case-root/private/references/S13.wav",
+      "case-root/private/references/S14.wav",
+      "case-root/private/references/S15.wav",
+      "case-root/private/references/S16.wav",
+      "case-root/private/references/S17.wav",
+      "case-root/private/references/S18.wav",
+      "case-root/private/references/S19.wav",
+      "case-root/private/references/S20.wav",
+      "case-root/private/references/S21.wav",
+      "case-root/private/references/S22.wav",
+      "case-root/private/references/S23.wav",
+      "case-root/private/references/S24.wav"
+    ],
+    "default_materials": "candidate-materials",
+    "materials_require": [
+      "input_manifest.json",
+      "candidate_manifest.json",
+      "candidates/"
+    ],
+    "requires": [],
+    "score_field": "code_points",
+    "steps": [
+      {
+        "argv": [
+          "{python}",
+          "tools/measure_adr_render.py",
+          "{reference}/case-root",
+          "{submission}/v1",
+          "{reference}/oracle.json",
+          "{out}/measured.json",
+          "--public-materials",
+          "{materials}"
+        ],
+        "report": "measured.json",
+        "stdout": false
+      },
+      {
+        "argv": [
+          "{python}",
+          "tools/score_adr.py",
+          "03",
+          "{reference}/oracle.json",
+          "{out}/measured.json"
+        ],
+        "report": "scoring.json",
+        "stdout": true
+      }
+    ],
+    "scale": 1.0714285714285714
+  }
+}

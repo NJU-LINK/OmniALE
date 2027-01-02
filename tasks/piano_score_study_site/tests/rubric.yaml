@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "task_id": "piano_score_study_site",
+  "status": "scoring",
+  "rubric_version": "piano_score_study_site-v1.0",
+  "layer_0": {
+    "checks": [
+      "index.html",
+      "answers.json",
+      "evidence.json",
+      "assets/",
+      "README.md"
+    ],
+    "case_specific": "Offline site must match submitted answers and demonstrate local excerpt playback and score navigation. Require visible content and real local playback on at least one viewport. Record partial failures separately."
+  },
+  "delivery": {
+    "required": [
+      "index.html",
+      "answers.json",
+      "evidence.json",
+      "assets/",
+      "README.md"
+    ],
+    "mode": "generic",
+    "json_keys": {
+      "answers.json": [
+        "case_id",
+        "answers"
+      ],
+      "evidence.json": [
+        "case_id",
+        "items"
+      ]
+    },
+    "media": {},
+    "answer_template": "answer-template.json"
+  },
+  "metrics": {
+    "deterministic_points": 90,
+    "judge_dependent_points": 10,
+    "objective": {
+      "official_typed_exact": 90
+    },
+    "checklist": {
+      "offline_website": 10
+    },
+    "objective_points": 90,
+    "objective_definition": "Fixed references and weights. Semantic equivalence can only recover an existing checkpoint. The legacy deterministic_points field reports objective points for compatibility.",
+    "semantic_scope": [
+      "Q07",
+      "Q16"
+    ]
+  },
+  "pass_criteria": {
+    "status": "score_only",
+    "summary": "All required gates and case-specific evidence checks must pass. Offline site must match submitted answers and demonstrate local excerpt playback and score navigation.",
+    "rationale": "A complete submission is required to assess task quality. The score is reported without a separate pass threshold.",
+    "frozen_before_eval": false
+  },
+  "verifier": {
+    "requires": [
+      "website-results.json",
+      "website-gate.json",
+      "submission-sha256.json"
+    ],
+    "score_field": "score",
+    "steps": [
+      {
+        "argv": [
+          "node",
+          "{tests}/tools/grade_composite.mjs",
+          "{submission}/answers.json",
+          "{inputs}/website-results.json",
+          "submission"
+        ],
+        "report": "scoring.json",
+        "stdout": true
+      }
+    ],
+    "env": {
+      "OMNIALE_ANSWER_KEY": "{reference}/answer-key.json"
+    },
+    "gate_file": "website-gate.json",
+    "packaged_requires": [
+      "answer-key.json"
+    ],
+    "prepare": "website",
+    "default_materials": "materials",
+    "semantic_equivalence": true
+  }
+}

@@ -1,0 +1,14 @@
+task_id = "forgive_reaper_mix_reconstruction"
+domain = "audio_post_and_sound_engineering"
+source_license = "CC BY 4.0 + Apache-2.0"
+sensory_tag = "cross_software_production"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Sixteen-Track REAPER Mix Reconstruction and Stem Parameter Recovery"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "Use the target mix to recover how the parts sound and to verify the audible description of each purported match."
+visual_necessity = "Read the notation in the 6 supplied score images to identify the passages and their first barlines."

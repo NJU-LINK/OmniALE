@@ -1,0 +1,25 @@
+{
+  "task_id": "chordal_piano_animation",
+  "files": [
+    {
+      "path": "assets/hands.blend",
+      "bytes": 234996,
+      "sha256": "8b47e3209f5c59f534d5e37b69ce9b4002d75c04aab15cee53ac8f13486a11cd",
+      "source": "repository"
+    },
+    {
+      "path": "assets/keybed.blend",
+      "bytes": 6701644,
+      "sha256": "2beff5a8643b010d3d90553e3a81c3846b43f72fbc48cab32faaeae6f1df48f6",
+      "source": "repository"
+    },
+    {
+      "path": "audio/reference.wav",
+      "bytes": 2900168,
+      "sha256": "627fd24d7160590829c79a6c8947aebdd74d49bb56b634eec8316c59a85b7587",
+      "source": "repository"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

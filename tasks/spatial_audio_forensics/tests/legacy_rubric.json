@@ -1,0 +1,133 @@
+{
+  "status": "reviewed",
+  "task_id": "spatial_audio_forensics",
+  "required_outputs": [
+    "findings.json",
+    "evidence_manifest.json",
+    "report.html",
+    "evidence/"
+  ],
+  "known_false_penalties": "Upstream and local decoding differ by 21 trailing samples. All scored intervals lie in their common prefix. Check directional coordinates, evidence for distance estimates and source attribution. Respect permitted unknown values and avoid hard gates on unobservable facts.",
+  "score_weights_frozen": true,
+  "calibration": [
+    "reference",
+    "shifted_or_incomplete",
+    "single_modality_or_empty",
+    "human_judge_agreement_if_used"
+  ],
+  "case_number": "06",
+  "admission_state": "reviewed",
+  "version": "round1-final",
+  "pass_criteria": {
+    "summary": "Total ≥80 with F ≥0.8, G ≥0.8 and R=1 plus independent evidence and certified labels.",
+    "rationale": "An investigator must be able to navigate to the evidence supporting a finding.",
+    "frozen": true,
+    "scope": "Historical diagnostic only. The released continuous score defines no binary pass threshold.",
+    "authoritative": false
+  },
+  "historical": {
+    "source": "tests/rubric.yaml",
+    "rule": "Development threshold 80, factual F ≥0.8, grounding G ≥0.8, browser R=1"
+  },
+  "media_contracts": {},
+  "layers": {
+    "L0": {
+      "required_files": [
+        "findings.json",
+        "evidence_manifest.json",
+        "report.html",
+        "evidence/"
+      ],
+      "published_media_contract": {}
+    },
+    "L1": {
+      "target": "18 facts, including four distance estimates at an absolute error of at most 1 metre and rotation magnitudes within 15 degrees; source and navigation trace",
+      "source": "tests/rubric.yaml",
+      "factual_tolerances": {
+        "angle_degrees": 15,
+        "distance_metres": 1.0,
+        "boundary": "inclusive",
+        "direction": "exact"
+      },
+      "distance_validation": {
+        "status": "passed",
+        "confirmation": "task_owner"
+      }
+    },
+    "L2": {
+      "judge_protocol": "blind, single review, no voting aggregation, temperature 0",
+      "model_version": "gemini-helium",
+      "answer_type": "yes_no",
+      "checklist_path": "tests/judge_prompts/checklist.json",
+      "item_count": 26,
+      "votes": 1,
+      "thinking_level": "HIGH"
+    }
+  },
+  "remaining_evidence": [
+    "An investigator must be able to navigate to the evidence supporting a finding.",
+    "Independent audiovisual review with bound observations",
+    "Reference, degraded and single-modality calibration in the formal runtime",
+    "A/B threshold sign-off"
+  ],
+  "decision_conditions": [
+    {
+      "id": "06-audio",
+      "op": "verified",
+      "meaning": "The localized acoustic event is supported by the original multichannel signal."
+    },
+    {
+      "id": "06-visual",
+      "op": "verified",
+      "meaning": "The camera-relative observation agrees with orientation shown in the image."
+    },
+    {
+      "id": "task_specific_acceptance",
+      "op": "verified",
+      "meaning": "Total ≥80 with F ≥0.8, G ≥0.8 and R=1 plus independent evidence and certified labels. Preserve this development line until calibration."
+    },
+    {
+      "id": "offline_integrity",
+      "op": "verified",
+      "meaning": "All required isolated rebuild and runtime integrity checks completed according to the task."
+    },
+    {
+      "id": "calibration",
+      "op": "verified",
+      "meaning": "The frozen objective and perceptual thresholds passed the documented reference, negative and independent-review calibration."
+    },
+    {
+      "id": "total_score",
+      "op": "ge",
+      "minimum": 80
+    },
+    {
+      "id": "fact_accuracy",
+      "op": "ge",
+      "minimum": 0.8
+    },
+    {
+      "id": "evidence_grounding",
+      "op": "ge",
+      "minimum": 0.8
+    },
+    {
+      "id": "browser_acceptance",
+      "op": "ge",
+      "minimum": 1
+    }
+  ],
+  "implementation_status": "Match the 18 reference facts with angular tolerance 15° and distance tolerance 1 m. Require evidence and channel listening decisions bound to each submission.",
+  "binary_review_version": "atomic-yes-no-v1",
+  "binary_checklist_path": "tests/judge_prompts/checklist.json",
+  "binary_score_binding": "Host-signed objective measurements where existing scorer has no metric, evaluated from fixed checklists. Checklist digest is mandatory.",
+  "delivery_contract": {
+    "summary": "Audio files are allowed for original four-channel evidence. Stereo previews still require video. Verify the original audio channel by channel.",
+    "published_rule": "Original four-channel evidence may be an audio-only WAV (integer PCM or IEEE float) or an audiovisual container with one four-channel audio stream. It need not contain video. Each stereo browser preview must contain one video stream and one stereo audio stream. Preserve the original channel order and samples; evidence is compared with the source separately by channel. The existing manifest, source-clock intervals and SHA-256 requirements apply to both kinds of evidence.",
+    "scoring_weights_changed": false,
+    "infrastructure_failure": {
+      "status": "infrastructure_error",
+      "score": null
+    }
+  }
+}

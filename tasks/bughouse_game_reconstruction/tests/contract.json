@@ -1,0 +1,22 @@
+{
+  "task_id": "bughouse_game_reconstruction",
+  "delivery": {
+    "required": [
+      "rules.md",
+      "game.bpgn"
+    ],
+    "allow_empty": [
+      "rules.md"
+    ],
+    "mode": "bughouse-archive"
+  },
+  "evaluation": {
+    "rubric_version": "bughouse_game_reconstruction",
+    "layer0_hard_gate": "The entire task scores zero if a required rules report or game archive is missing or unreadable, or if the archive lacks either board or fails global structural requirements such as headers, operation IDs or result markers.",
+    "objective_share": "85%",
+    "judge_share": "15%",
+    "judge_protocol": "Reconstruction is worth 80 points, the team result 5, and the spoken rule changes 15. One gemini-helium adjudication (thinkingLevel=HIGH, temperature=0) scores the individual rule clauses and deducts extra clauses.",
+    "benchmark_alignment": "Following Video-Arena, each action is checked for player side, move and position. Global one-to-one matching uses a single legal explanation, respecting within-board order and cross-board causality. Actions proved illegal by replay and their definite dependents lose matching eligibility.",
+    "post_score_integrity_review": "If an integrity violation is confirmed, the final score is set to zero and the original content-scoring receipt is retained."
+  }
+}

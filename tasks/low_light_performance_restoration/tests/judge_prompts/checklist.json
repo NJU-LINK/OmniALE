@@ -1,0 +1,11 @@
+{
+  "version": "atomic-yes-no-v1",
+  "mode": "blind",
+  "temperature": 0,
+  "votes": 1,
+  "judge_model": "gemini-helium",
+  "items": [],
+  "decision": "Two evidence-backed Yes/No observations for formal Pass. Both have zero score weight. Missing observations remain pending.",
+  "answer_type": "yes_no",
+  "thinking_level": "HIGH"
+}

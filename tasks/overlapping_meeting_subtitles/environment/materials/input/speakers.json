@@ -1,0 +1,22 @@
+[
+  {
+    "speaker_id": "A",
+    "face": "speaker_A.jpg",
+    "reference_note": "Match this portrait to the meeting footage and verify speaking turns against the meeting audio. The letter is a local task identity."
+  },
+  {
+    "speaker_id": "B",
+    "face": "speaker_B.jpg",
+    "reference_note": "Match this portrait to the meeting footage and verify speaking turns against the meeting audio. The letter is a local task identity."
+  },
+  {
+    "speaker_id": "C",
+    "face": "speaker_C.jpg",
+    "reference_note": "Match this portrait to the meeting footage and verify speaking turns against the meeting audio. The letter is a local task identity."
+  },
+  {
+    "speaker_id": "D",
+    "face": "speaker_D.jpg",
+    "reference_note": "Match this portrait to the meeting footage and verify speaking turns against the meeting audio. The letter is a local task identity."
+  }
+]

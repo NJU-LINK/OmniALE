@@ -1,0 +1,15 @@
+{
+  "task_id": "chordal_piano_animation",
+  "delivery": {
+    "required": [],
+    "one_of": [
+      [
+        "score.mscz",
+        "score.mscx",
+        "performance.mid",
+        "score.pdf"
+      ]
+    ],
+    "mode": "chordal_piano_animation"
+  }
+}

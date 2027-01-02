@@ -1,0 +1,18 @@
+task_id = "nature_scene_foley"
+domain = "audio_post_and_sound_engineering"
+source_license = "CC BY 4.0"
+sensory_tag = "cross_software_production"
+docker_image = "omniale:v1.0"
+requires_gui = true
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Animated Short Film Layered Natural Environment Foley Design"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Create realistic materials, foreground-background depth and coherent ambience transitions"
+visual_necessity = "Identify actions, moving objects and changed distance while keeping the picture fixed"
+
+[pass_criteria]
+status = "score_only"
+summary = "All required gates and case-specific evidence checks must pass. Require portable native replay and summed contribution tracks. Score reference-relative event quality (70), continuous event-track IoU (15) and full mix (15) separately."
+rationale = "A complete submission is required to assess task quality. The score is reported without a separate pass threshold."

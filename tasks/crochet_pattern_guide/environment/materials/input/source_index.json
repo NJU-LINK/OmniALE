@@ -1,0 +1,878 @@
+{
+  "work": "Sophie’s Universe",
+  "pattern_author": "Dedri Uys",
+  "video_instructor": "Esther Dijkstra",
+  "round_25_optional": true,
+  "chapter_navigation_note": "Chapter titles are navigation markers and do not cover every round. Use the audio captions and surrounding video. Captions may contain ASR errors.",
+  "parts": [
+    {
+      "part": 1,
+      "first": 1,
+      "last": 8,
+      "title": "Sophie's Universe CAL part 1",
+      "credit": "It's all in a Nutshell Craft & Crochet",
+      "duration_sec": 2863,
+      "video": "input/videos/part-01.mp4",
+      "caption": "input/captions/part-01.en.vtt",
+      "caption_origin": "Local English ASR, Whisper Tiny.en",
+      "chapter_navigation": [
+        {
+          "start_time": 0,
+          "title": "Intro",
+          "end_time": 101
+        },
+        {
+          "start_time": 101,
+          "title": "Round 1",
+          "end_time": 383
+        },
+        {
+          "start_time": 383,
+          "title": "Round 2",
+          "end_time": 600
+        },
+        {
+          "start_time": 600,
+          "title": "Round 3",
+          "end_time": 1059
+        },
+        {
+          "start_time": 1059,
+          "title": "Round 4",
+          "end_time": 1481
+        },
+        {
+          "start_time": 1481,
+          "title": "Round 5",
+          "end_time": 1966
+        },
+        {
+          "start_time": 1966,
+          "title": "Round 6",
+          "end_time": 2260
+        },
+        {
+          "start_time": 2260,
+          "title": "Round 7",
+          "end_time": 2549
+        },
+        {
+          "start_time": 2549,
+          "title": "Round 8",
+          "end_time": 2863
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "first": 9,
+      "last": 15,
+      "title": "Sophie's Universe CAL part 2",
+      "credit": "It's all in a Nutshell Craft & Crochet",
+      "duration_sec": 2364,
+      "video": "input/videos/part-02.mp4",
+      "caption": "input/captions/part-02.en.vtt",
+      "caption_origin": "YouTube automatic English captions",
+      "chapter_navigation": [
+        {
+          "start_time": 0,
+          "end_time": 60,
+          "title": "<Untitled Chapter 1>"
+        },
+        {
+          "start_time": 60,
+          "title": "Round 9",
+          "end_time": 295
+        },
+        {
+          "start_time": 295,
+          "title": "Round 10",
+          "end_time": 690
+        },
+        {
+          "start_time": 690,
+          "title": "Round 11",
+          "end_time": 980
+        },
+        {
+          "start_time": 980,
+          "title": "Round 12",
+          "end_time": 1212
+        },
+        {
+          "start_time": 1212,
+          "title": "Round 13",
+          "end_time": 1953
+        },
+        {
+          "start_time": 1953,
+          "title": "Round 14",
+          "end_time": 2364
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "first": 16,
+      "last": 25,
+      "title": "Sophie's Universe CAL part 3",
+      "credit": "It's all in a Nutshell Craft & Crochet",
+      "duration_sec": 3688,
+      "video": "input/videos/part-03.mp4",
+      "caption": "input/captions/part-03.en.vtt",
+      "caption_origin": "Local English ASR, Whisper Tiny.en",
+      "chapter_navigation": [
+        {
+          "start_time": 0,
+          "title": "Intro",
+          "end_time": 63
+        },
+        {
+          "start_time": 63,
+          "title": "Round 16",
+          "end_time": 655
+        },
+        {
+          "start_time": 655,
+          "title": "Round 17",
+          "end_time": 919
+        },
+        {
+          "start_time": 919,
+          "title": "Round 18",
+          "end_time": 1432
+        },
+        {
+          "start_time": 1432,
+          "title": "Round 19",
+          "end_time": 1931
+        },
+        {
+          "start_time": 1931,
+          "title": "Round 21",
+          "end_time": 2367
+        },
+        {
+          "start_time": 2367,
+          "title": "Round 22",
+          "end_time": 3156
+        },
+        {
+          "start_time": 3156,
+          "title": "Round 24",
+          "end_time": 3688
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "first": 26,
+      "last": 36,
+      "title": "Sophie's Universe CAL part 4",
+      "credit": "It's all in a Nutshell Craft & Crochet",
+      "duration_sec": 6370,
+      "video": "input/videos/part-04.mp4",
+      "caption": "input/captions/part-04.en.vtt",
+      "caption_origin": "YouTube automatic English captions",
+      "chapter_navigation": [
+        {
+          "start_time": 0,
+          "title": "Introduction and materials",
+          "end_time": 69
+        },
+        {
+          "start_time": 69,
+          "title": "Round 26",
+          "end_time": 812
+        },
+        {
+          "start_time": 812,
+          "title": "Round 27",
+          "end_time": 1302
+        },
+        {
+          "start_time": 1302,
+          "title": "Round 28",
+          "end_time": 1867
+        },
+        {
+          "start_time": 1867,
+          "title": "Round 29",
+          "end_time": 2513
+        },
+        {
+          "start_time": 2513,
+          "title": "Round 30",
+          "end_time": 3156
+        },
+        {
+          "start_time": 3156,
+          "title": "Round 31",
+          "end_time": 4205
+        },
+        {
+          "start_time": 4205,
+          "title": "Round 32",
+          "end_time": 5241
+        },
+        {
+          "start_time": 5241,
+          "title": "Round 34",
+          "end_time": 5597
+        },
+        {
+          "start_time": 5597,
+          "title": "Round 35",
+          "end_time": 5992
+        },
+        {
+          "start_time": 5992,
+          "title": "Round 36 and final details",
+          "end_time": 6370
+        }
+      ]
+    },
+    {
+      "part": 5,
+      "first": 37,
+      "last": 45,
+      "title": "Sophie's Universe CAL part 5",
+      "credit": "It's all in a Nutshell Craft & Crochet",
+      "duration_sec": 6449,
+      "video": "input/videos/part-05.mp4",
+      "caption": "input/captions/part-05.en.vtt",
+      "caption_origin": "Local English ASR, Whisper Tiny.en",
+      "chapter_navigation": [
+        {
+          "start_time": 0,
+          "end_time": 55,
+          "title": "<Untitled Chapter 1>"
+        },
+        {
+          "start_time": 55,
+          "title": "Round 37",
+          "end_time": 226
+        },
+        {
+          "start_time": 226,
+          "title": "Round 38",
+          "end_time": 574
+        },
+        {
+          "start_time": 574,
+          "title": "Round 39",
+          "end_time": 1039
+        },
+        {
+          "start_time": 1039,
+          "title": "Round 40",
+          "end_time": 1634
+        },
+        {
+          "start_time": 1634,
+          "title": "Round 41",
+          "end_time": 2634
+        },
+        {
+          "start_time": 2634,
+          "title": "Round 42",
+          "end_time": 3609
+        },
+        {
+          "start_time": 3609,
+          "title": "Round 43",
+          "end_time": 4547
+        },
+        {
+          "start_time": 4547,
+          "title": "Round 44",
+          "end_time": 5377
+        },
+        {
+          "start_time": 5377,
+          "title": "Round 45",
+          "end_time": 6449
+        }
+      ]
+    },
+    {
+      "part": 6,
+      "first": 46,
+      "last": 53,
+      "title": "Sophie's Universe CAL part 6",
+      "credit": "It's all in a Nutshell Craft & Crochet",
+      "duration_sec": 5440,
+      "video": "input/videos/part-06.mp4",
+      "caption": "input/captions/part-06.en.vtt",
+      "caption_origin": "Local English ASR, Whisper Tiny.en",
+      "chapter_navigation": [
+        {
+          "start_time": 0,
+          "end_time": 67,
+          "title": "<Untitled Chapter 1>"
+        },
+        {
+          "start_time": 67,
+          "title": "Round 46",
+          "end_time": 563
+        },
+        {
+          "start_time": 563,
+          "title": "Round 47",
+          "end_time": 1111
+        },
+        {
+          "start_time": 1111,
+          "title": "Round 48",
+          "end_time": 2208
+        },
+        {
+          "start_time": 2208,
+          "title": "Round 49",
+          "end_time": 3100
+        },
+        {
+          "start_time": 3100,
+          "title": "Round 50",
+          "end_time": 3712
+        },
+        {
+          "start_time": 3712,
+          "title": "Round 51",
+          "end_time": 4341
+        },
+        {
+          "start_time": 4341,
+          "title": "Round 52",
+          "end_time": 4717
+        },
+        {
+          "start_time": 4717,
+          "title": "Round 53",
+          "end_time": 5440
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "first": 54,
+      "last": 61,
+      "title": "Sophie's Universe CAL part 7",
+      "credit": "It's all in a Nutshell Craft & Crochet",
+      "duration_sec": 7098,
+      "video": "input/videos/part-07.mp4",
+      "caption": "input/captions/part-07.en.vtt",
+      "caption_origin": "YouTube automatic English captions",
+      "chapter_navigation": [
+        {
+          "start_time": 0,
+          "end_time": 72,
+          "title": "<Untitled Chapter 1>"
+        },
+        {
+          "start_time": 72,
+          "title": "Round 54",
+          "end_time": 465
+        },
+        {
+          "start_time": 465,
+          "title": "Round 55",
+          "end_time": 960
+        },
+        {
+          "start_time": 960,
+          "title": "Round 56",
+          "end_time": 1457
+        },
+        {
+          "start_time": 1457,
+          "title": "Round 57",
+          "end_time": 2155
+        },
+        {
+          "start_time": 2155,
+          "title": "Round 58",
+          "end_time": 3154
+        },
+        {
+          "start_time": 3154,
+          "title": "Round 59",
+          "end_time": 4322
+        },
+        {
+          "start_time": 4322,
+          "title": "Round 60",
+          "end_time": 5364
+        },
+        {
+          "start_time": 5364,
+          "title": "Round 61",
+          "end_time": 7098
+        }
+      ]
+    },
+    {
+      "part": 8,
+      "first": 62,
+      "last": 68,
+      "title": "Sophie's Universe CAL part 8",
+      "credit": "It's all in a Nutshell Craft & Crochet",
+      "duration_sec": 7182,
+      "video": "input/videos/part-08.mp4",
+      "caption": "input/captions/part-08.en.vtt",
+      "caption_origin": "YouTube automatic English captions",
+      "chapter_navigation": [
+        {
+          "start_time": 0,
+          "end_time": 60,
+          "title": "<Untitled Chapter 1>"
+        },
+        {
+          "start_time": 60,
+          "title": "Round 62",
+          "end_time": 1151
+        },
+        {
+          "start_time": 1151,
+          "title": "Round 63",
+          "end_time": 2391
+        },
+        {
+          "start_time": 2391,
+          "title": "Round 64",
+          "end_time": 3060
+        },
+        {
+          "start_time": 3060,
+          "title": "Round 65",
+          "end_time": 4029
+        },
+        {
+          "start_time": 4029,
+          "title": "Round 66",
+          "end_time": 5398
+        },
+        {
+          "start_time": 5398,
+          "title": "Round 67",
+          "end_time": 6645
+        },
+        {
+          "start_time": 6645,
+          "title": "Round 68",
+          "end_time": 7182
+        }
+      ]
+    },
+    {
+      "part": 9,
+      "first": 69,
+      "last": 74,
+      "title": "Sophie's Universe CAL part 9",
+      "credit": "It's all in a Nutshell Craft & Crochet",
+      "duration_sec": 6147,
+      "video": "input/videos/part-09.mp4",
+      "caption": "input/captions/part-09.en.vtt",
+      "caption_origin": "Local English ASR, Whisper Tiny.en",
+      "chapter_navigation": [
+        {
+          "start_time": 0,
+          "end_time": 57,
+          "title": "<Untitled Chapter 1>"
+        },
+        {
+          "start_time": 57,
+          "title": "Round 69",
+          "end_time": 775
+        },
+        {
+          "start_time": 775,
+          "title": "Round 70",
+          "end_time": 2075
+        },
+        {
+          "start_time": 2075,
+          "title": "Round 71",
+          "end_time": 3277
+        },
+        {
+          "start_time": 3277,
+          "title": "Round 72",
+          "end_time": 3983
+        },
+        {
+          "start_time": 3983,
+          "title": "Round 73",
+          "end_time": 5301
+        },
+        {
+          "start_time": 5301,
+          "title": "Round 74",
+          "end_time": 6147
+        }
+      ]
+    },
+    {
+      "part": 10,
+      "first": 75,
+      "last": 80,
+      "title": "Sophie's Universe CAL part 10",
+      "credit": "It's all in a Nutshell Craft & Crochet",
+      "duration_sec": 3332,
+      "video": "input/videos/part-10.mp4",
+      "caption": "input/captions/part-10.en.vtt",
+      "caption_origin": "Local English ASR, Whisper Tiny.en",
+      "chapter_navigation": [
+        {
+          "start_time": 0,
+          "end_time": 62,
+          "title": "<Untitled Chapter 1>"
+        },
+        {
+          "start_time": 62,
+          "title": "Round 75",
+          "end_time": 815
+        },
+        {
+          "start_time": 815,
+          "title": "Round 76",
+          "end_time": 1456
+        },
+        {
+          "start_time": 1456,
+          "title": "Round 77",
+          "end_time": 1987
+        },
+        {
+          "start_time": 1987,
+          "title": "Round 78",
+          "end_time": 2437
+        },
+        {
+          "start_time": 2437,
+          "title": "Round 79",
+          "end_time": 2921
+        },
+        {
+          "start_time": 2921,
+          "title": "Round 80",
+          "end_time": 3332
+        }
+      ]
+    },
+    {
+      "part": 11,
+      "first": 81,
+      "last": 84,
+      "title": "Sophie's Universe CAL part 11",
+      "credit": "It's all in a Nutshell Craft & Crochet",
+      "duration_sec": 2290,
+      "video": "input/videos/part-11.mp4",
+      "caption": "input/captions/part-11.en.vtt",
+      "caption_origin": "Local English ASR, Whisper Tiny.en",
+      "chapter_navigation": [
+        {
+          "start_time": 0,
+          "end_time": 56,
+          "title": "<Untitled Chapter 1>"
+        },
+        {
+          "start_time": 56,
+          "title": "Round 81",
+          "end_time": 396
+        },
+        {
+          "start_time": 396,
+          "title": "Round 82",
+          "end_time": 1007
+        },
+        {
+          "start_time": 1007,
+          "title": "Round 83",
+          "end_time": 1609
+        },
+        {
+          "start_time": 1609,
+          "title": "Round 84",
+          "end_time": 2290
+        }
+      ]
+    },
+    {
+      "part": 12,
+      "first": 85,
+      "last": 88,
+      "title": "Sophie's Universe CAL part 12",
+      "credit": "It's all in a Nutshell Craft & Crochet",
+      "duration_sec": 2414,
+      "video": "input/videos/part-12.mp4",
+      "caption": "input/captions/part-12.en.vtt",
+      "caption_origin": "Local English ASR, Whisper Tiny.en",
+      "chapter_navigation": [
+        {
+          "start_time": 0,
+          "end_time": 65,
+          "title": "<Untitled Chapter 1>"
+        },
+        {
+          "start_time": 65,
+          "title": "Round 85",
+          "end_time": 730
+        },
+        {
+          "start_time": 730,
+          "title": "Round 86",
+          "end_time": 1506
+        },
+        {
+          "start_time": 1506,
+          "title": "Round 87",
+          "end_time": 1990
+        },
+        {
+          "start_time": 1990,
+          "title": "Round 88",
+          "end_time": 2414
+        }
+      ]
+    },
+    {
+      "part": 13,
+      "first": 89,
+      "last": 92,
+      "title": "Sophie's Universe CAL part 13",
+      "credit": "It's all in a Nutshell Craft & Crochet",
+      "duration_sec": 1696,
+      "video": "input/videos/part-13.mp4",
+      "caption": "input/captions/part-13.en.vtt",
+      "caption_origin": "YouTube automatic English captions",
+      "chapter_navigation": [
+        {
+          "start_time": 0,
+          "end_time": 71,
+          "title": "<Untitled Chapter 1>"
+        },
+        {
+          "start_time": 71,
+          "title": "Round 89",
+          "end_time": 517
+        },
+        {
+          "start_time": 517,
+          "title": "Round 90",
+          "end_time": 931
+        },
+        {
+          "start_time": 931,
+          "title": "Round 91",
+          "end_time": 1271
+        },
+        {
+          "start_time": 1271,
+          "title": "Round 92",
+          "end_time": 1489
+        },
+        {
+          "start_time": 1489,
+          "title": "Opt. flower",
+          "end_time": 1696
+        }
+      ]
+    },
+    {
+      "part": 14,
+      "first": 93,
+      "last": 97,
+      "title": "Sophie's Universe CAL part 14",
+      "credit": "It's all in a Nutshell Craft & Crochet",
+      "duration_sec": 1770,
+      "video": "input/videos/part-14.mp4",
+      "caption": "input/captions/part-14.en.vtt",
+      "caption_origin": "YouTube automatic English captions",
+      "chapter_navigation": [
+        {
+          "start_time": 0,
+          "title": "Introduction",
+          "end_time": 61
+        },
+        {
+          "start_time": 61,
+          "title": "Round 93",
+          "end_time": 420
+        },
+        {
+          "start_time": 420,
+          "title": "Round 94",
+          "end_time": 806
+        },
+        {
+          "start_time": 806,
+          "title": "Round 95",
+          "end_time": 1318
+        },
+        {
+          "start_time": 1318,
+          "title": "Round 96",
+          "end_time": 1630
+        },
+        {
+          "start_time": 1630,
+          "title": "Round 97 and conclusion",
+          "end_time": 1770
+        }
+      ]
+    },
+    {
+      "part": 15,
+      "first": 98,
+      "last": 101,
+      "title": "Sophie's Universe CAL part 15",
+      "credit": "It's all in a Nutshell Craft & Crochet",
+      "duration_sec": 1547,
+      "video": "input/videos/part-15.mp4",
+      "caption": "input/captions/part-15.en.vtt",
+      "caption_origin": "YouTube automatic English captions",
+      "chapter_navigation": [
+        {
+          "start_time": 0,
+          "end_time": 55,
+          "title": "<Untitled Chapter 1>"
+        },
+        {
+          "start_time": 55,
+          "title": "Round 98",
+          "end_time": 227
+        },
+        {
+          "start_time": 227,
+          "title": "Round 99",
+          "end_time": 526
+        },
+        {
+          "start_time": 526,
+          "title": "Round 100",
+          "end_time": 966
+        },
+        {
+          "start_time": 966,
+          "title": "Round 101",
+          "end_time": 1547
+        }
+      ]
+    },
+    {
+      "part": 16,
+      "first": 102,
+      "last": 104,
+      "title": "Sophie's Universe CAL part 16",
+      "credit": "It's all in a Nutshell Craft & Crochet",
+      "duration_sec": 565,
+      "video": "input/videos/part-16.mp4",
+      "caption": "input/captions/part-16.en.vtt",
+      "caption_origin": "Local English ASR, Whisper Tiny.en",
+      "chapter_navigation": [
+        {
+          "start_time": 0,
+          "end_time": 38,
+          "title": "<Untitled Chapter 1>"
+        },
+        {
+          "start_time": 38,
+          "title": "Round 102",
+          "end_time": 140
+        },
+        {
+          "start_time": 140,
+          "title": "Round 103",
+          "end_time": 240
+        },
+        {
+          "start_time": 240,
+          "title": "Round 104",
+          "end_time": 565
+        }
+      ]
+    },
+    {
+      "part": 17,
+      "first": 105,
+      "last": 109,
+      "title": "Sophie's Universe CAL part 17",
+      "credit": "It's all in a Nutshell Craft & Crochet",
+      "duration_sec": 1549,
+      "video": "input/videos/part-17.mp4",
+      "caption": "input/captions/part-17.en.vtt",
+      "caption_origin": "YouTube automatic English captions",
+      "chapter_navigation": [
+        {
+          "start_time": 0,
+          "end_time": 27,
+          "title": "<Untitled Chapter 1>"
+        },
+        {
+          "start_time": 27,
+          "title": "Round 105",
+          "end_time": 147
+        },
+        {
+          "start_time": 147,
+          "title": "Round 106",
+          "end_time": 533
+        },
+        {
+          "start_time": 533,
+          "title": "Round 107",
+          "end_time": 1027
+        },
+        {
+          "start_time": 1027,
+          "title": "Round 108",
+          "end_time": 1389
+        },
+        {
+          "start_time": 1389,
+          "title": "Round 109",
+          "end_time": 1549
+        }
+      ]
+    },
+    {
+      "part": 18,
+      "first": 110,
+      "last": 113,
+      "title": "Sophie's Universe CAL part 18",
+      "credit": "It's all in a Nutshell Craft & Crochet",
+      "duration_sec": 1089,
+      "video": "input/videos/part-18.mp4",
+      "caption": "input/captions/part-18.en.vtt",
+      "caption_origin": "Local English ASR, Whisper Tiny.en",
+      "chapter_navigation": [
+        {
+          "start_time": 0,
+          "end_time": 39,
+          "title": "<Untitled Chapter 1>"
+        },
+        {
+          "start_time": 39,
+          "title": "Round 110",
+          "end_time": 528
+        },
+        {
+          "start_time": 528,
+          "title": "Round 111",
+          "end_time": 818
+        },
+        {
+          "start_time": 818,
+          "title": "Round 112",
+          "end_time": 948
+        },
+        {
+          "start_time": 948,
+          "title": "Round 113",
+          "end_time": 1089
+        }
+      ]
+    }
+  ]
+}

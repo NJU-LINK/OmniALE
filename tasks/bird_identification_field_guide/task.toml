@@ -1,0 +1,22 @@
+task_id = "bird_identification_field_guide"
+author = "OmniALE Contributors"
+revision = "v1"
+domain = "education_training_and_learning"
+source_license = "Public Domain (US Gov) + Restricted / Third-Party Copyright (Link & Fetch)"
+sensory_tag = "non_speech_omni_native"
+wall_time_limit_sec = 18000
+requires_gui = false
+docker_image = "omniale:v1.0"
+title = "Wild Bird Audiovisual Identification and Field Guide Video"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "Appearance alone cannot distinguish several similar candidate species."
+visual_necessity = "Calls alone cannot distinguish several similar candidate species."
+
+[input_delivery]
+mode = "preloaded_local_materials"
+organizer_only_directory = "environment/support"
+preflight = "python3 environment/support/verify_materials.py --probe"
+model_source_downloads = false
+preparation_outside_time_budget = true

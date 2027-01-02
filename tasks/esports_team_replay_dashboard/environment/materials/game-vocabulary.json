@@ -1,0 +1,320 @@
+{
+  "players": {
+    "esports_team_replay_dashboard": [
+      "xuanran",
+      "zhongyi",
+      "changsheng",
+      "yinuo",
+      "dashuai"
+    ],
+    "mid_lane_duel_analysis": [
+      "changsheng",
+      "xiangyu"
+    ],
+    "coach-review": [
+      "xuanran",
+      "zhongyi",
+      "changsheng",
+      "yinuo",
+      "dashuai"
+    ],
+    "mid-duel": [
+      "changsheng",
+      "xiangyu"
+    ]
+  },
+  "entities": {
+    "player": {
+      "xuanran": "轩染",
+      "zhongyi": "钟意",
+      "changsheng": "长生",
+      "yinuo": "一诺",
+      "dashuai": "大帅",
+      "xiangyu": "向鱼",
+      "xiaopang": "小胖",
+      "daozai": "道崽",
+      "fly": "Fly",
+      "huayun": "花云",
+      "wushuang": "无双",
+      "chenfeng": "晨风",
+      "xiaoa": "小A",
+      "guiqi": "归期",
+      "yisheng": "一笙"
+    },
+    "hero": {
+      "charlotte": "夏洛特",
+      "da_siming": "大司命",
+      "mai_shiranui": "不知火舞",
+      "erin": "艾琳",
+      "dun_shan": "盾山",
+      "damo": "达摩",
+      "geya": "戈娅",
+      "nezha": "哪吒",
+      "shen_mengxi": "沈梦溪",
+      "wang_zhaojun": "王昭君",
+      "hou_yi": "后羿",
+      "gongsun_li": "公孙离",
+      "marco_polo": "马可波罗",
+      "sun_shangxiang": "孙尚香",
+      "meng_ya": "蒙犽",
+      "yao": "瑶",
+      "zhang_fei": "张飞",
+      "taiyi": "太乙真人",
+      "liu_bang": "刘邦",
+      "lian_po": "廉颇",
+      "miyue": "芈月",
+      "luban_no_7": "鲁班七号",
+      "luban_master": "鲁班大师",
+      "yixing": "弈星",
+      "sun_bin": "孙膑",
+      "mulan": "花木兰",
+      "huang_zhong": "黄忠",
+      "han_xin": "韩信",
+      "mozi": "墨子",
+      "lan": "澜",
+      "sima_yi": "司马懿",
+      "dian_wei": "典韦",
+      "zhao_yun": "赵云"
+    },
+    "team": {
+      "ag": "AG",
+      "rw": "RW",
+      "wolves": "狼队",
+      "enemy": "对手",
+      "ally": "己方"
+    },
+    "unit": {
+      "minion": "小兵",
+      "minion_wave": "兵线",
+      "tower": "防御塔",
+      "crystal": "水晶",
+      "red_buff": "红 Buff",
+      "blue_buff": "蓝 Buff",
+      "tyrant": "暴君",
+      "overlord": "主宰",
+      "jungle_monster": "野怪",
+      "health_pack": "血包"
+    },
+    "group": {
+      "opponents": "对手",
+      "allies": "队友",
+      "enemy_junglers": "对方打野",
+      "frontline": "前排",
+      "backline": "后排",
+      "support": "辅助",
+      "marksman": "射手"
+    },
+    "zone": {
+      "river": "河道",
+      "jungle": "野区",
+      "red_jungle": "红区",
+      "blue_jungle": "蓝区",
+      "enemy_jungle": "敌方野区",
+      "own_jungle": "己方野区",
+      "top_lane": "上路",
+      "mid_lane": "中路",
+      "bottom_lane": "下路",
+      "base": "基地",
+      "high_ground": "高地",
+      "dragon_pit": "龙坑",
+      "bush": "草丛",
+      "tower_range": "塔下"
+    },
+    "skill": {
+      "flash": "闪现",
+      "ultimate": "大招",
+      "skill_1": "一技能",
+      "skill_2": "二技能",
+      "skill_3": "三技能",
+      "damo_ultimate": "达摩大招",
+      "freeze": "冰冻技能",
+      "heal": "治疗",
+      "smite": "惩击",
+      "rocket": "导弹",
+      "stun": "眩晕",
+      "knockback": "击退",
+      "shield": "护盾",
+      "combine": "合体"
+    }
+  },
+  "predicates": {
+    "move": [
+      "移动",
+      "向{target}移动"
+    ],
+    "enter": [
+      "切入",
+      "进入{target}"
+    ],
+    "leave": [
+      "离开",
+      "离开{target}"
+    ],
+    "retreat": [
+      "后撤",
+      "从{target}后撤"
+    ],
+    "circle_back": [
+      "绕回来",
+      "绕回{target}"
+    ],
+    "hold_position": [
+      "卡住位置",
+      "卡住{target}的位置"
+    ],
+    "pursue": [
+      "追击",
+      "追击{target}"
+    ],
+    "use_skill": [
+      "释放技能",
+      "释放{target}"
+    ],
+    "dodge": [
+      "躲开技能",
+      "躲开{target}"
+    ],
+    "attack": [
+      "攻击",
+      "攻击{target}"
+    ],
+    "focus_fire": [
+      "集火",
+      "集火{target}"
+    ],
+    "deal_damage": [
+      "造成伤害",
+      "对{target}造成伤害"
+    ],
+    "take_damage": [
+      "受到伤害",
+      "受到来自{target}的伤害"
+    ],
+    "kill": [
+      "完成击杀",
+      "击杀{target}"
+    ],
+    "be_killed": [
+      "被击杀",
+      "被{target}击杀"
+    ],
+    "control": [
+      "接上控制",
+      "控制住{target}"
+    ],
+    "interrupt": [
+      "打断进攻",
+      "打断{target}"
+    ],
+    "engage": [
+      "主动冲上去",
+      "向{target}发起进攻"
+    ],
+    "disengage": [
+      "拉开距离",
+      "与{target}拉开距离"
+    ],
+    "protect": [
+      "保护队友",
+      "保护{target}"
+    ],
+    "provide_cover": [
+      "为队友掩护",
+      "为{target}掩护"
+    ],
+    "block": [
+      "挡下进攻",
+      "挡住{target}"
+    ],
+    "combine": [
+      "合体",
+      "和{target}合体"
+    ],
+    "heal": [
+      "回复血量",
+      "为{target}回复血量"
+    ],
+    "be_low_health": [
+      "只剩残血",
+      "只剩残血"
+    ],
+    "survive": [
+      "存活下来",
+      "在{target}后存活"
+    ],
+    "escape": [
+      "脱身",
+      "从{target}脱身"
+    ],
+    "secure": [
+      "拿下资源",
+      "拿下{target}"
+    ],
+    "destroy": [
+      "摧毁目标",
+      "摧毁{target}"
+    ],
+    "farm": [
+      "发育",
+      "处理{target}"
+    ],
+    "clear_wave": [
+      "清理兵线",
+      "清理{target}"
+    ],
+    "group": [
+      "抱团",
+      "与{target}会合"
+    ],
+    "contest": [
+      "争夺资源",
+      "争夺{target}"
+    ],
+    "gain_advantage": [
+      "取得优势",
+      "对{target}取得优势"
+    ],
+    "lose_advantage": [
+      "失去优势",
+      "对{target}失去优势"
+    ],
+    "be_alive": [
+      "存活",
+      "存活"
+    ],
+    "finish_fight": [
+      "收割残局",
+      "收割{target}"
+    ],
+    "peel": [
+      "拆火",
+      "阻止{target}继续输出"
+    ],
+    "prepare_to_enter": [
+      "准备切入",
+      "准备切入{target}"
+    ]
+  },
+  "timing": {
+    "early": "提前",
+    "on_time": "及时",
+    "late": "稍后"
+  },
+  "position": {
+    "front": "在前侧",
+    "back": "在后侧",
+    "left": "在左侧",
+    "right": "在右侧",
+    "deep": "在深位",
+    "side": "在侧面"
+  },
+  "modes": {
+    "stated": "直接陈述",
+    "attempted": "尝试",
+    "counterfactual": "反事实"
+  },
+  "polarities": {
+    "affirmed": "肯定",
+    "negated": "否定"
+  }
+}

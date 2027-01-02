@@ -1,0 +1,43 @@
+{
+  "task_id": "rubiks_cube_finger_animation",
+  "files": [
+    {
+      "path": "assets/cube.blend",
+      "bytes": 91124,
+      "sha256": "b4507c26e60a6e4f1daab88a10a387e3a517dfa653b71639a297ea2c7ee0b6bb",
+      "source": "repository"
+    },
+    {
+      "path": "assets/hands.blend",
+      "bytes": 234996,
+      "sha256": "8b47e3209f5c59f534d5e37b69ce9b4002d75c04aab15cee53ac8f13486a11cd",
+      "source": "repository"
+    },
+    {
+      "path": "assets/table.blend",
+      "bytes": 6628353,
+      "sha256": "c3241bcebba5ed3f0b4eace4e7f567aeee922e2fde4d77f189aa4931337fc391",
+      "source": "repository"
+    },
+    {
+      "path": "fonts/DejaVuSans.ttf",
+      "bytes": 759720,
+      "sha256": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+      "source": "repository"
+    },
+    {
+      "path": "fonts/LICENSE.txt",
+      "bytes": 3859,
+      "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+      "source": "repository"
+    },
+    {
+      "path": "subtitle_spec.json",
+      "bytes": 1351,
+      "sha256": "42d8859c9f4dbcceb4d9bf7206eb7bcbb14349950ec0664a33ce88e18b9a8a8c",
+      "source": "repository"
+    }
+  ],
+  "distribution": "direct",
+  "terms": "THIRD_PARTY_LICENSES.md"
+}

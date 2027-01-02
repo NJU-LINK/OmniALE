@@ -1,0 +1,17 @@
+task_id = "scarlet_street_paired_shot_editing"
+domain = "film_program_and_visual_postproduction"
+source_license = "Public Domain (US)"
+sensory_tag = "cross_software_production"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Nonlinear Paired-Shot Film Retrieval and Chinese Commentary Editing"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Recover original dialogue and synchronize Chinese narration."
+visual_necessity = "Preserve native 4:3 framing and recover requested single/two-shot A/B contrasts."
+
+[pass_criteria]
+summary = "Retain intelligible dialogue, correct A/B ordering, truthful source mapping, and Chinese plain-text SRT."
+rationale = "A professional reviewer needs an accurate and independently verifiable delivery."

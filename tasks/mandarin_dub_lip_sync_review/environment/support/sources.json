@@ -1,0 +1,41 @@
+{
+  "task_id": "mandarin_dub_lip_sync_review",
+  "audience": "dataset_user_or_evaluation_organizer_only",
+  "model_visible": false,
+  "source_groups": {
+    "Chinese-LiPS": {
+      "author": "BAAI",
+      "license": "CC BY-NC-SA 4.0 plus gated access terms",
+      "source": "https://huggingface.co/datasets/BAAI/Chinese-LiPS",
+      "revision": "db96948538811029011eee44602438a26710ecd9",
+      "derivative_distribution": "Research group only unless prior written permission is obtained",
+      "transform": "保留所用片段图像码流，按现有镜头分段。"
+    },
+    "team": {
+      "author": "OmniALE 题目作者与制作团队",
+      "url": null,
+      "license": "团队制作或整理。公开授权待登记。",
+      "transform": "题面材料说明、可执行合同、素材登记或任务特定处理。"
+    },
+    "authored": {
+      "author": "OmniALE 题目作者与制作团队",
+      "url": null,
+      "license": "团队制作或整理。公开授权待登记。",
+      "transform": "题面材料说明、可执行合同、素材登记或任务特定处理。"
+    },
+    "kokoro_mandarin": {
+      "author": "hexgrad / Kokoro contributors",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh",
+      "license": "Apache-2.0 (published model and voice artifacts)",
+      "transform": "Offline Mandarin synthesis with the released zm_010 voice. Fit the same editorial wording to the original segment times.",
+      "distribution": "The muxed video is subject to the Chinese-LiPS derivative distribution terms."
+    }
+  },
+  "source_urls": [
+    "https://huggingface.co/datasets/BAAI/Chinese-LiPS",
+    "https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh"
+  ],
+  "source_documents": [],
+  "preparation_notes": "Use the authorized Chinese-LiPS source and current ten-segment timeline. The current candidate audio uses Kokoro-82M-v1.1-zh zm_010 Mandarin, not the archived eSpeak version. Match the supplied prepared candidate SHA-256 before running. Independent original transcript and comparison labels stay on the evaluator side.",
+  "source_version_details": "../../../THIRD_PARTY_LICENSES.md"
+}

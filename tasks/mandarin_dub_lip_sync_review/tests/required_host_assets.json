@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "files": [
+    "tests/evaluator_legacy.py",
+    "tests/ground_truth/comparison_key.json",
+    "tests/ground_truth/independent_lip_review.json",
+    "tests/ground_truth/source_labels/comparison_key.provisional.json",
+    "tests/judge_prompts/checklist.json",
+    "tests/legacy_rubric.json",
+    "tests/rubric.yaml"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "model": "ModelScope iic/speech_campplus_sv_zh-cn_16k-common",
+  "model_sha256": "3388cf5fd3493c9ac9c69851d8e7a8badcfb4f3dc631020c4961371646d5ada8",
+  "vad": "Silero 0.5, speech >= 120 ms, pad 40 ms",
+  "bin_seconds": 12,
+  "sparse_role_fallback": "If fixed bins cannot form two probes 12 seconds apart, group real speech ranges separated by at most 8 s, with 0.8–3 s of voiced speech per probe",
+  "probe_speech_seconds": [
+    1.5,
+    3.0
+  ],
+  "cross_time_min_seconds": 12,
+  "consistency_cosine": {
+    "zero": 0.31,
+    "full": 0.55
+  },
+  "distinct_cross_cosine": {
+    "full": 0.31,
+    "zero": 0.55,
+    "quantile": 0.75
+  },
+  "distinct_margin": {
+    "zero": 0.0,
+    "full": 0.2
+  },
+  "consistency_aggregation": "50% mean pair credit, 50% mean bottom fifth pair credit, equal role average",
+  "distinct_aggregation": "75% absolute difference + 25% within-vs-between margin, equal role-pair average",
+  "unknown": "fixed denominator, use confirmed lower bound as trial score; report upper bound separately"
+}

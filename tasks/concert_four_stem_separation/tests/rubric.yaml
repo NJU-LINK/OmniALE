@@ -1,0 +1,48 @@
+{
+  "revision": "four-stems-v1",
+  "technical_gate": "Each missing, invalid or silent target scores zero. Unexpected entries invalidate the submission. Require complete synchronized H.264 1280x720 30 fps picture and stereo AAC 44100 or 48000 Hz.",
+  "reference": "Four human-approved Seed Audio 1.5 WAVs at original timestamps. No gain or lag fit.",
+  "comparison_sample_rate": 32000,
+  "windows_seconds": 0.5,
+  "fft_sizes": [
+    512,
+    2048
+  ],
+  "hop_samples": 256,
+  "R": "Positive reference magnitude deficit (75%) plus envelope deficit (25%) in windows above -45 dBFS; 0 dB error = 0 points, -25 dB = 100.",
+  "C": "Power of magnitude exceeding 110% of reference divided by mix power; double weight on bins with reference below 40% of mix magnitude; -2 dB = 0, -30 dB = 100.",
+  "aggregation": "Per dimension: 50% average, 30% mean of lowest fifth (floor, min one), 20% worst. Each track = min(R,C), rounded to cents. Final = 70% mean of all four + 30% minimum.",
+  "passed": null,
+  "tracks": [
+    "lead_vocal",
+    "acoustic_guitar",
+    "electric_guitar",
+    "cymbals"
+  ],
+  "objective_weight": 1,
+  "judge_weight": 0,
+  "delivery_contract": {
+    "summary": "Four synchronized H.264/AAC MP4 files, one per target. Invalid tracks score zero, unexpected entries invalidate delivery. See format.md for tolerances.",
+    "duration_tolerance_ms": 80,
+    "start_tolerance_ms": 40,
+    "frame_tolerance_ms": 9,
+    "frames": 900,
+    "resolution": [
+      1280,
+      720
+    ],
+    "fps": 30,
+    "sample_rates": [
+      44100,
+      48000
+    ],
+    "picture_gray_rmse_p99_max": 7,
+    "picture_gray_rmse_max": 20,
+    "min_audio_frames_32k": 959360,
+    "minimum_abs_peak": 1e-05
+  },
+  "host_error": "infrastructure_error with score=null",
+  "pass_policy": "not_defined_per_specification",
+  "status": "reviewed",
+  "score_weights_frozen": true
+}

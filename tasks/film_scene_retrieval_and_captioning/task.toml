@@ -1,0 +1,17 @@
+task_id = "film_scene_retrieval_and_captioning"
+domain = "archive_retrieval_and_evidence_research"
+source_license = "CC BY-SA 3.0"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+title = "Long-Film Reference Scene Retrieval and Event-Level Audiovisual Captioning"
+benchmark_version = "1.0"
+[av_dependency]
+audio_necessity = "Hear line-by-line dialogue, music shifts, off-screen SFX, and acoustic cues across 102 minutes."
+visual_necessity = "Locate exact scene intervals and describe visual subjects, actions, cuts, and sound attribution."
+
+[pass_criteria]
+summary = "Locate all six scenes accurately and describe events thoroughly without hallucination."
+rationale = "A professional reviewer needs an accurate and independently verifiable delivery."

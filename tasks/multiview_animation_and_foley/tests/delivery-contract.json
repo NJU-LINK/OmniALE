@@ -1,0 +1,24 @@
+{
+  "task_id": "multiview_animation_and_foley",
+  "version": "submission-draft",
+  "delivery": {
+    "mode": "phoenix",
+    "required": [
+      "scene.blend",
+      "T1.mp4",
+      "delivery.json",
+      "README.md"
+    ],
+    "media": {
+      "T1.mp4": {
+        "width": 1280,
+        "height": 720,
+        "fps": 30,
+        "frames": 180,
+        "duration_s": 6,
+        "duration_tolerance_s": 0.05,
+        "audio_required": true
+      }
+    }
+  }
+}

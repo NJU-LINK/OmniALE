@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "freeze_id": "community_sign_language_dubbing-v1.0",
+  "task_id": "community_sign_language_dubbing",
+  "revision": "csl-mandarin-context-v5-kokoro",
+  "status": "reviewed",
+  "files": [
+    {
+      "path": "tests/ground_truth/dialogue.json",
+      "bytes": 32644,
+      "sha256": "2bc7069a3b0c0302ccf6d93d3d5587c9e84b1bcf97b64149c1c773fd1e36dbaf"
+    }
+  ]
+}

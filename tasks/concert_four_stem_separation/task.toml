@@ -1,0 +1,29 @@
+task_id = "concert_four_stem_separation"
+title = "Live Concert Four-Stem Audiovisual Source Separation"
+domain = "audio_post_and_sound_engineering"
+source_license = "CC BY-SA (Unversioned; Link & Fetch)"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+author = "OmniALE Contributors"
+revision = "1.1.1"
+scoring_revision = "four-stems-v1"
+benchmark_version = "1.0"
+
+[av_dependency]
+audio_necessity = "The four original waveforms, stereo level and note onsets must be recovered from a single overlapping mix."
+visual_necessity = "Solvers must inspect the footage to check source attribution against vocal and playing gestures, preserve the original picture and verify that extracted sounds align with the visible performance. Confirmed by human review."
+
+[input_delivery]
+mode = "preloaded_local_materials"
+organizer_only_directory = "organizer"
+preflight = "python3 organizer/verify_materials.py --probe"
+model_source_downloads = false
+preparation_outside_time_budget = true
+
+[limits]
+command_seconds = 900
+evaluator_seconds = 900
+max_attempts = 3
+workspace_disk_gib = 16
